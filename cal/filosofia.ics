@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-24-material-mente-umana-la-soggettivita-incarnata@acculturiamoc
  i.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261124T163000
 DTEND;TZID=Europe/Rome:20261124T183000
 SUMMARY:Material-mente umana. La soggettività incarnata
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-carl-gustav-jung-attraverso-il-cinema-e-l-attual@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Carl Gustav Jung attraverso il cinema e l'attualità
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-il-senno-sulla-luna-il-medioevo-di-doctor-virtua@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T163000
 DTEND;TZID=Europe/Rome:20261125T183000
 SUMMARY:Il senno sulla luna: il Medioevo di Doctor Virtualis
@@ -65,7 +65,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-piacere-rousseau-ti-presento-dewey@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T173000
 DTEND;TZID=Europe/Rome:20261125T193000
 SUMMARY:Piacere\, Rousseau. Ti presento Dewey
@@ -80,7 +80,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-i-classici-non-hanno-mai-finito-di-dirci-cio-che@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T180000
 DTEND;TZID=Europe/Rome:20261125T200000
 SUMMARY:I classici non hanno mai finito di dirci ciò che vogliono dire
@@ -94,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-la-messa-non-e-finita-il-sacro-all-epoca-del-dig@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261126T083000
 DTEND;TZID=Europe/Rome:20261126T103000
 SUMMARY:La messa non è finita. Il sacro all'epoca del digitale
@@ -108,7 +108,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-siamo-pari-siamo-diversi-siamo-unici-crescere-co@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T143000
 DTEND;TZID=Europe/Rome:20261127T163000
 SUMMARY:Siamo pari\, siamo diversi\, siamo unici. Crescere con i libri
@@ -125,7 +125,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-libano-la-bellezza-le-ferite-la-speranza@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T160000
 DTEND;TZID=Europe/Rome:20261127T180000
 SUMMARY:Libano. La bellezza\, le ferite\, la speranza
@@ -143,7 +143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-artigiani-di-idee-magnifica-humanitas-la-bussola@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Artigiani di idee. Magnifica Humanitas: la bussola per ritrovare la
@@ -161,7 +161,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-trasformazione-tu-sei-cio-che-cerchi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Trasformazione. Tu sei ciò che cerchi
@@ -178,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-stanza-delle-differenze-il-luogo-dove-ogni-di@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:La stanza delle differenze. Il luogo dove ogni diversità trova voc
@@ -196,7 +196,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-umberto-galimberti-l-illusione-della-liberta@acculturiamoci.
  it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Umberto Galimberti\, L'illusione della libertà
@@ -211,7 +211,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-salviamo-la-scuola-e-ci-salveremo@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Salviamo la Scuola (e ci salveremo)
@@ -226,7 +226,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-l-invisibile-che-guida-la-nostra-vita@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:L'Invisibile che guida la nostra vita
@@ -243,7 +243,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-senno-sulla-luna-istruzioni-per-l-atterraggio@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Il senno sulla Luna: istruzioni per l'atterraggio
@@ -260,7 +260,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-lamore-ancora@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:L’amore. Ancora
@@ -276,7 +276,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-nave-dei-folli-il-potere-la-follia-la-scrittu@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:La nave dei folli. Il potere\, la follia\, la scrittura
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-lodio-e-un-fenomeno-sociale-strumenti-per-ricono@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:L’odio è un fenomeno sociale? Strumenti per riconoscerlo e affro
@@ -312,7 +312,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-dal-sovraccarico-alla-cura-di-se@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Dal sovraccarico alla cura di sé
@@ -329,7 +329,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-oltre-la-punizione-riparare-riannodare-rigenerar@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Oltre la punizione: riparare\, riannodare\, rigenerare
@@ -345,7 +345,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-io-prima-di-noi-lattesa-delladozione-da-parte-de@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T100000
 DTEND;TZID=Europe/Rome:20261128T120000
 SUMMARY:Io prima di noi. L’attesa dell’adozione da parte dei figli
@@ -360,7 +360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-che-posto-puo-avere-la-filosofia-nelle-nostre-vi@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T101500
 DTEND;TZID=Europe/Rome:20261128T121500
 SUMMARY:Che posto può avere la filosofia nelle nostre vite?
@@ -378,7 +378,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-codice-girard-giulio-milani-paolo-bianchi-e-ales@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Codice Girard: Giulio Milani\, Paolo Bianchi e Alessandro Gnocchi
@@ -392,7 +392,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lo-psichiatra-di-fronte-a-se-stesso@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Lo psichiatra di fronte a sé stesso
@@ -408,7 +408,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-non-ardo-dal-desiderio-di-diventare-uomo-finche-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Non ardo dal desiderio di diventare uomo finché posso essere anche
@@ -426,7 +426,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-eppur-mi-vedi-linguaggi-e-rappresentazioni-della@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Eppur mi vedi. Linguaggi e rappresentazioni della disabilità
@@ -442,7 +442,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-vito-mancuso-il-male-e-il-suo-mistero@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Vito Mancuso: Il male e il suo mistero
@@ -459,7 +459,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-pratiche-filosofiche-tra-le-arti-e-le-sirene@acculturiamoci.
  it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Pratiche filosofiche tra le arti e le sirene
@@ -476,7 +476,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-adhd-la-ribellione-da-comprendere@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:ADHD: la ribellione da comprendere
@@ -491,7 +491,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-le-piccole-persone-e-non-solo@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T115000
 DTEND;TZID=Europe/Rome:20261128T135000
 SUMMARY:Le Piccole Persone e non solo
@@ -507,7 +507,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-adolescenti-questi-alieni@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Adolescenti: questi alieni
@@ -523,7 +523,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-corpo-sotto-giudizio-linguaggi-stigma-e-viole@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Il corpo sotto giudizio. Linguaggi\, stigma e violenza invisibile
@@ -541,7 +541,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-silvia-piccioli-i-meloni-di-cartesio-e-altri-ane@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T140000
 DTEND;TZID=Europe/Rome:20261128T160000
 SUMMARY:Silvia Piccioli: I meloni di Cartesio e altri aneddoti
@@ -557,7 +557,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-grammatica-della-menzogna@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T140000
 DTEND;TZID=Europe/Rome:20261128T160000
 SUMMARY:La grammatica della menzogna
@@ -571,7 +571,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-ce-un-posto-per-la-gioia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T143000
 DTEND;TZID=Europe/Rome:20261128T163000
 SUMMARY:C’è un posto per la gioia?
@@ -586,7 +586,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-le-piccole-persone-e-non-solo-2@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T145000
 DTEND;TZID=Europe/Rome:20261128T165000
 SUMMARY:Le Piccole Persone e non solo
@@ -602,7 +602,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-sfida-della-speranza-nelleta-secolare@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T153000
 DTEND;TZID=Europe/Rome:20261128T173000
 SUMMARY:La sfida della speranza nell’età secolare
@@ -620,7 +620,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-13m2-la-vita-filosofica-di-henry-david-thoreau@acculturiamoc
  i.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:13m². La vita filosofica di Henry David Thoreau
@@ -636,7 +636,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lesperienza-della-perdita-vivere-tra-cio-che-res@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:L’esperienza della perdita. Vivere tra ciò che resta e ciò che 
@@ -652,7 +652,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-nonviolenza-una-lunga-storia-di-donne-e-uomini@acculturiamoc
  i.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Nonviolenza: una lunga storia di donne e uomini
@@ -669,7 +669,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-oltre-la-soglia-dove-il-cuore-ricorda@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T164500
 DTEND;TZID=Europe/Rome:20261128T184500
 SUMMARY:Oltre la soglia. Dove il cuore ricorda
@@ -684,7 +684,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-roberto-escobar-mare-una-metafora-che-vive@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Roberto Escobar: Mare. Una metafora che vive
@@ -698,7 +698,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-l-arte-di-crescere-attraverso-il-caos@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:L'arte di crescere attraverso il caos
@@ -714,7 +714,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-diario-mai-letto-di-papa-francesco-per-conosc@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Il Diario mai letto di Papa Francesco. Per conoscere davvero Jorge 
@@ -733,7 +733,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-senno-contro-la-guerra-seconda-parte-europa-e@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T173000
 DTEND;TZID=Europe/Rome:20261128T193000
 SUMMARY:Il senno contro la guerra. Seconda parte: Europa e Medio Oriente
@@ -749,7 +749,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-filosofia-dell-amicizia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Filosofia dell'amicizia
@@ -764,7 +764,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-ed-e-subito-sera-elogio-della-caducita@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Ed è subito sera. Elogio della caducità
@@ -781,7 +781,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-come-ho-svuotato-la-casa-dei-miei-genitori-il-lu@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Come ho svuotato la casa dei miei genitori. Il lutto tra scatole e 
@@ -799,7 +799,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-passione-degli-estranei-filosofia-dellamicizi@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:La passione degli estranei. Filosofia dell’amicizia
@@ -814,7 +814,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-vita-di-san-francesco-secondo-caravaggio@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Vita di san Francesco secondo Caravaggio
@@ -832,7 +832,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-larte-gentile-della-distruzione-come-non-perdere@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:L’arte gentile della distruzione. Come non perdere il senno nella
@@ -851,7 +851,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-curare-la-pace-la-cura-di-se-la-cura-dell-altro@acculturiamo
  ci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Curare la pace: la cura di sé\, la cura dell'altro
@@ -868,7 +868,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-femminile-plurale-bespaloff-e-weil-interpreti-de@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Femminile\, plurale. Bespaloff e Weil interpreti de L’Iliade
@@ -884,7 +884,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-senno-delle-donne-tra-arte-e-filosofia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Il senno delle donne\, tra arte e filosofia
@@ -901,7 +901,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-oltre-la-soglia-la-dove-comincia-il-mistero@acculturiamoci.i
  t
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T184500
 DTEND;TZID=Europe/Rome:20261128T204500
 SUMMARY:Oltre la soglia. Là dove comincia il mistero
@@ -917,7 +917,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-amica-collega-partner-rimanere-umani-nella-relaz@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T193000
 DTEND;TZID=Europe/Rome:20261128T213000
 SUMMARY:Amica\, collega\, partner. Rimanere umani nella relazione con l'Int
@@ -935,7 +935,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-programma-philo-a-bookcity@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Programma Philo a BookCity
@@ -948,7 +948,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-filosofia-sui-navigli-vulnerabilita-e-guerra-una@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T101500
 DTEND;TZID=Europe/Rome:20261129T121500
 SUMMARY:Filosofia sui Navigli: Vulnerabilità e guerra. Una lettura di Judi
@@ -967,7 +967,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-psicologia-e-biografia-nel-contesto-storico-soci@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T101500
 DTEND;TZID=Europe/Rome:20261129T121500
 SUMMARY:Psicologia e biografia nel contesto storico-sociale
@@ -984,7 +984,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-l-italia-di-san-francesco-itinerari-spiritualita@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:L'Italia di San Francesco: itinerari\, spiritualità e la rivoluzio
@@ -1004,7 +1004,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-a-volte-ti-amo-la-rivoluzione-dei-rapporti-nel-m@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:A volte ti amo. La rivoluzione dei rapporti nel mondo fragile delle
@@ -1021,7 +1021,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-lumano-come-animale-relazionale-tra-heidegger-e-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:L’umano come animale relazionale tra Heidegger e Hadot
@@ -1038,7 +1038,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-diamoci-del-lei-quindici-donne-che-hanno-cambiat@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Diamoci del Lei. Quindici donne che hanno cambiato la storia della 
@@ -1055,7 +1055,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-cristo-e-dioniso@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Cristo e Dioniso
@@ -1070,7 +1070,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-scusa@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T163000
 SUMMARY:Scusa!
@@ -1084,7 +1084,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-manuale-di-filosofia-della-medicina@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T163000
 SUMMARY:Manuale di filosofia della medicina
@@ -1100,7 +1100,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-foresta-dentro-di-noi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:La foresta dentro di noi
@@ -1116,7 +1116,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-il-passero-buddhista-nei-boschi-e-in-natura@acculturiamoci.i
  t
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Il passero buddhista - Nei boschi e in natura
@@ -1133,7 +1133,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-va-dove-ti-porta-il-capibara-unesperienza-di-mer@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Va dove ti porta il Capibara. Un’esperienza di meraviglia urbana 
@@ -1149,7 +1149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-artigiani-di-idee-generare-futuro-per-ritrovare-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Artigiani di idee. Generare futuro: per ritrovare la Terra
@@ -1167,7 +1167,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-soggetti-smarriti-avete-perso-qualcosa-laborator@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T153000
 DTEND;TZID=Europe/Rome:20261129T173000
 SUMMARY:Soggetti smarriti. Avete perso qualcosa? Laboratorio dai 7 ai 99 an
@@ -1186,7 +1186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-l-istante-del-giudizio-ogni-incontro-e-per-sempr@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:L'istante del giudizio. Ogni incontro è per sempre
@@ -1202,7 +1202,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-le-parole-della-cura-ritrovarsi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Le parole della cura - Ritrovarsi
@@ -1221,7 +1221,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-hannah-arendt-interprete-de-il-secondo-sesso-di-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Hannah Arendt interprete de "Il secondo sesso" di Simone de Beauvoi
@@ -1238,7 +1238,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-artigiani-di-idee-il-rischio-di-credere-da-flann@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Artigiani di idee. Il rischio di credere: da Flannery O’Connor a 
@@ -1257,7 +1257,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-simone-weil-omero-e-tucidide-la-legge-del-piu-fo@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:Simone Weil\, Omero e Tucidide. La legge del più forte
@@ -1273,7 +1273,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-artigiani-di-idee-l-ampolla-del-senno-ritrovare-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Artigiani di idee. L'ampolla del senno: ritrovare il senso dell'uma
@@ -1293,7 +1293,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-oro-greco-epicuro-aristippo-e-la-filosofia-del-p@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Oro greco. Epicuro\, Aristippo e la filosofia del piacere
@@ -1309,7 +1309,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-per-una-pace-possibile-adolfo-ceretti-e-roberto-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261202T180000
 DTEND;TZID=Europe/Rome:20261202T200000
 SUMMARY:Per una pace possibile: Adolfo Ceretti e Roberto Cornelli
@@ -1323,7 +1323,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-rossella-fabbrichesi-ermeneutica-del-soggetto-at@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261203T173000
 DTEND;TZID=Europe/Rome:20261203T193000
 SUMMARY:Rossella Fabbrichesi: ermeneutica del soggetto atteggiato scientifi

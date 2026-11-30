@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-27-ersilia-vaudo-una-storia-cosmica-di-luce-e-oscur@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Ersilia Vaudo: una storia cosmica di luce e oscurità
@@ -39,8 +39,20 @@ URL:https://torino.circololettori.it/
 CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-30-eshkol-nevo-presenta-gramma@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261130T183000
+DTEND;TZID=Europe/Rome:20261130T203000
+SUMMARY:Eshkol Nevo presenta Gramma
+LOCATION:il Circolo dei lettori (via Bogino 9)
+DESCRIPTION:Lo scrittore israeliano presenta il nuovo romanzo pubblicato da
+  Feltrinelli. https://torino.circololettori.it/vita-e-scrittura/
+URL:https://torino.circololettori.it/vita-e-scrittura/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-01-donatella-di-pietrantonio-lasciarsi-tardi@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261201T210000
 DTEND;TZID=Europe/Rome:20261201T230000
 SUMMARY:Donatella Di Pietrantonio: Lasciarsi tardi
@@ -53,9 +65,24 @@ URL:https://torino.circololettori.it/lasciarsi-tardi/
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-02-danish-string-quartet-beethoven-op-131-e-sostako@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261202T203000
+DTEND;TZID=Europe/Rome:20261202T223000
+SUMMARY:Danish String Quartet: Beethoven op. 131 e Šostakovič
+LOCATION:Conservatorio Giuseppe Verdi (piazza Bodoni)
+DESCRIPTION:Per l'Unione Musicale il quartetto danese suona Carrot Revoluti
+ on di Gabriella Smith\, il Quartetto n. 6 di Šostakovič e l'op. 131 di B
+ eethoven. Biglietti 10-25 euro. https://unionemusicale.it/concerto/quartet
+ to-danish/
+URL:https://unionemusicale.it/concerto/quartetto-danish/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-09-festival-del-classico-luciano-canfora-nel-labora@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261209T170000
 DTEND;TZID=Europe/Rome:20261209T190000
 SUMMARY:Festival del Classico: Luciano Canfora\, Nel laboratorio di Aristot
@@ -71,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-festival-del-classico-alberto-angela-apre-polite@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261209T210000
 DTEND;TZID=Europe/Rome:20261209T230000
 SUMMARY:Festival del Classico: Alberto Angela apre Politeia/Convivenze
@@ -88,7 +115,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-osn-rai-michele-mariotti-dirige-schubert-e-strau@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261210T203000
 DTEND;TZID=Europe/Rome:20261210T223000
 SUMMARY:OSN Rai: Michele Mariotti dirige Schubert e Strauss
@@ -102,9 +129,23 @@ URL:https://www.tpnews.it/2026/07/stagione-2026-2027-orchestra-rai-torino-p
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-10-philippe-jaroussky-ed-ensemble-matheus-corelli-v@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261210T203000
+DTEND;TZID=Europe/Rome:20261210T223000
+SUMMARY:Philippe Jaroussky ed Ensemble Matheus: Corelli\, Vivaldi\, Händel
+LOCATION:Auditorium Giovanni Agnelli del Lingotto (via Nizza 280)
+DESCRIPTION:Serata barocca per Lingotto Musica con il controtenore francese
+  e l'ensemble di Jean-Christophe Spinosi. https://lingottomusica.it/evento
+ /ensemble-matheus/
+URL:https://lingottomusica.it/evento/ensemble-matheus/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-festival-del-classico-ivano-dionigi-e-luca-merca@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261212T180000
 DTEND;TZID=Europe/Rome:20261212T200000
 SUMMARY:Festival del Classico: Ivano Dionigi e Luca Mercalli\, Il nostro po
@@ -121,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-festival-del-classico-telmo-pievani-tra-cooperaz@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261212T210000
 DTEND;TZID=Europe/Rome:20261212T230000
 SUMMARY:Festival del Classico: Telmo Pievani\, tra cooperazione e conflitto
@@ -134,7 +175,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-festival-del-classico-cio-che-ci-tiene-insieme-c@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261213T150000
 DTEND;TZID=Europe/Rome:20261213T170000
 SUMMARY:Festival del Classico: Ciò che ci tiene insieme\, con Giovanna Bot
@@ -152,7 +193,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-concerto-di-natale-fabio-luisi-dirige-la-nona-di@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Concerto di Natale: Fabio Luisi dirige la Nona di Beethoven

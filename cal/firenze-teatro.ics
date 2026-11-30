@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-25-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261125T190000
 DTEND;TZID=Europe/Rome:20261125T210000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-la-liberta-di-essere-teatro-e-arte-contro-la-vio@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261125T200000
 DTEND;TZID=Europe/Rome:20261125T220000
 SUMMARY:La libertà di essere: teatro e arte contro la violenza sulle donne
@@ -59,7 +59,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-ivan-e-i-cani-con-federica-rosellini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261125T210000
 DTEND;TZID=Europe/Rome:20261125T230000
 SUMMARY:Ivan e i cani\, con Federica Rosellini
@@ -73,7 +73,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261126T190000
 DTEND;TZID=Europe/Rome:20261126T210000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -88,7 +88,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -104,7 +104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-l-analfabeta-federica-fracassi-e-agota-kristof@acculturiamoc
  i.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T203000
 DTEND;TZID=Europe/Rome:20261128T223000
 SUMMARY:L'analfabeta: Federica Fracassi è Agota Kristof
@@ -119,7 +119,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T203000
 DTEND;TZID=Europe/Rome:20261128T223000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -134,7 +134,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-caccia-l-drago-di-daniele-timpano@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T213000
 DTEND;TZID=Europe/Rome:20261128T233000
 SUMMARY:Caccia 'l Drago\, di Daniele Timpano
@@ -147,7 +147,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-caccia-l-drago-di-daniele-timpano@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261129T184500
 DTEND;TZID=Europe/Rome:20261129T204500
 SUMMARY:Caccia 'l Drago\, di Daniele Timpano
@@ -161,7 +161,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-figlie-del-secolo-cento-anni-negli-sguardi-delle@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261129T210000
 DTEND;TZID=Europe/Rome:20261129T230000
 SUMMARY:Figlie del secolo\, cento anni negli sguardi delle donne
@@ -175,7 +175,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -190,7 +190,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -205,7 +205,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261202T190000
 DTEND;TZID=Europe/Rome:20261202T210000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -220,7 +220,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261203T190000
 DTEND;TZID=Europe/Rome:20261203T210000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -234,8 +234,21 @@ URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-04-accabadora-dal-romanzo-di-michela-murgia@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261204T210000
+DTEND;TZID=Europe/Rome:20261204T230000
+SUMMARY:Accabadora\, dal romanzo di Michela Murgia
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Per chi si chiede chi ci terrà la mano alla fine. La storia de
+ lla donna che in Sardegna accompagnava i morenti\, dal romanzo di Michela 
+ Murgia. https://www.teatropuccini.it/accabadora-dicembre-2026/
+URL:https://www.teatropuccini.it/accabadora-dicembre-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-04-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -251,7 +264,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-tu-mi-sognavi-io-non-dormivo-achmatova-e-modigli@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Tu mi sognavi\, io non dormivo: Achmatova e Modigliani
@@ -267,7 +280,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-reading-alla-living-il-romanzo-lo-sceglie-il-pub@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261205T190000
 DTEND;TZID=Europe/Rome:20261205T210000
 SUMMARY:Reading alla Living: il romanzo lo sceglie il pubblico
@@ -282,7 +295,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261205T203000
 DTEND;TZID=Europe/Rome:20261205T223000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -297,7 +310,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -308,6 +321,162 @@ DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
  li-da-non-perdere/
 URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
  pettacoli-da-non-perdere/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261208T203000
+DTEND;TZID=Europe/Rome:20261208T223000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261209T190000
+DTEND;TZID=Europe/Rome:20261209T210000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261210T190000
+DTEND;TZID=Europe/Rome:20261210T210000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-roberto-bolle-and-friends@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261210T200000
+DTEND;TZID=Europe/Rome:20261210T220000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
+ , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
+ nts/roberto-bolle-and-friends-2026
+URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-ottavia-piccolo-donna-non-rieducabile-anna-polit@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Ottavia Piccolo: Donna non rieducabile (Anna Politkovskaja)
+LOCATION:Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)
+DESCRIPTION:Testi e articoli della giornalista russa uccisa nel 2006\, nell
+ 'adattamento di Stefano Massini\, con l'arpa dal vivo di Floraleda Sacchi.
+  https://www.mentelocale.it/firenze/137665-donna-non-rieducabile.htm
+URL:https://www.mentelocale.it/firenze/137665-donna-non-rieducabile.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-roberto-bolle-and-friends@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261211T200000
+DTEND;TZID=Europe/Rome:20261211T220000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
+ , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
+ nts/roberto-bolle-and-friends-2026
+URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261211T203000
+DTEND;TZID=Europe/Rome:20261211T223000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-roberto-bolle-and-friends@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T153000
+DTEND;TZID=Europe/Rome:20261212T173000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
+ , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
+ nts/roberto-bolle-and-friends-2026
+URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-roberto-bolle-and-friends-2@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T200000
+DTEND;TZID=Europe/Rome:20261212T220000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
+ , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
+ nts/roberto-bolle-and-friends-2026
+URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T203000
+DTEND;TZID=Europe/Rome:20261212T223000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261213T163000
+DTEND;TZID=Europe/Rome:20261213T183000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
 CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR

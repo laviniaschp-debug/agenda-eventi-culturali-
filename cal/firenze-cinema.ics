@@ -24,4 +24,18 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-02-maurizio-nichetti-occhi-aperti-serata-tra-amici@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261202T210000
+DTEND;TZID=Europe/Rome:20261202T230000
+SUMMARY:Maurizio Nichetti: Occhi aperti! Serata tra amici
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Il regista di Ladri di saponette racconta il suo cinema tra ane
+ ddoti e spezzoni. https://www.teatropuccini.it/maurizio-nichetti-occhi-ape
+ rti/
+URL:https://www.teatropuccini.it/maurizio-nichetti-occhi-aperti/
+CATEGORIES:Cinema
+END:VEVENT
 END:VCALENDAR

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-24-otello@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Otello
@@ -41,7 +41,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-voci-dal-silenzio@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Voci dal silenzio
@@ -53,7 +53,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:I am the Wind
@@ -65,7 +65,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-otello@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Otello
@@ -80,7 +80,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-venerdi-13@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Venerdì 13
@@ -92,7 +92,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261126T200000
 DTEND;TZID=Europe/Rome:20261126T220000
 SUMMARY:Che dolore terribile è l'amore
@@ -109,7 +109,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:I am the Wind
@@ -121,7 +121,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-otello@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Otello
@@ -136,7 +136,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-venerdi-13@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Venerdì 13
@@ -148,7 +148,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261127T200000
 DTEND;TZID=Europe/Rome:20261127T220000
 SUMMARY:Che dolore terribile è l'amore
@@ -165,7 +165,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:I am the Wind
@@ -177,7 +177,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-otello@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Otello
@@ -192,7 +192,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T190000
 DTEND;TZID=Europe/Rome:20261128T210000
 SUMMARY:Che dolore terribile è l'amore
@@ -209,7 +209,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-massimo-staich-con-la-febbre-tra-le-ali@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T190000
 DTEND;TZID=Europe/Rome:20261128T210000
 SUMMARY:Massimo Staich: Con la febbre tra le ali
@@ -221,7 +221,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:I am the Wind
@@ -233,7 +233,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-otello@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Otello
@@ -248,7 +248,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:Che dolore terribile è l'amore
@@ -265,7 +265,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:I am the Wind
@@ -278,7 +278,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-il-ballo-reading-con-laura-morante-ed-eugenia-co@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Il ballo\, reading con Laura Morante ed Eugenia Costantini
@@ -290,7 +290,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-otello@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Otello
@@ -305,7 +305,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Che dolore terribile è l'amore
@@ -322,7 +322,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261202T200000
 DTEND;TZID=Europe/Rome:20261202T220000
 SUMMARY:Che dolore terribile è l'amore
@@ -338,7 +338,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Peccato che fosse una sgualdrina
@@ -352,7 +352,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261203T190000
 DTEND;TZID=Europe/Rome:20261203T210000
 SUMMARY:Che dolore terribile è l'amore
@@ -369,7 +369,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-racconti-romani-il-ladro-dei-lumi-e-altri-raccon@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261203T200000
 DTEND;TZID=Europe/Rome:20261203T220000
 SUMMARY:Racconti romani: Il ladro dei lumi e altri racconti
@@ -384,7 +384,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Peccato che fosse una sgualdrina
@@ -398,7 +398,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261204T160000
 DTEND;TZID=Europe/Rome:20261204T180000
 SUMMARY:E.D.U.A. – Enciclopedia di un attore
@@ -414,7 +414,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261204T200000
 DTEND;TZID=Europe/Rome:20261204T220000
 SUMMARY:Che dolore terribile è l'amore
@@ -431,7 +431,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-racconti-romani-il-ladro-dei-lumi-e-altri-raccon@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261204T200000
 DTEND;TZID=Europe/Rome:20261204T220000
 SUMMARY:Racconti romani: Il ladro dei lumi e altri racconti
@@ -446,7 +446,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Peccato che fosse una sgualdrina
@@ -461,8 +461,23 @@ URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-05-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261205T160000
+DTEND;TZID=Europe/Rome:20261205T180000
+SUMMARY:E.D.U.A. – Enciclopedia di un attore
+LOCATION:Teatro Argentina
+DESCRIPTION:Sei monologhi itineranti negli spazi del teatro sui temi di Edu
+ ardo De Filippo\, per un massimo di 35 spettatori. Biglietti 15/10 euro. h
+ ttps://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2
+ 027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-05-laurie-anderson-a-hole-in-the-sky@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261205T190000
 DTEND;TZID=Europe/Rome:20261205T210000
 SUMMARY:Laurie Anderson: A Hole in the Sky
@@ -471,6 +486,252 @@ DESCRIPTION:Laurie Anderson dal vivo: una leggenda dell'arte e della musica
  \, a pochi metri. Performance dell'artista e musicista americana. https://
  www.maxxi.art/events/a-hole-in-the-sky/
 URL:https://www.maxxi.art/events/a-hole-in-the-sky/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261205T190000
+DTEND;TZID=Europe/Rome:20261205T210000
+SUMMARY:Peccato che fosse una sgualdrina
+LOCATION:Teatro Argentina
+DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
+ due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
+ Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
+ /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
+ a/peccato-che-fosse-una-sgualdrina/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
+ na/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261206T170000
+DTEND;TZID=Europe/Rome:20261206T190000
+SUMMARY:Peccato che fosse una sgualdrina
+LOCATION:Teatro Argentina
+DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
+ due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
+ Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
+ /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
+ a/peccato-che-fosse-una-sgualdrina/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
+ na/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261208T200000
+DTEND;TZID=Europe/Rome:20261208T220000
+SUMMARY:Peccato che fosse una sgualdrina
+LOCATION:Teatro Argentina
+DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
+ due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
+ Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
+ /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
+ a/peccato-che-fosse-una-sgualdrina/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
+ na/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261209T190000
+DTEND;TZID=Europe/Rome:20261209T210000
+SUMMARY:Peccato che fosse una sgualdrina
+LOCATION:Teatro Argentina
+DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
+ due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
+ Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
+ /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
+ a/peccato-che-fosse-una-sgualdrina/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
+ na/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-casanova-dell-infinita-fuga@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261209T200000
+DTEND;TZID=Europe/Rome:20261209T220000
+SUMMARY:Casanova\, dell'infinita fuga
+LOCATION:Teatro Valle
+DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
+ Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
+  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
+ eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
+ ro-di-roma/teatro-valle/casanova/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-valle/casanova/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261210T170000
+DTEND;TZID=Europe/Rome:20261210T190000
+SUMMARY:Peccato che fosse una sgualdrina
+LOCATION:Teatro Argentina
+DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
+ due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
+ Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
+ /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
+ a/peccato-che-fosse-una-sgualdrina/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
+ na/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-casanova-dell-infinita-fuga@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261210T200000
+DTEND;TZID=Europe/Rome:20261210T220000
+SUMMARY:Casanova\, dell'infinita fuga
+LOCATION:Teatro Valle
+DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
+ Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
+  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
+ eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
+ ro-di-roma/teatro-valle/casanova/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-valle/casanova/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261211T160000
+DTEND;TZID=Europe/Rome:20261211T180000
+SUMMARY:E.D.U.A. – Enciclopedia di un attore
+LOCATION:Teatro Argentina
+DESCRIPTION:Sei monologhi itineranti negli spazi del teatro sui temi di Edu
+ ardo De Filippo\, per un massimo di 35 spettatori. Biglietti 15/10 euro. h
+ ttps://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2
+ 027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-casanova-dell-infinita-fuga@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261211T200000
+DTEND;TZID=Europe/Rome:20261211T220000
+SUMMARY:Casanova\, dell'infinita fuga
+LOCATION:Teatro Valle
+DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
+ Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
+  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
+ eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
+ ro-di-roma/teatro-valle/casanova/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-valle/casanova/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261211T200000
+DTEND;TZID=Europe/Rome:20261211T220000
+SUMMARY:Peccato che fosse una sgualdrina
+LOCATION:Teatro Argentina
+DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
+ due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
+ Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
+ /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
+ a/peccato-che-fosse-una-sgualdrina/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
+ na/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T160000
+DTEND;TZID=Europe/Rome:20261212T180000
+SUMMARY:E.D.U.A. – Enciclopedia di un attore
+LOCATION:Teatro Argentina
+DESCRIPTION:Sei monologhi itineranti negli spazi del teatro sui temi di Edu
+ ardo De Filippo\, per un massimo di 35 spettatori. Biglietti 15/10 euro. h
+ ttps://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2
+ 027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T190000
+DTEND;TZID=Europe/Rome:20261212T210000
+SUMMARY:Peccato che fosse una sgualdrina
+LOCATION:Teatro Argentina
+DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
+ due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
+ Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
+ /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
+ a/peccato-che-fosse-una-sgualdrina/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
+ na/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-casanova-dell-infinita-fuga@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T200000
+DTEND;TZID=Europe/Rome:20261212T220000
+SUMMARY:Casanova\, dell'infinita fuga
+LOCATION:Teatro Valle
+DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
+ Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
+  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
+ eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
+ ro-di-roma/teatro-valle/casanova/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-valle/casanova/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-casanova-dell-infinita-fuga@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261213T170000
+DTEND;TZID=Europe/Rome:20261213T190000
+SUMMARY:Casanova\, dell'infinita fuga
+LOCATION:Teatro Valle
+DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
+ Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
+  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
+ eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
+ ro-di-roma/teatro-valle/casanova/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-valle/casanova/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261213T170000
+DTEND;TZID=Europe/Rome:20261213T190000
+SUMMARY:Peccato che fosse una sgualdrina
+LOCATION:Teatro Argentina
+DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
+ due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
+ Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
+ /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
+ a/peccato-che-fosse-una-sgualdrina/
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
+ 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
+ na/
 CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR

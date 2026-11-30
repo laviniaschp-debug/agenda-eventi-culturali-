@@ -24,4 +24,433 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-01-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261201T193000
+DTEND;TZID=Europe/Rome:20261201T213000
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-01-per-sempre-testori-e-alain-toubas@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261201T193000
+DTEND;TZID=Europe/Rome:20261201T213000
+SUMMARY:Per sempre: Testori e Alain Toubas
+LOCATION:Teatro Gobetti (via Rossini 8)
+DESCRIPTION:Alessandro Bandini\, da solo in scena\, racconta l'amore tra Gi
+ ovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Ling
+ uaggio esplicito. https://www.teatrostabiletorino.it/cartellone/per-sempre
+ -1-6-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-retroscena-madre-courage-e-i-suoi-figli-con-leo-@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261202T173000
+DTEND;TZID=Europe/Rome:20261202T193000
+SUMMARY:Retroscena: Madre Courage e i suoi figli\, con Leo Muscato e la com
+ pagnia
+LOCATION:il Circolo dei lettori (via Bogino 9)
+DESCRIPTION:Il regista e gli attori raccontano lo spettacolo in scena al Ca
+ rignano\, in dialogo con Antonio Pizzo. https://torino.circololettori.it/m
+ adre-courage-e-i-suoi-figli/
+URL:https://torino.circololettori.it/madre-courage-e-i-suoi-figli/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-roberto-bolle-and-friends@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261202T200000
+DTEND;TZID=Europe/Rome:20261202T220000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza.
+  https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/roberto-boll
+ e-and-friends
+URL:https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/roberto-bo
+ lle-and-friends
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261202T204500
+DTEND;TZID=Europe/Rome:20261202T224500
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-per-sempre-testori-e-alain-toubas@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261202T204500
+DTEND;TZID=Europe/Rome:20261202T224500
+SUMMARY:Per sempre: Testori e Alain Toubas
+LOCATION:Teatro Gobetti (via Rossini 8)
+DESCRIPTION:Alessandro Bandini\, da solo in scena\, racconta l'amore tra Gi
+ ovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Ling
+ uaggio esplicito. https://www.teatrostabiletorino.it/cartellone/per-sempre
+ -1-6-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261203T193000
+DTEND;TZID=Europe/Rome:20261203T213000
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-per-sempre-testori-e-alain-toubas@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261203T193000
+DTEND;TZID=Europe/Rome:20261203T213000
+SUMMARY:Per sempre: Testori e Alain Toubas
+LOCATION:Teatro Gobetti (via Rossini 8)
+DESCRIPTION:Alessandro Bandini\, da solo in scena\, racconta l'amore tra Gi
+ ovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Ling
+ uaggio esplicito. https://www.teatrostabiletorino.it/cartellone/per-sempre
+ -1-6-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-roberto-bolle-and-friends@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261203T200000
+DTEND;TZID=Europe/Rome:20261203T220000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza.
+  https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/roberto-boll
+ e-and-friends
+URL:https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/roberto-bo
+ lle-and-friends
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-roberto-bolle-and-friends@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261204T200000
+DTEND;TZID=Europe/Rome:20261204T220000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza.
+  https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/roberto-boll
+ e-and-friends
+URL:https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/roberto-bo
+ lle-and-friends
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261204T204500
+DTEND;TZID=Europe/Rome:20261204T224500
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-per-sempre-testori-e-alain-toubas@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261204T204500
+DTEND;TZID=Europe/Rome:20261204T224500
+SUMMARY:Per sempre: Testori e Alain Toubas
+LOCATION:Teatro Gobetti (via Rossini 8)
+DESCRIPTION:Alessandro Bandini\, da solo in scena\, racconta l'amore tra Gi
+ ovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Ling
+ uaggio esplicito. https://www.teatrostabiletorino.it/cartellone/per-sempre
+ -1-6-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261205T193000
+DTEND;TZID=Europe/Rome:20261205T213000
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-per-sempre-testori-e-alain-toubas@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261205T193000
+DTEND;TZID=Europe/Rome:20261205T213000
+SUMMARY:Per sempre: Testori e Alain Toubas
+LOCATION:Teatro Gobetti (via Rossini 8)
+DESCRIPTION:Alessandro Bandini\, da solo in scena\, racconta l'amore tra Gi
+ ovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Ling
+ uaggio esplicito. https://www.teatrostabiletorino.it/cartellone/per-sempre
+ -1-6-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261206T160000
+DTEND;TZID=Europe/Rome:20261206T180000
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-per-sempre-testori-e-alain-toubas@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261206T160000
+DTEND;TZID=Europe/Rome:20261206T180000
+SUMMARY:Per sempre: Testori e Alain Toubas
+LOCATION:Teatro Gobetti (via Rossini 8)
+DESCRIPTION:Alessandro Bandini\, da solo in scena\, racconta l'amore tra Gi
+ ovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Ling
+ uaggio esplicito. https://www.teatrostabiletorino.it/cartellone/per-sempre
+ -1-6-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261208T193000
+DTEND;TZID=Europe/Rome:20261208T213000
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261209T204500
+DTEND;TZID=Europe/Rome:20261209T224500
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261210T193000
+DTEND;TZID=Europe/Rome:20261210T213000
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261210T200000
+DTEND;TZID=Europe/Rome:20261210T220000
+SUMMARY:The Tokyo Ballet: Kaguyahime\, La Bayadère\, Le Sacre du printemps
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori\, il R
+ egno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Di
+ rige Paul Murphy. https://www.teatroregio.torino.it/opera-e-balletto-2026-
+ 2027/tokyo-ballet
+URL:https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ball
+ et
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261211T143000
+DTEND;TZID=Europe/Rome:20261211T163000
+SUMMARY:The Tokyo Ballet: Kaguyahime\, La Bayadère\, Le Sacre du printemps
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori\, il R
+ egno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Di
+ rige Paul Murphy. https://www.teatroregio.torino.it/opera-e-balletto-2026-
+ 2027/tokyo-ballet
+URL:https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ball
+ et
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre-2@acculturi
+ amoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261211T200000
+DTEND;TZID=Europe/Rome:20261211T220000
+SUMMARY:The Tokyo Ballet: Kaguyahime\, La Bayadère\, Le Sacre du printemps
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori\, il R
+ egno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Di
+ rige Paul Murphy. https://www.teatroregio.torino.it/opera-e-balletto-2026-
+ 2027/tokyo-ballet
+URL:https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ball
+ et
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261211T204500
+DTEND;TZID=Europe/Rome:20261211T224500
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T143000
+DTEND;TZID=Europe/Rome:20261212T163000
+SUMMARY:The Tokyo Ballet: Kaguyahime\, La Bayadère\, Le Sacre du printemps
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori\, il R
+ egno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Di
+ rige Paul Murphy. https://www.teatroregio.torino.it/opera-e-balletto-2026-
+ 2027/tokyo-ballet
+URL:https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ball
+ et
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T193000
+DTEND;TZID=Europe/Rome:20261212T213000
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre-2@acculturi
+ amoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T200000
+DTEND;TZID=Europe/Rome:20261212T220000
+SUMMARY:The Tokyo Ballet: Kaguyahime\, La Bayadère\, Le Sacre du printemps
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori\, il R
+ egno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Di
+ rige Paul Murphy. https://www.teatroregio.torino.it/opera-e-balletto-2026-
+ 2027/tokyo-ballet
+URL:https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ball
+ et
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261213T150000
+DTEND;TZID=Europe/Rome:20261213T170000
+SUMMARY:The Tokyo Ballet: Kaguyahime\, La Bayadère\, Le Sacre du printemps
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori\, il R
+ egno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Di
+ rige Paul Murphy. https://www.teatroregio.torino.it/opera-e-balletto-2026-
+ 2027/tokyo-ballet
+URL:https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ball
+ et
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-madre-courage-e-i-suoi-figli-con-lunetta-savino@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261213T160000
+DTEND;TZID=Europe/Rome:20261213T180000
+SUMMARY:Madre Courage e i suoi figli\, con Lunetta Savino
+LOCATION:Teatro Carignano (piazza Carignano 6)
+DESCRIPTION:Lunetta Savino è la vivandiera di Brecht che trascina il suo c
+ arro dietro la guerra per sopravvivere. Regia di Leo Muscato\, musica dal 
+ vivo\, 1h50. https://www.teatrostabiletorino.it/cartellone/madre-courage-e
+ -i-suoi-figli-1-13-dic-2026/
+URL:https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-fi
+ gli-1-13-dic-2026/
+CATEGORIES:Teatro
+END:VEVENT
 END:VCALENDAR

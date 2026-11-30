@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-24-kaleidoscope-ai-7-crescere-e-vendere-con-l-intel@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261124T183000
 DTEND;TZID=Europe/Rome:20261124T203000
 SUMMARY:Kaleidoscope AI #7: crescere e vendere con l'intelligenza artificia
@@ -42,7 +42,7 @@ CATEGORIES:Tech e digitale
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-agents-anonymous-milan-chapter@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T183000
 DTEND;TZID=Europe/Rome:20261125T203000
 SUMMARY:Agents Anonymous: Milan Chapter
@@ -57,7 +57,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-riprendersi-il-futuro-tecnologia-impresa-e-la-cr@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261126T180000
 DTEND;TZID=Europe/Rome:20261126T200000
 SUMMARY:Riprendersi il futuro: tecnologia\, impresa e la crisi dell'immagin
@@ -73,7 +73,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-tech-si-gira-ghost-in-the-shell-con-luca-perri@acculturiamoc
  i.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261126T190000
 DTEND;TZID=Europe/Rome:20261126T210000
 SUMMARY:Tech\, si gira! Ghost in the Shell\, con Luca Perri
@@ -87,7 +87,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-l-eta-dei-social-quando-entrare-come-proteggersi@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T110000
 DTEND;TZID=Europe/Rome:20261127T130000
 SUMMARY:L'età dei social: quando entrare\, come proteggersi\, cosa non per
@@ -101,7 +101,7 @@ CATEGORIES:Tech e digitale
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-educene@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:Educene
@@ -117,7 +117,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-dal-fuoco-allai-come-luomo-ha-imparato-a-cambiar@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Dal fuoco all’AI: come l’uomo ha imparato a cambiare il mondo
@@ -135,7 +135,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-design-e-le-nuove-identita-degli-oggetti-cont@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Il design e le nuove identità degli oggetti contemporanei
@@ -153,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-senno-delle-macchine-emozioni-e-coscienza-nei@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Il senno delle macchine: emozioni e coscienza nei robot
@@ -168,7 +168,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-macro-le-notizie-a-impatto-globale-podcast-live@acculturiamo
  ci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T140000
 DTEND;TZID=Europe/Rome:20261128T160000
 SUMMARY:Macro - Le notizie a impatto globale. Podcast live
@@ -185,7 +185,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-scritti-dalla-citta-mondo-laltra-meta-dellia-ans@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T143000
 DTEND;TZID=Europe/Rome:20261128T163000
 SUMMARY:Scritti dalla Città Mondo - L’altra metà dell’IA: ansie e spe
@@ -208,7 +208,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-coscienza-dei-robot-la-nascita-del-se-sinteti@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:La coscienza dei robot. La nascita del sé sintetico e il futuro de
@@ -224,7 +224,7 @@ CATEGORIES:Tech e digitale
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-chi-sta-costruendo-la-civilta-dellai@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Chi sta costruendo la civiltà dell’AI?
@@ -242,7 +242,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-curare-nellera-digitale-la-sanita-tra-ai-telemed@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T153000
 DTEND;TZID=Europe/Rome:20261128T173000
 SUMMARY:Curare nell’era digitale: la sanità tra AI\, telemedicina e dati
@@ -258,7 +258,7 @@ CATEGORIES:Tech e digitale
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-riprendiamoci-la-luna@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Riprendiamoci la Luna
@@ -275,7 +275,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-fabbrica-del-consenso-storie-media-e-algoritm@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:La fabbrica del consenso: storie\, media e algoritmi che plasmano l
@@ -293,7 +293,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-come-che-ci-abituiamo-allo-smartphone-una-conver@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Com’è che ci abituiamo allo smartphone? Una conversazione sul di
@@ -312,7 +312,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-planetaria-talk-se-l-ai-risponde-chi-sa-ancora-d@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:Planetaria Talk: se l'AI risponde\, chi sa ancora domandare?
@@ -328,7 +328,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-dal-tecnocapitalismo-al-tecnoimperialismo-oligar@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Dal tecnocapitalismo al tecnoimperialismo. Oligarchie digitali\, in
@@ -349,7 +349,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-scritti-dalla-citta-mondo-dentro-i-media-cinesi-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Scritti dalla Città Mondo - Dentro i media cinesi. Come la Cina ra
@@ -370,7 +370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-sotto-attacco-di-hater-comprendere-l-odio-online@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Sotto attacco di hater: comprendere l'odio online per ritrovare equ
@@ -389,7 +389,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-today-at-apple-workshop-disegna-con-apple-pencil@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261201T140000
 DTEND;TZID=Europe/Rome:20261201T160000
 SUMMARY:Today at Apple · Workshop: disegna con Apple Pencil su iPad
@@ -403,7 +403,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-today-at-apple-workshop-scattare-belle-foto-con-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261201T160000
 DTEND;TZID=Europe/Rome:20261201T180000
 SUMMARY:Today at Apple · Workshop: scattare belle foto con iPhone
@@ -416,7 +416,7 @@ CATEGORIES:Tech e digitale
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-il-futuro-e-una-questione-di-competenze@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261201T183000
 DTEND;TZID=Europe/Rome:20261201T203000
 SUMMARY:Il futuro è una questione di competenze
@@ -432,7 +432,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-booknight-lo-spacciatore-di-libri-presenta-il-ca@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261201T200000
 DTEND;TZID=Europe/Rome:20261201T220000
 SUMMARY:Booknight: lo Spacciatore di Libri presenta Il capitalismo della so
@@ -446,7 +446,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-data-center-la-casa-dell-ai-anche-in-italia@acculturiamoci.i
  t
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261203T183000
 DTEND;TZID=Europe/Rome:20261203T203000
 SUMMARY:Data center: la casa dell'AI anche in Italia?

@@ -3,7 +3,7 @@
   "2026-11-26",
   "2026-12-22"
  ],
- "updated": "2026-11-27T09:00:00+01:00",
+ "updated": "2026-11-30T07:55:00+01:00",
  "events": [
   {
    "date": "2026-11-26",
@@ -99,6 +99,74 @@
   },
   {
    "date": "2026-11-30",
+   "time": "17:30",
+   "title": "Dal predominio USA al ruolo della Cina",
+   "venue": "Polo del '900 (via del Carmine 14)",
+   "cat": "geo",
+   "desc": "Incontro sul nuovo ordine mondiale con Salvatore Minolfi, Mimmo Porcaro, Raffaele Sciortino e Boris Bellone, nello Spazio Incontri di Palazzo San Daniele.",
+   "url": "https://polodel900.it/eventi/dal-predominio-usa-al-ruolo-della-cina/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t41",
+   "key": "2026-11-30-dal-predominio-usa-al-ruolo-della-cina",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    45.075,
+    7.6781
+   ],
+   "zona": "Quadrilatero · Porta Palazzo"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "18:30",
+   "title": "Eshkol Nevo presenta Gramma",
+   "venue": "il Circolo dei lettori (via Bogino 9)",
+   "cat": "talk",
+   "desc": "Lo scrittore israeliano presenta il nuovo romanzo pubblicato da Feltrinelli.",
+   "url": "https://torino.circololettori.it/vita-e-scrittura/",
+   "free": null,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "id": "t42",
+   "key": "2026-11-30-eshkol-nevo-presenta-gramma",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    45.0668,
+    7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "21:00",
+   "title": "Fernando Aramburu presenta Maite",
+   "venue": "il Circolo dei lettori (via Bogino 9)",
+   "cat": "talk",
+   "desc": "L'autore di Patria torna con un nuovo romanzo edito da Guanda.",
+   "url": "https://torino.circololettori.it/maite/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t43",
+   "key": "2026-11-30-fernando-aramburu-presenta-maite",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    45.0668,
+    7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-11-30",
    "time": "",
    "title": "Stefano Belingardi: Storie di Beaulard. L'attesa del Natale",
    "venue": "Biblioteca civica Passerin d'Entrèves (via Guido Reni 102)",
@@ -121,6 +189,73 @@
   },
   {
    "date": "2026-12-01",
+   "time": "18:30",
+   "title": "Laura Imai Messina: I confini segreti del Giappone",
+   "venue": "il Circolo dei lettori (via Bogino 9)",
+   "cat": "talk",
+   "desc": "La scrittrice che vive a Tokyo presenta il suo nuovo libro per Einaudi.",
+   "url": "https://torino.circololettori.it/i-confini-segreti-del-giappone/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t44",
+   "key": "2026-12-01-laura-imai-messina-i-confini-segreti-del-giappon",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    45.0668,
+    7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "19:30",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t45",
+   "key": "2026-12-01-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "19:30",
+   "title": "Per sempre: Testori e Alain Toubas",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Alessandro Bandini, da solo in scena, racconta l'amore tra Giovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Linguaggio esplicito.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t46",
+   "key": "2026-12-01-per-sempre-testori-e-alain-toubas",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0663,
+    7.6929
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-01",
    "time": "21:00",
    "title": "Donatella Di Pietrantonio: Lasciarsi tardi",
    "venue": "il Circolo dei lettori (via Bogino 9)",
@@ -137,6 +272,28 @@
    "key": "2026-12-01-donatella-di-pietrantonio-lasciarsi-tardi",
    "moods": [
     "pensare"
+   ],
+   "geo": [
+    45.0668,
+    7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "17:30",
+   "title": "Retroscena: Madre Courage e i suoi figli, con Leo Muscato e la compagnia",
+   "venue": "il Circolo dei lettori (via Bogino 9)",
+   "cat": "teatro",
+   "desc": "Il regista e gli attori raccontano lo spettacolo in scena al Carignano, in dialogo con Antonio Pizzo.",
+   "url": "https://torino.circololettori.it/madre-courage-e-i-suoi-figli/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t47",
+   "key": "2026-12-02-retroscena-madre-courage-e-i-suoi-figli-con-leo-",
+   "moods": [
+    "emozionarmi"
    ],
    "geo": [
     45.0668,
@@ -190,6 +347,97 @@
   },
   {
    "date": "2026-12-02",
+   "time": "20:00",
+   "title": "Roberto Bolle and Friends",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "teatro",
+   "desc": "Il gala di Roberto Bolle con stelle internazionali della danza.",
+   "url": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/roberto-bolle-and-friends",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t48",
+   "key": "2026-12-02-roberto-bolle-and-friends",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "20:30",
+   "title": "Danish String Quartet: Beethoven op. 131 e Šostakovič",
+   "venue": "Conservatorio Giuseppe Verdi (piazza Bodoni)",
+   "cat": "classica",
+   "desc": "Per l'Unione Musicale il quartetto danese suona Carrot Revolution di Gabriella Smith, il Quartetto n. 6 di Šostakovič e l'op. 131 di Beethoven. Biglietti 10-25 euro.",
+   "url": "https://unionemusicale.it/concerto/quartetto-danish/",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "id": "t49",
+   "key": "2026-12-02-danish-string-quartet-beethoven-op-131-e-sostako",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.063,
+    7.6812
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "20:45",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t50",
+   "key": "2026-12-02-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "20:45",
+   "title": "Per sempre: Testori e Alain Toubas",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Alessandro Bandini, da solo in scena, racconta l'amore tra Giovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Linguaggio esplicito.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t51",
+   "key": "2026-12-02-per-sempre-testori-e-alain-toubas",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0663,
+    7.6929
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-02",
    "time": "",
    "title": "Il linguaggio sonoro delle cellule: Domenico Sciajno con Rossana Becarelli",
    "venue": "Biblioteca civica Villa Amoretti (corso Orbassano 200)",
@@ -209,6 +457,117 @@
    "moods": [
     "pensare"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:30",
+   "title": "Terra e libertà di Ken Loach",
+   "venue": "Polo del '900 (via del Carmine 14)",
+   "cat": "cinema",
+   "desc": "Proiezione del film sulla guerra civile spagnola nello Spazio Incontri di Palazzo San Daniele.",
+   "url": "https://polodel900.it/eventi/terra-e-liberta/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t52",
+   "key": "2026-12-03-terra-e-liberta-di-ken-loach",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.075,
+    7.6781
+   ],
+   "zona": "Quadrilatero · Porta Palazzo"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:45",
+   "title": "GiovedìScienza: Il futuro, una tecnologia sempre più vicina a noi",
+   "venue": "Polo del '900 (via del Carmine 14)",
+   "cat": "scienza",
+   "desc": "Appuntamento della rassegna di divulgazione GiovedìScienza nell'Auditorium di Palazzo San Daniele.",
+   "url": "https://polodel900.it/eventi/il-futuro-una-tecnologia-sempre-piu-vicina-a-noi/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t53",
+   "key": "2026-12-03-giovediscienza-il-futuro-una-tecnologia-sempre-p",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    45.075,
+    7.6781
+   ],
+   "zona": "Quadrilatero · Porta Palazzo"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "19:30",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t54",
+   "key": "2026-12-03-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "19:30",
+   "title": "Per sempre: Testori e Alain Toubas",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Alessandro Bandini, da solo in scena, racconta l'amore tra Giovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Linguaggio esplicito.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t55",
+   "key": "2026-12-03-per-sempre-testori-e-alain-toubas",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0663,
+    7.6929
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "20:00",
+   "title": "Roberto Bolle and Friends",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "teatro",
+   "desc": "Il gala di Roberto Bolle con stelle internazionali della danza.",
+   "url": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/roberto-bolle-and-friends",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t56",
+   "key": "2026-12-03-roberto-bolle-and-friends",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
   },
   {
    "date": "2026-12-03",
@@ -256,6 +615,28 @@
   },
   {
    "date": "2026-12-04",
+   "time": "18:00",
+   "title": "Pierino e il lupo",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "famiglie",
+   "desc": "La fiaba musicale di Prokof'ev per bambini e famiglie al Regio.",
+   "url": "https://www.teatroregio.torino.it/famiglia-2026-2027/pierino-e-il-lupo",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t57",
+   "key": "2026-12-04-pierino-e-il-lupo",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-04",
    "time": "20:00",
    "title": "OSN Rai: Daniele Rustioni e Roman Simovic",
    "venue": "Auditorium Rai Arturo Toscanini (via Rossini 15)",
@@ -273,6 +654,140 @@
    "geo": [
     45.0712,
     7.6948
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:00",
+   "title": "Roberto Bolle and Friends",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "teatro",
+   "desc": "Il gala di Roberto Bolle con stelle internazionali della danza.",
+   "url": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/roberto-bolle-and-friends",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t58",
+   "key": "2026-12-04-roberto-bolle-and-friends",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:45",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t59",
+   "key": "2026-12-04-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:45",
+   "title": "Per sempre: Testori e Alain Toubas",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Alessandro Bandini, da solo in scena, racconta l'amore tra Giovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Linguaggio esplicito.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t60",
+   "key": "2026-12-04-per-sempre-testori-e-alain-toubas",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0663,
+    7.6929
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "15:30",
+   "title": "Pierino e il lupo",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "famiglie",
+   "desc": "La fiaba musicale di Prokof'ev per bambini e famiglie al Regio.",
+   "url": "https://www.teatroregio.torino.it/famiglia-2026-2027/pierino-e-il-lupo",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t61",
+   "key": "2026-12-05-pierino-e-il-lupo",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "19:30",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t62",
+   "key": "2026-12-05-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "19:30",
+   "title": "Per sempre: Testori e Alain Toubas",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Alessandro Bandini, da solo in scena, racconta l'amore tra Giovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Linguaggio esplicito.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t63",
+   "key": "2026-12-05-per-sempre-testori-e-alain-toubas",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0663,
+    7.6929
    ],
    "zona": "Centro"
   },
@@ -300,6 +815,73 @@
    ]
   },
   {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t64",
+   "key": "2026-12-06-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "title": "Per sempre: Testori e Alain Toubas",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Alessandro Bandini, da solo in scena, racconta l'amore tra Giovanni Testori e Alain Toubas attraverso le loro lettere del 1959-62. Linguaggio esplicito.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/per-sempre-1-6-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t65",
+   "key": "2026-12-06-per-sempre-testori-e-alain-toubas",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0663,
+    7.6929
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "19:30",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t66",
+   "key": "2026-12-08-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
+   ],
+   "zona": "Centro"
+  },
+  {
    "date": "2026-12-09",
    "time": "17:00",
    "title": "Festival del Classico: Luciano Canfora, Nel laboratorio di Aristotele",
@@ -324,6 +906,50 @@
    "geo": [
     45.0668,
     7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:00",
+   "title": "Conferenza: il Tokyo Ballet",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "talk",
+   "desc": "Incontro di presentazione degli spettacoli del Tokyo Ballet al Regio.",
+   "url": "https://www.teatroregio.torino.it/conferenze-2026-2027/tokyo-ballet",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t67",
+   "key": "2026-12-09-conferenza-il-tokyo-ballet",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:45",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t68",
+   "key": "2026-12-09-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
    ],
    "zona": "Centro"
   },
@@ -399,6 +1025,50 @@
   },
   {
    "date": "2026-12-10",
+   "time": "19:30",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t041",
+   "key": "2026-12-10-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:00",
+   "title": "The Tokyo Ballet: Kaguyahime, La Bayadère, Le Sacre du printemps",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "teatro",
+   "desc": "Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori, il Regno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Dirige Paul Murphy.",
+   "url": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ballet",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t042",
+   "key": "2026-12-10-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-10",
    "time": "20:30",
    "title": "OSN Rai: Michele Mariotti dirige Schubert e Strauss",
    "venue": "Auditorium Rai Arturo Toscanini (via Rossini 15)",
@@ -423,6 +1093,30 @@
   },
   {
    "date": "2026-12-10",
+   "time": "20:30",
+   "title": "Philippe Jaroussky ed Ensemble Matheus: Corelli, Vivaldi, Händel",
+   "venue": "Auditorium Giovanni Agnelli del Lingotto (via Nizza 280)",
+   "cat": "classica",
+   "desc": "Serata barocca per Lingotto Musica con il controtenore francese e l'ensemble di Jean-Christophe Spinosi.",
+   "url": "https://lingottomusica.it/evento/ensemble-matheus/",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "id": "t044",
+   "key": "2026-12-10-philippe-jaroussky-ed-ensemble-matheus-corelli-v",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0322,
+    7.6662
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-10",
    "time": "",
    "title": "Voci d'autore: incontro con Fabio Geda",
    "venue": "Biblioteca civica Passerin d'Entrèves (via Guido Reni 102)",
@@ -442,6 +1136,28 @@
    "moods": [
     "pensare"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "time": "14:30",
+   "title": "The Tokyo Ballet: Kaguyahime, La Bayadère, Le Sacre du printemps",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "teatro",
+   "desc": "Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori, il Regno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Dirige Paul Murphy.",
+   "url": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ballet",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t046",
+   "key": "2026-12-11-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
   },
   {
    "date": "2026-12-11",
@@ -587,6 +1303,50 @@
    "zona": "Centro"
   },
   {
+   "date": "2026-12-11",
+   "time": "20:00",
+   "title": "The Tokyo Ballet: Kaguyahime, La Bayadère, Le Sacre du printemps",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "teatro",
+   "desc": "Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori, il Regno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Dirige Paul Murphy.",
+   "url": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ballet",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t053",
+   "key": "2026-12-11-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre-2",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "20:45",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t054",
+   "key": "2026-12-11-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
+   ],
+   "zona": "Centro"
+  },
+  {
    "date": "2026-12-12",
    "time": "10:30",
    "title": "Festival del Classico: L'Iran poliedrico: convivenze di ieri e di oggi",
@@ -655,6 +1415,28 @@
    "geo": [
     45.0668,
     7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "14:30",
+   "title": "The Tokyo Ballet: Kaguyahime, La Bayadère, Le Sacre du printemps",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "teatro",
+   "desc": "Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori, il Regno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Dirige Paul Murphy.",
+   "url": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ballet",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t058",
+   "key": "2026-12-12-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
    ],
    "zona": "Centro"
   },
@@ -785,6 +1567,50 @@
   },
   {
    "date": "2026-12-12",
+   "time": "19:30",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t064",
+   "key": "2026-12-12-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:00",
+   "title": "The Tokyo Ballet: Kaguyahime, La Bayadère, Le Sacre du printemps",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "teatro",
+   "desc": "Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori, il Regno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Dirige Paul Murphy.",
+   "url": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ballet",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t065",
+   "key": "2026-12-12-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre-2",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-12",
    "time": "21:00",
    "title": "Festival del Classico: Telmo Pievani, tra cooperazione e conflitto",
    "venue": "Torino (sede sul sito del festival)",
@@ -832,6 +1658,50 @@
    "geo": [
     45.0668,
     7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "15:00",
+   "title": "The Tokyo Ballet: Kaguyahime, La Bayadère, Le Sacre du printemps",
+   "venue": "Teatro Regio (piazza Castello 215)",
+   "cat": "teatro",
+   "desc": "Il Tokyo Ballet in tre titoli: Kaguyahime di Jo Kanamori, il Regno delle Ombre dalla Bayadère e la Sagra della primavera di Béjart. Dirige Paul Murphy.",
+   "url": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/tokyo-ballet",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t068",
+   "key": "2026-12-13-the-tokyo-ballet-kaguyahime-la-bayadere-le-sacre",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0731,
+    7.6866
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:00",
+   "title": "Madre Courage e i suoi figli, con Lunetta Savino",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "Lunetta Savino è la vivandiera di Brecht che trascina il suo carro dietro la guerra per sopravvivere. Regia di Leo Muscato, musica dal vivo, 1h50.",
+   "url": "https://www.teatrostabiletorino.it/cartellone/madre-courage-e-i-suoi-figli-1-13-dic-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "t069",
+   "key": "2026-12-13-madre-courage-e-i-suoi-figli-con-lunetta-savino",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6857
    ],
    "zona": "Centro"
   },

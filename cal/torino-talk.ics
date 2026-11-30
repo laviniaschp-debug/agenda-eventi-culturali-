@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-26-paolo-di-paolo-tremare@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261126T210000
 DTEND;TZID=Europe/Rome:20261126T230000
 SUMMARY:Paolo Di Paolo: Tremare
@@ -38,7 +38,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-vizi-stravizi-e-invenzioni-letterarie@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261127T210000
 DTEND;TZID=Europe/Rome:20261127T230000
 SUMMARY:Vizi\, stravizi e invenzioni letterarie
@@ -49,9 +49,33 @@ URL:https://torino.circololettori.it/
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-30-eshkol-nevo-presenta-gramma@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261130T183000
+DTEND;TZID=Europe/Rome:20261130T203000
+SUMMARY:Eshkol Nevo presenta Gramma
+LOCATION:il Circolo dei lettori (via Bogino 9)
+DESCRIPTION:Lo scrittore israeliano presenta il nuovo romanzo pubblicato da
+  Feltrinelli. https://torino.circololettori.it/vita-e-scrittura/
+URL:https://torino.circololettori.it/vita-e-scrittura/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-fernando-aramburu-presenta-maite@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261130T210000
+DTEND;TZID=Europe/Rome:20261130T230000
+SUMMARY:Fernando Aramburu presenta Maite
+LOCATION:il Circolo dei lettori (via Bogino 9)
+DESCRIPTION:L'autore di Patria torna con un nuovo romanzo edito da Guanda. 
+ https://torino.circololettori.it/maite/
+URL:https://torino.circololettori.it/maite/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-30-stefano-belingardi-storie-di-beaulard-l-attesa-d@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Stefano Belingardi: Storie di Beaulard. L'attesa del Natale
@@ -63,8 +87,21 @@ URL:https://bct.comune.torino.it/eventi-attivita/storie-di-beaulard-lattesa
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-01-laura-imai-messina-i-confini-segreti-del-giappon@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261201T183000
+DTEND;TZID=Europe/Rome:20261201T203000
+SUMMARY:Laura Imai Messina: I confini segreti del Giappone
+LOCATION:il Circolo dei lettori (via Bogino 9)
+DESCRIPTION:La scrittrice che vive a Tokyo presenta il suo nuovo libro per 
+ Einaudi. https://torino.circololettori.it/i-confini-segreti-del-giappone/
+URL:https://torino.circololettori.it/i-confini-segreti-del-giappone/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-01-donatella-di-pietrantonio-lasciarsi-tardi@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261201T210000
 DTEND;TZID=Europe/Rome:20261201T230000
 SUMMARY:Donatella Di Pietrantonio: Lasciarsi tardi
@@ -79,7 +116,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-micromega-presentazione-del-numero-dedicato-allo@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261202T180000
 DTEND;TZID=Europe/Rome:20261202T200000
 SUMMARY:MicroMega: presentazione del numero dedicato allo sport
@@ -91,7 +128,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-belle-lettere@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261202T190000
 DTEND;TZID=Europe/Rome:20261202T210000
 SUMMARY:Belle lettere
@@ -105,7 +142,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-leggermente-incontra-anna-pavignano-la-ragazza-s@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Leggermente incontra Anna Pavignano: La ragazza soldato
@@ -120,7 +157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-poesia-in-biblioteca-angela-donna-clochard-poesi@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Poesia in biblioteca: Angela Donna\, Clochard. Poesie senza dimora
@@ -131,8 +168,20 @@ URL:https://bct.comune.torino.it/eventi-attivita/poesia-in-biblioteca-1
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-09-conferenza-il-tokyo-ballet@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261209T180000
+DTEND;TZID=Europe/Rome:20261209T200000
+SUMMARY:Conferenza: il Tokyo Ballet
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:Incontro di presentazione degli spettacoli del Tokyo Ballet al 
+ Regio. https://www.teatroregio.torino.it/conferenze-2026-2027/tokyo-ballet
+URL:https://www.teatroregio.torino.it/conferenze-2026-2027/tokyo-ballet
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-10-voci-d-autore-incontro-con-fabio-geda@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Voci d'autore: incontro con Fabio Geda
@@ -147,7 +196,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-festival-del-classico-abitare-il-conflitto-con-s@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261212T110000
 DTEND;TZID=Europe/Rome:20261212T130000
 SUMMARY:Festival del Classico: Abitare il conflitto\, con Silvia Romani e A
@@ -163,7 +212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-festival-del-classico-cio-che-ci-tiene-insieme-c@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261213T150000
 DTEND;TZID=Europe/Rome:20261213T170000
 SUMMARY:Festival del Classico: Ciò che ci tiene insieme\, con Giovanna Bot

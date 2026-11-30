@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-28-gli-archetti-del-polo-2-5-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Gli archetti del Polo (2-5 anni)
@@ -35,6 +35,30 @@ DESCRIPTION:Laboratorio musicale con gli strumenti ad arco per bambini dai
  2 ai 5 anni. A pagamento. https://www.torinobimbi.it/indirizzi-utili/polo-
  del-900.html
 URL:https://www.torinobimbi.it/indirizzi-utili/polo-del-900.html
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-pierino-e-il-lupo@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261204T180000
+DTEND;TZID=Europe/Rome:20261204T200000
+SUMMARY:Pierino e il lupo
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:La fiaba musicale di Prokof'ev per bambini e famiglie al Regio.
+  https://www.teatroregio.torino.it/famiglia-2026-2027/pierino-e-il-lupo
+URL:https://www.teatroregio.torino.it/famiglia-2026-2027/pierino-e-il-lupo
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-pierino-e-il-lupo@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261205T153000
+DTEND;TZID=Europe/Rome:20261205T173000
+SUMMARY:Pierino e il lupo
+LOCATION:Teatro Regio (piazza Castello 215)
+DESCRIPTION:La fiaba musicale di Prokof'ev per bambini e famiglie al Regio.
+  https://www.teatroregio.torino.it/famiglia-2026-2027/pierino-e-il-lupo
+URL:https://www.teatroregio.torino.it/famiglia-2026-2027/pierino-e-il-lupo
 CATEGORIES:Famiglie
 END:VEVENT
 END:VCALENDAR

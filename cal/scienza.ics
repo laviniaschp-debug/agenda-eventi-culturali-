@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-24-salute-in-evoluzione-pievani-e-remuzzi@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261124T170000
 DTEND;TZID=Europe/Rome:20261124T190000
 SUMMARY:Salute in evoluzione: Pievani e Remuzzi
@@ -38,7 +38,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-samantha-cristoforetti-il-senso-della-luna@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T200000
 DTEND;TZID=Europe/Rome:20261125T220000
 SUMMARY:Samantha Cristoforetti: il senso della Luna
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-quel-genio-di-mr-packaging-le-invenzioni-nascost@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T120000
 DTEND;TZID=Europe/Rome:20261127T140000
 SUMMARY:Quel genio di Mr. Packaging. Le invenzioni nascoste negli imballagg
@@ -73,7 +73,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-abitare-la-natura@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Abitare la natura
@@ -88,7 +88,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-giardini-reali-immaginati-e-illustrati-della-ret@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Giardini reali\, immaginati e illustrati della Rete - Atti della Gi
@@ -105,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-liberi-tutti-tra-arte-natura-e-nuovo-senno-delle@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Liberi tutti tra: arte\, natura e nuovo senno dell’economia
@@ -123,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-l-immaginazione-necessaria-per-vedere-cio-che-an@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:L'immaginazione necessaria | Per vedere ciò che ancora non c'è
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-scritti-dalla-citta-mondo-margini-racconti-artic@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Scritti dalla Città Mondo - Margini. Racconti artici: un viaggio a
@@ -158,7 +158,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-maldive-dove-il-senno-va-in-vacanza@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Maldive: dove il senno va in vacanza
@@ -174,7 +174,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-e-tu-come-lo-sai-capire-la-scienza-per-decidere-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:E tu\, come lo sai? Capire la scienza per decidere insieme
@@ -190,7 +190,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-sostenibilita-ambientale-e-decarbonizzazione@acculturiamoci.
  it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Sostenibilità ambientale e decarbonizzazione
@@ -206,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-plutone-nettuno-urano-i-tre-pianeti-del-profondo@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Plutone\, Nettuno\, Urano: i tre pianeti del profondo
@@ -222,7 +222,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-una-storia-cosmica-di-luce-e-oscurita@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Una storia cosmica di luce e oscurità
@@ -236,7 +236,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-in-sostenibile@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:(In)sostenibile
@@ -251,7 +251,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-cambiamenti-climatici-una-sfida-globale@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T140000
 DTEND;TZID=Europe/Rome:20261128T160000
 SUMMARY:Cambiamenti climatici: una sfida globale
@@ -268,7 +268,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-l-avventura-di-un-ricercatore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T143000
 DTEND;TZID=Europe/Rome:20261128T163000
 SUMMARY:L'avventura di un ricercatore
@@ -283,7 +283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-ascoltare-nutrire-e-proteggere-larte-della-colti@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Ascoltare\, nutrire e proteggere: l’arte della coltivazione consa
@@ -301,7 +301,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-una-capra-una-scelta-folle-nove-anni-pieni-di-vi@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Una capra\, una scelta folle\, nove anni pieni di vita
@@ -318,7 +318,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-voci-e-storie-di-montagna-raccontare-le-terre-al@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Voci e storie di montagna. Raccontare le terre alte oggi
@@ -336,7 +336,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-scintille-come-la-fisica-dei-sistemi-complessi-c@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Scintille. Come la fisica dei sistemi complessi cambia il modo di g
@@ -353,7 +353,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-transizione-eco-sociale@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Transizione eco-sociale
@@ -370,7 +370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-capostipite-dalle-acque-della-storia-ai-navig@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Il Capostipite: dalle acque della storia ai Navigli del futuro
@@ -387,7 +387,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-i-nostri-impatti-la-forza-geologica-dellumanita@acculturiamo
  ci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:I nostri impatti: la forza geologica dell’umanità
@@ -405,7 +405,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-dalle-neuroscienze-al-linguaggio-biologico-delle@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:Dalle Neuroscienze al linguaggio Biologico delle emozioni
@@ -420,7 +420,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-cosmo-e-la-vita-caso-o-necessita@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T193000
 DTEND;TZID=Europe/Rome:20261128T213000
 SUMMARY:Il cosmo e la vita: caso o necessità?
@@ -434,7 +434,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-forza-biologica-della-cultura@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:La forza biologica della cultura
@@ -449,7 +449,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-bam-per-bookcity-memoria-ragione-e-follia@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T103000
 DTEND;TZID=Europe/Rome:20261129T123000
 SUMMARY:BAM per BookCity. Memoria\, Ragione e Follia
@@ -467,7 +467,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-leremo-dei-folli@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:L’eremo dei folli
@@ -482,7 +482,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-coinquilini-bestiali-conoscere-resistere-o-convi@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:Coinquilini bestiali. Conoscere\, resistere o convivere con gli ani
@@ -501,7 +501,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-che-cose-il-microbiota-alla-scoperta-del-secondo@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Che cos’è il microbiota: alla scoperta del secondo cervello
@@ -517,7 +517,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-letteratura-climatica-tra-scienza-desideri-e-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T163000
 SUMMARY:La letteratura climatica tra scienza\, desideri e decostruzione
@@ -535,7 +535,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-scritti-dalla-citta-mondo-immaginare-futuri-im-p@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T163000
 SUMMARY:Scritti dalla Città Mondo - Immaginare futuri im(possibili): legge
@@ -555,7 +555,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-le-parole-della-cura-conoscere@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Le parole della cura - Conoscere
@@ -571,7 +571,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-chiedilo-agli-alberi@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Chiedilo agli alberi
@@ -585,7 +585,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-pbzr-la-forma-dellacqua@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:PBZR - La forma dell’acqua
@@ -600,7 +600,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-di-terra-corpi-libri-e-altri-animali@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Di terra\, corpi\, libri e altri animali
@@ -617,7 +617,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-il-fiume@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Il fiume
@@ -633,7 +633,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-non-siamo-soli-il-mondo-animale-con-cui-condivid@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:Non siamo soli: il mondo animale con cui condividiamo il pianeta
@@ -650,7 +650,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-le-parole-della-cura-difendersi@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:Le parole della cura - Difendersi
@@ -667,7 +667,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-storie-a-cielo-aperto@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:Storie a cielo aperto
@@ -681,7 +681,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-animal-equality-la-fabbrica-della-carne@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:Animal Equality. La fabbrica della carne
@@ -696,7 +696,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-l-italia-nascosta@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:L'Italia nascosta
@@ -710,7 +710,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-le-parole-della-cura-nutrirsi@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Le parole della cura - Nutrirsi
@@ -728,7 +728,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-neuroscienze-e-vista-riabilitazione-neuropsicolo@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T183000
 DTEND;TZID=Europe/Rome:20261129T203000
 SUMMARY:Neuroscienze e vista: riabilitazione neuropsicologica per il beness
@@ -745,7 +745,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-curae-2026-ai-will-shakespeare@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Curae 2026: AI Will Shakespeare
@@ -762,7 +762,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-supernova-book-club-il-tempo-e-l-acqua-di-andri-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261211T190000
 DTEND;TZID=Europe/Rome:20261211T210000
 SUMMARY:Supernova book club: Il tempo e l'acqua di Andri Snær Magnason

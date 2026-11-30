@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-27-letture-ad-alta-voce-4-6-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T150000
 DTEND;TZID=Europe/Rome:20261127T170000
 SUMMARY:Letture ad alta voce (4-6 anni)
@@ -42,7 +42,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-piccole-storie-per-grandi-legami-1-3-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T160000
 DTEND;TZID=Europe/Rome:20261127T180000
 SUMMARY:Piccole Storie per Grandi Legami (1-3 anni)
@@ -59,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-attenti-alle-storie-fanno-viaggiare-lontano-0-6-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T163000
 DTEND;TZID=Europe/Rome:20261127T183000
 SUMMARY:Attenti alle Storie! Fanno viaggiare lontano (0-6 anni)
@@ -77,7 +77,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-scopriamo-il-mondo-dei-volatili-con-larry-6-anni@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T164500
 DTEND;TZID=Europe/Rome:20261127T184500
 SUMMARY:Scopriamo il mondo dei volatili con Larry (6+ anni)
@@ -93,7 +93,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-i-misteriosi-cinque-laboratorio-di-scrittura-10-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:I misteriosi cinque. Laboratorio di scrittura (10-14 anni)
@@ -108,7 +108,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-quando-dico-grazie-3-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:Quando dico grazie (3+ anni)
@@ -123,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-babbo-natale-la-befana-e-il-loro-divertente-segr@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:Babbo Natale\, la Befana… e il loro divertente segreto! (4-7 anni
@@ -139,7 +139,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-biblioteca-di-alina@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:La biblioteca di Alina
@@ -154,7 +154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-piccole-storie-per-grandi-legami-1-3-anni-2@acculturiamoci.i
  t
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:Piccole Storie per Grandi Legami (1-3 anni)
@@ -171,7 +171,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-nelle-mani-dellaltro-storie-e-incontri-tra-gener@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T100000
 DTEND;TZID=Europe/Rome:20261128T120000
 SUMMARY:Nelle mani dell’altro. Storie e incontri tra generazioni: nonni e
@@ -189,7 +189,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-casa-dalla-porticina-rossa-6-8-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T100000
 DTEND;TZID=Europe/Rome:20261128T120000
 SUMMARY:La casa dalla porticina rossa (6-8 anni)
@@ -205,7 +205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-creature-stra-lunate-a-verdana-laboratorio-di-st@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T100000
 DTEND;TZID=Europe/Rome:20261128T120000
 SUMMARY:Creature stra-lunate a Verdana. Laboratorio di stampa xilografica p
@@ -223,7 +223,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-piccole-storie-per-grandi-legami-3-6-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T100000
 DTEND;TZID=Europe/Rome:20261128T120000
 SUMMARY:Piccole Storie per Grandi Legami (3-6 anni)
@@ -240,7 +240,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-disegnare-la-luna-il-libro-delle-cose-perdute-e-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Disegnare la luna. Il libro delle cose perdute e ritrovate (3-6 ann
@@ -258,7 +258,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-viaggio-di-bibo-alla-scoperta-di-se-3-anni@acculturiamoci
  .it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Il viaggio di Bibò alla scoperta di sé (3+ anni)
@@ -273,7 +273,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-un-burattino-senza-fili-4-10-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Un burattino senza fili (4-10 anni)
@@ -289,7 +289,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-sulle-tracce-di-un-libro-illustrato@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Sulle tracce di un libro illustrato
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-una-grande-scatola-per-un-grande-sogno-5-7-anni@acculturiamo
  ci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Una grande scatola per un grande sogno (5-7 anni)
@@ -320,7 +320,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-senno-tra-le-rime-4-9-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Il senno tra le rime (4-9 anni)
@@ -335,7 +335,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-storie-per-crescere-letture-animate-dal-mondo-ba@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Storie per crescere: letture animate dal mondo Babalibri (0-3 anni)
@@ -350,7 +350,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-avventura-con-jules-verne-6-11-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T104500
 DTEND;TZID=Europe/Rome:20261128T124500
 SUMMARY:Avventura con Jules Verne (6-11 anni)
@@ -367,7 +367,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-errori-umani-e-robot-im-perfetti-lettura-animata@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Errori umani e robot (im)perfetti. Lettura animata e laboratorio (7
@@ -383,7 +383,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-parole-per-stare-bene-4-8-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Parole per stare bene (4-8 anni)
@@ -397,7 +397,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-sulle-orme-di-marco-polo-5-8-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Sulle orme di Marco Polo (5-8 anni)
@@ -413,7 +413,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-biancaneve@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Biancaneve
@@ -427,7 +427,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-parola-dordine-miao-6-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Parola d’ordine: MIAO (6+ anni)
@@ -442,7 +442,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-piccole-storie-per-grandi-legami-3-6-anni-2@acculturiamoci.i
  t
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Piccole Storie per Grandi Legami (3-6 anni)
@@ -459,7 +459,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-fumetto-patrimonio-della-comunita-laboratorio-8-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Fumetto. Patrimonio della comunità: laboratorio (8-11 anni)
@@ -474,7 +474,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-cari-tutti-buon-natale-5-7-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T143000
 DTEND;TZID=Europe/Rome:20261128T163000
 SUMMARY:Cari tutti\, Buon Natale! (5-7 anni)
@@ -489,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-nelle-mani-dellaltro-storie-e-incontri-tra-gener-2@acculturi
  amoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T143000
 DTEND;TZID=Europe/Rome:20261128T163000
 SUMMARY:Nelle mani dell’altro. Storie e incontri tra generazioni: nonni e
@@ -507,7 +507,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-tocchiamo-la-luna-5-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Tocchiamo la luna! (5+ anni)
@@ -522,7 +522,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-emozioni-e-sentimenti-un-viaggio-tra-educazione-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Emozioni e sentimenti. Un viaggio tra educazione affettiva ed emoti
@@ -539,7 +539,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-nello-spazio-tra-le-stelle-6-13-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Nello spazio tra le stelle (6-13 anni)
@@ -554,7 +554,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-l-avventura-di-scalare-me-stessa-l-utopia-della-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:L'avventura di scalare me stessa. L'utopia della vita (11+ anni)
@@ -571,7 +571,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-fila-a-nanna-zizi-e-il-compasso-scomparso-4-anni@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Fila a nanna. Zizì e il Compasso scomparso (4+ anni)
@@ -588,7 +588,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-disegnare-la-luna-il-libro-delle-cose-perdute-e--2@acculturi
  amoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T153000
 DTEND;TZID=Europe/Rome:20261128T173000
 SUMMARY:Disegnare la luna. Il libro delle cose perdute e ritrovate (3-6 ann
@@ -606,7 +606,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-camillo-e-il-segreto-della-mezzanotte-8-12-anni@acculturiamo
  ci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Camillo e il segreto della mezzanotte (8-12 anni)
@@ -621,7 +621,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-emozioni-in-fiamme-4-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Emozioni in fiamme (4+ anni)
@@ -636,7 +636,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-se-fossi-ugo-e-se-essere-strani-fosse-normalissi@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Se fossi Ugo. E se essere strani fosse normalissimo? (5-10 anni)
@@ -654,7 +654,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-non-credo-ai-miei-occhi-immagini-ambigue-linee-b@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Non credo ai miei occhi. Immagini ambigue\, linee bislacche\, scale
@@ -671,7 +671,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-piccole-storie-per-grandi-legami@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Piccole Storie per Grandi Legami
@@ -687,7 +687,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-circoluna-circo-teatro-d-ombre-2-5-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Circoluna\, circo-teatro d'ombre (2-5 anni)
@@ -700,7 +700,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-biriki-gioca-con-bibo-3-6-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Biriki gioca con Bibo (3-6 anni)
@@ -715,7 +715,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-o-tutti-o-nessuno-lettura-animata-3-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:O tutti o nessuno. Lettura animata (3+ anni)
@@ -730,7 +730,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-le-piccole-streghe-del-bosco@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Le piccole streghe del bosco
@@ -744,7 +744,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-visite-e-laboratori-per-famiglie@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Visite e laboratori per famiglie
@@ -755,7 +755,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-giocare-e-una-cosa-seria-5-8-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T100000
 DTEND;TZID=Europe/Rome:20261129T120000
 SUMMARY:Giocare è una cosa seria (5-8 anni)
@@ -770,7 +770,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-attenti-alle-storie-fanno-viaggiare-lontano-0-6-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T100000
 DTEND;TZID=Europe/Rome:20261129T120000
 SUMMARY:Attenti alle Storie! Fanno viaggiare lontano (0-6 anni)
@@ -787,7 +787,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-gatton-letture-0-3-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T103000
 DTEND;TZID=Europe/Rome:20261129T123000
 SUMMARY:Gatton Letture (0-3 anni)
@@ -804,7 +804,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-bookcity-0-6@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:BookCity 0-6
@@ -817,7 +817,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-letture-ad-alta-voce-4-6-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Letture ad alta voce (4-6 anni)
@@ -833,7 +833,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-coltivare-linfanzia-semi-e-storie-per-accompagna@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Coltivare l’infanzia. Semi e storie per accompagnare i passaggi d
@@ -852,7 +852,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-laboratorio-kids-una-storia-senza-parole-per-div@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Laboratorio kids. Una storia senza parole per diventare amici
@@ -868,7 +868,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-avatar-tra-anime-e-manga-laboratorio-8-16-anni@acculturiamoc
  i.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T111500
 DTEND;TZID=Europe/Rome:20261129T131500
 SUMMARY:Avatar: tra anime e manga (laboratorio 8-16 anni)
@@ -881,7 +881,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-buon-compleanno-gus@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:Buon compleanno Gus!
@@ -894,7 +894,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-stoffa-dei-sogni-10-12-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:La stoffa dei sogni (10-12 anni)
@@ -909,7 +909,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-attenti-alle-storie-fanno-viaggiare-lontano-0-6--2@acculturi
  amoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:Attenti alle Storie! Fanno viaggiare lontano (0-6 anni)
@@ -926,7 +926,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-il-castello-delle-sfide-8-12-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T163000
 SUMMARY:Il castello delle sfide (8-12 anni)
@@ -941,7 +941,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-attenti-alle-storie-fanno-viaggiare-lontano-0-6--3@acculturi
  amoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T163000
 SUMMARY:Attenti alle Storie! Fanno viaggiare lontano (0-6 anni)
@@ -958,7 +958,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-polvere-di-stelle@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Polvere di stelle
@@ -974,7 +974,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-ciak-si-gira-con-lo-smartphone-laboratorio-8-16-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T151500
 DTEND;TZID=Europe/Rome:20261129T171500
 SUMMARY:Ciak\, si gira con lo smartphone! (laboratorio 8-16 anni)
@@ -988,7 +988,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-oops-lettura-e-laboratorio-3-6-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Oops! Lettura e laboratorio (3-6 anni)
@@ -1003,7 +1003,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-geronimo-stilton-e-una-nuova-missione-stratopica@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Geronimo Stilton e una nuova missione stratopica per il nostro Pian
@@ -1024,7 +1024,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-attenti-alle-storie-fanno-viaggiare-lontano-0-6--4@acculturi
  amoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Attenti alle Storie! Fanno viaggiare lontano (0-6 anni)
@@ -1041,7 +1041,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-circoluna-circo-teatro-d-ombre-2-5-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Circoluna\, circo-teatro d'ombre (2-5 anni)
@@ -1055,7 +1055,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-linfinito-nel-piu-piccolo-ti-racconto-il-natale-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:L’infinito nel più piccolo. Ti racconto il Natale (3-9 anni)
@@ -1071,7 +1071,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-gli-elfi-di-babbo-natale@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Gli elfi di Babbo Natale
@@ -1084,9 +1084,35 @@ URL:https://www.teatrocarcano.com/eventi/2026-2027/gli-elfi-di-babbo-natale
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-06-l-elisir-d-amore-per-i-bambini@acculturiamoci.it
+DTSTAMP:20261130T093236Z
+DTSTART;TZID=Europe/Rome:20261206T110000
+DTEND;TZID=Europe/Rome:20261206T130000
+SUMMARY:L'elisir d'amore per i bambini
+LOCATION:Teatro alla Scala
+DESCRIPTION:La versione ridotta del capolavoro di Donizetti pensata per i p
+ iù piccoli\, sul palco del Piermarini. Replica alle 15:00. https://www.te
+ atroallascala.org/it/calendario.html
+URL:https://www.teatroallascala.org/it/calendario.html
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-l-elisir-d-amore-per-i-bambini-2@acculturiamoci.it
+DTSTAMP:20261130T093236Z
+DTSTART;TZID=Europe/Rome:20261206T150000
+DTEND;TZID=Europe/Rome:20261206T170000
+SUMMARY:L'elisir d'amore per i bambini
+LOCATION:Teatro alla Scala
+DESCRIPTION:La versione ridotta del capolavoro di Donizetti pensata per i p
+ iù piccoli\, sul palco del Piermarini. https://www.teatroallascala.org/it
+ /calendario.html
+URL:https://www.teatroallascala.org/it/calendario.html
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-07-controvento-bolle-di-sapone-e-clownerie-da-3-ann@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261207T163000
 DTEND;TZID=Europe/Rome:20261207T183000
 SUMMARY:Controvento\, bolle di sapone e clownerie (da 3 anni)
@@ -1100,7 +1126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-controvento-bolle-di-sapone-e-clownerie-da-3-ann@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261208T163000
 DTEND;TZID=Europe/Rome:20261208T183000
 SUMMARY:Controvento\, bolle di sapone e clownerie (da 3 anni)
@@ -1112,8 +1138,23 @@ URL:https://teatrofrancoparenti.it/spettacolo/controvento/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-harry-potter-tra-scienza-musica-e-magia@acculturiamoci.it
+DTSTAMP:20261130T093236Z
+DTSTART;TZID=Europe/Rome:20261212T160000
+DTEND;TZID=Europe/Rome:20261212T180000
+SUMMARY:Harry Potter tra scienza\, musica e magia
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:L'astrofisico Luca Perri spiega quanto c'è di vero nella magia
+  di Hogwarts mentre l'Orchestra Sinfonica suona le musiche di John William
+ s. Repliche alle 20 e domenica alle 18. https://www.sinfonicadimilano.org/
+ it/eventi/2026-27/harry-potter-tra-scienza-musica-e-magia
+URL:https://www.sinfonicadimilano.org/it/eventi/2026-27/harry-potter-tra-sc
+ ienza-musica-e-magia
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-hana-e-momo-3-8-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261212T163000
 DTEND;TZID=Europe/Rome:20261212T183000
 SUMMARY:Hanà e Momò (3-8 anni)
@@ -1125,8 +1166,23 @@ URL:https://teatrofrancoparenti.it/spettacolo/hana-e-momo/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-harry-potter-tra-scienza-musica-e-magia-2@acculturiamoci.it
+DTSTAMP:20261130T093236Z
+DTSTART;TZID=Europe/Rome:20261212T200000
+DTEND;TZID=Europe/Rome:20261212T220000
+SUMMARY:Harry Potter tra scienza\, musica e magia
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:L'astrofisico Luca Perri e l'Orchestra Sinfonica di Milano con 
+ le musiche di John Williams: scienza vera dietro la magia. https://www.sin
+ fonicadimilano.org/it/eventi/2026-27/harry-potter-tra-scienza-musica-e-mag
+ ia
+URL:https://www.sinfonicadimilano.org/it/eventi/2026-27/harry-potter-tra-sc
+ ienza-musica-e-magia
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-13-hana-e-momo-3-8-anni@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261213T163000
 DTEND;TZID=Europe/Rome:20261213T183000
 SUMMARY:Hanà e Momò (3-8 anni)
@@ -1138,9 +1194,23 @@ URL:https://teatrofrancoparenti.it/spettacolo/hana-e-momo/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-13-harry-potter-tra-scienza-musica-e-magia@acculturiamoci.it
+DTSTAMP:20261130T093236Z
+DTSTART;TZID=Europe/Rome:20261213T180000
+DTEND;TZID=Europe/Rome:20261213T200000
+SUMMARY:Harry Potter tra scienza\, musica e magia
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:Ultima replica: Luca Perri e l'Orchestra Sinfonica di Milano tr
+ a scienza e musiche di John Williams. https://www.sinfonicadimilano.org/it
+ /eventi/2026-27/harry-potter-tra-scienza-musica-e-magia
+URL:https://www.sinfonicadimilano.org/it/eventi/2026-27/harry-potter-tra-sc
+ ienza-musica-e-magia
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Cappuccetto Rosso. Nella pancia del Lupo (da 5 anni)
@@ -1156,7 +1226,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Cappuccetto Rosso. Nella pancia del Lupo (da 5 anni)

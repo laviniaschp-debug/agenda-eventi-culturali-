@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-27-ersilia-vaudo-una-storia-cosmica-di-luce-e-oscur@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Ersilia Vaudo: una storia cosmica di luce e oscurità
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-il-linguaggio-sonoro-delle-cellule-domenico-scia@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Il linguaggio sonoro delle cellule: Domenico Sciajno con Rossana Be
@@ -54,9 +54,25 @@ URL:https://bct.comune.torino.it/eventi-attivita/il-linguaggio-sonoro-delle
 CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-03-giovediscienza-il-futuro-una-tecnologia-sempre-p@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261203T174500
+DTEND;TZID=Europe/Rome:20261203T194500
+SUMMARY:GiovedìScienza: Il futuro\, una tecnologia sempre più vicina a no
+ i
+LOCATION:Polo del '900 (via del Carmine 14)
+DESCRIPTION:Appuntamento della rassegna di divulgazione GiovedìScienza nel
+ l'Auditorium di Palazzo San Daniele. https://polodel900.it/eventi/il-futur
+ o-una-tecnologia-sempre-piu-vicina-a-noi/
+URL:https://polodel900.it/eventi/il-futuro-una-tecnologia-sempre-piu-vicina
+ -a-noi/
+CATEGORIES:Scienza
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-festival-del-classico-ivano-dionigi-e-luca-merca@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261212T180000
 DTEND;TZID=Europe/Rome:20261212T200000
 SUMMARY:Festival del Classico: Ivano Dionigi e Luca Mercalli\, Il nostro po
@@ -73,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-festival-del-classico-telmo-pievani-tra-cooperaz@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261212T210000
 DTEND;TZID=Europe/Rome:20261212T230000
 SUMMARY:Festival del Classico: Telmo Pievani\, tra cooperazione e conflitto

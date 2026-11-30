@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-25-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261125T190000
 DTEND;TZID=Europe/Rome:20261125T210000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-la-liberta-di-essere-teatro-e-arte-contro-la-vio@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261125T200000
 DTEND;TZID=Europe/Rome:20261125T220000
 SUMMARY:La libertà di essere: teatro e arte contro la violenza sulle donne
@@ -59,7 +59,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-ivan-e-i-cani-con-federica-rosellini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261125T210000
 DTEND;TZID=Europe/Rome:20261125T230000
 SUMMARY:Ivan e i cani\, con Federica Rosellini
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-che-fai-tu-luna-in-ciel-leopardi-e-il-cielo@acculturiamoci.i
  t
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Che fai tu\, Luna\, in ciel? Leopardi e il cielo
@@ -86,7 +86,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261126T190000
 DTEND;TZID=Europe/Rome:20261126T210000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -102,7 +102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-musica-del-mio-picchio-presentazione-con-lett@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:La musica del mio picchio: presentazione con letture
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-micromega-i-nuovi-padroni-del-mondo-oligarchie-d@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:MicroMega: I nuovi padroni del mondo. Oligarchie digitali e democra
@@ -134,7 +134,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-limes-la-tempesta-americana-e-la-fine-dei-tabu@acculturiamoc
  i.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Limes: la tempesta americana e la fine dei tabù
@@ -151,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-le-cose-che-portiamo-con-noi-storie-e-letture@acculturiamoci
  .it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Le cose che portiamo con noi: storie e letture
@@ -167,7 +167,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-da-notre-dame-a-santa-croce-vincent-dubois-all-o@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261127T210000
 DTEND;TZID=Europe/Rome:20261127T230000
 SUMMARY:Da Notre-Dame a Santa Croce: Vincent Dubois all'organo
@@ -185,7 +185,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -200,7 +200,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-vent-anni-di-fondazione-palazzo-strozzi@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Vent'anni di Fondazione Palazzo Strozzi
@@ -213,7 +213,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-limes-il-mondo-ingolfato@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Limes: il mondo ingolfato
@@ -229,7 +229,7 @@ CATEGORIES:Geopolitica
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lukas-sternath-pianoforte@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Lukas Sternath\, pianoforte
@@ -242,7 +242,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-limes-ucraina-anno-zero@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Limes: Ucraina anno zero
@@ -259,7 +259,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-limes-l-italia-nell-arco-delle-crisi-con-alessan@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Limes: l'Italia nell'arco delle crisi\, con Alessandro Aresu
@@ -276,7 +276,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-l-analfabeta-federica-fracassi-e-agota-kristof@acculturiamoc
  i.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T203000
 DTEND;TZID=Europe/Rome:20261128T223000
 SUMMARY:L'analfabeta: Federica Fracassi è Agota Kristof
@@ -291,7 +291,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T203000
 DTEND;TZID=Europe/Rome:20261128T223000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -306,7 +306,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-caccia-l-drago-di-daniele-timpano@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261128T213000
 DTEND;TZID=Europe/Rome:20261128T233000
 SUMMARY:Caccia 'l Drago\, di Daniele Timpano
@@ -319,7 +319,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-christophe-rousset-al-teatro-del-maggio@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Christophe Rousset al Teatro del Maggio
@@ -332,7 +332,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-reading-party-si-legge-insieme-senza-telefono@acculturiamoci
  .it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:Reading Party: si legge insieme\, senza telefono
@@ -349,7 +349,7 @@ CATEGORIES:Silent reading
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-caccia-l-drago-di-daniele-timpano@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261129T184500
 DTEND;TZID=Europe/Rome:20261129T204500
 SUMMARY:Caccia 'l Drago\, di Daniele Timpano
@@ -363,7 +363,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-figlie-del-secolo-cento-anni-negli-sguardi-delle@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261129T210000
 DTEND;TZID=Europe/Rome:20261129T230000
 SUMMARY:Figlie del secolo\, cento anni negli sguardi delle donne
@@ -377,7 +377,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -393,7 +393,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-the-dark-side-of-the-light-l-inquinamento-lumino@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:The Dark Side of the... Light: l'inquinamento luminoso
@@ -404,9 +404,24 @@ URL:https://www.mentelocale.it/firenze/
 CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-30-pinocchio-a-200-anni-dalla-nascita-di-carlo-coll@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261130T173000
+DTEND;TZID=Europe/Rome:20261130T193000
+SUMMARY:Pinocchio\, a 200 anni dalla nascita di Carlo Collodi
+LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri
+DESCRIPTION:Incontro al Vieusseux sul burattino e sul suo autore nel bicent
+ enario. https://www.vieusseux.it/evento/pinocchio-a-200-anni-dalla-nascita
+ -di-carlo-collodi/
+URL:https://www.vieusseux.it/evento/pinocchio-a-200-anni-dalla-nascita-di-c
+ arlo-collodi/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-30-alluvione-di-firenze-60-anni-dopo-foto-e-video-i@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Alluvione di Firenze\, 60 anni dopo: foto e video inediti
@@ -420,7 +435,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-premio-carlo-betocchi-citta-di-firenze-la-cerimo@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261201T170000
 DTEND;TZID=Europe/Rome:20261201T190000
 SUMMARY:Premio Carlo Betocchi – Città di Firenze: la cerimonia
@@ -432,7 +447,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-paolo-ciampi-liberta-delle-panchine@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261201T183000
 DTEND;TZID=Europe/Rome:20261201T203000
 SUMMARY:Paolo Ciampi: Libertà delle panchine
@@ -446,7 +461,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-anna-prohaska-e-isabelle-faust@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Anna Prohaska e Isabelle Faust
@@ -458,7 +473,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -474,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-contempoartensemble-okawango-conversazione-e-con@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261202T173000
 DTEND;TZID=Europe/Rome:20261202T193000
 SUMMARY:ContempoartEnsemble: Okawango\, conversazione e concerto
@@ -487,7 +502,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-ricordando-ernesto-ragionieri-cento-anni-dopo@acculturiamoci
  .it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261202T173000
 DTEND;TZID=Europe/Rome:20261202T193000
 SUMMARY:Ricordando Ernesto Ragionieri\, cento anni dopo
@@ -503,7 +518,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-ricostruire-il-passato-visita-speciale-alla-most@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261202T180000
 DTEND;TZID=Europe/Rome:20261202T200000
 SUMMARY:Ricostruire il passato: visita speciale alla mostra Broken
@@ -517,7 +532,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261202T190000
 DTEND;TZID=Europe/Rome:20261202T210000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -531,8 +546,22 @@ URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-02-maurizio-nichetti-occhi-aperti-serata-tra-amici@acculturiamo
+ ci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261202T210000
+DTEND;TZID=Europe/Rome:20261202T230000
+SUMMARY:Maurizio Nichetti: Occhi aperti! Serata tra amici
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Il regista di Ladri di saponette racconta il suo cinema tra ane
+ ddoti e spezzoni. https://www.teatropuccini.it/maurizio-nichetti-occhi-ape
+ rti/
+URL:https://www.teatropuccini.it/maurizio-nichetti-occhi-aperti/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-02-il-cielo-del-mese@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Il cielo del mese
@@ -545,7 +574,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-oltre-il-manicomio-dentro-la-persona-dialogo-su-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261203T170000
 DTEND;TZID=Europe/Rome:20261203T190000
 SUMMARY:Oltre il manicomio\, dentro la persona: dialogo su San Salvi
@@ -560,7 +589,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-raccontare-il-racconto-francesco-colella-legge-t@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261203T173000
 DTEND;TZID=Europe/Rome:20261203T193000
 SUMMARY:Raccontare il racconto: Francesco Colella legge Tomasi di Lampedusa
@@ -573,7 +602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-giochi-e-legami-sociali-serata-di-giochi-da-tavo@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261203T190000
 DTEND;TZID=Europe/Rome:20261203T210000
 SUMMARY:Giochi e legami sociali: serata di giochi da tavolo
@@ -587,7 +616,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261203T190000
 DTEND;TZID=Europe/Rome:20261203T210000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -603,7 +632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-specchio-riflesso-conferenza-spettacolo-di-luca-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261203T190000
 DTEND;TZID=Europe/Rome:20261203T210000
 SUMMARY:Specchio riflesso: conferenza-spettacolo di Luca Scarlini
@@ -619,7 +648,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-open-mic-stand-up-comedy-night@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261204T210000
 DTEND;TZID=Europe/Rome:20261204T230000
 SUMMARY:Open Mic: Stand Up Comedy Night
@@ -633,8 +662,21 @@ URL:https://www.eventbrite.it/e/open-mic-stand-up-comedy-night-firenze-tick
 CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-04-accabadora-dal-romanzo-di-michela-murgia@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261204T210000
+DTEND;TZID=Europe/Rome:20261204T230000
+SUMMARY:Accabadora\, dal romanzo di Michela Murgia
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Per chi si chiede chi ci terrà la mano alla fine. La storia de
+ lla donna che in Sardegna accompagnava i morenti\, dal romanzo di Michela 
+ Murgia. https://www.teatropuccini.it/accabadora-dicembre-2026/
+URL:https://www.teatropuccini.it/accabadora-dicembre-2026/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-04-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -650,7 +692,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-tu-mi-sognavi-io-non-dormivo-achmatova-e-modigli@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Tu mi sognavi\, io non dormivo: Achmatova e Modigliani
@@ -665,7 +707,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-woke-cancel-culture-e-decolonizzazione@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261205T110000
 DTEND;TZID=Europe/Rome:20261205T130000
 SUMMARY:Woke\, cancel culture e decolonizzazione
@@ -682,7 +724,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-reading-alla-living-il-romanzo-lo-sceglie-il-pub@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261205T190000
 DTEND;TZID=Europe/Rome:20261205T210000
 SUMMARY:Reading alla Living: il romanzo lo sceglie il pubblico
@@ -697,7 +739,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261205T203000
 DTEND;TZID=Europe/Rome:20261205T223000
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -712,7 +754,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-arsenii-moon-pianoforte@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Arsenii Moon\, pianoforte
@@ -724,7 +766,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-concerto-di-natale-al-teatro-del-maggio@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261206T180000
 DTEND;TZID=Europe/Rome:20261206T200000
 SUMMARY:Concerto di Natale al Teatro del Maggio
@@ -736,7 +778,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-emanuele-arciuli-pianoforte@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Emanuele Arciuli\, pianoforte
@@ -748,7 +790,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Lo Zar\, di e con Stefano Massini
@@ -762,9 +804,97 @@ URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-08-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261208T203000
+DTEND;TZID=Europe/Rome:20261208T223000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261209T190000
+DTEND;TZID=Europe/Rome:20261209T210000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-daniele-gatti-dirige-mendelssohn-sinfonie-n-1-e-@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261209T200000
+DTEND;TZID=Europe/Rome:20261209T220000
+SUMMARY:Daniele Gatti dirige Mendelssohn: Sinfonie n. 1 e n. 4 «Italiana»
+LOCATION:Teatro del Maggio\, Auditorium (piazza Vittorio Gui 1)
+DESCRIPTION:Il direttore principale del Maggio apre il ciclo delle sinfonie
+  di Mendelssohn. https://www.maggiofiorentino.com/events/mendelssohn-sinfo
+ nie-n-1-e-n-4
+URL:https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-1-e-n-4
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-silvio-ci-manchi-patrick-facciolo-sulle-tecniche@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261209T210000
+DTEND;TZID=Europe/Rome:20261209T230000
+SUMMARY:Silvio\, ci manchi? Patrick Facciolo sulle tecniche di comunicazion
+ e
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Il formatore Patrick Facciolo analizza le tecniche comunicative
+  che hanno cambiato la politica e la vita quotidiana. https://www.teatropu
+ ccini.it/patrick-facciolo/
+URL:https://www.teatropuccini.it/patrick-facciolo/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-ottavia-piccolo-matteotti-anatomia-di-un-fascism@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Ottavia Piccolo: Matteotti. Anatomia di un fascismo
+LOCATION:Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)
+DESCRIPTION:Il testo di Stefano Massini sul giorno del rapimento di Matteot
+ ti\, con i Solisti dell'Orchestra Multietnica di Arezzo. Regia di Sandra M
+ angini. https://www.mentelocale.it/firenze/137671-matteotti-anatomia-fasci
+ smo.htm
+URL:https://www.mentelocale.it/firenze/137671-matteotti-anatomia-fascismo.h
+ tm
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-plutone-da-nono-pianeta-a-pianeta-nano@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Plutone: da nono pianeta a pianeta nano
+LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
+DESCRIPTION:Serata di divulgazione astronomica sulla storia di Plutone e su
+ lla sua discussa retrocessione. Biglietti su Happyticket. https://www.ment
+ elocale.it/firenze/136440-plutone-nono-nano.htm
+URL:https://www.mentelocale.it/firenze/136440-plutone-nono-nano.htm
+CATEGORIES:Scienza
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-10-l-amore-e-le-sue-forme-racconti-letti-ad-alta-vo@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261210T173000
 DTEND;TZID=Europe/Rome:20261210T193000
 SUMMARY:L'amore e le sue forme: racconti letti ad alta voce
@@ -779,7 +909,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-raccontare-il-racconto-federico-tiezzi-legge-sil@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261210T173000
 DTEND;TZID=Europe/Rome:20261210T193000
 SUMMARY:Raccontare il racconto: Federico Tiezzi legge Silvio D'Arzo
@@ -790,8 +920,50 @@ URL:https://www.vieusseux.it/luogo/giardino-delle-rose/
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-10-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261210T190000
+DTEND;TZID=Europe/Rome:20261210T210000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-roberto-bolle-and-friends@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261210T200000
+DTEND;TZID=Europe/Rome:20261210T220000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
+ , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
+ nts/roberto-bolle-and-friends-2026
+URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-ottavia-piccolo-donna-non-rieducabile-anna-polit@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Ottavia Piccolo: Donna non rieducabile (Anna Politkovskaja)
+LOCATION:Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)
+DESCRIPTION:Testi e articoli della giornalista russa uccisa nel 2006\, nell
+ 'adattamento di Stefano Massini\, con l'arpa dal vivo di Floraleda Sacchi.
+  https://www.mentelocale.it/firenze/137665-donna-non-rieducabile.htm
+URL:https://www.mentelocale.it/firenze/137665-donna-non-rieducabile.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-letture-migranti-jallow-s-story@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261211T173000
 DTEND;TZID=Europe/Rome:20261211T193000
 SUMMARY:Letture migranti: Jallow's story
@@ -804,8 +976,147 @@ URL:https://quartieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-bibli
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-roberto-bolle-and-friends@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261211T200000
+DTEND;TZID=Europe/Rome:20261211T220000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
+ , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
+ nts/roberto-bolle-and-friends-2026
+URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261211T203000
+DTEND;TZID=Europe/Rome:20261211T223000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-roberto-bolle-and-friends@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T153000
+DTEND;TZID=Europe/Rome:20261212T173000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
+ , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
+ nts/roberto-bolle-and-friends-2026
+URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-jean-efflam-bavouzet-pianoforte@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T160000
+DTEND;TZID=Europe/Rome:20261212T180000
+SUMMARY:Jean-Efflam Bavouzet\, pianoforte
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Il pianista francese\, interprete di riferimento di Debussy e R
+ avel\, per gli Amici della Musica. https://amicimusicafirenze.it/events/je
+ an-efflam-bavouzet-pianoforte/
+URL:https://amicimusicafirenze.it/events/jean-efflam-bavouzet-pianoforte/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-roberto-bolle-and-friends-2@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T200000
+DTEND;TZID=Europe/Rome:20261212T220000
+SUMMARY:Roberto Bolle and Friends
+LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
+DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
+ , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
+ nts/roberto-bolle-and-friends-2026
+URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261212T203000
+DTEND;TZID=Europe/Rome:20261212T223000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261213T163000
+DTEND;TZID=Europe/Rome:20261213T183000
+SUMMARY:Le ultime lune\, con Alessandro Haber
+LOCATION:Teatro della Pergola (via della Pergola 12/32)
+DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
+ a propria ultima stagione. Alessandro Haber è un vecchio professore che a
+ spetta il figlio per essere portato in casa di riposo e intanto parla con 
+ la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
+ ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-daniele-gatti-dirige-mendelssohn-sinfonie-n-3-sc@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261213T170000
+DTEND;TZID=Europe/Rome:20261213T190000
+SUMMARY:Daniele Gatti dirige Mendelssohn: Sinfonie n. 3 «Scozzese» e n. 5
+  «Riforma»
+LOCATION:Teatro del Maggio\, Auditorium (piazza Vittorio Gui 1)
+DESCRIPTION:Secondo appuntamento del ciclo Mendelssohn con l'Orchestra del 
+ Maggio. https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-3-e
+ -n-5
+URL:https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-3-e-n-5
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-santiago-canon-valencia-e-naoko-sonoda@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261213T190000
+DTEND;TZID=Europe/Rome:20261213T210000
+SUMMARY:Santiago Cañón-Valencia e Naoko Sonoda
+LOCATION:Teatro Niccolini (via Ricasoli 3)
+DESCRIPTION:Il violoncellista colombiano\, premiato al Čajkovskij\, in duo
+  con la pianista Naoko Sonoda. https://amicimusicafirenze.it/events/santia
+ go-canon-valencia-violoncello-naoko-sonoda-pianoforte/
+URL:https://amicimusicafirenze.it/events/santiago-canon-valencia-violoncell
+ o-naoko-sonoda-pianoforte/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-come-nascono-le-stelle@acculturiamoci.it
+DTSTAMP:20261130T093237Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Come nascono le stelle
+LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
+DESCRIPTION:Viaggio immaginario nelle nubi dove si formano le stelle\, al p
+ lanetario della Fondazione. Biglietti su Happyticket. https://www.menteloc
+ ale.it/firenze/136445-come-nascono-stelle.htm
+URL:https://www.mentelocale.it/firenze/136445-come-nascono-stelle.htm
+CATEGORIES:Scienza
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-14-jonathan-canini-te-lo-giuro-sul-tuo-ex@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261214T210000
 DTEND;TZID=Europe/Rome:20261214T230000
 SUMMARY:Jonathan Canini: Te lo giuro sul tuo ex
@@ -818,7 +1129,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-jonathan-canini-te-lo-giuro-sul-tuo-ex@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261215T210000
 DTEND;TZID=Europe/Rome:20261215T230000
 SUMMARY:Jonathan Canini: Te lo giuro sul tuo ex
@@ -831,7 +1142,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-death-cafe-al-conventino@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261216T100000
 DTEND;TZID=Europe/Rome:20261216T120000
 SUMMARY:Death Cafe al Conventino
@@ -846,7 +1157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-conversazioni-musicali-i-racconti-di-hoffmann-di@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261216T163000
 DTEND;TZID=Europe/Rome:20261216T183000
 SUMMARY:Conversazioni musicali: I racconti di Hoffmann di Offenbach
@@ -862,7 +1173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-ricostruire-il-passato-visita-speciale-alla-most@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261216T180000
 DTEND;TZID=Europe/Rome:20261216T200000
 SUMMARY:Ricostruire il passato: visita speciale alla mostra Broken
@@ -876,7 +1187,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-canto-gregoriano-a-santa-croce-christus-natus-es@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261216T203000
 DTEND;TZID=Europe/Rome:20261216T223000
 SUMMARY:Canto gregoriano a Santa Croce: Christus natus est nobis
@@ -891,7 +1202,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-tempieri-di-firenze-i-templari-in-citta@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261217T170000
 DTEND;TZID=Europe/Rome:20261217T190000
 SUMMARY:I Tempieri di Firenze: i Templari in città
@@ -906,7 +1217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-raccontare-il-racconto-sandro-lombardi-legge-dar@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261217T173000
 DTEND;TZID=Europe/Rome:20261217T193000
 SUMMARY:Raccontare il racconto: Sandro Lombardi legge Dario Fo

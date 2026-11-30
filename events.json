@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T10:30:00+01:00",
+ "updated": "2026-11-30T07:55:00+01:00",
  "range": [
   "2026-11-24",
   "2026-12-20"
@@ -21911,6 +21911,53 @@
   },
   {
    "date": "2026-12-01",
+   "time": "20:30",
+   "title": "Daniele Tinti: Pesche Dure",
+   "venue": "Teatro Carcano (corso di Porta Romana 63)",
+   "cat": "comedy",
+   "desc": "Nuovo monologo di stand-up sulla vita dopo quello sulla morte: post-adolescenza infinita, errori giovanili e un po' di satira. Rassegna Al Carcano in Pè, da 27 euro.",
+   "url": "https://www.teatrocarcano.com/eventi/2026-2027/daniele-tinti-pesche-dure-1-dicembre-2627.htm",
+   "free": false,
+   "tags": [
+    "standup"
+   ],
+   "verify": false,
+   "id": "e1092",
+   "key": "2026-12-01-daniele-tinti-pesche-dure",
+   "moods": [
+    "dentro",
+    "ridere"
+   ],
+   "geo": [
+    45.4547,
+    9.1966
+   ],
+   "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "20:30",
+   "title": "Un marito ideale",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Wilde secondo Bruni e Frongia: un politico stimato ricattato per un vecchio segreto, tra intrighi e battute fulminanti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1093",
+   "key": "2026-12-01-un-marito-ideale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-01",
    "time": "21:30",
    "title": "Noir in Festival: L'Ombra e Dark Vertigo",
    "venue": "Anteo Palazzo del Cinema",
@@ -22206,6 +22253,29 @@
   },
   {
    "date": "2026-12-02",
+   "time": "20:00",
+   "title": "Pittura sola felicità: Flavio Caroli racconta Sofonisba",
+   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
+   "cat": "storia",
+   "desc": "Dopo lo spettacolo su Sofonisba Anguissola, lo storico dell'arte Flavio Caroli dialoga con Daniele Cassandro (Internazionale) e con gli attori.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/pittura-sola-felicita.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1094",
+   "key": "2026-12-02-pittura-sola-felicita-flavio-caroli-racconta-sof",
+   "moods": [
+    "dentro",
+    "pensare"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-02",
    "time": "20:15",
    "title": "Bullet Catch",
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
@@ -22269,6 +22339,28 @@
    "geo": [
     45.456,
     9.2215
+   ],
+   "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "20:30",
+   "title": "La radio all'improvviso: i 50 anni di Radio Popolare",
+   "venue": "Teatro Carcano (corso di Porta Romana 63)",
+   "cat": "teatro",
+   "desc": "Serata improvvisata senza copione che chiude il cinquantenario di Radio Popolare: voci storiche, giovani e pubblico sul palco.",
+   "url": "https://www.mentelocale.it/milano/148584-radio-improvviso.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1095",
+   "key": "2026-12-02-la-radio-all-improvviso-i-50-anni-di-radio-popol",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4547,
+    9.1966
    ],
    "zona": "Porta Romana · Vittoria"
   },
@@ -22651,6 +22743,28 @@
   },
   {
    "date": "2026-12-03",
+   "time": "20:00",
+   "title": "Il ritratto di Dorian Gray, con Ferdinando Bruni",
+   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Ferdinando Bruni da solo in scena dà voce a tutti i personaggi del romanzo di Wilde: bellezza, giovinezza e il prezzo dell'apparire. 65 minuti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1096",
+   "key": "2026-12-03-il-ritratto-di-dorian-gray-con-ferdinando-bruni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-03",
    "time": "20:15",
    "title": "Don Milani. La parola che nutre",
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
@@ -22693,6 +22807,28 @@
     9.208
    ],
    "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "20:30",
+   "title": "Un marito ideale",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Wilde secondo Bruni e Frongia: un politico stimato ricattato per un vecchio segreto, tra intrighi e battute fulminanti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1097",
+   "key": "2026-12-03-un-marito-ideale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
   },
   {
    "date": "2026-12-03",
@@ -22741,6 +22877,28 @@
     9.208
    ],
    "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "21:00",
+   "title": "Nagai: l'uomo che portò la pace a Nagasaki",
+   "venue": "Teatro PIME (via Mosè Bianchi 94)",
+   "cat": "teatro",
+   "desc": "La storia di Takashi Nagai, radiologo sopravvissuto alla bomba atomica, tra shintoismo e fede cristiana. Regia di Massimo Morelli, con il soprano Yukiko Aragaki.",
+   "url": "https://www.mentelocale.it/milano/148331-nagai-l-uomo-che-port-la-pace-a-nagasaki-al-teatro-pime-di-milano-la-storia-del-medico-sopravvissuto-alla-bomba-atomica.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1098",
+   "key": "2026-12-03-nagai-l-uomo-che-porto-la-pace-a-nagasaki",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.474,
+    9.152
+   ],
+   "zona": "Sempione · CityLife"
   },
   {
    "date": "2026-12-03",
@@ -22948,6 +23106,28 @@
   },
   {
    "date": "2026-12-04",
+   "time": "20:00",
+   "title": "Tjeknavorian e Alexandra Dovgan: Rachmaninov, Čajkovskij, Vacchi",
+   "venue": "Auditorium di Milano (largo Mahler)",
+   "cat": "classica",
+   "desc": "Orchestra Sinfonica di Milano: Voci di notte di Fabio Vacchi, la Rapsodia su un tema di Paganini con la giovane Dovgan, Romeo e Giulietta e la Suite dallo Schiaccianoci. Alle 18:30 incontro con Vacchi in foyer.",
+   "url": "https://www.sinfonicadimilano.org/it/eventi/2026-27/vacchi-rachmaninov-cajkovskij",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1099",
+   "key": "2026-12-04-tjeknavorian-e-alexandra-dovgan-rachmaninov-cajk",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.447,
+    9.1745
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio"
+  },
+  {
+   "date": "2026-12-04",
    "time": "20:15",
    "title": "Chi come me",
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
@@ -22968,6 +23148,28 @@
     9.208
    ],
    "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:30",
+   "title": "Un marito ideale",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Wilde secondo Bruni e Frongia: un politico stimato ricattato per un vecchio segreto, tra intrighi e battute fulminanti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1100",
+   "key": "2026-12-04-un-marito-ideale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
   },
   {
    "date": "2026-12-04",
@@ -23109,6 +23311,52 @@
   },
   {
    "date": "2026-12-05",
+   "time": "20:00",
+   "title": "Il ritratto di Dorian Gray, con Ferdinando Bruni",
+   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Ferdinando Bruni da solo in scena dà voce a tutti i personaggi del romanzo di Wilde: bellezza, giovinezza e il prezzo dell'apparire. 65 minuti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1101",
+   "key": "2026-12-05-il-ritratto-di-dorian-gray-con-ferdinando-bruni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "20:00",
+   "title": "Marcel e Rami Khalife: Legacy (La Musica dei Cieli)",
+   "venue": "Chiesa di San Vincenzo in Prato (via Daniele Crespi 6)",
+   "cat": "jazz",
+   "desc": "Il grande oud libanese Marcel Khalife e il figlio pianista Rami in prima nazionale nella basilica romanica. Ingresso a pagamento.",
+   "url": "https://lamusicadeicieli.it/evento/rami-khalife-marcel-khalifein-concerto/",
+   "free": false,
+   "tags": [
+    "chiese"
+   ],
+   "verify": false,
+   "id": "e1102",
+   "key": "2026-12-05-marcel-e-rami-khalife-legacy-la-musica-dei-cieli",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.456,
+    9.1708
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio"
+  },
+  {
+   "date": "2026-12-05",
    "time": "20:30",
    "title": "Lady Day (Billie Holiday)",
    "venue": "Teatro Carcano",
@@ -23128,6 +23376,28 @@
     9.1966
    ],
    "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "20:30",
+   "title": "Un marito ideale",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Wilde secondo Bruni e Frongia: un politico stimato ricattato per un vecchio segreto, tra intrighi e battute fulminanti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1103",
+   "key": "2026-12-05-un-marito-ideale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
   },
   {
    "date": "2026-12-05",
@@ -23152,6 +23422,94 @@
    "zona": "Navigli · Tortona · S. Ambrogio"
   },
   {
+   "date": "2026-12-05",
+   "time": "",
+   "title": "Brothers: Carlo Pastori canta Gaber e Jannacci",
+   "venue": "Teatro Gerolamo (piazza Beccaria 7)",
+   "cat": "jazz",
+   "desc": "Concerto-tributo ai due grandi milanesi del teatro canzone.",
+   "url": "https://www.mentelocale.it/milano/139930-brothers.htm",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "id": "e1104",
+   "key": "2026-12-05-brothers-carlo-pastori-canta-gaber-e-jannacci",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.464,
+    9.194
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "11:00",
+   "title": "L'elisir d'amore per i bambini",
+   "venue": "Teatro alla Scala",
+   "cat": "famiglie",
+   "desc": "La versione ridotta del capolavoro di Donizetti pensata per i più piccoli, sul palco del Piermarini. Replica alle 15:00.",
+   "url": "https://www.teatroallascala.org/it/calendario.html",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1105",
+   "key": "2026-12-06-l-elisir-d-amore-per-i-bambini",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4674,
+    9.1895
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "15:00",
+   "title": "L'elisir d'amore per i bambini",
+   "venue": "Teatro alla Scala",
+   "cat": "famiglie",
+   "desc": "La versione ridotta del capolavoro di Donizetti pensata per i più piccoli, sul palco del Piermarini.",
+   "url": "https://www.teatroallascala.org/it/calendario.html",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1106",
+   "key": "2026-12-06-l-elisir-d-amore-per-i-bambini-2",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4674,
+    9.1895
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "15:00",
+   "title": "Un marito ideale",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Wilde secondo Bruni e Frongia: un politico stimato ricattato per un vecchio segreto, tra intrighi e battute fulminanti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1107",
+   "key": "2026-12-06-un-marito-ideale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
    "date": "2026-12-06",
    "time": "15:45",
    "title": "Don Milani. La parola che nutre",
@@ -23173,6 +23531,28 @@
     9.208
    ],
    "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "title": "Tjeknavorian e Alexandra Dovgan: Rachmaninov, Čajkovskij, Vacchi",
+   "venue": "Auditorium di Milano (largo Mahler)",
+   "cat": "classica",
+   "desc": "Replica domenicale: Rapsodia su un tema di Paganini, Romeo e Giulietta e la Suite dallo Schiaccianoci con l'Orchestra Sinfonica di Milano.",
+   "url": "https://www.sinfonicadimilano.org/it/eventi/2026-27/vacchi-rachmaninov-cajkovskij",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1108",
+   "key": "2026-12-06-tjeknavorian-e-alexandra-dovgan-rachmaninov-cajk",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.447,
+    9.1745
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio"
   },
   {
    "date": "2026-12-06",
@@ -23242,6 +23622,28 @@
    "zona": "Porta Romana · Vittoria"
   },
   {
+   "date": "2026-12-06",
+   "time": "17:30",
+   "title": "Il ritratto di Dorian Gray, con Ferdinando Bruni",
+   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Ferdinando Bruni da solo in scena dà voce a tutti i personaggi del romanzo di Wilde: bellezza, giovinezza e il prezzo dell'apparire. 65 minuti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1109",
+   "key": "2026-12-06-il-ritratto-di-dorian-gray-con-ferdinando-bruni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
    "date": "2026-12-07",
    "time": "16:30",
    "title": "Controvento, bolle di sapone e clownerie (da 3 anni)",
@@ -23308,6 +23710,30 @@
    "geo": [
     45.4674,
     9.1895
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "20:00",
+   "title": "Duo Dragonfly: Naomi Berrill e Danusha Waskiewicz (La Musica dei Cieli)",
+   "venue": "Tempio Valdese (via Francesco Sforza 12a)",
+   "cat": "classica",
+   "desc": "Violoncello e viola, tra repertorio colto e canzone, nel tempio valdese. Ingresso gratuito fino a esaurimento posti.",
+   "url": "https://lamusicadeicieli.it/evento/duo-dragon-fly-concerto/",
+   "free": true,
+   "tags": [
+    "chiese"
+   ],
+   "verify": false,
+   "id": "e1110",
+   "key": "2026-12-07-duo-dragonfly-naomi-berrill-e-danusha-waskiewicz",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4609,
+    9.1985
    ],
    "zona": "Centro"
   },
@@ -23403,6 +23829,50 @@
    "zona": "Porta Romana · Vittoria"
   },
   {
+   "date": "2026-12-08",
+   "time": "20:00",
+   "title": "Il ritratto di Dorian Gray, con Ferdinando Bruni",
+   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Ferdinando Bruni da solo in scena dà voce a tutti i personaggi del romanzo di Wilde: bellezza, giovinezza e il prezzo dell'apparire. 65 minuti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1111",
+   "key": "2026-12-08-il-ritratto-di-dorian-gray-con-ferdinando-bruni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "20:30",
+   "title": "Un marito ideale",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Wilde secondo Bruni e Frongia: un politico stimato ricattato per un vecchio segreto, tra intrighi e battute fulminanti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1112",
+   "key": "2026-12-08-un-marito-ideale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
    "date": "2026-12-09",
    "time": "18:30",
    "title": "Milva e la storia di Dischi Ricordi",
@@ -23472,6 +23942,28 @@
   },
   {
    "date": "2026-12-09",
+   "time": "19:30",
+   "title": "Un marito ideale",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Wilde secondo Bruni e Frongia: un politico stimato ricattato per un vecchio segreto, tra intrighi e battute fulminanti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1113",
+   "key": "2026-12-09-un-marito-ideale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-09",
    "time": "19:45",
    "title": "Tutti gli uomini che non sono, con Paolo Calabresi",
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
@@ -23491,6 +23983,28 @@
     9.208
    ],
    "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:00",
+   "title": "Il ritratto di Dorian Gray, con Ferdinando Bruni",
+   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Ferdinando Bruni da solo in scena dà voce a tutti i personaggi del romanzo di Wilde: bellezza, giovinezza e il prezzo dell'apparire. 65 minuti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1114",
+   "key": "2026-12-09-il-ritratto-di-dorian-gray-con-ferdinando-bruni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
   },
   {
    "date": "2026-12-09",
@@ -23630,6 +24144,28 @@
   },
   {
    "date": "2026-12-09",
+   "time": "20:45",
+   "title": "Paolo Ruffini: Le donne non fanno ridere",
+   "venue": "Teatro Manzoni (via Manzoni 42)",
+   "cat": "comedy",
+   "desc": "Sketch, monologhi e musica con un gruppo comico tutto femminile per smontare lo stereotipo sulle donne e la comicità. Da 20 euro.",
+   "url": "https://www.mentelocale.it/milano/140873-le-donne-non-fanno-ridere-quando-la-comicit-non-sa-guidare-lo-spettacolo-di-paolo-ruffini-che-ribalta-gli-stereotipi.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1115",
+   "key": "2026-12-09-paolo-ruffini-le-donne-non-fanno-ridere",
+   "moods": [
+    "ridere"
+   ],
+   "geo": [
+    45.4699,
+    9.1944
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-09",
    "time": "21:00",
    "title": "Claudio Covato + Vittoria Sciacca",
    "venue": "Arci Biko (via Ettore Ponti 40)",
@@ -23720,6 +24256,29 @@
   },
   {
    "date": "2026-12-10",
+   "time": "19:30",
+   "title": "A che serve il petrolio?",
+   "venue": "Teatro Elfo Puccini - Sala Bausch (Corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Un adolescente e un insegnante a confronto: inquinamento ambientale ed emotivo, ferite e desideri di chi deve diventare adulto. Di Luca Cardetta, finalista Premio Annoni.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/a-che-serve-il-petrolio.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1116",
+   "key": "2026-12-10-a-che-serve-il-petrolio",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-10",
    "time": "19:45",
    "title": "Chi come me",
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
@@ -23762,6 +24321,28 @@
     9.1937
    ],
    "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:00",
+   "title": "Otello di Verdi",
+   "venue": "Teatro alla Scala",
+   "cat": "classica",
+   "desc": "Seconda recita dell'opera che ha inaugurato la stagione il 7 dicembre.",
+   "url": "https://www.teatroallascala.org/it/calendario.html",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1117",
+   "key": "2026-12-10-otello-di-verdi",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4674,
+    9.1895
+   ],
+   "zona": "Centro"
   },
   {
    "date": "2026-12-10",
@@ -23920,6 +24501,28 @@
    ]
   },
   {
+   "date": "2026-12-10",
+   "time": "",
+   "title": "I diari dello stare",
+   "venue": "PIM Off (via Selvanesco 75)",
+   "cat": "teatro",
+   "desc": "Con Luigi Ciotta e Pınar Bekaroğlu.",
+   "url": "https://www.mentelocale.it/milano/146874-diari-dello-stare.htm",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "id": "e1118",
+   "key": "2026-12-10-i-diari-dello-stare",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4285,
+    9.189
+   ],
+   "zona": "Fuori centro"
+  },
+  {
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
    "tags": [],
    "verify": false,
@@ -23986,6 +24589,29 @@
    ],
    "id": "e424",
    "key": "2026-12-11-supernova-book-club-il-tempo-e-l-acqua-di-andri-"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "19:00",
+   "title": "A che serve il petrolio?",
+   "venue": "Teatro Elfo Puccini - Sala Bausch (Corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Un adolescente e un insegnante a confronto: inquinamento ambientale ed emotivo, ferite e desideri di chi deve diventare adulto. Di Luca Cardetta, finalista Premio Annoni.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/a-che-serve-il-petrolio.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1119",
+   "key": "2026-12-11-a-che-serve-il-petrolio",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
   },
   {
    "date": "2026-12-11",
@@ -24102,6 +24728,50 @@
   },
   {
    "date": "2026-12-11",
+   "time": "20:00",
+   "title": "Il ritratto di Dorian Gray, con Ferdinando Bruni",
+   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Ferdinando Bruni da solo in scena dà voce a tutti i personaggi del romanzo di Wilde: bellezza, giovinezza e il prezzo dell'apparire. 65 minuti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1120",
+   "key": "2026-12-11-il-ritratto-di-dorian-gray-con-ferdinando-bruni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "20:00",
+   "title": "Un marito ideale",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Wilde secondo Bruni e Frongia: un politico stimato ricattato per un vecchio segreto, tra intrighi e battute fulminanti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1121",
+   "key": "2026-12-11-un-marito-ideale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-11",
    "time": "20:15",
    "title": "Chi come me",
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
@@ -24214,6 +24884,28 @@
    "zona": "Navigli · Tortona · S. Ambrogio"
   },
   {
+   "date": "2026-12-11",
+   "time": "",
+   "title": "Pedro e il Capitano",
+   "venue": "Teatro Filodrammatici (piazza Paolo Ferrari 6)",
+   "cat": "teatro",
+   "desc": "Il testo di Benedetti sul rapporto tra un torturatore e la sua vittima, con Alessio Barone e Matteo Contino.",
+   "url": "https://www.mentelocale.it/milano/129393-pedro-e-il-capitano.htm",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "id": "e1122",
+   "key": "2026-12-11-pedro-e-il-capitano",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4672,
+    9.1878
+   ],
+   "zona": "Centro"
+  },
+  {
    "date": "2026-12-12",
    "time": "15:45",
    "title": "Chi come me",
@@ -24235,6 +24927,28 @@
     9.208
    ],
    "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "16:00",
+   "title": "Harry Potter tra scienza, musica e magia",
+   "venue": "Auditorium di Milano (largo Mahler)",
+   "cat": "famiglie",
+   "desc": "L'astrofisico Luca Perri spiega quanto c'è di vero nella magia di Hogwarts mentre l'Orchestra Sinfonica suona le musiche di John Williams. Repliche alle 20 e domenica alle 18.",
+   "url": "https://www.sinfonicadimilano.org/it/eventi/2026-27/harry-potter-tra-scienza-musica-e-magia",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1123",
+   "key": "2026-12-12-harry-potter-tra-scienza-musica-e-magia",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.447,
+    9.1745
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio"
   },
   {
    "date": "2026-12-12",
@@ -24353,6 +25067,29 @@
   },
   {
    "date": "2026-12-12",
+   "time": "19:30",
+   "title": "A che serve il petrolio?",
+   "venue": "Teatro Elfo Puccini - Sala Bausch (Corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Un adolescente e un insegnante a confronto: inquinamento ambientale ed emotivo, ferite e desideri di chi deve diventare adulto. Di Luca Cardetta, finalista Premio Annoni.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/a-che-serve-il-petrolio.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1124",
+   "key": "2026-12-12-a-che-serve-il-petrolio",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-12",
    "time": "19:45",
    "title": "Tutti gli uomini che non sono, con Paolo Calabresi",
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
@@ -24394,6 +25131,72 @@
     9.1937
    ],
    "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:00",
+   "title": "Harry Potter tra scienza, musica e magia",
+   "venue": "Auditorium di Milano (largo Mahler)",
+   "cat": "famiglie",
+   "desc": "L'astrofisico Luca Perri e l'Orchestra Sinfonica di Milano con le musiche di John Williams: scienza vera dietro la magia.",
+   "url": "https://www.sinfonicadimilano.org/it/eventi/2026-27/harry-potter-tra-scienza-musica-e-magia",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1125",
+   "key": "2026-12-12-harry-potter-tra-scienza-musica-e-magia-2",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.447,
+    9.1745
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:00",
+   "title": "Il ritratto di Dorian Gray, con Ferdinando Bruni",
+   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Ferdinando Bruni da solo in scena dà voce a tutti i personaggi del romanzo di Wilde: bellezza, giovinezza e il prezzo dell'apparire. 65 minuti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1126",
+   "key": "2026-12-12-il-ritratto-di-dorian-gray-con-ferdinando-bruni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:00",
+   "title": "Le nostre prigioni: storie di pena e speranza",
+   "venue": "Teatro Gerolamo (piazza Beccaria 7)",
+   "cat": "teatro",
+   "desc": "Cinque storie di detenuti nate da conversazioni reali, scritte dall'ex magistrato Dino Petralia, con Emanuele Montagna.",
+   "url": "https://www.mentelocale.it/milano/139932-nostre-prigioni-storie-pena-speranza.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1127",
+   "key": "2026-12-12-le-nostre-prigioni-storie-di-pena-e-speranza",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.464,
+    9.194
+   ],
+   "zona": "Centro"
   },
   {
    "date": "2026-12-12",
@@ -24486,6 +25289,28 @@
   },
   {
    "date": "2026-12-12",
+   "time": "20:30",
+   "title": "Un marito ideale",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Wilde secondo Bruni e Frongia: un politico stimato ricattato per un vecchio segreto, tra intrighi e battute fulminanti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1128",
+   "key": "2026-12-12-un-marito-ideale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-12",
    "time": "21:00",
    "title": "Wild Honey's Christmas Party vol. 5",
    "venue": "Arci Biko (via Ettore Ponti 40)",
@@ -24509,6 +25334,28 @@
   },
   {
    "date": "2026-12-13",
+   "time": "11:00",
+   "title": "Professori dell'Orchestra della Scala: Mendelssohn e Bruch",
+   "venue": "Teatro alla Scala",
+   "cat": "classica",
+   "desc": "Concerto da camera della domenica mattina con le prime parti dell'orchestra scaligera.",
+   "url": "https://www.teatroallascala.org/it/calendario.html",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1129",
+   "key": "2026-12-13-professori-dell-orchestra-della-scala-mendelssoh",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4674,
+    9.1895
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-13",
    "time": "15:00",
    "title": "La Traversata: la Fondazione Feltrinelli apre le porte alla città",
    "venue": "Fondazione Feltrinelli (viale Pasubio 5)",
@@ -24528,6 +25375,29 @@
     9.184
    ],
    "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "15:30",
+   "title": "A che serve il petrolio?",
+   "venue": "Teatro Elfo Puccini - Sala Bausch (Corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Un adolescente e un insegnante a confronto: inquinamento ambientale ed emotivo, ferite e desideri di chi deve diventare adulto. Di Luca Cardetta, finalista Premio Annoni.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/a-che-serve-il-petrolio.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1130",
+   "key": "2026-12-13-a-che-serve-il-petrolio",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
   },
   {
    "date": "2026-12-13",
@@ -24593,6 +25463,50 @@
    "geo": [
     45.48,
     9.228
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:00",
+   "title": "I nomi: l'ultima notte di Giancarlo Siani",
+   "venue": "Teatro Gerolamo (piazza Beccaria 7)",
+   "cat": "teatro",
+   "desc": "Il giornalista ucciso dalla camorra a 26 anni e il rapporto tra un padre e un figlio, con Francesco Della Volpe. Con il patrocinio di Libera.",
+   "url": "https://www.mentelocale.it/milano/139933-nomi-ultima-notte-giancarlo-siani.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1131",
+   "key": "2026-12-13-i-nomi-l-ultima-notte-di-giancarlo-siani",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.464,
+    9.194
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:00",
+   "title": "Il ritratto di Dorian Gray, con Ferdinando Bruni",
+   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Ferdinando Bruni da solo in scena dà voce a tutti i personaggi del romanzo di Wilde: bellezza, giovinezza e il prezzo dell'apparire. 65 minuti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1132",
+   "key": "2026-12-13-il-ritratto-di-dorian-gray-con-ferdinando-bruni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
    ],
    "zona": "Porta Venezia · Città Studi"
   },
@@ -24686,6 +25600,28 @@
   },
   {
    "date": "2026-12-13",
+   "time": "16:30",
+   "title": "Un marito ideale",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Wilde secondo Bruni e Frongia: un politico stimato ricattato per un vecchio segreto, tra intrighi e battute fulminanti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1133",
+   "key": "2026-12-13-un-marito-ideale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-13",
    "time": "17:00",
    "title": "Aria di libertà (Settembre '43 / Aprile '45)",
    "venue": "Teatro della Cooperativa (via Hermada 8)",
@@ -24728,6 +25664,72 @@
     9.208
    ],
    "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:00",
+   "title": "Harry Potter tra scienza, musica e magia",
+   "venue": "Auditorium di Milano (largo Mahler)",
+   "cat": "famiglie",
+   "desc": "Ultima replica: Luca Perri e l'Orchestra Sinfonica di Milano tra scienza e musiche di John Williams.",
+   "url": "https://www.sinfonicadimilano.org/it/eventi/2026-27/harry-potter-tra-scienza-musica-e-magia",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1134",
+   "key": "2026-12-13-harry-potter-tra-scienza-musica-e-magia",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.447,
+    9.1745
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:30",
+   "title": "Il ritratto di Dorian Gray, con Ferdinando Bruni",
+   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Ferdinando Bruni da solo in scena dà voce a tutti i personaggi del romanzo di Wilde: bellezza, giovinezza e il prezzo dell'apparire. 65 minuti.",
+   "url": "https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1135",
+   "key": "2026-12-13-il-ritratto-di-dorian-gray-con-ferdinando-bruni-2",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "20:00",
+   "title": "Otello di Verdi",
+   "venue": "Teatro alla Scala",
+   "cat": "classica",
+   "desc": "Recita del turno A dell'Otello inaugurale.",
+   "url": "https://www.teatroallascala.org/it/calendario.html",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e1136",
+   "key": "2026-12-13-otello-di-verdi",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4674,
+    9.1895
+   ],
+   "zona": "Centro"
   },
   {
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",

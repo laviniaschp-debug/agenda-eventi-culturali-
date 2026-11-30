@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-24-la-ragione-di-orlando-come-il-medioevo-imparo-a-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261124T103000
 DTEND;TZID=Europe/Rome:20261124T123000
 SUMMARY:La ragione di Orlando. Come il Medioevo imparò a dare conto delle 
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-una-risata-seppellira-la-violenza-euripide-e-ari@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261124T123000
 DTEND;TZID=Europe/Rome:20261124T143000
 SUMMARY:Una risata seppellirà la violenza? Euripide e Aristofane
@@ -53,7 +53,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-dante-e-vivo@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T163000
 DTEND;TZID=Europe/Rome:20261125T183000
 SUMMARY:Dante è vivo
@@ -66,7 +66,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-furiose-silvia-romani-e-federica-fracassi-sull-i@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T180000
 DTEND;TZID=Europe/Rome:20261125T200000
 SUMMARY:Furiose: Silvia Romani e Federica Fracassi sull'ira delle donne nel
@@ -81,7 +81,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-jan-brokken-la-malinconia-del-viaggiatore@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T180000
 DTEND;TZID=Europe/Rome:20261125T200000
 SUMMARY:Jan Brokken\, La malinconia del viaggiatore
@@ -95,7 +95,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-100-copertine-di-futuro@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261126T110000
 DTEND;TZID=Europe/Rome:20261126T130000
 SUMMARY:100 copertine di futuro
@@ -108,7 +108,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-anti-illuminismo-nella-storia-e-oggi@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261126T180000
 DTEND;TZID=Europe/Rome:20261126T200000
 SUMMARY:Anti-illuminismo: nella storia e oggi
@@ -120,7 +120,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-hello-stranger-mostra-di-poesia@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261126T183000
 DTEND;TZID=Europe/Rome:20261126T203000
 SUMMARY:Hello stranger\, mostra di poesia
@@ -135,7 +135,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-cristina-dell-acqua-il-dono-del-mito@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:Cristina Dell'Acqua: Il dono del mito
@@ -149,7 +149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-celestina-ausenda-una-vita-contro-il-fascismo@acculturiamoci
  .it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:Celestina Ausenda: una vita contro il fascismo
@@ -166,7 +166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-the-jenson-roman-or-the-most-influential-type-in@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:The Jenson roman\, or the most influential type in the history of p
@@ -181,7 +181,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-francesco-vezzoli-victoria-mater@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Francesco Vezzoli\, Victoria Mater
@@ -195,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-sentimento-del-popolo-coreano-che-ha-sublimat@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Il sentimento del popolo coreano che ha sublimato in letteratura le
@@ -214,7 +214,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-sventurata@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:La sventurata
@@ -229,7 +229,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-passione-della-storia@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:La passione della storia
@@ -243,7 +243,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-pinocchio-ieri-e-oggi@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Pinocchio ieri e oggi
@@ -257,7 +257,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-aldo-cazzullo-il-nostro-rinascimento@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Aldo Cazzullo\, Il nostro rinascimento
@@ -273,7 +273,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-bruno-vespa-e-paolo-mieli-storia-della-seconda-r@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Bruno Vespa e Paolo Mieli: Storia della Seconda Repubblica
@@ -288,7 +288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-laura-pepe-storia-non-convenzionale-delle-donne-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Laura Pepe\, Storia non convenzionale delle donne di Grecia
@@ -302,7 +302,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-uomini-di-pace-in-un-tempo-di-guerra@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Uomini di pace in un tempo di guerra
@@ -318,7 +318,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-un-certo-ramondes-di-alberto-vigevani@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Un certo Ramondès di Alberto Vigevani
@@ -335,7 +335,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-ed-e-un-poco-la-notte-e-un-poco-lalba-la-tragedi@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Ed è un poco la notte e un poco l’alba. La tragedia storica e la
@@ -352,7 +352,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lelmo-di-scipio@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:L’elmo di Scipio
@@ -367,7 +367,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-30-anni-della-gabbianella-di-sepulveda@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:30 anni della Gabbianella di Sepulveda
@@ -384,7 +384,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-scritti-dalla-citta-mondo-globetrotter-nel-tardo@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Scritti dalla Città Mondo - Globetrotter nel tardo Ottocento: coll
@@ -403,7 +403,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-benito-perdera-la-testa@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T120000
 DTEND;TZID=Europe/Rome:20261128T140000
 SUMMARY:Benito perderà la testa
@@ -417,7 +417,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-macondo-la-storia-di-un-luogo-magico@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Macondo - La storia di un luogo magico
@@ -433,7 +433,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-castello-sforzesco-100-capolavori-tra-passato@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Il Castello Sforzesco: 100 capolavori tra passato e presente
@@ -449,7 +449,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-dario-biagi-vita-di-cagnaccio-di-san-pietro@acculturiamoci.i
  t
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Dario Biagi\, vita di Cagnaccio di San Pietro
@@ -462,7 +462,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lo-sguardo-di-napoleone@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Lo sguardo di Napoleone
@@ -478,7 +478,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-donna-che-oso-sfidare-bernini-musa-ribelle@acculturiamoci
  .it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:La donna che osò sfidare Bernini. Musa ribelle
@@ -492,7 +492,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-san-siro-in-100-date-piu-una-da-ricordare@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:San Siro in 100 date (più una) da ricordare
@@ -508,7 +508,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-e-colpa-mia@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:È colpa mia
@@ -523,7 +523,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-ecuba-e-le-altre-spiriti-indomiti-contro-la-guer@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T153000
 DTEND;TZID=Europe/Rome:20261128T173000
 SUMMARY:Ecuba e le altre: spiriti indomiti contro la guerra
@@ -537,7 +537,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lettere-a-panisca@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Lettere a Panisca
@@ -552,7 +552,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-massoneria-storia-e-memoria-uomini-e-vicende-del@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Massoneria\, storia e memoria. Uomini e vicende dell'Italia contemp
@@ -570,7 +570,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-roma-1945-tra-cospirazioni-amori-perduti-e-i-fan@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Roma 1945 tra cospirazioni\, amori perduti e i fantasmi della Stori
@@ -587,7 +587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-senno-contro-la-guerra-prima-parte-follie-e-g@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Il senno contro la guerra. Prima parte: follie e guerre mondiali
@@ -603,7 +603,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-sidival-fila-memoriae-cartoni-raphaelis@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Sidival Fila. Memoriae Cartoni Raphaelis
@@ -622,7 +622,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-luigi-tenco-il-ragazzo-e-la-leggenda-la-biografi@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Luigi Tenco il ragazzo e la leggenda. La biografia ufficiale
@@ -638,7 +638,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-luci-a-san-siro@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Luci a San Siro
@@ -653,7 +653,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-potere-della-bellezza-nel-tempo-e-nelle-citta@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Il potere della bellezza nel tempo e nelle città italiane
@@ -669,7 +669,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-100-anni-di-allen-ginsberg@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:100 anni di Allen Ginsberg
@@ -684,7 +684,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-oriana-fallaci-una-donna@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Oriana Fallaci. Una donna
@@ -697,7 +697,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-virginia-de-leyva-la-monaca-di-monza@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Virginia de Leyva. La monaca di Monza
@@ -712,7 +712,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-il-tempo-e-la-memoria-sarajevo-1914@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Il tempo e la memoria: Sarajevo 1914
@@ -726,7 +726,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-sorelle-della-luna@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Sorelle della luna
@@ -741,7 +741,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-mia-gp@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:La mia GP
@@ -759,7 +759,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-lo-spirito-dei-luoghi-genius-loci-viaggio-nel-vo@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Lo spirito dei luoghi. Genius loci. Viaggio nel volto e nell’anim
@@ -774,7 +774,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-piazzale-loreto-passato-presente-e-futuro@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Piazzale Loreto: passato\, presente e futuro
@@ -792,7 +792,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-una-citta-nel-medioevo-sotto-assedio-milano-e-il@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Una città nel Medioevo sotto assedio: Milano e il Barbarossa
@@ -809,7 +809,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-lo-specchio-di-borges-la-storia-di-un-libro-e-de@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Lo specchio di Borges. La storia di un libro e della biblioteca ill
@@ -827,7 +827,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-le-attitudini-il-romanticismo-tedesco-alla-corte@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Le attitudini: il romanticismo tedesco alla corte di Lady Hamilton
@@ -842,7 +842,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-scritti-dalla-citta-mondo-la-luna-dei-visionari@acculturiamo
  ci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T190000
 DTEND;TZID=Europe/Rome:20261129T210000
 SUMMARY:Scritti dalla Città Mondo - La luna dei visionari
@@ -859,7 +859,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-l-alcova-delle-spie@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T200000
 DTEND;TZID=Europe/Rome:20261129T220000
 SUMMARY:L'alcova delle spie
@@ -874,7 +874,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-lettera-1-giulia-colussi-ed-elena-re-una-casa-ve@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261130T190000
 DTEND;TZID=Europe/Rome:20261130T210000
 SUMMARY:Lettera#1: Giulia Colussi ed Elena Re\, una casa veneziana diventat
@@ -890,7 +890,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-il-grande-gioco-dell-ai@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261130T203000
 DTEND;TZID=Europe/Rome:20261130T223000
 SUMMARY:Il grande gioco dell'AI
@@ -906,7 +906,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-la-bibbia-che-non-ti-aspetti-con-giorgio-marches@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261201T203000
 DTEND;TZID=Europe/Rome:20261201T223000
 SUMMARY:La Bibbia che non ti aspetti\, con Giorgio Marchesi
@@ -920,7 +920,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-la-storia-a-processo-oriana-fallaci@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261201T203000
 DTEND;TZID=Europe/Rome:20261201T223000
 SUMMARY:La Storia a Processo: Oriana Fallaci
@@ -935,7 +935,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-social-graces-etichetta-e-buone-maniere-britanni@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261202T173000
 DTEND;TZID=Europe/Rome:20261202T193000
 SUMMARY:Social Graces: etichetta e buone maniere britanniche
@@ -947,9 +947,24 @@ URL:https://www.centroculturaledimilano.it/
 CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-02-pittura-sola-felicita-flavio-caroli-racconta-sof@acculturiam
+ oci.it
+DTSTAMP:20261130T093236Z
+DTSTART;TZID=Europe/Rome:20261202T200000
+DTEND;TZID=Europe/Rome:20261202T220000
+SUMMARY:Pittura sola felicità: Flavio Caroli racconta Sofonisba
+LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
+DESCRIPTION:Dopo lo spettacolo su Sofonisba Anguissola\, lo storico dell'ar
+ te Flavio Caroli dialoga con Daniele Cassandro (Internazionale) e con gli 
+ attori. https://www.elfo.org/spettacoli/2026-2027/pittura-sola-felicita.ht
+ m
+URL:https://www.elfo.org/spettacoli/2026-2027/pittura-sola-felicita.htm
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-03-i-giorni-dell-ostinazione-edoardo-fontana-e-l-os@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:I giorni dell'ostinazione: Edoardo Fontana e l'ostinazione della xi
@@ -965,7 +980,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-aria-di-liberta-settembre-43-aprile-45@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261209T203000
 DTEND;TZID=Europe/Rome:20261209T223000
 SUMMARY:Aria di libertà (Settembre '43 / Aprile '45)
@@ -978,7 +993,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-aria-di-liberta-settembre-43-aprile-45@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261210T200000
 DTEND;TZID=Europe/Rome:20261210T220000
 SUMMARY:Aria di libertà (Settembre '43 / Aprile '45)
@@ -991,7 +1006,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-aria-di-liberta-settembre-43-aprile-45@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261211T200000
 DTEND;TZID=Europe/Rome:20261211T220000
 SUMMARY:Aria di libertà (Settembre '43 / Aprile '45)
@@ -1004,7 +1019,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-aria-di-liberta-settembre-43-aprile-45@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261212T200000
 DTEND;TZID=Europe/Rome:20261212T220000
 SUMMARY:Aria di libertà (Settembre '43 / Aprile '45)
@@ -1018,7 +1033,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-la-traversata-la-fondazione-feltrinelli-apre-le-@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261213T150000
 DTEND;TZID=Europe/Rome:20261213T170000
 SUMMARY:La Traversata: la Fondazione Feltrinelli apre le porte alla città
@@ -1031,7 +1046,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-aria-di-liberta-settembre-43-aprile-45@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261213T170000
 DTEND;TZID=Europe/Rome:20261213T190000
 SUMMARY:Aria di libertà (Settembre '43 / Aprile '45)
@@ -1045,7 +1060,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-il-tempo-dell-appartenenza-lotta-continua-con-li@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261214T183000
 DTEND;TZID=Europe/Rome:20261214T203000
 SUMMARY:Il tempo dell'appartenenza: Lotta Continua con Lidia Ravera\, Marin
@@ -1061,7 +1076,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-uno-spritz-con-alfabeto-milanese-con-alberto-sai@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261215T190000
 DTEND;TZID=Europe/Rome:20261215T210000
 SUMMARY:Uno spritz con: Alfabeto milanese\, con Alberto Saibene ed Emi Liga

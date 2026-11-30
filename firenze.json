@@ -1,6 +1,6 @@
 {
  "city": "firenze",
- "updated": "2026-11-27T09:00:00+01:00",
+ "updated": "2026-11-30T07:55:00+01:00",
  "range": [
   "2026-11-24",
   "2026-12-20"
@@ -577,6 +577,28 @@
   },
   {
    "date": "2026-11-30",
+   "time": "17:30",
+   "title": "Pinocchio, a 200 anni dalla nascita di Carlo Collodi",
+   "venue": "Gabinetto Vieusseux, Palazzo Strozzi, Sala Ferri",
+   "cat": "talk",
+   "desc": "Incontro al Vieusseux sul burattino e sul suo autore nel bicentenario.",
+   "url": "https://www.vieusseux.it/evento/pinocchio-a-200-anni-dalla-nascita-di-carlo-collodi/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f61",
+   "key": "2026-11-30-pinocchio-a-200-anni-dalla-nascita-di-carlo-coll",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    43.7713,
+    11.2518
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-11-30",
    "time": "",
    "title": "Alluvione di Firenze, 60 anni dopo: foto e video inediti",
    "venue": "Caffè Letterario Le Murate (piazza delle Murate)",
@@ -776,6 +798,28 @@
   },
   {
    "date": "2026-12-02",
+   "time": "21:00",
+   "title": "Maurizio Nichetti: Occhi aperti! Serata tra amici",
+   "venue": "Teatro Puccini (via delle Cascine 41)",
+   "cat": "cinema",
+   "desc": "Il regista di Ladri di saponette racconta il suo cinema tra aneddoti e spezzoni.",
+   "url": "https://www.teatropuccini.it/maurizio-nichetti-occhi-aperti/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f62",
+   "key": "2026-12-02-maurizio-nichetti-occhi-aperti-serata-tra-amici",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7849,
+    11.2291
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-02",
    "time": "",
    "title": "Il cielo del mese",
    "venue": "Fondazione Scienza e Tecnica (via Giusti 29)",
@@ -925,6 +969,29 @@
    "moods": [
     "ridere"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "time": "21:00",
+   "title": "Accabadora, dal romanzo di Michela Murgia",
+   "venue": "Teatro Puccini (via delle Cascine 41)",
+   "cat": "teatro",
+   "desc": "La storia della donna che in Sardegna accompagnava i morenti, dal romanzo di Michela Murgia.",
+   "url": "https://www.teatropuccini.it/accabadora-dicembre-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "why": "Per chi si chiede chi ci terrà la mano alla fine.",
+   "id": "f63",
+   "key": "2026-12-04-accabadora-dal-romanzo-di-michela-murgia",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7849,
+    11.2291
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
   },
   {
    "date": "2026-12-04",
@@ -1127,6 +1194,142 @@
    "zona": "Santa Croce · Sant'Ambrogio"
   },
   {
+   "date": "2026-12-08",
+   "time": "20:30",
+   "title": "Le ultime lune, con Alessandro Haber",
+   "venue": "Teatro della Pergola (via della Pergola 12/32)",
+   "cat": "teatro",
+   "desc": "Alessandro Haber è un vecchio professore che aspetta il figlio per essere portato in casa di riposo e intanto parla con la moglie scomparsa. Testo di Furio Bordon, regia di Paolo Valerio.",
+   "url": "https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune",
+   "free": null,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "why": "Per chi ha un genitore che invecchia, o si chiede come sarà la propria ultima stagione.",
+   "id": "f64",
+   "key": "2026-12-08-le-ultime-lune-con-alessandro-haber",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "19:00",
+   "title": "Le ultime lune, con Alessandro Haber",
+   "venue": "Teatro della Pergola (via della Pergola 12/32)",
+   "cat": "teatro",
+   "desc": "Alessandro Haber è un vecchio professore che aspetta il figlio per essere portato in casa di riposo e intanto parla con la moglie scomparsa. Testo di Furio Bordon, regia di Paolo Valerio.",
+   "url": "https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "why": "Per chi ha un genitore che invecchia, o si chiede come sarà la propria ultima stagione.",
+   "id": "f65",
+   "key": "2026-12-09-le-ultime-lune-con-alessandro-haber",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:00",
+   "title": "Daniele Gatti dirige Mendelssohn: Sinfonie n. 1 e n. 4 «Italiana»",
+   "venue": "Teatro del Maggio, Auditorium (piazza Vittorio Gui 1)",
+   "cat": "classica",
+   "desc": "Il direttore principale del Maggio apre il ciclo delle sinfonie di Mendelssohn.",
+   "url": "https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-1-e-n-4",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f66",
+   "key": "2026-12-09-daniele-gatti-dirige-mendelssohn-sinfonie-n-1-e-",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7796,
+    11.241
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "21:00",
+   "title": "Silvio, ci manchi? Patrick Facciolo sulle tecniche di comunicazione",
+   "venue": "Teatro Puccini (via delle Cascine 41)",
+   "cat": "talk",
+   "desc": "Il formatore Patrick Facciolo analizza le tecniche comunicative che hanno cambiato la politica e la vita quotidiana.",
+   "url": "https://www.teatropuccini.it/patrick-facciolo/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f67",
+   "key": "2026-12-09-silvio-ci-manchi-patrick-facciolo-sulle-tecniche",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    43.7849,
+    11.2291
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "",
+   "title": "Ottavia Piccolo: Matteotti. Anatomia di un fascismo",
+   "venue": "Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)",
+   "cat": "storia",
+   "desc": "Il testo di Stefano Massini sul giorno del rapimento di Matteotti, con i Solisti dell'Orchestra Multietnica di Arezzo. Regia di Sandra Mangini.",
+   "url": "https://www.mentelocale.it/firenze/137671-matteotti-anatomia-fascismo.htm",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "id": "f68",
+   "key": "2026-12-09-ottavia-piccolo-matteotti-anatomia-di-un-fascism",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    43.7973,
+    11.2396
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "",
+   "title": "Plutone: da nono pianeta a pianeta nano",
+   "venue": "Fondazione Scienza e Tecnica (via Giusti 29)",
+   "cat": "scienza",
+   "desc": "Serata di divulgazione astronomica sulla storia di Plutone e sulla sua discussa retrocessione. Biglietti su Happyticket.",
+   "url": "https://www.mentelocale.it/firenze/136440-plutone-nono-nano.htm",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "id": "f69",
+   "key": "2026-12-09-plutone-da-nono-pianeta-a-pianeta-nano",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    43.7772,
+    11.264
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
    "date": "2026-12-10",
    "time": "17:30",
    "title": "L'amore e le sue forme: racconti letti ad alta voce",
@@ -1172,6 +1375,73 @@
    "zona": "Centro storico"
   },
   {
+   "date": "2026-12-10",
+   "time": "19:00",
+   "title": "Le ultime lune, con Alessandro Haber",
+   "venue": "Teatro della Pergola (via della Pergola 12/32)",
+   "cat": "teatro",
+   "desc": "Alessandro Haber è un vecchio professore che aspetta il figlio per essere portato in casa di riposo e intanto parla con la moglie scomparsa. Testo di Furio Bordon, regia di Paolo Valerio.",
+   "url": "https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "why": "Per chi ha un genitore che invecchia, o si chiede come sarà la propria ultima stagione.",
+   "id": "f70",
+   "key": "2026-12-10-le-ultime-lune-con-alessandro-haber",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:00",
+   "title": "Roberto Bolle and Friends",
+   "venue": "Teatro del Maggio (piazza Vittorio Gui 1)",
+   "cat": "teatro",
+   "desc": "Il gala di Roberto Bolle con stelle internazionali della danza, nella Sala Grande. Circa 75 minuti.",
+   "url": "https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f71",
+   "key": "2026-12-10-roberto-bolle-and-friends",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7796,
+    11.241
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "",
+   "title": "Ottavia Piccolo: Donna non rieducabile (Anna Politkovskaja)",
+   "venue": "Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)",
+   "cat": "teatro",
+   "desc": "Testi e articoli della giornalista russa uccisa nel 2006, nell'adattamento di Stefano Massini, con l'arpa dal vivo di Floraleda Sacchi.",
+   "url": "https://www.mentelocale.it/firenze/137665-donna-non-rieducabile.htm",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "id": "f72",
+   "key": "2026-12-10-ottavia-piccolo-donna-non-rieducabile-anna-polit",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7973,
+    11.2396
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
    "date": "2026-12-11",
    "time": "17:30",
    "title": "Letture migranti: Jallow's story",
@@ -1192,6 +1462,229 @@
    "moods": [
     "pensare"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "time": "20:00",
+   "title": "Roberto Bolle and Friends",
+   "venue": "Teatro del Maggio (piazza Vittorio Gui 1)",
+   "cat": "teatro",
+   "desc": "Il gala di Roberto Bolle con stelle internazionali della danza, nella Sala Grande. Circa 75 minuti.",
+   "url": "https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f73",
+   "key": "2026-12-11-roberto-bolle-and-friends",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7796,
+    11.241
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "20:30",
+   "title": "Le ultime lune, con Alessandro Haber",
+   "venue": "Teatro della Pergola (via della Pergola 12/32)",
+   "cat": "teatro",
+   "desc": "Alessandro Haber è un vecchio professore che aspetta il figlio per essere portato in casa di riposo e intanto parla con la moglie scomparsa. Testo di Furio Bordon, regia di Paolo Valerio.",
+   "url": "https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "why": "Per chi ha un genitore che invecchia, o si chiede come sarà la propria ultima stagione.",
+   "id": "f74",
+   "key": "2026-12-11-le-ultime-lune-con-alessandro-haber",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "15:30",
+   "title": "Roberto Bolle and Friends",
+   "venue": "Teatro del Maggio (piazza Vittorio Gui 1)",
+   "cat": "teatro",
+   "desc": "Il gala di Roberto Bolle con stelle internazionali della danza, nella Sala Grande. Circa 75 minuti.",
+   "url": "https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f75",
+   "key": "2026-12-12-roberto-bolle-and-friends",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7796,
+    11.241
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "16:00",
+   "title": "Jean-Efflam Bavouzet, pianoforte",
+   "venue": "Teatro della Pergola (via della Pergola 12/32)",
+   "cat": "classica",
+   "desc": "Il pianista francese, interprete di riferimento di Debussy e Ravel, per gli Amici della Musica.",
+   "url": "https://amicimusicafirenze.it/events/jean-efflam-bavouzet-pianoforte/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f76",
+   "key": "2026-12-12-jean-efflam-bavouzet-pianoforte",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:00",
+   "title": "Roberto Bolle and Friends",
+   "venue": "Teatro del Maggio (piazza Vittorio Gui 1)",
+   "cat": "teatro",
+   "desc": "Il gala di Roberto Bolle con stelle internazionali della danza, nella Sala Grande. Circa 75 minuti.",
+   "url": "https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f77",
+   "key": "2026-12-12-roberto-bolle-and-friends-2",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7796,
+    11.241
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:30",
+   "title": "Le ultime lune, con Alessandro Haber",
+   "venue": "Teatro della Pergola (via della Pergola 12/32)",
+   "cat": "teatro",
+   "desc": "Alessandro Haber è un vecchio professore che aspetta il figlio per essere portato in casa di riposo e intanto parla con la moglie scomparsa. Testo di Furio Bordon, regia di Paolo Valerio.",
+   "url": "https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "why": "Per chi ha un genitore che invecchia, o si chiede come sarà la propria ultima stagione.",
+   "id": "f78",
+   "key": "2026-12-12-le-ultime-lune-con-alessandro-haber",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:30",
+   "title": "Le ultime lune, con Alessandro Haber",
+   "venue": "Teatro della Pergola (via della Pergola 12/32)",
+   "cat": "teatro",
+   "desc": "Alessandro Haber è un vecchio professore che aspetta il figlio per essere portato in casa di riposo e intanto parla con la moglie scomparsa. Testo di Furio Bordon, regia di Paolo Valerio.",
+   "url": "https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "why": "Per chi ha un genitore che invecchia, o si chiede come sarà la propria ultima stagione.",
+   "id": "f79",
+   "key": "2026-12-13-le-ultime-lune-con-alessandro-haber",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "17:00",
+   "title": "Daniele Gatti dirige Mendelssohn: Sinfonie n. 3 «Scozzese» e n. 5 «Riforma»",
+   "venue": "Teatro del Maggio, Auditorium (piazza Vittorio Gui 1)",
+   "cat": "classica",
+   "desc": "Secondo appuntamento del ciclo Mendelssohn con l'Orchestra del Maggio.",
+   "url": "https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-3-e-n-5",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f80",
+   "key": "2026-12-13-daniele-gatti-dirige-mendelssohn-sinfonie-n-3-sc",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7796,
+    11.241
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "19:00",
+   "title": "Santiago Cañón-Valencia e Naoko Sonoda",
+   "venue": "Teatro Niccolini (via Ricasoli 3)",
+   "cat": "classica",
+   "desc": "Il violoncellista colombiano, premiato al Čajkovskij, in duo con la pianista Naoko Sonoda.",
+   "url": "https://amicimusicafirenze.it/events/santiago-canon-valencia-violoncello-naoko-sonoda-pianoforte/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f81",
+   "key": "2026-12-13-santiago-canon-valencia-e-naoko-sonoda",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7746,
+    11.2568
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "",
+   "title": "Come nascono le stelle",
+   "venue": "Fondazione Scienza e Tecnica (via Giusti 29)",
+   "cat": "scienza",
+   "desc": "Viaggio immaginario nelle nubi dove si formano le stelle, al planetario della Fondazione. Biglietti su Happyticket.",
+   "url": "https://www.mentelocale.it/firenze/136445-come-nascono-stelle.htm",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "id": "f82",
+   "key": "2026-12-13-come-nascono-le-stelle",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    43.7772,
+    11.264
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
   },
   {
    "date": "2026-12-14",

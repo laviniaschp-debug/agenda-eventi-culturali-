@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-24-daniel-pennac-apre-la-nuova-feltrinelli-centrale@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261124T120000
 DTEND;TZID=Europe/Rome:20261124T140000
 SUMMARY:Daniel Pennac apre la nuova Feltrinelli Centrale
@@ -41,7 +41,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-otello-l-ultima-maschera-tragica@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261124T150000
 DTEND;TZID=Europe/Rome:20261124T170000
 SUMMARY:Otello: l'ultima maschera tragica
@@ -53,7 +53,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-daniel-pennac-presenta-mallet@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261124T183000
 DTEND;TZID=Europe/Rome:20261124T203000
 SUMMARY:Daniel Pennac presenta Mallet
@@ -68,7 +68,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-arturo-perez-reverte@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T160000
 DTEND;TZID=Europe/Rome:20261125T180000
 SUMMARY:Arturo Pérez-Reverte
@@ -83,7 +83,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-prima-delle-prime-otello@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T180000
 DTEND;TZID=Europe/Rome:20261125T200000
 SUMMARY:Prima delle Prime: Otello
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-tonino-carotone-e-federico-traversa-il-maestro-d@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261125T200000
 DTEND;TZID=Europe/Rome:20261125T220000
 SUMMARY:Tonino Carotone e Federico Traversa: Il Maestro dell'Ora Brava
@@ -110,7 +110,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-letture-e-note-al-museo-guido-cantelli@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261126T180000
 DTEND;TZID=Europe/Rome:20261126T200000
 SUMMARY:Letture e note al museo: Guido Cantelli
@@ -122,7 +122,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-raccontare-storie-raccontare-il-presente-il-gior@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261126T183000
 DTEND;TZID=Europe/Rome:20261126T203000
 SUMMARY:Raccontare storie\, raccontare il presente: il giornalismo nell'epo
@@ -135,7 +135,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-fabio-volo-quando-l-amore-ti-sorprende@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261126T200000
 DTEND;TZID=Europe/Rome:20261126T220000
 SUMMARY:Fabio Volo\, Quando l'amore ti sorprende
@@ -151,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-destinazione-europa-storie-di-mercanti-nella-mil@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T110000
 DTEND;TZID=Europe/Rome:20261127T130000
 SUMMARY:Destinazione Europa. Storie di mercanti nella Milano dell’Ottocen
@@ -168,7 +168,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-quali-libri-porteresti-sulla-luna@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T113000
 DTEND;TZID=Europe/Rome:20261127T133000
 SUMMARY:Quali libri porteresti sulla Luna?
@@ -185,7 +185,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-bagai-il-racconto-della-provincia-dei-sogni-e-de@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T113000
 DTEND;TZID=Europe/Rome:20261127T133000
 SUMMARY:Bagai: il racconto della provincia\, dei sogni e dell'adolescenza
@@ -202,7 +202,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-ilaria-nella-giungla-sfide-orientamento-e-cresci@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T113000
 DTEND;TZID=Europe/Rome:20261127T133000
 SUMMARY:Ilaria nella giungla: sfide\, orientamento e crescita giovanile
@@ -218,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-scritti-dalla-citta-mondo-il-sentimento-del-popo@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T143000
 DTEND;TZID=Europe/Rome:20261127T163000
 SUMMARY:Scritti dalla Città Mondo - Il sentimento del popolo coreano
@@ -235,7 +235,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-giorgione-reframed@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T150000
 DTEND;TZID=Europe/Rome:20261127T170000
 SUMMARY:Giorgione Reframed
@@ -251,7 +251,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-un-nome-unimpresa-una-dinastia-stefania-auci-e-l@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T153000
 DTEND;TZID=Europe/Rome:20261127T173000
 SUMMARY:Un nome\, un’impresa\, una dinastia: Stefania Auci e l’epopea d
@@ -269,7 +269,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-donne-e-scuola-le-ragioni-di-una-scelta-professi@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T153000
 DTEND;TZID=Europe/Rome:20261127T173000
 SUMMARY:Donne e scuola: le ragioni di una scelta professionale fra destino\
@@ -287,7 +287,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-fortissimo-emozioni-tra-musica-e-parole@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T160000
 DTEND;TZID=Europe/Rome:20261127T180000
 SUMMARY:Fortissimo - Emozioni tra musica e parole
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-vino-cuore-e-arte-popolare-storie-vissute-dal-pe@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T160000
 DTEND;TZID=Europe/Rome:20261127T180000
 SUMMARY:Vino\, Cuore e Arte popolare: storie vissute dal Perù!
@@ -321,7 +321,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-jack-plus@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T160000
 DTEND;TZID=Europe/Rome:20261127T180000
 SUMMARY:Jack Plus
@@ -336,7 +336,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-mercante-di-brera-passione-talento-ed-estro-m@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T160000
 DTEND;TZID=Europe/Rome:20261127T180000
 SUMMARY:La mercante di Brera: passione\, talento ed estro milanese
@@ -351,7 +351,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-monumentale-un-museo-a-cielo-aperto@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T163000
 DTEND;TZID=Europe/Rome:20261127T183000
 SUMMARY:Il Monumentale\, un museo a cielo aperto
@@ -367,7 +367,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-uomini-in-bilico-navigare-la-crisi-della-mascoli@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T163000
 DTEND;TZID=Europe/Rome:20261127T183000
 SUMMARY:Uomini in bilico: navigare la crisi della mascolinità contemporane
@@ -385,7 +385,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-scritti-dalla-citta-mondo-fuori-posto-fuori-senn@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T163000
 DTEND;TZID=Europe/Rome:20261127T183000
 SUMMARY:Scritti dalla Città Mondo - Fuori posto\, fuori senno. Anime inqui
@@ -405,7 +405,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-narrazioni-tra-senno-e-sogno-prima-parte-realta-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T163000
 DTEND;TZID=Europe/Rome:20261127T183000
 SUMMARY:Narrazioni tra senno e sogno. Prima parte: realtà\, utopia e disto
@@ -422,7 +422,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-intermezzi-napoletani-del-settecento@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:Intermezzi napoletani del Settecento
@@ -439,7 +439,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-fumetto-patrimonio-della-comunita@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:Fumetto. Patrimonio della comunità
@@ -455,7 +455,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-vita-giovane@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:La vita giovane
@@ -470,7 +470,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-frammenti-di-senno-e-di-follia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:Frammenti di senno e di follia
@@ -487,7 +487,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-misurare-il-mondo-ritrovare-il-senso-quante-stor@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T170000
 DTEND;TZID=Europe/Rome:20261127T190000
 SUMMARY:Misurare il mondo\, ritrovare il senso: quante storie in un Dieci
@@ -504,7 +504,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-scala-dei-libri-francesco-filidei-e-silvia-le@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:La Scala dei libri: Francesco Filidei e Silvia Lelli
@@ -518,7 +518,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-peso-del-senno-perche-le-tragedie-greche-cont@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:Il peso del senno. Perché le tragedie greche continuano a insegnar
@@ -536,7 +536,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-scala-dei-libri-i-nomi-della-musica-francesco@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:La Scala dei libri - I nomi della musica. Francesco Filidei dal 199
@@ -553,7 +553,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-da-dove-comincia-una-storia-dallidea-al-romanzo-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:Da dove comincia una storia? Dall’idea al romanzo: due percorsi d
@@ -571,7 +571,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-valigia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:La valigia
@@ -586,7 +586,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-solitudine-dei-precursori-albert-camus-lettor@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:La solitudine dei precursori. Albert Camus lettore di Simone Weil
@@ -602,7 +602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-mahleriana-gustav-mahler-per-giovani-ascoltatori@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:Mahleriana. Gustav Mahler per giovani ascoltatori
@@ -618,7 +618,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-sotto-il-segno-della-luna-l-immaginario-di-emili@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:Sotto il segno della luna: l'immaginario di Emilio Tadini tra pittu
@@ -636,7 +636,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-narrazioni-tra-senno-e-sogno-seconda-parte-perso@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:Narrazioni tra senno e sogno. Seconda parte: persone e personaggi
@@ -652,7 +652,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-lule-nata-tre-volte@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:Lule. Nata tre Volte
@@ -666,7 +666,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-bartali-un-uomo-per-bene@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:Bartali\, un uomo per bene
@@ -680,7 +680,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-milano-cronaca-e-delitti-in-periferia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T173000
 DTEND;TZID=Europe/Rome:20261127T193000
 SUMMARY:Milano\, cronaca e delitti in periferia
@@ -695,7 +695,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-noi-che-volevamo-cambiare-il-mondo@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Noi che volevamo cambiare il mondo
@@ -711,7 +711,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-museo-crollato-e-le-due-mostre-collettive@acculturiamoci.
  it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:"Il museo crollato" e le due mostre collettive
@@ -726,7 +726,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-design-sensuale-abitare-poeticamente-qui@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Design Sensuale. Abitare poeticamente qui
@@ -744,7 +744,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-una-storia-un-quartiere-un-futuro-da-immaginare@acculturiamo
  ci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Una storia\, un quartiere\, un futuro da immaginare
@@ -760,7 +760,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-brillare-nel-bianco@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T180000
 DTEND;TZID=Europe/Rome:20261127T200000
 SUMMARY:Brillare nel bianco
@@ -775,7 +775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-nuove-storie-mondiali-un-secolo-di-calcio-in-14-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T181500
 DTEND;TZID=Europe/Rome:20261127T201500
 SUMMARY:Nuove storie mondiali. Un secolo di calcio in 14 avventure
@@ -790,7 +790,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-formula-italia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T181500
 DTEND;TZID=Europe/Rome:20261127T201500
 SUMMARY:Formula Italia
@@ -804,7 +804,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-vincenzo-latronico-work-in-progress@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Vincenzo Latronico\, Work in progress
@@ -819,7 +819,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-una-splendida-rovina@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Una splendida rovina
@@ -833,7 +833,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-classici-clandestini@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Classici Clandestini
@@ -847,7 +847,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-mistero-dell-ultimo-stradivari@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Il mistero dell'ultimo Stradivari
@@ -864,7 +864,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-doppio-volto-delle-illusioni@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Il doppio volto delle illusioni
@@ -881,7 +881,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-de-sanguine@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:De Sanguine
@@ -896,7 +896,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-scrivere-per-resistere-pen-inge-feltrinelli-writ@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Scrivere per resistere. PEN Inge Feltrinelli – Writing as Resista
@@ -915,7 +915,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-quello-che-a-scuola-non-dicono@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Quello che a scuola non dicono
@@ -932,7 +932,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-non-si-e-mai-detto-che-a-canzoni-si-fan-rivoluzi@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Non si è mai detto che a canzoni si fan rivoluzioni
@@ -947,7 +947,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-inaugurazione-beautiful-italian-books-2026@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Inaugurazione Beautiful Italian Books 2026
@@ -965,7 +965,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-laterza-una-casa-editrice-nella-cultura-italiana@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Laterza. Una casa editrice nella cultura italiana del Novecento
@@ -983,7 +983,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-amori-dolori-novelle-d-impresa-familiare@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Amori & dolori. Novelle d'impresa familiare
@@ -998,7 +998,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-thriller-che-non-doveva-tornare@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Il thriller che non doveva tornare
@@ -1013,7 +1013,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-gioco-della-conta@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Il gioco della conta
@@ -1028,7 +1028,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-milano-e-il-calcio-giuseppe-meazza-storia-di-un-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Milano e il calcio: Giuseppe Meazza. Storia di un mito
@@ -1044,7 +1044,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-tutte-le-cose-che-so-del-mondo-meravigliarsi-anc@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Tutte le cose che so del mondo. Meravigliarsi ancora
@@ -1062,7 +1062,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-biografia-autobiografia-scrittura-identita-queer@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Biografia\, autobiografia\, scrittura\, identità\, queerness
@@ -1079,7 +1079,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-progettare-e-scrivere-un-manuale-di-comunicazion@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Progettare e scrivere un manuale di comunicazione
@@ -1095,7 +1095,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-poetare-oggi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Poetare oggi
@@ -1111,7 +1111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-narrazioni-tra-senno-e-sogno-terza-parte-un-roma@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Narrazioni tra senno e sogno. Terza parte: un romanzo per una citt
@@ -1129,7 +1129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-mantidi-e-legami-di-sangue-dialoghi-sulle-ombre-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Mantidi e legami di sangue. Dialoghi sulle ombre umane
@@ -1147,7 +1147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-la-visione-di-sant-elia-la-fortuna-critica-negli@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:La visione di Sant'Elia: la fortuna critica negli anni Trenta
@@ -1164,7 +1164,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-cosmopolemos@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T183000
 DTEND;TZID=Europe/Rome:20261127T203000
 SUMMARY:Cosmopolemos
@@ -1178,7 +1178,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-il-vizio-della-forma-breve@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Il vizio della forma breve
@@ -1195,7 +1195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-lo-sguardo-fantastico-leggere-fantasy-per-cambia@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Lo sguardo fantastico: leggere fantasy per cambiare la realtà
@@ -1211,7 +1211,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-le-smanie-laboratorio-di-lettura@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Le smanie. Laboratorio di lettura
@@ -1228,7 +1228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-tavole-a-tavola-cucina-e-fumetti-nella-letteratu@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Tavole a tavola: cucina e fumetti nella letteratura pop
@@ -1245,7 +1245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-leggere-i-classici-per-capire-il-nostro-tempo@acculturiamoci
  .it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Leggere i classici per capire il nostro tempo
@@ -1262,7 +1262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-bello-carismatico-pieno-di-talento-la-fragile-gr@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Bello\, carismatico\, pieno di talento. La fragile grandezza di Syd
@@ -1279,7 +1279,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-abbecedario-pallonaro@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Abbecedario Pallonaro
@@ -1294,7 +1294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-tutto-quello-che-avreste-sempre-voluto-chiedere-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T190000
 DTEND;TZID=Europe/Rome:20261127T210000
 SUMMARY:Tutto quello che avreste sempre voluto chiedere a un autore
@@ -1308,7 +1308,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-scrivere-non-serve-a-niente@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T193000
 DTEND;TZID=Europe/Rome:20261127T213000
 SUMMARY:Scrivere non serve a niente
@@ -1324,7 +1324,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-io-costruisco-una-fortezza-da-un-mucchio-di-fior@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T203000
 DTEND;TZID=Europe/Rome:20261127T223000
 SUMMARY:Io costruisco una fortezza da un mucchio di fiori. Reading sul poet
@@ -1341,7 +1341,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-i-signori-in-giallo@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261127T210000
 DTEND;TZID=Europe/Rome:20261127T230000
 SUMMARY:I Signori in Giallo
@@ -1356,7 +1356,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-passioni-e-ragioni-percorsi-tra-le-collezioni-de@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T100000
 DTEND;TZID=Europe/Rome:20261128T120000
 SUMMARY:Passioni e ragioni. Percorsi tra le Collezioni della Biblioteca d
@@ -1374,7 +1374,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-silent-book-party@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T100000
 DTEND;TZID=Europe/Rome:20261128T120000
 SUMMARY:Silent Book Party
@@ -1389,7 +1389,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-oltre-la-soglia-dove-cominciano-le-nostre-storie@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T100000
 DTEND;TZID=Europe/Rome:20261128T120000
 SUMMARY:Oltre la soglia. Dove cominciano le nostre storie
@@ -1405,7 +1405,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-scritti-dalla-citta-mondo-giappone-tra-natura-e-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T100000
 DTEND;TZID=Europe/Rome:20261128T120000
 SUMMARY:Scritti dalla Città Mondo - Giappone: tra natura e algoritmi
@@ -1421,7 +1421,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-mio-museo-e-le-sue-storie-8-10-anni@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Il mio museo (e le sue storie) (8-10 anni)
@@ -1436,7 +1436,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-sulle-tracce-di-ernest-hemingway-itinerario-mila@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Sulle tracce di Ernest Hemingway: itinerario milanese\, all'interno
@@ -1454,7 +1454,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-scrivere-con-i-piedi-passeggiata-letteraria-da-t@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Scrivere con i piedi. Passeggiata letteraria da Turro a Crescenzago
@@ -1470,7 +1470,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-giudichiamo-i-personaggi-piu-insopportabili-dell@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T103000
 DTEND;TZID=Europe/Rome:20261128T123000
 SUMMARY:Giudichiamo i personaggi più insopportabili della letteratura
@@ -1488,7 +1488,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-tour-letterario-la-bocconi-attraverso-le-lettere@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T104500
 DTEND;TZID=Europe/Rome:20261128T124500
 SUMMARY:Tour letterario: la Bocconi attraverso le lettere dei suoi studenti
@@ -1506,7 +1506,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-beppe-severgnini-l-arte-di-sopravvivere-poeticam@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Beppe Severgnini: L'arte di sopravvivere poeticamente
@@ -1523,7 +1523,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-un-viaggio-letterario-e-musicale-con-thomas-mann@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Un viaggio letterario e musicale con Thomas Mann
@@ -1538,7 +1538,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-mio-migliore-amico-e-un-fantasma@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Il mio migliore amico è un fantasma
@@ -1554,7 +1554,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-a-milano-con-franz-kafka-una-passeggiata-lettera@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:A Milano con Franz Kafka. Una passeggiata letteraria
@@ -1571,7 +1571,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-leggere-grazia-deledda@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Leggere Grazia Deledda
@@ -1587,7 +1587,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lasciarsi-tardi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Lasciarsi tardi
@@ -1602,7 +1602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-quanto-contano-le-donne-nelleditoria-italiana@acculturiamoci
  .it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Quanto contano le donne nell’editoria italiana?
@@ -1619,7 +1619,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-i-navigli-dei-nostri-nonni@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:I Navigli dei nostri nonni
@@ -1634,7 +1634,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-trova-il-tuo-posto-in-editoria@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Trova il tuo posto in editoria!
@@ -1650,7 +1650,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-picabia-aprire-le-porte-della-notte@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Picabia. Aprire le porte della notte
@@ -1666,7 +1666,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-le-parole-sono-ponti-contro-il-dilagante-cinismo@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Le parole sono ponti. Contro il dilagante cinismo delle politiche s
@@ -1688,7 +1688,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-pbzr-tavola-rotonda-dedicata-alla-fanzine-fotogr@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:PBZR - Tavola rotonda dedicata alla fanzine fotografica
@@ -1705,7 +1705,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-nelle-ande-venezuelane@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Nelle Ande venezuelane
@@ -1719,7 +1719,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-cura-musicale@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:La cura musicale
@@ -1734,7 +1734,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-abito-qui@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:abito qui
@@ -1749,7 +1749,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-milano-e-le-storie-di-trasformazione@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Milano e le storie di trasformazione
@@ -1765,7 +1765,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-cambiare-trama-fast-fashion-graphic-novel-e-nuov@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T110000
 DTEND;TZID=Europe/Rome:20261128T130000
 SUMMARY:Cambiare trama: fast fashion\, graphic novel e nuove vite per i ves
@@ -1783,7 +1783,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-saba-che-danza-la-speranza-saba-poori-con-federi@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Saba che danza la speranza: Saba Poori con Federico Taddia
@@ -1796,7 +1796,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-milano-e-la-moda-oltre-cio-che-accade@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Milano e la moda: oltre ciò che accade
@@ -1811,7 +1811,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-passioni-e-ragioni-percorsi-tra-le-collezioni-de-2@acculturi
  amoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Passioni e ragioni. Percorsi tra le Collezioni della Biblioteca d
@@ -1830,7 +1830,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-rivoluzione-della-lentezza-come-partire-e-via@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:La rivoluzione della lentezza: come partire (e viaggiare felici) a 
@@ -1848,7 +1848,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-giovanni-segantini-il-pittore-delle-alpi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Giovanni Segantini\, il pittore delle Alpi
@@ -1865,7 +1865,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-con-una-penna-in-mano-il-piacere-necessario-di-s@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Con una penna in mano. Il piacere necessario di scrivere
@@ -1882,7 +1882,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-un-viaggio-tra-le-carte-irrequiete-dell-archivio@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Un viaggio tra le carte irrequiete dell'archivio
@@ -1900,7 +1900,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-porta-una-battuta-sdeng-torna-con-un-fumetto@acculturiamoci.
  it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T113000
 DTEND;TZID=Europe/Rome:20261128T133000
 SUMMARY:Porta una battuta Sdeng\, torna con un fumetto
@@ -1917,7 +1917,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-oltre-la-soglia-milano-una-citta-da-leggere@acculturiamoci.i
  t
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T114500
 DTEND;TZID=Europe/Rome:20261128T134500
 SUMMARY:Oltre la soglia. Milano\, una città da leggere
@@ -1933,7 +1933,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-pbzr-letture-pubbliche-commentate-di-alcune-dell@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T120000
 DTEND;TZID=Europe/Rome:20261128T140000
 SUMMARY:PBZR - Letture pubbliche commentate di alcune delle 10 fanzine sele
@@ -1953,7 +1953,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-realismo-terminale-poesia-e-mondo-degli-ogget@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Il realismo terminale: poesia e mondo degli oggetti
@@ -1969,7 +1969,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-matteo-bussola-il-sole-nelle-pozzanghere@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Matteo Bussola: Il sole nelle pozzanghere
@@ -1982,7 +1982,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-casalinghitudine@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Casalinghitudine
@@ -1998,7 +1998,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-io-e-pepe-una-storia-di-amicizia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Io e Pepè. Una storia di amicizia
@@ -2013,7 +2013,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-come-l-italia-rovina-ogni-giorno-il-suo-caffe@acculturiamoci
  .it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Come l'Italia rovina ogni giorno il suo caffé
@@ -2028,7 +2028,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-corpo-non-dimentica@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Il corpo non dimentica
@@ -2042,7 +2042,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-leonardo-sciascia-e-la-bibliofilia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Leonardo Sciascia e la bibliofilia
@@ -2059,7 +2059,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-itinerari-di-confine@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T123000
 DTEND;TZID=Europe/Rome:20261128T143000
 SUMMARY:Itinerari di confine
@@ -2074,7 +2074,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-book-party-della-biblioteca-di-daphne@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T133000
 DTEND;TZID=Europe/Rome:20261128T153000
 SUMMARY:Il book party della Biblioteca di Daphne
@@ -2089,7 +2089,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-felice-posti-esauriti@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T140000
 DTEND;TZID=Europe/Rome:20261128T160000
 SUMMARY:Felice - POSTI ESAURITI
@@ -2105,7 +2105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-al-museo-con-lapin-un-viaggio-illustrato-tra-le-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T140000
 DTEND;TZID=Europe/Rome:20261128T160000
 SUMMARY:Al Museo con lapin: un viaggio illustrato tra le collezioni
@@ -2121,7 +2121,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-come-organizzare-una-routine-di-scrittura-per-il@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T140000
 DTEND;TZID=Europe/Rome:20261128T160000
 SUMMARY:Come organizzare una routine di scrittura per il benessere
@@ -2138,7 +2138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-donne-che-sfidano-il-tempo-storie-di-coraggio-e-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T143000
 DTEND;TZID=Europe/Rome:20261128T163000
 SUMMARY:Donne che sfidano il tempo. Storie di coraggio e libertà
@@ -2155,7 +2155,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-distanza-che-avvicina-viaggiare-per-scoprire-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T143000
 DTEND;TZID=Europe/Rome:20261128T163000
 SUMMARY:La distanza che avvicina: viaggiare per scoprire il mondo e ritrova
@@ -2173,7 +2173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-comunita-di-destini-cronache-dei-primi-cinesi-d-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T143000
 DTEND;TZID=Europe/Rome:20261128T163000
 SUMMARY:Comunità di destini. Cronache dei primi cinesi d'Italia e delle lo
@@ -2190,7 +2190,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-alessandro-perissinotto-il-gioco-del-gatto@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Alessandro Perissinotto: Il gioco del gatto
@@ -2203,7 +2203,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-ritorno-dellispettore-ferraro@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Il ritorno dell’ispettore Ferraro
@@ -2217,7 +2217,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-romeo-e-giulietta-questi-piaceri-violenti@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Romeo e Giulietta. Questi piaceri violenti
@@ -2231,7 +2231,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-parlarne-tra-amici-live@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Parlarne tra amici live
@@ -2245,7 +2245,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-santa-barbara@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Santa Barbara
@@ -2259,7 +2259,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-l-editore-ideale@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:L'editore ideale
@@ -2275,7 +2275,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-quanto-romance-sai@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Quanto romance sai?
@@ -2289,7 +2289,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-pbzr-fanzine-due-punti@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:PBZR - Fanzine "Due punti"
@@ -2306,7 +2306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-workshop-tagli-e-ritagli-reinventare-una-coperti@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Workshop tagli e ritagli: reinventare una copertina
@@ -2323,7 +2323,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-senno-prigioniero-recuperare-razionalita-dign@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T150000
 DTEND;TZID=Europe/Rome:20261128T170000
 SUMMARY:Il senno prigioniero: recuperare razionalità\, dignità e capacit
@@ -2340,7 +2340,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-quanti-minuti-a-mezzanotte-5-minuti-a-mezzanotte@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T151500
 DTEND;TZID=Europe/Rome:20261128T171500
 SUMMARY:Quanti minuti a mezzanotte? 5 minuti a mezzanotte
@@ -2354,7 +2354,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-madonna-di-rabbia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T153000
 DTEND;TZID=Europe/Rome:20261128T173000
 SUMMARY:Madonna di rabbia
@@ -2368,7 +2368,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-quando-un-abito-puo-cambiare-una-vita@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T153000
 DTEND;TZID=Europe/Rome:20261128T173000
 SUMMARY:Quando un abito può cambiare una vita
@@ -2383,7 +2383,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-donne-in-nota-musiciste-per-un-anno@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T153000
 DTEND;TZID=Europe/Rome:20261128T173000
 SUMMARY:Donne in nota. Musiciste per un anno
@@ -2397,7 +2397,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-milano-la-citta-che-cambia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T153000
 DTEND;TZID=Europe/Rome:20261128T173000
 SUMMARY:Milano\, la città che cambia
@@ -2413,7 +2413,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-read-writer-party@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T153000
 DTEND;TZID=Europe/Rome:20261128T173000
 SUMMARY:Read&WriteR Party
@@ -2428,7 +2428,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-nulla-e-piu-potente-di-una-rosa@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T154500
 DTEND;TZID=Europe/Rome:20261128T174500
 SUMMARY:Nulla è più potente di una rosa
@@ -2444,7 +2444,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-pbzr-prozine-travel-diaries@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T154500
 DTEND;TZID=Europe/Rome:20261128T174500
 SUMMARY:PBZR - Prozine “Travel Diaries”
@@ -2460,7 +2460,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-arcadia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Arcadia
@@ -2475,7 +2475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-amalia-guglielminetti-il-prezzo-delleccentricita@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Amalia Guglielminetti: il prezzo dell’eccentricità
@@ -2491,7 +2491,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-i-giorni-dell-arrivederci@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:I giorni dell'arrivederci
@@ -2506,7 +2506,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-le-tante-vite-che-siamo@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Le tante vite che siamo
@@ -2521,7 +2521,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-recuperare-il-senno-cinque-voci-per-tornare-sull@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:"Recuperare il senno". Cinque voci per tornare sulla Terra
@@ -2537,7 +2537,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-l-annualita-di-laboratori-poesia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:L'annualità di Laboratori Poesia
@@ -2553,7 +2553,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-antigone-oltre-la-rabbia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Antigone. Oltre la rabbia
@@ -2571,7 +2571,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-come-sara-il-romance-di-domani-quattro-autrici-p@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Come sarà il romance di domani? Quattro autrici provano a immagina
@@ -2590,7 +2590,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-scritti-dalla-citta-mondo-diffidate-di-quello-ch@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Scritti dalla Città Mondo - "Diffidate di quello che dico. Sto dic
@@ -2610,7 +2610,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-arte-da-vivere@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Arte da vivere
@@ -2625,7 +2625,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-piccole-cose-di-questo-mondo@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Piccole cose di questo mondo
@@ -2640,7 +2640,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-senno-della-serenissima@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Il senno della Serenissima
@@ -2654,7 +2654,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-nanda-vigo-due-libri-molte-visioni@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Nanda Vigo: due libri\, molte visioni
@@ -2671,7 +2671,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-solo-per-la-maglia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Solo per la maglia
@@ -2686,7 +2686,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-un-colpo-al-cuore-il-cinema-raccontato-da-un-car@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Un colpo al cuore - il cinema raccontato da un cardiologo
@@ -2703,7 +2703,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-tutto-dipende-da-come-vedi-le-cose@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:Tutto dipende da come vedi le cose…
@@ -2721,7 +2721,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-storia-che-siamo-quando-l-esperienza-diventa-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T160000
 DTEND;TZID=Europe/Rome:20261128T180000
 SUMMARY:La storia che siamo: quando l'esperienza diventa racconto
@@ -2738,7 +2738,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-quanti-minuti-a-mezzanotte-3-minuti-a-mezzanotte@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T161500
 DTEND;TZID=Europe/Rome:20261128T181500
 SUMMARY:Quanti minuti a mezzanotte? 3 minuti a mezzanotte
@@ -2753,7 +2753,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-marco-malvaldi-e-samantha-bruzzone-la-scala-di-s@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Marco Malvaldi e Samantha Bruzzone: La scala di seta
@@ -2766,7 +2766,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lezioni-brevi-di-meraviglia-raffaello@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Lezioni brevi di meraviglia - Raffaello
@@ -2781,7 +2781,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-quando-le-donne-in-italia-non-avevano-una-voce-u@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Quando le donne in Italia non avevano una voce\, una di loro lottò
@@ -2796,7 +2796,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-lultima-burba@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:L’ultima burba
@@ -2810,7 +2810,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-l-ennesimo-libro-su-new-york@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:L'ennesimo libro su New York
@@ -2824,7 +2824,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-arte-senza-permesso@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Arte senza permesso
@@ -2838,7 +2838,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-le-stanze-dello-scirocco@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Le stanze dello scirocco
@@ -2852,7 +2852,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-respiro-dei-viventi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Il respiro dei viventi
@@ -2866,7 +2866,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-buio-dentro-la-luce-caravaggio@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Il Buio dentro la Luce: Caravaggio
@@ -2882,7 +2882,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-disegnare-canzoni-un-silent-book-dedicato-a-de-g@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Disegnare canzoni: un silent book dedicato a De Gregori
@@ -2898,7 +2898,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-aprire-allinatteso-esperienze-di-campo-ed-eserci@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Aprire all’inatteso: esperienze di campo ed esercizi di immaginaz
@@ -2916,7 +2916,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-poesia-in-carcere-la-parola-che-libera@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Poesia in carcere: la parola che libera
@@ -2932,7 +2932,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-pbzr-fanzine-hanami@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:PBZR - Fanzine “HANAMI”
@@ -2948,7 +2948,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-maria-pezzi-alle-origini-del-made-in-italy@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Maria Pezzi: alle origini del Made in Italy
@@ -2964,7 +2964,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-leggere-insieme-in-metro-una-tratta-di-letture-c@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Leggere insieme in metro - una Tratta di letture con Gaia sui Mezzi
@@ -2981,7 +2981,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-alla-riscossa-stupidi-il-coraggio-di-diventare-s@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Alla riscossa stupidi: il coraggio di diventare sé stessi
@@ -2997,7 +2997,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-duomo-racconta-eventi-personaggi-e-leggende@acculturiamoc
  i.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T163000
 DTEND;TZID=Europe/Rome:20261128T183000
 SUMMARY:Il Duomo racconta: eventi\, personaggi e leggende
@@ -3012,7 +3012,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-ermanno-cavazzoni-saro-breve@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Ermanno Cavazzoni\, Sarò breve
@@ -3028,7 +3028,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-che-cosa-significa-fare-davvero-pace-con-il-pass@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Che cosa significa fare davvero pace con il passato?
@@ -3043,7 +3043,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-anne-carson-e-dylan-thomas-la-potente-voce-della@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Anne Carson e Dylan Thomas: la potente voce della poesia
@@ -3058,7 +3058,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-architetti-italiani-del-novecento@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Architetti italiani del Novecento
@@ -3076,7 +3076,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-strega-moderna-rituali-e-idee-per-scoprire-e-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:La strega moderna. Rituali e idee per scoprire e praticare la magia
@@ -3093,7 +3093,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-quanti-minuti-a-mezzanotte-2-minuti-a-mezzanotte@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Quanti minuti a mezzanotte? 2 minuti a mezzanotte
@@ -3108,7 +3108,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-ma-tu-dove-hai-la-testa-dalla-luna-alla-nostra-p@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Ma tu\, dove hai la testa? Dalla Luna alla nostra preistoria
@@ -3124,7 +3124,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-passaggi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Passaggi
@@ -3139,7 +3139,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-le-indagini-della-via-gluck@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Le indagini della Via Gluck
@@ -3154,7 +3154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-due-vite-lo-slalom-parallelo-con-mia-figlia-fede@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T170000
 DTEND;TZID=Europe/Rome:20261128T190000
 SUMMARY:Due Vite. Lo slalom parallelo con mia figlia Federica Brignone
@@ -3170,7 +3170,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-pbzr-fanzine-pass@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T171500
 DTEND;TZID=Europe/Rome:20261128T191500
 SUMMARY:PBZR - Fanzine “PASS”
@@ -3186,7 +3186,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-un-canzoniere-sulla-vita-e-verso-lamore@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T171500
 DTEND;TZID=Europe/Rome:20261128T191500
 SUMMARY:Un canzoniere sulla vita e verso l’amore
@@ -3201,7 +3201,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-alla-ricerca-del-monte-del-senno@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T173000
 DTEND;TZID=Europe/Rome:20261128T193000
 SUMMARY:Alla ricerca del Monte del Senno
@@ -3217,7 +3217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-sottrarsi-al-passato-per-dare-un-nome-al-proprio@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T173000
 DTEND;TZID=Europe/Rome:20261128T193000
 SUMMARY:Sottrarsi al passato per dare un nome al proprio futuro
@@ -3233,7 +3233,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-archivio-del-presente-4-le-edizioni-henry-beyle@acculturiamo
  ci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T173000
 DTEND;TZID=Europe/Rome:20261128T193000
 SUMMARY:Archivio del presente 4. Le Edizioni Henry Beyle
@@ -3250,7 +3250,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-un-viaggio-nel-nuovo-anno@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T173000
 DTEND;TZID=Europe/Rome:20261128T193000
 SUMMARY:Un viaggio nel nuovo anno
@@ -3267,7 +3267,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-thriller-horror-noir-tre-sfumature-di-giallo-per@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T173000
 DTEND;TZID=Europe/Rome:20261128T193000
 SUMMARY:Thriller\, horror\, noir: tre sfumature di giallo per tre autori
@@ -3284,7 +3284,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-scritti-dalla-citta-mondo-ribellione-sorellanza-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T173000
 DTEND;TZID=Europe/Rome:20261128T193000
 SUMMARY:Scritti dalla Città Mondo - Ribellione\, sorellanza e archeologia 
@@ -3302,7 +3302,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-poi-la-vita-torna-a-bussare@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T173000
 DTEND;TZID=Europe/Rome:20261128T193000
 SUMMARY:Poi\, la vita torna a bussare…
@@ -3317,7 +3317,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-andrea-vitali-parola-di-perpetua@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Andrea Vitali: Parola di perpetua
@@ -3330,7 +3330,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-fernando-aramburu-presenta-maite@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Fernando Aramburu presenta Maite
@@ -3345,7 +3345,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-jean-echenoz-a-bookcity@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Jean Echenoz a BookCity
@@ -3359,7 +3359,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-scala-dei-libri-a-dirci-le-cose-chiare-don-gi@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:La Scala dei libri: A dirci le cose chiare\, Don Giovanni
@@ -3372,7 +3372,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-e-tolkien-invento-il-fantasy-medievale@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:E Tolkien inventò il fantasy medievale...
@@ -3388,7 +3388,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-paolo-guidotti-opere-e-omissioni-e-le-due-mostre@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:"Paolo Guidotti. Opere e omissioni" e le due mostre collettive
@@ -3404,7 +3404,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-crunco@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Crunco
@@ -3418,7 +3418,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-natale-secondo-chico@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Il Natale secondo Chico
@@ -3434,7 +3434,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-piero-manzoni-merda-dartista-quella-scandalosa-s@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Piero Manzoni. Merda d’artista. Quella scandalosa scatoletta
@@ -3451,7 +3451,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-persona-peggiore@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:La persona peggiore
@@ -3465,7 +3465,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-new-york-new-york@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:New York New York
@@ -3479,7 +3479,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-concerto-di-inaugurazione-a-a-2026-2027@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Concerto di inaugurazione A.A. 2026/2027
@@ -3497,7 +3497,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-volti-dartificio-i-ritratti-di-renzo-chiesa@acculturiamoci.i
  t
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Volti d’artificio. I ritratti di Renzo Chiesa
@@ -3511,7 +3511,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-bristol@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Bristol
@@ -3525,7 +3525,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-curatrice-di-libri-antichi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:La curatrice di libri antichi
@@ -3539,7 +3539,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-maite@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Maite
@@ -3555,7 +3555,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-miss-bee-e-linganno-in-prima-classe-le-nuove-avv@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Miss Bee e l’inganno in prima classe. Le nuove avventure tra Lond
@@ -3571,7 +3571,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-elena-laboratorio-di-lettura@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Elena. Laboratorio di lettura
@@ -3587,7 +3587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-senno-di-marchionn-carlo-porta-in-italiano-du@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Il senno di Marchionn. Carlo Porta in italiano\, duecento anni dopo
@@ -3603,7 +3603,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-poesia-oltre-i-confini-del-tempo@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Poesia. Oltre i confini del Tempo
@@ -3618,7 +3618,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-passato-che-piace-alle-ragazze@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Il passato che piace alle ragazze
@@ -3634,7 +3634,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-pbzr-fanzine-vincitrici-del-premio-read-zine-del@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:PBZR - Fanzine vincitrici del premio READ-ZINE del Colorno Photo Li
@@ -3653,7 +3653,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-giorgio-armani-la-vita-oltre-il-successo@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Giorgio Armani: la vita oltre il successo
@@ -3669,7 +3669,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-grande-viaggio-della-parola-i-poeti-la-poesia@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Il Grande Viaggio della Parola. I poeti\, la poesia
@@ -3686,7 +3686,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-donne-e-uomini-nel-ciclismo-sportivo@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Donne e uomini nel ciclismo sportivo
@@ -3702,7 +3702,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-design-di-emilio-ambasz-la-pratica-dellinvenz@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:Il Design di Emilio Ambasz. La pratica dell’invenzione
@@ -3719,7 +3719,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-l-arma-assoluta-il-libro-magico-nascita-di-una-c@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T180000
 DTEND;TZID=Europe/Rome:20261128T200000
 SUMMARY:L'arma assoluta: il libro magico. Nascita di una casa editrice
@@ -3735,7 +3735,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-scuola-inclusiva-ha-fallito@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:La scuola inclusiva ha fallito
@@ -3750,7 +3750,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-milan-raccontato-da-carlo-pellegatti@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:Il Milan raccontato da Carlo Pellegatti
@@ -3767,7 +3767,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-e-qualcosa-rimane-le-novelle-laurana-sono-pagine@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:“E qualcosa rimane…” Le novelle Laurana sono Paginescure
@@ -3785,7 +3785,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-ritrovare-la-voce-attraverso-le-pagine-un-bambin@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:Ritrovare la voce attraverso le pagine. Un bambino e il suo sogno
@@ -3801,7 +3801,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-pbzr-fanzine-vincitrici-del-premio-fanzine-revie@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:PBZR - Fanzine vincitrici del Premio Fanzine Review
@@ -3818,7 +3818,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-antonio-vivaldi-il-teatro-del-suono@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:Antonio Vivaldi. Il teatro del suono
@@ -3833,7 +3833,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-l-immaginazione-necessaria-per-vedere-cio-che-an@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:L'immaginazione necessaria | Per vedere ciò che ancora non c'è
@@ -3849,7 +3849,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-come-scrivere-un-bestseller-oggi-i-segreti-di-du@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:Come scrivere un bestseller oggi? I segreti di due scrittrici amati
@@ -3868,7 +3868,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-tutto-quello-che-avreste-sempre-voluto-chiedere-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:Tutto quello che avreste sempre voluto chiedere a un autore - POSTI
@@ -3884,7 +3884,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-la-ragazza-che-non-esisteva-un-thriller-tra-memo@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T183000
 DTEND;TZID=Europe/Rome:20261128T203000
 SUMMARY:La ragazza che non esisteva. Un thriller tra memoria e ipnosi
@@ -3900,7 +3900,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-esordire-dai-corsi-di-scrittura-alla-pubblicazio@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T190000
 DTEND;TZID=Europe/Rome:20261128T210000
 SUMMARY:Esordire. Dai corsi di scrittura alla pubblicazione
@@ -3918,7 +3918,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-il-romanzo-di-inchiesta-tra-letteratura-e-arte@acculturiamoc
  i.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T190000
 DTEND;TZID=Europe/Rome:20261128T210000
 SUMMARY:Il romanzo di inchiesta tra letteratura e arte
@@ -3935,7 +3935,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-esercizi-di-metamorfosi-le-molte-vite-musicali-d@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T200000
 DTEND;TZID=Europe/Rome:20261128T220000
 SUMMARY:Esercizi di metamorfosi. Le molte vite musicali di Miles Davis
@@ -3949,7 +3949,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-schegge-di-milano-storie-memoria-e-citta@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261128T210000
 DTEND;TZID=Europe/Rome:20261128T230000
 SUMMARY:Schegge di Milano. Storie\, memoria e città
@@ -3965,7 +3965,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-bff-books-friends-forever@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BFF – Books Friends Forever
@@ -3980,7 +3980,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-attorno-a-via-padova-luoghi-della-memoria-del-ca@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T100000
 DTEND;TZID=Europe/Rome:20261129T120000
 SUMMARY:Attorno a via Padova: luoghi della memoria\, del cambiamento\, del 
@@ -3999,7 +3999,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-e-se-non-sulla-luna-ritrovare-la-voce-tra-le-cre@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T100000
 DTEND;TZID=Europe/Rome:20261129T120000
 SUMMARY:E se non sulla luna? Ritrovare la voce tra le creature di Verdana..
@@ -4018,7 +4018,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-lanterne-di-carta-quando-i-libri-ci-illuminano-l@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T103000
 DTEND;TZID=Europe/Rome:20261129T123000
 SUMMARY:Lanterne di carta: quando i libri ci illuminano la strada
@@ -4035,7 +4035,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-sicilia-storie-di-donne-santina-cosetta-e-milena@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Sicilia: storie di donne. Santina Cosetta e Milena Palminteri
@@ -4048,7 +4048,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-maledizione-di-perla-bonaparte@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:La maledizione di Perla Bonaparte
@@ -4063,7 +4063,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-confessione-di-elsa@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:La confessione di Elsa
@@ -4077,7 +4077,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-andar-per-castelli-del-milanese@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Andar per castelli del Milanese
@@ -4092,7 +4092,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-bestiola@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Bestiola
@@ -4107,7 +4107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-mondadori-campus-premiazione-e-lancio-della-nuov@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Mondadori Campus. Premiazione e lancio della nuova edizione del Man
@@ -4125,7 +4125,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-milano-e-i-grandi-scrittori-tour-guidato@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Milano e i grandi scrittori – Tour guidato
@@ -4143,7 +4143,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-tre-cuori-e-una-palla-ovale@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:Tre cuori e una palla ovale
@@ -4159,7 +4159,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-pbzr-tavola-rotonda-dedicata-alleditoria-fotogra@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T110000
 DTEND;TZID=Europe/Rome:20261129T130000
 SUMMARY:PBZR - Tavola rotonda dedicata all’editoria fotografica
@@ -4178,7 +4178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-alice-basso-e-rossella-carboni-evelina-non-e-paz@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:Alice Basso e Rossella Carboni: Evelina non è pazza per niente
@@ -4192,7 +4192,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-omaggio-a-yoko-ono@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:Omaggio a Yoko Ono
@@ -4207,7 +4207,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-i-brueghel-la-nascita-dei-generi-pittorici-in-eu@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:I Brueghel. La nascita dei generi pittorici in Europa
@@ -4222,7 +4222,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-io-agamennone@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:Io\, Agamennone
@@ -4236,7 +4236,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-milano-dalla-a-alla-z@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:Milano dalla A alla Z
@@ -4252,7 +4252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-traduzione-di-testi-teatrali-dare-voce-alla-p@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:La traduzione di testi teatrali: dare voce alla parola scritta
@@ -4271,7 +4271,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-anime-e-manga-un-linguaggio-segreto-che-avvicina@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T113000
 DTEND;TZID=Europe/Rome:20261129T133000
 SUMMARY:Anime e Manga: un linguaggio segreto che avvicina adulti e ragazzi
@@ -4287,7 +4287,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-zerocalcare-dove-andiamo-da-qui-zero@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T120000
 DTEND;TZID=Europe/Rome:20261129T140000
 SUMMARY:Zerocalcare\, Dove andiamo da qui\, Zero?
@@ -4302,7 +4302,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-strada@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T120000
 DTEND;TZID=Europe/Rome:20261129T140000
 SUMMARY:La strada
@@ -4316,7 +4316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-pbzr-letture-pubbliche-commentate-di-libri-fotog@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T120000
 DTEND;TZID=Europe/Rome:20261129T140000
 SUMMARY:PBZR - Letture pubbliche commentate di libri fotografici selezionat
@@ -4334,7 +4334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-le-mille-anime-del-romance-quattro-autrici-racco@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T120000
 DTEND;TZID=Europe/Rome:20261129T140000
 SUMMARY:Le mille anime del romance. Quattro autrici raccontano la loro pass
@@ -4351,7 +4351,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-lorenzo-marone-stile-napoletano@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Lorenzo Marone: Stile napoletano
@@ -4365,7 +4365,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-massimo-gramellini-beato-il-popolo-che-ha-bisogn@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Massimo Gramellini: Beato il popolo che ha bisogno di eroi
@@ -4378,7 +4378,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-rosa-matteucci-a-bookcity@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Rosa Matteucci a BookCity
@@ -4390,7 +4390,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-le-bestie@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Le bestie
@@ -4405,7 +4405,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-premio-letterario-megliounlibro-2026-a-giuliana-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Premio Letterario Megliounlibro 2026 a Giuliana Salvi per il romanz
@@ -4422,7 +4422,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-quattro-amiche-tre-decenni-di-storia-un-mondo-so@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Quattro amiche\, tre decenni di storia: Un mondo soltanto
@@ -4436,7 +4436,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-il-ballo-della-sposa@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Il ballo della sposa
@@ -4450,7 +4450,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-i-confini-segreti-del-giappone@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:I confini segreti del Giappone
@@ -4464,7 +4464,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-otto-radici-nel-deserto@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:Otto. Radici nel deserto
@@ -4479,7 +4479,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-parola-come-bussola@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T123000
 DTEND;TZID=Europe/Rome:20261129T143000
 SUMMARY:La parola come bussola
@@ -4496,7 +4496,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-le-parole-dei-romanzi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T133000
 DTEND;TZID=Europe/Rome:20261129T153000
 SUMMARY:Le parole dei romanzi
@@ -4512,7 +4512,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-laboratorio-costruisci-e-regala-i-tuoi-friendshi@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T163000
 SUMMARY:Laboratorio Costruisci (e regala) i tuoi “friendship bookmarks”
@@ -4528,7 +4528,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-bruno-morchio-un-velo-sul-cuore@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Bruno Morchio: Un velo sul cuore
@@ -4541,7 +4541,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-quanto-splende-questo-nero@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Quanto splende questo nero
@@ -4555,7 +4555,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-cagnaz-omicidi-in-riviera@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Càgnaz. Omicidi in riviera
@@ -4570,7 +4570,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-cecilia-gesuino-e-il-tempo-perduto-un-segreto-lu@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Cecilia\, Gesuino e il tempo perduto: un segreto lungo cinquant’a
@@ -4587,7 +4587,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-leonardo-da-vinci-anzi-da-milano@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Leonardo da Vinci\, anzi da Milano
@@ -4602,7 +4602,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-e-se-qualcuno-avesse-gia-scelto-per-te@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:E se qualcuno avesse già scelto per te?
@@ -4617,7 +4617,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-citta-una-guida-illustrata-per-farci-caso@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Città. Una guida illustrata per farci caso
@@ -4634,7 +4634,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-giornata-del-libro-dartista-con-gli-autori-e-chi@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Giornata del libro d’artista con gli autori e chiusura delle due 
@@ -4653,7 +4653,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-felice-dare-voce-alla-memoria@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Felice. Dare voce alla memoria
@@ -4668,7 +4668,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-puo-la-scrittura-restituire-lunicita-irripetibil@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Può la scrittura restituire l’unicità irripetibile di una singo
@@ -4684,7 +4684,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-di-passaggio-a-milano@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Di passaggio a Milano
@@ -4698,7 +4698,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-lezioni-di-nuoto@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Lezioni di nuoto
@@ -4712,7 +4712,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-bestia-di-mamma@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Bestia di mamma
@@ -4726,7 +4726,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-autoritratto-da-annegato@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Autoritratto da annegato
@@ -4742,7 +4742,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-il-canto-segreto-cinque-autori-del-novecento-nel@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T150000
 DTEND;TZID=Europe/Rome:20261129T170000
 SUMMARY:Il canto segreto. Cinque autori del Novecento nell’incontro con l
@@ -4761,7 +4761,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-mario-fortunato-l-arte-di-non-perdere-il-colpevo@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T153000
 DTEND;TZID=Europe/Rome:20261129T173000
 SUMMARY:Mario Fortunato: L'arte di non perdere il colpevole
@@ -4776,7 +4776,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-supernova-luce-e-buio-quando-nasce-una-madre@acculturiamoci.
  it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T153000
 DTEND;TZID=Europe/Rome:20261129T173000
 SUMMARY:Supernova Luce e buio: quando nasce una madre
@@ -4791,7 +4791,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-pbzr-autos@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T154500
 DTEND;TZID=Europe/Rome:20261129T174500
 SUMMARY:PBZR - Autòs
@@ -4806,7 +4806,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-lettura-amore-dis-amore@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:La Lettura: #amore(dis)amore
@@ -4821,7 +4821,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-tutto-quello-che-avreste-sempre-voluto-chiedere-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Tutto quello che avreste sempre voluto chiedere a un autore
@@ -4839,7 +4839,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-caos-sotto-il-vischio-il-calendario-dell-avvento@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Caos sotto il vischio: il calendario dell'avvento Midnight
@@ -4853,7 +4853,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-72-minuti-alla-fine-del-mondo@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:72 minuti alla fine del mondo
@@ -4869,7 +4869,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-oceani-allo-specchio-istruzioni-sull-altrove@acculturiamoci.
  it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Oceani allo specchio: istruzioni sull'altrove
@@ -4885,7 +4885,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-obiettivo-gentilezza@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Obiettivo: gentilezza
@@ -4900,7 +4900,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-due-architette-fuori-dall-ombra-charlotte-perria@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Due architette fuori dall'ombra: Charlotte Perriand ed Eileen Gray
@@ -4917,7 +4917,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-nelle-mani-di-astolfo-andrei-fin-sulla-luna-per-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Nelle mani di Astolfo (andrei fin sulla Luna per aiutarti)
@@ -4932,7 +4932,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-un-viaggio-inedito-alla-scoperta-di@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T160000
 DTEND;TZID=Europe/Rome:20261129T180000
 SUMMARY:Un viaggio inedito alla scoperta di…
@@ -4950,7 +4950,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-alicia-gimenez-bartlett-sotto-il-cielo-infernale@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Alicia Giménez-Bartlett\, Sotto il cielo infernale
@@ -4965,7 +4965,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-diego-de-silva-malinconico-blues@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Diego De Silva: Malinconico blues
@@ -4978,7 +4978,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-oriana-i-nastri-inediti@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Oriana: i nastri inediti
@@ -4993,7 +4993,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-classici-liberati-riletture-contemporanee-di-cap@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Classici Liberati: riletture contemporanee di capolavori immortali
@@ -5008,7 +5008,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-catalogo-emotivo-dei-profumi-un-viaggio-tra-le-e@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Catalogo emotivo dei profumi. Un viaggio tra le essenze che compong
@@ -5024,7 +5024,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-diari-alfabetici-riordinare-una-vita-dalla-a-all@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Diari alfabetici. Riordinare una vita dalla A alla Z
@@ -5039,7 +5039,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-tra-i-mostri-e-la-meraviglia-viaggio-nel-giardin@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Tra i mostri e la meraviglia. Viaggio nel Giardino dei Tarocchi di 
@@ -5054,7 +5054,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-prima-volta-che-siamo-stati-bianchi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:La prima volta che siamo stati bianchi
@@ -5071,7 +5071,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-wonderful-milano@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Wonderful Milano!
@@ -5086,7 +5086,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-scrivere-lettere-inutili-cioe-disinteressate-mi-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Scrivere lettere “inutili” (cioè disinteressate) mi piace molt
@@ -5105,7 +5105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-galateo-contemporaneo-leleganza-che-accoglie@acculturiamoci.
  it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Galateo contemporaneo: l’eleganza che accoglie
@@ -5121,7 +5121,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-parlare-d-amore-e-un-po-un-disastro@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Parlare d'amore è un po' un disastro
@@ -5136,7 +5136,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-istruzioni-per-l-arte-contemporanea@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Istruzioni per l'arte contemporanea
@@ -5151,7 +5151,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-le-vite-che-non-abbiamo-scelto@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Le vite che non abbiamo scelto
@@ -5165,7 +5165,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-l-immaginazione-necessaria-per-vedere-cio-che-an@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:L'immaginazione necessaria | Per vedere ciò che ancora non c'è
@@ -5180,7 +5180,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-california-dreamin@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:California dreamin'
@@ -5195,7 +5195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-momenti-dessere-woolf-e-la-lettura-come-pratica-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163000
 DTEND;TZID=Europe/Rome:20261129T183000
 SUMMARY:Momenti d’essere\, Woolf e la lettura come pratica di consapevole
@@ -5212,7 +5212,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-pbzr-un-viaggio-interiore@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T163500
 DTEND;TZID=Europe/Rome:20261129T183500
 SUMMARY:PBZR - Un viaggio interiore
@@ -5228,7 +5228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-serialita-in-poesia-l-ossessione-e-il-suo-rit@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:La serialità in poesia: l'ossessione e il suo ritorno
@@ -5245,7 +5245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-milano-e-i-suoi-musei-i-capolavori-di-brera@acculturiamoci.i
  t
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:Milano e i suoi musei: i capolavori di Brera
@@ -5260,7 +5260,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-reading-party-milano@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:Reading Party Milano
@@ -5275,7 +5275,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-scrivere-la-paura@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T170000
 DTEND;TZID=Europe/Rome:20261129T190000
 SUMMARY:Scrivere la paura
@@ -5289,7 +5289,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-interni-ed-esterni@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T171500
 DTEND;TZID=Europe/Rome:20261129T191500
 SUMMARY:Interni ed esterni
@@ -5304,7 +5304,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-voci-migranti-storie-di-vita-e-di-speranza-di-ba@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T171500
 DTEND;TZID=Europe/Rome:20261129T191500
 SUMMARY:Voci migranti. Storie di vita e di speranza di bambine e bambini in
@@ -5322,7 +5322,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-pbzr-vento-eterno-movimento@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T172500
 DTEND;TZID=Europe/Rome:20261129T192500
 SUMMARY:PBZR - Vento (eterno movimento)
@@ -5338,7 +5338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-anatomia-poetica-poesia-come-preghiera-poesia-co@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T173000
 DTEND;TZID=Europe/Rome:20261129T193000
 SUMMARY:Anatomia poetica. Poesia come preghiera\, poesia come polis
@@ -5354,7 +5354,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-una-vita-in-valigia@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T173000
 DTEND;TZID=Europe/Rome:20261129T193000
 SUMMARY:Una vita in valigia
@@ -5370,7 +5370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-il-primo-fantasy-di-carmelo-romano-timidalibreri@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T173000
 DTEND;TZID=Europe/Rome:20261129T193000
 SUMMARY:Il primo fantasy di Carmelo Romano (@timidalibreriadelriccio). Dal 
@@ -5387,7 +5387,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-lightness-how-little-is-enough@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T173000
 DTEND;TZID=Europe/Rome:20261129T193000
 SUMMARY:Lightness. How little is enough?
@@ -5402,7 +5402,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-paolo-di-paolo-tremare@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Paolo Di Paolo: Tremare
@@ -5415,7 +5415,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-atti-di-famiglia-e-di-rivolta@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Atti di famiglia e di rivolta
@@ -5430,7 +5430,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-la-casa-dei-respiri-amicizia-adolescenza-e-oscur@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:La casa dei respiri. Amicizia\, adolescenza e oscura scoperta di se
@@ -5445,7 +5445,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-lunico-scrittore-buono-e-quello-morto@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:L’unico scrittore buono è quello morto
@@ -5460,7 +5460,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-non-puo-patriarcare-per-sempre@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Non può patriarcare per sempre
@@ -5476,7 +5476,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-quando-gli-arcani-svelano-il-destino@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Quando gli Arcani svelano il destino
@@ -5492,7 +5492,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-tremare@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Tremare
@@ -5506,7 +5506,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-il-genio-in-fuga-e-w-korngold-fra-vienna-e-holly@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Il genio in fuga. E.W. Korngold fra Vienna e Hollywood
@@ -5521,7 +5521,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-donne-ribelli-romaine-brooks-e-les-amazones@acculturiamoci.i
  t
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T180000
 DTEND;TZID=Europe/Rome:20261129T200000
 SUMMARY:Donne ribelli: Romaine Brooks e les Amazones
@@ -5536,7 +5536,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-pbzr-le-fanzine-non-servono-a-niente@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T181500
 DTEND;TZID=Europe/Rome:20261129T201500
 SUMMARY:PBZR - Le fanzine non servono a niente
@@ -5553,7 +5553,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-argan-dopo-argan-dall-arte-moderna-all-arte-del-@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T183000
 DTEND;TZID=Europe/Rome:20261129T203000
 SUMMARY:Argan dopo Argan. Dall'arte moderna all'arte del XXI secolo
@@ -5567,7 +5567,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-poesie-per-un-tempo-che-resta@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T183000
 DTEND;TZID=Europe/Rome:20261129T203000
 SUMMARY:Poesie per un tempo che resta
@@ -5582,7 +5582,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-chiusura-bookcity-samantha-harvey-e-paolo-giorda@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T200000
 DTEND;TZID=Europe/Rome:20261129T220000
 SUMMARY:Chiusura BookCity: Samantha Harvey e Paolo Giordano
@@ -5598,7 +5598,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-dallo-spazio-profondo-al-cuore-della-terra@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261129T200000
 DTEND;TZID=Europe/Rome:20261129T220000
 SUMMARY:Dallo Spazio profondo al cuore della Terra
@@ -5615,7 +5615,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-lezioni-di-poesia-giuseppe-gioachino-belli-il-pl@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261201T180000
 DTEND;TZID=Europe/Rome:20261201T200000
 SUMMARY:Lezioni di poesia: Giuseppe Gioachino Belli\, il plebeo metafisico
@@ -5632,7 +5632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-il-giornalismo-secondo-garcia-marquez-con-mary-v@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261201T190000
 DTEND;TZID=Europe/Rome:20261201T210000
 SUMMARY:Il giornalismo secondo García Márquez\, con Mary Villalobos e Pet
@@ -5645,7 +5645,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-c-e-ancora-posto-per-l-universita@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261202T173000
 DTEND;TZID=Europe/Rome:20261202T193000
 SUMMARY:C'è ancora posto per l'università?
@@ -5660,7 +5660,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-festa-11-il-compleanno-di-verso@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261202T180000
 DTEND;TZID=Europe/Rome:20261202T200000
 SUMMARY:Festa 11: il compleanno di Verso
@@ -5672,7 +5672,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-l-angelo-ribelle-e-il-dio-geloso@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261203T180000
 DTEND;TZID=Europe/Rome:20261203T200000
 SUMMARY:L'angelo ribelle e il Dio geloso
@@ -5685,7 +5685,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-paolo-ruffini-presenta-sono-io@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261203T180000
 DTEND;TZID=Europe/Rome:20261203T200000
 SUMMARY:Paolo Ruffini presenta Sono io
@@ -5700,7 +5700,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-le-sussurratrici-con-giulia-paganelli-e-carlotta@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261203T190000
 DTEND;TZID=Europe/Rome:20261203T210000
 SUMMARY:Le sussurratrici\, con Giulia Paganelli e Carlotta Cossutta
@@ -5712,7 +5712,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-milva-e-la-storia-di-dischi-ricordi@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261209T183000
 DTEND;TZID=Europe/Rome:20261209T203000
 SUMMARY:Milva e la storia di Dischi Ricordi
@@ -5726,7 +5726,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-il-book-club-di-senza-rossetto-pecorelle-smarrit@acculturiam
  oci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261209T190000
 DTEND;TZID=Europe/Rome:20261209T210000
 SUMMARY:Il book club di Senza Rossetto: Pecorelle smarrite di Madeline Cash
@@ -5738,7 +5738,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-moni-ovadia-legge-la-laudato-si@acculturiamoci.it
-DTSTAMP:20261127T093808Z
+DTSTAMP:20261130T093236Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Moni Ovadia legge la Laudato si'

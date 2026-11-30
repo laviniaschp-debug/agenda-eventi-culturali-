@@ -25,8 +25,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-02-danish-string-quartet-beethoven-op-131-e-sostako@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261202T203000
+DTEND;TZID=Europe/Rome:20261202T223000
+SUMMARY:Danish String Quartet: Beethoven op. 131 e Šostakovič
+LOCATION:Conservatorio Giuseppe Verdi (piazza Bodoni)
+DESCRIPTION:Per l'Unione Musicale il quartetto danese suona Carrot Revoluti
+ on di Gabriella Smith\, il Quartetto n. 6 di Šostakovič e l'op. 131 di B
+ eethoven. Biglietti 10-25 euro. https://unionemusicale.it/concerto/quartet
+ to-danish/
+URL:https://unionemusicale.it/concerto/quartetto-danish/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-03-osn-rai-daniele-rustioni-e-roman-simovic@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261203T203000
 DTEND;TZID=Europe/Rome:20261203T223000
 SUMMARY:OSN Rai: Daniele Rustioni e Roman Simovic
@@ -41,7 +56,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-osn-rai-daniele-rustioni-e-roman-simovic@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261204T200000
 DTEND;TZID=Europe/Rome:20261204T220000
 SUMMARY:OSN Rai: Daniele Rustioni e Roman Simovic
@@ -56,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-osn-rai-michele-mariotti-dirige-schubert-e-strau@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261210T203000
 DTEND;TZID=Europe/Rome:20261210T223000
 SUMMARY:OSN Rai: Michele Mariotti dirige Schubert e Strauss
@@ -70,9 +85,23 @@ URL:https://www.tpnews.it/2026/07/stagione-2026-2027-orchestra-rai-torino-p
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-10-philippe-jaroussky-ed-ensemble-matheus-corelli-v@acculturiam
+ oci.it
+DTSTAMP:20261130T093237Z
+DTSTART;TZID=Europe/Rome:20261210T203000
+DTEND;TZID=Europe/Rome:20261210T223000
+SUMMARY:Philippe Jaroussky ed Ensemble Matheus: Corelli\, Vivaldi\, Händel
+LOCATION:Auditorium Giovanni Agnelli del Lingotto (via Nizza 280)
+DESCRIPTION:Serata barocca per Lingotto Musica con il controtenore francese
+  e l'ensemble di Jean-Christophe Spinosi. https://lingottomusica.it/evento
+ /ensemble-matheus/
+URL:https://lingottomusica.it/evento/ensemble-matheus/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-osn-rai-michele-mariotti-dirige-schubert-e-strau@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261211T200000
 DTEND;TZID=Europe/Rome:20261211T220000
 SUMMARY:OSN Rai: Michele Mariotti dirige Schubert e Strauss
@@ -86,7 +115,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-osn-rai-ravel-e-la-symphonie-fantastique@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:OSN Rai: Ravel e la Symphonie fantastique
@@ -101,7 +130,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-osn-rai-ravel-e-la-symphonie-fantastique@acculturiamoci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:OSN Rai: Ravel e la Symphonie fantastique
@@ -116,7 +145,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-concerto-di-natale-fabio-luisi-dirige-la-nona-di@acculturiam
  oci.it
-DTSTAMP:20261127T093809Z
+DTSTAMP:20261130T093237Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Concerto di Natale: Fabio Luisi dirige la Nona di Beethoven
