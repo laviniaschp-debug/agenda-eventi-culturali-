@@ -1845,7 +1845,9 @@
    "key": "2026-12-17-i-tempieri-di-firenze-i-templari-in-citta",
    "moods": [
     "pensare"
-   ]
+   ],
+   "title_en": "I Tempieri di Firenze: the Templars in Florence",
+   "desc_en": "Mario Pagni and Chiara Sacchetti present the book. Free entry. In Italian."
   },
   {
    "date": "2026-12-17",
@@ -1867,7 +1869,9 @@
     43.7713,
     11.2518
    ],
-   "zona": "Centro storico"
+   "zona": "Centro storico",
+   "title_en": "Telling the story: Sandro Lombardi reads Dario Fo",
+   "desc_en": "The last December date of the series on voices of 20th-century Italian literature. In Italian."
   }
  ]
 }

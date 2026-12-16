@@ -1796,7 +1796,9 @@
     45.0712,
     7.6948
    ],
-   "zona": "Centro"
+   "zona": "Centro",
+   "title_en": "RAI National Symphony: Ravel and the Symphonie fantastique",
+   "desc_en": "Ana María Patiño-Osorio conducts Berlioz's Symphonie fantastique; Marie-Ange Nguci plays Ravel's Piano Concerto in G."
   },
   {
    "date": "2026-12-18",
@@ -1818,7 +1820,9 @@
     45.0712,
     7.6948
    ],
-   "zona": "Centro"
+   "zona": "Centro",
+   "title_en": "RAI National Symphony: Ravel and the Symphonie fantastique",
+   "desc_en": "Repeat: Berlioz and Ravel's Concerto in G with Marie-Ange Nguci."
   },
   {
    "date": "2026-12-22",
@@ -1842,7 +1846,9 @@
     45.0712,
     7.6948
    ],
-   "zona": "Centro"
+   "zona": "Centro",
+   "title_en": "Christmas concert: Fabio Luisi conducts Beethoven's Ninth",
+   "desc_en": "The conductor emeritus returns to the RAI National Symphony Orchestra's podium with the Teatro Regio Chorus for the Ninth Symphony, in the bicentenary of Beethoven's death."
   }
  ]
 }

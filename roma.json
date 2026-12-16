@@ -3744,7 +3744,9 @@
     41.8988,
     12.4726
    ],
-   "zona": "Centro storico"
+   "zona": "Centro storico",
+   "title_en": "Verdi, Wagner and Mussorgsky in Borromini's Sacristy",
+   "desc_en": "Piano recital from the Capriccio Italiano Festival: an hour of Romantic music in the Baroque gem on Piazza Navona."
   },
   {
    "date": "2026-12-17",
@@ -3766,7 +3768,9 @@
     41.929,
     12.474
    ],
-   "zona": "Prati · Aurelio · Flaminio"
+   "zona": "Prati · Aurelio · Flaminio",
+   "title_en": "Juraj Valčuha and Ettore Pagano with the Santa Cecilia Orchestra",
+   "desc_en": "Symphony concert conducted by Juraj Valčuha with the young cellist Ettore Pagano."
   },
   {
    "date": "2026-12-17",
@@ -3790,7 +3794,9 @@
     41.9011,
     12.4939
    ],
-   "zona": "Esquilino · Monti · San Lorenzo"
+   "zona": "Esquilino · Monti · San Lorenzo",
+   "title_en": "Christmas concert: Mozart, Mendelssohn and Handel at St Paul's Within the Walls",
+   "desc_en": "Soprano Anastasiia Demchenko and tenor Francesco Fortes in Christmas pieces and classical repertoire. Tickets from €25."
   },
   {
    "date": "2026-12-17",
@@ -3813,7 +3819,9 @@
     "pensare"
    ],
    "id": "r148",
-   "key": "2026-12-17-spritzalibro-i-giovedi-della-letteratura"
+   "key": "2026-12-17-spritzalibro-i-giovedi-della-letteratura",
+   "title_en": "Spritzalibro: literature Thursdays",
+   "desc_en": "Readings from contemporary authors, open discussion and a closing spritz in the foyer, hosted by Cristina Cau and Lavinia Polzella. In Italian."
   },
   {
    "date": "2026-12-18",
@@ -3835,7 +3843,9 @@
    "key": "2026-12-18-natale-austriaco-rafael-fingerlos-sascha-el-moui",
    "moods": [
     "emozionarmi"
-   ]
+   ],
+   "title_en": "Austrian Christmas: Rafael Fingerlos, Sascha El Mouissi and Fabian Steindl",
+   "desc_en": "Baritone, piano and zither for a Christmas concert. Free, booking required: events.rom-kf@bmeia.gv.at"
   },
   {
    "date": "2026-12-18",
@@ -3857,7 +3867,9 @@
     41.929,
     12.474
    ],
-   "zona": "Prati · Aurelio · Flaminio"
+   "zona": "Prati · Aurelio · Flaminio",
+   "title_en": "Juraj Valčuha and Ettore Pagano with the Santa Cecilia Orchestra",
+   "desc_en": "Repeat of the concert conducted by Juraj Valčuha with cellist Ettore Pagano."
   },
   {
    "date": "2026-12-18",
@@ -3881,7 +3893,9 @@
     41.8966,
     12.4797
    ],
-   "zona": "Centro storico"
+   "zona": "Centro storico",
+   "title_en": "An Idiot's Guide to Wine: stand-up and tasting",
+   "desc_en": "Stand-up comedy with a wine tasting, in Italian, about 70 minutes. Over-18s only, from €32. Start time on the ticket page."
   },
   {
    "date": "2026-12-19",
@@ -3903,7 +3917,9 @@
     41.929,
     12.474
    ],
-   "zona": "Prati · Aurelio · Flaminio"
+   "zona": "Prati · Aurelio · Flaminio",
+   "title_en": "Juraj Valčuha and Ettore Pagano with the Santa Cecilia Orchestra",
+   "desc_en": "Last performance of the concert conducted by Juraj Valčuha with cellist Ettore Pagano."
   },
   {
    "date": "2026-12-20",
@@ -3925,7 +3941,9 @@
     41.9236,
     12.4712
    ],
-   "zona": "Prati · Aurelio · Flaminio"
+   "zona": "Prati · Aurelio · Flaminio",
+   "title_en": "Kapsberger's The Shepherds of Bethlehem",
+   "desc_en": "A Christmas \"dialogue in music\" by the lutenist Kapsberger, a leading figure of early Roman Baroque. Venue and tickets on the Filarmonica website."
   }
  ],
  "mostre": []
