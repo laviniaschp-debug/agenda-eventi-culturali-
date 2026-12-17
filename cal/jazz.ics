@@ -25,49 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-14-charity-christmas-night-con-stefano-e-frida-boll@acculturiam
+UID:2026-12-17-la-musica-dei-cieli-carolina-deslandes-in-acusti@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Charity Christmas Night con Stefano e Frida Bollani
-LOCATION:Blue Note (via Borsieri 37)
-DESCRIPTION:Serata natalizia di beneficenza con Stefano Bollani e la figlia
-  Frida. https://www.bluenotemilano.com/programma/
-URL:https://www.bluenotemilano.com/programma/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-puntuale-festival-music-for-airports-di-brian-en@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T210000
-DTEND;TZID=Europe/Rome:20261216T230000
-SUMMARY:Puntuale Festival: Music for Airports di Brian Eno
-LOCATION:Arci Biko (via Ettore Ponti 40)
-DESCRIPTION:Il capolavoro ambient suonato dal vivo\, con disegni in diretta
-  di Pietro Puccio. 10-12 €. Ingresso con tessera ARCI. https://dice.fm/e
- vent/yo5oev-puntuale-festival-4-brian-enos-music-for-airports-16th-dec-bik
- o-milano-tickets
-URL:https://dice.fm/event/yo5oev-puntuale-festival-4-brian-enos-music-for-a
- irports-16th-dec-biko-milano-tickets
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-matt-johnson-al-blue-note@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Matt Johnson al Blue Note
-LOCATION:Blue Note (via Borsieri 37)
-DESCRIPTION:Concerto in via Borsieri. https://www.bluenotemilano.com/progra
- mma/
-URL:https://www.bluenotemilano.com/programma/
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:La Musica dei Cieli: Carolina Deslandes in acustico
+LOCATION:Tempio Civico di San Sebastiano (via Torino 28)
+DESCRIPTION:La cantautrice portoghese presenta in trio voce\, chitarra e vi
+ oloncello le canzoni dell'album Chorar no Club. Ingresso libero fino a esa
+ urimento posti. https://zero.eu/it/eventi/387351-la-musica-dei-cieli-carol
+ ina-deslandes\,milano/
+URL:https://zero.eu/it/eventi/387351-la-musica-dei-cieli-carolina-deslandes
+ ,milano/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-sa-roc-con-malasartoria-milano@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Sa-Roc con Malasartoria Milano
@@ -80,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -92,7 +67,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -105,7 +80,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-soul-circus-christmas-party@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T220000
 DTEND;TZID=Europe/Rome:20261219T000000
 SUMMARY:Soul Circus Christmas Party
@@ -118,7 +93,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -131,7 +106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-giovanni-lindo-ferretti-percuotendo-in-cadenza@acculturiamoc
  i.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T143000
 DTEND;TZID=Europe/Rome:20261219T163000
 SUMMARY:Giovanni Lindo Ferretti: Percuotendo\, in cadenza
@@ -144,8 +119,23 @@ URL:https://www.mentelocale.it/milano/146789-giovanni-lindo-ferretti-concer
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-the-jazz-room-omaggio-a-marvin-gaye@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T190000
+DTEND;TZID=Europe/Rome:20261219T210000
+SUMMARY:The Jazz Room: omaggio a Marvin Gaye
+LOCATION:Auditorium San Fedele (via Hoepli 3/b)
+DESCRIPTION:Stefano della Grotta (voce e chitarra) con piano\, batteria\, b
+ asso e sax ripercorre il soul di Marvin Gaye. Replica alle 21\; biglietti 
+ su Fever. https://www.mentelocale.it/milano/143062-the-jazz-room-omaggio-m
+ arvin-gaye-concerto-soul-stefano-grotta.htm
+URL:https://www.mentelocale.it/milano/143062-the-jazz-room-omaggio-marvin-g
+ aye-concerto-soul-stefano-grotta.htm
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -157,7 +147,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-milano-oldies-club-con-tiny-t@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T220000
 DTEND;TZID=Europe/Rome:20261220T000000
 SUMMARY:Milano Oldies Club con Tiny T
@@ -170,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -183,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-roberto-gatto-4tet-feat-pietro-tonolo-around-mil@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Roberto Gatto 4tet feat. Pietro Tonolo: Around Miles & Trane
@@ -194,8 +184,36 @@ URL:https://www.bluenotemilano.com/programma/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-21-la-notte-del-gospel-vincent-bohanan-the-victorio@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T203000
+DTEND;TZID=Europe/Rome:20261221T223000
+SUMMARY:La notte del Gospel: Vincent Bohanan & The Victorious Army
+LOCATION:Teatro Carcano (corso di Porta Romana 63)
+DESCRIPTION:Il direttore e cantante gospel americano con il suo coro per un
+ a serata di Natale ad alta energia. Biglietti da circa 38 euro. https://ww
+ w.eventimilano.it/concerti-gospel-natale-milano/
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-concerto-di-natale-gospel-con-gli-old-spirit-gos@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T204500
+DTEND;TZID=Europe/Rome:20261221T224500
+SUMMARY:Concerto di Natale gospel con gli Old Spirit Gospel Singers
+LOCATION:Chiesa di San Pier Giuliano Eymard (via Valsesia 96)
+DESCRIPTION:Trentasettesimo concerto di Natale de Il Diciotto con il Munici
+ pio 7: il coro diretto da Alice Garavaglia. Ingresso libero. https://www.e
+ ventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
+URL:https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-chicago-blues-night@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Chicago Blues Night
@@ -208,7 +226,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-una-razza-in-estinzione-tributo-a-giorgio-gaber@acculturiamo
  ci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261222T210000
 DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:Una razza in estinzione: tributo a Giorgio Gaber
@@ -220,7 +238,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-black-ball-boogie@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Black Ball Boogie
@@ -228,6 +246,75 @@ LOCATION:Blue Note (via Borsieri 37)
 DESCRIPTION:Boogie e rock'n'roll per l'antivigilia. https://www.bluenotemil
  ano.com/programma/
 URL:https://www.bluenotemilano.com/programma/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-harlem-gospel-choir-christmas-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261226T230000
+DTEND;TZID=Europe/Rome:20261227T010000
+SUMMARY:Harlem Gospel Choir: Christmas show
+LOCATION:Blue Note (via Borsieri 37)
+DESCRIPTION:Il celebre coro di Harlem nel concerto di Natale al Blue Note. 
+ Il set delle 20:30 risulta esaurito\; il secondo set costa 36 euro online\
+ , 41 alla porta. https://www.eventimilano.it/concerti-gospel-natale-milano
+ /
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-harlem-gospel-choir-christmas-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T223000
+DTEND;TZID=Europe/Rome:20261228T003000
+SUMMARY:Harlem Gospel Choir: Christmas show
+LOCATION:Blue Note (via Borsieri 37)
+DESCRIPTION:Il celebre coro di Harlem nel concerto di Natale al Blue Note: 
+ entrambi i set (20:30 e 22:30) risultano esauriti. https://www.eventimilan
+ o.it/concerti-gospel-natale-milano/
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-harlem-gospel-choir-christmas-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261228T223000
+DTEND;TZID=Europe/Rome:20261229T003000
+SUMMARY:Harlem Gospel Choir: Christmas show
+LOCATION:Blue Note (via Borsieri 37)
+DESCRIPTION:Il celebre coro di Harlem nel concerto di Natale al Blue Note. 
+ Il set delle 20:30 risulta esaurito\; il secondo set costa 36 euro online\
+ , 41 alla porta. https://www.eventimilano.it/concerti-gospel-natale-milano
+ /
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-harlem-gospel-choir-christmas-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T223000
+DTEND;TZID=Europe/Rome:20261230T003000
+SUMMARY:Harlem Gospel Choir: Christmas show
+LOCATION:Blue Note (via Borsieri 37)
+DESCRIPTION:Il celebre coro di Harlem nel concerto di Natale al Blue Note. 
+ Il set delle 20:30 risulta esaurito\; il secondo set costa 36 euro online\
+ , 41 alla porta. https://www.eventimilano.it/concerti-gospel-natale-milano
+ /
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-harlem-gospel-choir-christmas-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T223000
+DTEND;TZID=Europe/Rome:20261231T003000
+SUMMARY:Harlem Gospel Choir: Christmas show
+LOCATION:Blue Note (via Borsieri 37)
+DESCRIPTION:Il celebre coro di Harlem nel concerto di Natale al Blue Note. 
+ Il set delle 20:30 risulta esaurito\; il secondo set costa 36 euro online\
+ , 41 alla porta. https://www.eventimilano.it/concerti-gospel-natale-milano
+ /
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
 CATEGORIES:Jazz e live
 END:VEVENT
 END:VCALENDAR

@@ -25,35 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-15-hitchcock-a-palazzo-il-ladro@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T200000
-DTEND;TZID=Europe/Rome:20261215T220000
-SUMMARY:Hitchcock a Palazzo: Il ladro
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Proiezione nel ciclo dedicato ad Alfred Hitchcock. https://www.
- palazzoesposizioniroma.it/evento/il-ladro
-URL:https://www.palazzoesposizioniroma.it/evento/il-ladro
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-hitchcock-a-palazzo-la-donna-che-visse-due-volte@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T200000
-DTEND;TZID=Europe/Rome:20261216T220000
-SUMMARY:Hitchcock a Palazzo: La donna che visse due volte
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Vertigo sul grande schermo\, nel ciclo dedicato a Hitchcock. ht
- tps://www.palazzoesposizioniroma.it/evento/la-donna-che-visse-due-volte-su
- dori-freddi
-URL:https://www.palazzoesposizioniroma.it/evento/la-donna-che-visse-due-vol
- te-sudori-freddi
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-hitchcock-a-palazzo-intrigo-internazionale@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Hitchcock a Palazzo: Intrigo internazionale

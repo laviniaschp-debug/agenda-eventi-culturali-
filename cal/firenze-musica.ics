@@ -25,40 +25,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-16-conversazioni-musicali-i-racconti-di-hoffmann-di@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T163000
-DTEND;TZID=Europe/Rome:20261216T183000
-SUMMARY:Conversazioni musicali: I racconti di Hoffmann di Offenbach
-LOCATION:Biblioteca Mario Luzi (via Ugo Schiff 8)
-DESCRIPTION:Guida all'opera in scena al Maggio dal 20 dicembre\, con gli Am
- ici del Teatro del Maggio. Gratuito\, prenotazione consigliata. https://qu
- artieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-biblioteche-del-qu
- artiere-2
-URL:https://quartieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-bibli
- oteche-del-quartiere-2
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-canto-gregoriano-a-santa-croce-christus-natus-es@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T203000
-DTEND;TZID=Europe/Rome:20261216T223000
-SUMMARY:Canto gregoriano a Santa Croce: Christus natus est nobis
-LOCATION:Basilica di Santa Croce (piazza Santa Croce 16)
-DESCRIPTION:Il Coro Viri Galilaei diretto da Enzo Ventroni canta vespri e b
- rani natalizi gregoriani. Ingresso libero fino a esaurimento posti\, poco 
- meno di un'ora. https://www.destinationflorence.com/it/eventi/canto-gregor
- iano-nella-basilica-di-santa-croce-coro-viri-galilaei
-URL:https://www.destinationflorence.com/it/eventi/canto-gregoriano-nella-ba
- silica-di-santa-croce-coro-viri-galilaei
+UID:2026-12-18-candlelight-i-classici-del-natale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T193000
+DTEND;TZID=Europe/Rome:20261218T213000
+SUMMARY:Candlelight: I classici del Natale
+LOCATION:Sala Vanni (piazza del Carmine 14)
+DESCRIPTION:Brani natalizi e classici (Schiaccianoci\, Clair de lune\, Ave 
+ Maria di Schubert) per archi a lume di candela\; repliche alle 21:30\, da 
+ 27 €. https://www.mentelocale.it/firenze/143255-candlelight-classici-nat
+ ale-concerto-natalizio-luce-delle-candele
+URL:https://www.mentelocale.it/firenze/143255-candlelight-classici-natale-c
+ oncerto-natalizio-luce-delle-candele
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-daniele-gatti-dirige-elias-di-mendelssohn@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Daniele Gatti dirige Elias di Mendelssohn
@@ -70,7 +53,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-astrolabio@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T113000
 DTEND;TZID=Europe/Rome:20261220T133000
 SUMMARY:Concerto Astrolabio
@@ -82,7 +65,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Les contes d'Hoffmann di Offenbach
@@ -93,9 +76,67 @@ URL:https://www.maggiofiorentino.com/calendario/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-christmas-rock-con-stef-burns-fede-poggipollini-@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T210000
+DTEND;TZID=Europe/Rome:20261220T230000
+SUMMARY:Christmas Rock con Stef Burns\, Fede Poggipollini e Giuseppe Scarpa
+ to
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Serata rock natalizia con tre chitarristi storici della scena i
+ taliana\, da Vasco a Ligabue a Bennato. https://www.teatropuccini.it/chris
+ tmas-rock-2026/
+URL:https://www.teatropuccini.it/christmas-rock-2026/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-musei-in-musica-concerto-diffuso-a-palazzo-vecch@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Musei in musica: Concerto diffuso a Palazzo Vecchio
+LOCATION:Palazzo Vecchio (piazza della Signoria)
+DESCRIPTION:Appuntamento finale di Musei in musica: musicisti disposti nell
+ e sale del museo\, tra musica e storia. Prenotazione 055 0541450. https://
+ ma.to/event/concerto-diffuso-palazzo-vecchio-20-dec-2026
+URL:https://ma.to/event/concerto-diffuso-palazzo-vecchio-20-dec-2026
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-vinicio-capossela-e-morte-non-avra-dominio@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T204500
+DTEND;TZID=Europe/Rome:20261221T224500
+SUMMARY:Vinicio Capossela: E morte non avrà dominio
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Capossela porta a Firenze il nuovo tour teatrale tra canzone d'
+ autore\, rock e world. Biglietti 27-60 €. https://www.teatroverdifirenze
+ .it/programma/vinicio-capossela-4/
+URL:https://www.teatroverdifirenze.it/programma/vinicio-capossela-4/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-professori-dell-orchestra-del-maggio-da-jobim-a-@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T211500
+DTEND;TZID=Europe/Rome:20261221T231500
+SUMMARY:Professori dell'Orchestra del Maggio: da Jobim a Cole Porter
+LOCATION:Teatro Manzoni\, Calenzano (via Mascagni 18)
+DESCRIPTION:Quintetto di musicisti del Maggio tra bossa nova e standard jaz
+ z (Jobim\, Cole Porter\, Bruno Martino). Ingresso libero con prenotazione 
+ via email. https://www.maggiofiorentino.com/en/events/professori-dellorche
+ stra-del-maggio-calenzano-dicembre
+URL:https://www.maggiofiorentino.com/en/events/professori-dellorchestra-del
+ -maggio-calenzano-dicembre
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-gianandrea-noseda-lo-schiaccianoci-in-forma-di-c@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261223T200000
 DTEND;TZID=Europe/Rome:20261223T220000
 SUMMARY:Gianandrea Noseda: Lo schiaccianoci in forma di concerto
@@ -106,8 +147,25 @@ URL:https://www.maggiofiorentino.com/calendario/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-24-ort-concerto-di-natale-diretto-da-diego-ceretta@acculturiamo
+ ci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261224T170000
+DTEND;TZID=Europe/Rome:20261224T190000
+SUMMARY:ORT: Concerto di Natale diretto da Diego Ceretta
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Per chi vuole una vigilia con la musica prima della cena L'Orch
+ estra della Toscana con Diego Ceretta: corali di Bach orchestrati da Respi
+ ghi\, Variazioni su Haydn di Brahms\, Sinfonia Primavera di Schumann. 5-22
+  €. https://www.orchestradellatoscana.it/en/eventi/christmas-concert-flo
+ rence-24dicembre2026-eng/
+URL:https://www.orchestradellatoscana.it/en/eventi/christmas-concert-floren
+ ce-24dicembre2026-eng/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261227T153000
 DTEND;TZID=Europe/Rome:20261227T173000
 SUMMARY:Les contes d'Hoffmann di Offenbach
@@ -115,6 +173,20 @@ LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
 DESCRIPTION:Replica pomeridiana dell'opera diretta da Kent Nagano. https://
  www.maggiofiorentino.com/calendario/
 URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T200000
+DTEND;TZID=Europe/Rome:20261230T220000
+SUMMARY:Les contes d'Hoffmann di Offenbach
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:Kent Nagano dirige l'opera di Offenbach nella regia di Laurent 
+ Pelly\, con Jessica Pratt\, Saimir Pirgu e Alex Esposito\; in diretta su R
+ ai Radio 3. Da 15 €. https://www.maggiofiorentino.com/en/events/les-cont
+ es-dhoffmann
+URL:https://www.maggiofiorentino.com/en/events/les-contes-dhoffmann
 CATEGORIES:Classica e chiese
 END:VEVENT
 END:VCALENDAR

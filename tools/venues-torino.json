@@ -1,5 +1,65 @@
 [
  {
+  "match": "Casa del Teatro Ragazzi",
+  "lat": 45.039,
+  "lng": 7.66,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Teatro Gioiello",
+  "lat": 45.058,
+  "lng": 7.666,
+  "zona": "Crocetta · San Paolo"
+ },
+ {
+  "match": "Teatro Grande Valdocco",
+  "lat": 45.0805,
+  "lng": 7.6745,
+  "zona": "Quadrilatero · Porta Palazzo"
+ },
+ {
+  "match": "Principessa Isabella",
+  "lat": 45.096,
+  "lng": 7.656,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Teatro Colosseo",
+  "lat": 45.054,
+  "lng": 7.6815,
+  "zona": "San Salvario · Valentino"
+ },
+ {
+  "match": "Teatro Alfieri",
+  "lat": 45.0687,
+  "lng": 7.6789,
+  "zona": "Centro"
+ },
+ {
+  "match": "piazza Castello 215",
+  "lat": 45.0727,
+  "lng": 7.6865,
+  "zona": "Centro"
+ },
+ {
+  "match": "Teatro Astra",
+  "lat": 45.0641,
+  "lng": 7.656,
+  "zona": "Crocetta · San Paolo"
+ },
+ {
+  "match": "Teatro Gobetti",
+  "lat": 45.0699,
+  "lng": 7.693,
+  "zona": "Centro"
+ },
+ {
+  "match": "Teatro Carignano",
+  "lat": 45.0688,
+  "lng": 7.6853,
+  "zona": "Centro"
+ },
+ {
   "match": "Natalia Ginzburg",
   "lat": 45.056,
   "lng": 7.683,

@@ -25,23 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-15-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T203000
-DTEND;TZID=Europe/Rome:20261215T223000
-SUMMARY:Piero Pelù: Profumo d'inferno\, i diari di Kurt Cobain
-LOCATION:Teatro della Pergola (via della Pergola 18)
-DESCRIPTION:Per chi ha avuto vent'anni con i Nirvana e si chiede ancora che
-  cosa resti di quella rabbia. Debutto teatrale di Pelù: i diari di Cobain
-  detti in prima persona\, tra musica e parola. https://www.mentelocale.it/
- firenze/137766-profumo-inferno.htm
-URL:https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-19-daniele-gatti-dirige-elias-di-mendelssohn@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Daniele Gatti dirige Elias di Mendelssohn
@@ -49,6 +34,66 @@ LOCATION:Teatro del Maggio\, Auditorium (piazzale Vittorio Gui 1)
 DESCRIPTION:Il grande oratorio di Mendelssohn sul profeta Elia\, diretto da
   Daniele Gatti. https://www.maggiofiorentino.com/calendario/
 URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-vinicio-capossela-e-morte-non-avra-dominio@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T204500
+DTEND;TZID=Europe/Rome:20261221T224500
+SUMMARY:Vinicio Capossela: E morte non avrà dominio
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Capossela porta a Firenze il nuovo tour teatrale tra canzone d'
+ autore\, rock e world. Biglietti 27-60 €. https://www.teatroverdifirenze
+ .it/programma/vinicio-capossela-4/
+URL:https://www.teatroverdifirenze.it/programma/vinicio-capossela-4/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-ort-concerto-di-natale-diretto-da-diego-ceretta@acculturiamo
+ ci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261224T170000
+DTEND;TZID=Europe/Rome:20261224T190000
+SUMMARY:ORT: Concerto di Natale diretto da Diego Ceretta
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Per chi vuole una vigilia con la musica prima della cena L'Orch
+ estra della Toscana con Diego Ceretta: corali di Bach orchestrati da Respi
+ ghi\, Variazioni su Haydn di Brahms\, Sinfonia Primavera di Schumann. 5-22
+  €. https://www.orchestradellatoscana.it/en/eventi/christmas-concert-flo
+ rence-24dicembre2026-eng/
+URL:https://www.orchestradellatoscana.it/en/eventi/christmas-concert-floren
+ ce-24dicembre2026-eng/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-ritorno-a-casa-gori-con-alessandro-benvenuti@acculturiamoci.
+ it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T203000
+DTEND;TZID=Europe/Rome:20261229T223000
+SUMMARY:Ritorno a casa Gori con Alessandro Benvenuti
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Alessandro Benvenuti\, da solo in scena\, dà voce a tutta la f
+ amiglia Gori nel testo scritto con Ugo Chiti\; musiche di Patrizio Farisel
+ li. Biglietti 19-37 €. https://www.teatrodellatoscana.it/it/evento/spett
+ acolo/ritorno-a-casa-gori
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/ritorno-a-casa-g
+ ori
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T200000
+DTEND;TZID=Europe/Rome:20261230T220000
+SUMMARY:Les contes d'Hoffmann di Offenbach
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:Kent Nagano dirige l'opera di Offenbach nella regia di Laurent 
+ Pelly\, con Jessica Pratt\, Saimir Pirgu e Alex Esposito\; in diretta su R
+ ai Radio 3. Da 15 €. https://www.maggiofiorentino.com/en/events/les-cont
+ es-dhoffmann
+URL:https://www.maggiofiorentino.com/en/events/les-contes-dhoffmann
 CATEGORIES:Classica e chiese
 END:VEVENT
 END:VCALENDAR

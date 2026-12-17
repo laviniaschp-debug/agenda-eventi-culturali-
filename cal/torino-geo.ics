@@ -24,17 +24,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-14-bollettino-di-mezzanotte-la-mappa-del-mondo-con-@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T183000
-DTEND;TZID=Europe/Rome:20261214T203000
-SUMMARY:Bollettino di mezzanotte: la mappa del mondo con Limes
-LOCATION:Circolo dei lettori (via Bogino 9)
-DESCRIPTION:Gli analisti di Limes leggono le crisi del momento. https://tor
- ino.circololettori.it/bollettino-di-mezzanotte/
-URL:https://torino.circololettori.it/bollettino-di-mezzanotte/
-CATEGORIES:Geopolitica
-END:VEVENT
 END:VCALENDAR

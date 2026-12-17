@@ -24,4 +24,48 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-20-christmas-rock-con-stef-burns-fede-poggipollini-@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T210000
+DTEND;TZID=Europe/Rome:20261220T230000
+SUMMARY:Christmas Rock con Stef Burns\, Fede Poggipollini e Giuseppe Scarpa
+ to
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Serata rock natalizia con tre chitarristi storici della scena i
+ taliana\, da Vasco a Ligabue a Bennato. https://www.teatropuccini.it/chris
+ tmas-rock-2026/
+URL:https://www.teatropuccini.it/christmas-rock-2026/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-vinicio-capossela-e-morte-non-avra-dominio@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T204500
+DTEND;TZID=Europe/Rome:20261221T224500
+SUMMARY:Vinicio Capossela: E morte non avrà dominio
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Capossela porta a Firenze il nuovo tour teatrale tra canzone d'
+ autore\, rock e world. Biglietti 27-60 €. https://www.teatroverdifirenze
+ .it/programma/vinicio-capossela-4/
+URL:https://www.teatroverdifirenze.it/programma/vinicio-capossela-4/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-professori-dell-orchestra-del-maggio-da-jobim-a-@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T211500
+DTEND;TZID=Europe/Rome:20261221T231500
+SUMMARY:Professori dell'Orchestra del Maggio: da Jobim a Cole Porter
+LOCATION:Teatro Manzoni\, Calenzano (via Mascagni 18)
+DESCRIPTION:Quintetto di musicisti del Maggio tra bossa nova e standard jaz
+ z (Jobim\, Cole Porter\, Bruno Martino). Ingresso libero con prenotazione 
+ via email. https://www.maggiofiorentino.com/en/events/professori-dellorche
+ stra-del-maggio-calenzano-dicembre
+URL:https://www.maggiofiorentino.com/en/events/professori-dellorchestra-del
+ -maggio-calenzano-dicembre
+CATEGORIES:Jazz e live
+END:VEVENT
 END:VCALENDAR

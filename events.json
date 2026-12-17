@@ -1,954 +1,10 @@
 {
- "updated": "2026-12-14T07:47:00+01:00",
+ "updated": "2026-12-17T08:57:00+01:00",
  "range": [
-  "2026-12-14",
-  "2026-12-27"
+  "2026-12-17",
+  "2026-12-30"
  ],
  "events": [
-  {
-   "date": "2026-12-14",
-   "time": "11:00",
-   "title": "L'elisir d'amore per i bambini",
-   "venue": "Teatro alla Scala",
-   "cat": "famiglie",
-   "desc": "Il capolavoro di Donizetti in versione ridotta per i più piccoli (repliche alle 11 e alle 14:30).",
-   "url": "https://www.teatroallascala.org/it/calendario.html",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e000",
-   "key": "2026-12-14-l-elisir-d-amore-per-i-bambini",
-   "moods": [
-    "bambini"
-   ],
-   "geo": [
-    45.4674,
-    9.1895
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "18:00",
-   "title": "Dischi e tasti: le Sonate op. 7, 13 e 49 di Beethoven",
-   "venue": "Teatro alla Scala",
-   "cat": "classica",
-   "desc": "Appuntamento del ciclo dedicato al pianoforte di Beethoven: tre sonate giovanili, compresa la Patetica.",
-   "url": "https://www.teatroallascala.org/it/calendario.html",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e001",
-   "key": "2026-12-14-dischi-e-tasti-le-sonate-op-7-13-e-49-di-beethov",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4674,
-    9.1895
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "18:00",
-   "title": "Le mille facce dell'innovazione: terzo incontro",
-   "venue": "Casa della Cultura (via Borgogna 3)",
-   "cat": "tech",
-   "desc": "Ciclo curato da Giorgio De Michelis (Bicocca) sui molti volti dell'innovazione. Anche in streaming.",
-   "url": "https://www.casadellacultura.it/casa-della-cultura-calendario.php",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e002",
-   "key": "2026-12-14-le-mille-facce-dell-innovazione-terzo-incontro",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.4655,
-    9.199
-   ],
-   "zona": "Centro"
-  },
-  {
-   "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
-   "tags": [],
-   "verify": false,
-   "date": "2026-12-14",
-   "time": "18:30",
-   "title": "Il tempo dell'appartenenza: Lotta Continua con Lidia Ravera, Marino Sinibaldi e Guido Viale",
-   "cat": "storia",
-   "desc": "A cinquant'anni dallo scioglimento, una generazione racconta cosa voleva dire sentirsi parte di qualcosa. Gratis, prenotazione consigliata.",
-   "url": "https://teatrofrancoparenti.it/spettacolo/il-tempo-dellappartenenza-fp/",
-   "free": true,
-   "id": "e003",
-   "key": "2026-12-14-il-tempo-dell-appartenenza-lotta-continua-con-li",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.453,
-    9.208
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "20:00",
-   "title": "Filarmonica della Scala diretta da Michele Gamba, concerto benefico",
-   "venue": "Teatro alla Scala",
-   "cat": "classica",
-   "desc": "Serata della Filarmonica a sostegno della Fondazione Italiana Diabete.",
-   "url": "https://www.mentelocale.it/milano/145371-fondazione-italiana-diabete-concerto-filarmonica-scala-michele-gamba.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e004",
-   "key": "2026-12-14-filarmonica-della-scala-diretta-da-michele-gamba",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4674,
-    9.1895
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "20:00",
-   "title": "Odysseia: I suoni di Ulisse (Teatro Patologico)",
-   "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
-   "cat": "teatro",
-   "desc": "Ultimo capitolo della trilogia di Dario D'Ambrosi con la compagnia di attori disabili del Teatro Patologico. Da 15 €.",
-   "url": "https://teatrofrancoparenti.it/spettacolo/trilogia-di-dario-dambrosi/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e005",
-   "key": "2026-12-14-odysseia-i-suoni-di-ulisse-teatro-patologico",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.453,
-    9.208
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "21:00",
-   "title": "Il vizio della ferocia: Nichi Vendola presenta il suo libro",
-   "venue": "Casa della Cultura (via Borgogna 3)",
-   "cat": "talk",
-   "desc": "Presentazione del libro di Nichi Vendola. Anche in streaming.",
-   "url": "https://www.casadellacultura.it/casa-della-cultura-calendario.php",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e006",
-   "key": "2026-12-14-il-vizio-della-ferocia-nichi-vendola-presenta-il",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.4655,
-    9.199
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "",
-   "title": "Charity Christmas Night con Stefano e Frida Bollani",
-   "venue": "Blue Note (via Borsieri 37)",
-   "cat": "jazz",
-   "desc": "Serata natalizia di beneficenza con Stefano Bollani e la figlia Frida.",
-   "url": "https://www.bluenotemilano.com/programma/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "e007",
-   "key": "2026-12-14-charity-christmas-night-con-stefano-e-frida-boll",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4877,
-    9.1878
-   ],
-   "zona": "Brera · Garibaldi · Isola"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:00",
-   "title": "Da Firenze a Milano: Elio Vittorini diventa editore",
-   "venue": "Casa della Cultura (via Borgogna 3)",
-   "cat": "storia",
-   "desc": "A partire dal volume L'azzardo del tradurre, a cura di Edoardo Esposito: Vittorini tra traduzione ed editoria.",
-   "url": "https://www.casadellacultura.it/casa-della-cultura-calendario.php",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e008",
-   "key": "2026-12-15-da-firenze-a-milano-elio-vittorini-diventa-edito",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.4655,
-    9.199
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:00",
-   "title": "Il Conservatorio al Museo Teatrale alla Scala",
-   "venue": "Museo Teatrale alla Scala",
-   "cat": "classica",
-   "desc": "Giovani musicisti del Conservatorio in concerto tra le sale del museo.",
-   "url": "https://www.consmi.it/en/events/settimana/2026-12-14/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e009",
-   "key": "2026-12-15-il-conservatorio-al-museo-teatrale-alla-scala",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4676,
-    9.189
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:00",
-   "title": "Letture e note al museo: Verdi e l'opera italiana",
-   "venue": "Museo Teatrale alla Scala",
-   "cat": "classica",
-   "desc": "Letture e musica nelle sale del Museo Teatrale, dedicate a Verdi.",
-   "url": "https://www.teatroallascala.org/it/calendario.html",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e010",
-   "key": "2026-12-15-letture-e-note-al-museo-verdi-e-l-opera-italiana",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4676,
-    9.189
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:00",
-   "title": "Prima delle prime: Lo schiaccianoci",
-   "venue": "Teatro alla Scala - Ridotto dei Palchi (Piazza della Scala)",
-   "cat": "talk",
-   "desc": "Incontro di presentazione del balletto di Natale, prima del debutto.",
-   "url": "https://www.teatroallascala.org/it/calendario.html",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e011",
-   "key": "2026-12-15-prima-delle-prime-lo-schiaccianoci",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.4674,
-    9.1895
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "19:00",
-   "title": "Uno spritz con: Alfabeto milanese, con Alberto Saibene ed Emi Ligabue",
-   "venue": "Libreria Verso (corso di Porta Ticinese 40)",
-   "cat": "storia",
-   "desc": "Milano raccontata in ordine alfabetico, con firmacopie e uno spritz (Casagrande).",
-   "url": "https://www.libreriaverso.com/appuntamenti/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "geo": [
-    45.4565,
-    9.1815
-   ],
-   "zona": "Navigli · Tortona · S. Ambrogio",
-   "moods": [
-    "gente"
-   ],
-   "id": "e012",
-   "key": "2026-12-15-uno-spritz-con-alfabeto-milanese-con-alberto-sai"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "19:30",
-   "title": "Chi come me",
-   "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
-   "cat": "teatro",
-   "desc": "Adolescenti in un centro di salute mentale ritrovano se stessi grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah, nella nuova Sala A2A.",
-   "url": "https://teatrofrancoparenti.it/spettacolo/chi-come-me/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e013",
-   "key": "2026-12-15-chi-come-me",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    45.453,
-    9.208
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "19:30",
-   "title": "Salām/Shalom. Due padri",
-   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
-   "cat": "teatro",
-   "desc": "Dal romanzo Apeirogon di Colum McCann: un padre israeliano e uno palestinese, entrambi in lutto per una figlia, scelgono la pace.",
-   "url": "https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "why": "Per chi si chiede se dal dolore più grande possa nascere qualcosa che non sia vendetta.",
-   "status": "esaurito",
-   "id": "e014",
-   "key": "2026-12-15-salam-shalom-due-padri",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    45.479,
-    9.2105
-   ],
-   "zona": "Porta Venezia · Città Studi"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:00",
-   "title": "Don Chisciotte senza Mancia",
-   "venue": "Teatro della Cooperativa (via Hermada 8)",
-   "cat": "teatro",
-   "desc": "Prima nazionale con Laura Curino e Anna Marcato.",
-   "url": "https://www.mentelocale.it/milano/137383-don-chisciotte-senza-mancia.htm",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e015",
-   "key": "2026-12-15-don-chisciotte-senza-mancia",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.5162,
-    9.1937
-   ],
-   "zona": "Fuori centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:00",
-   "title": "La Reginetta di Leenane, con Ambra Angiolini e Ivana Monti",
-   "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
-   "cat": "teatro",
-   "desc": "Il testo feroce di Martin McDonagh su una madre e una figlia, regia di Raphael Tobia Vogel. Da 25 €, under 30 da 18 €.",
-   "url": "https://teatrofrancoparenti.it/spettacolo/la-reginetta-di-leenane-con-ambra-angiolini-e-ivana-monti/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e016",
-   "key": "2026-12-15-la-reginetta-di-leenane-con-ambra-angiolini-e-iv",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.453,
-    9.208
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:00",
-   "title": "Lo schiaccianoci di Nureyev: anteprima Under30",
-   "venue": "Teatro alla Scala",
-   "cat": "teatro",
-   "desc": "Il balletto di Čajkovskij nella coreografia di Rudolf Nureyev, in anteprima riservata agli under 30.",
-   "url": "https://www.teatroallascala.org/it/calendario.html",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e017",
-   "key": "2026-12-15-lo-schiaccianoci-di-nureyev-anteprima-under30",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4674,
-    9.1895
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:15",
-   "title": "Bullet Catch",
-   "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
-   "cat": "teatro",
-   "desc": "Un illusionista deve afferrare un proiettile con i denti, con l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond, con Alex Cendron. 25 €, under 30 18 €.",
-   "url": "https://teatrofrancoparenti.it/spettacolo/bullet-catch/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e018",
-   "key": "2026-12-15-bullet-catch",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.453,
-    9.208
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:30",
-   "title": "Che cosa si vede al buio?",
-   "venue": "Teatro degli Angeli (via Pietro Colletta 21)",
-   "cat": "teatro",
-   "desc": "Monologo di Bianca Montanaro con Giulia Villa: un angelo custode prende corpo umano e scopre fame, desiderio e solitudine.",
-   "url": "https://www.mentelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e019",
-   "key": "2026-12-15-che-cosa-si-vede-al-buio",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4519,
-    9.2098
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:30",
-   "title": "Il Medio Oriente nel caos multipolare",
-   "venue": "Casa della Cultura (via Borgogna 3)",
-   "cat": "geo",
-   "desc": "Conferenza sulla regione dentro il nuovo disordine mondiale. Anche in streaming.",
-   "url": "https://www.casadellacultura.it/casa-della-cultura-calendario.php",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e020",
-   "key": "2026-12-15-il-medio-oriente-nel-caos-multipolare",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.4655,
-    9.199
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:30",
-   "title": "La lettera, di e con Paolo Nani",
-   "venue": "Teatro Filodrammatici (piazza Paolo Ferrari 6)",
-   "cat": "teatro",
-   "desc": "Il celebre spettacolo muto di Paolo Nani: la stessa piccola scena ripetuta in quindici stili diversi. Per tutte le età.",
-   "url": "https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutte-le-et-di-e-con-paolo-nani.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e021",
-   "key": "2026-12-15-la-lettera-di-e-con-paolo-nani",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4677,
-    9.188
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:30",
-   "title": "Luca Ravenna Allo Sbagliato",
-   "venue": "Allo Sbagliato · Teatro Principe (viale Bligny 52)",
-   "cat": "comedy",
-   "desc": "Stand-up tra attualità e racconto personale, nel club off-line senza telefoni.",
-   "url": "https://www.mentelocale.it/milano/141485-luca-ravenna.htm",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e022",
-   "key": "2026-12-15-luca-ravenna-allo-sbagliato",
-   "moods": [
-    "emozionarmi",
-    "ridere"
-   ],
-   "geo": [
-    45.4521,
-    9.1965
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:30",
-   "title": "Maria Cassi e Leonardo Brizzi: Recital, 40 anni di teatro comico musicale",
-   "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
-   "cat": "teatro",
-   "desc": "Lo storico duo comico-musicale fiorentino festeggia quarant'anni di palcoscenici. Da 15 €, under 30 da 12 €.",
-   "url": "https://teatrofrancoparenti.it/spettacolo/recital-i-nostri-primi-40-anni-di-teatro-comico-musicale/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e023",
-   "key": "2026-12-15-maria-cassi-e-leonardo-brizzi-recital-40-anni-di",
-   "moods": [
-    "emozionarmi",
-    "ridere"
-   ],
-   "geo": [
-    45.453,
-    9.208
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:30",
-   "title": "Uno, nessuno e centomila",
-   "venue": "Teatro Leonardo (via Ampère 1)",
-   "cat": "teatro",
-   "desc": "Pirandello e la crisi d'identità di Vitangelo Moscarda, in una versione pensata soprattutto per i giovani.",
-   "url": "https://www.mentelocale.it/milano/132940-uno-nessuno-e-centomila.htm",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e024",
-   "key": "2026-12-15-uno-nessuno-e-centomila",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    45.48,
-    9.228
-   ],
-   "zona": "Porta Venezia · Città Studi"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "21:00",
-   "title": "Forbici e follia, con Max Pisu e Nino Formicola",
-   "venue": "Teatro Martinitt (via Pitteri 58)",
-   "cat": "comedy",
-   "desc": "La commedia gialla in cui è il pubblico a scegliere il colpevole. Ultime repliche.",
-   "url": "https://www.mentelocale.it/milano/131099-04-forbici-e-follia.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e025",
-   "key": "2026-12-15-forbici-e-follia-con-max-pisu-e-nino-formicola",
-   "moods": [
-    "ridere"
-   ],
-   "geo": [
-    45.4862,
-    9.2468
-   ],
-   "zona": "Fuori centro"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "17:30",
-   "title": "I concerti del Conservatorio al Planetario",
-   "venue": "Civico Planetario Ulrico Hoepli (Corso Venezia 57)",
-   "cat": "classica",
-   "desc": "Musica dal vivo sotto la cupola del Planetario.",
-   "url": "https://www.consmi.it/en/events/settimana/2026-12-14/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e026",
-   "key": "2026-12-16-i-concerti-del-conservatorio-al-planetario",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.474,
-    9.203
-   ],
-   "zona": "Porta Venezia · Città Studi"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:30",
-   "title": "Salvatore Natoli: L'azione appropriata. Responsabilità, colpa, giustizia",
-   "venue": "Casa della Cultura (via Borgogna 3)",
-   "cat": "filosofia",
-   "desc": "Il filosofo presenta il suo libro su che cosa significa agire bene e rispondere delle proprie azioni.",
-   "url": "https://www.casadellacultura.it/casa-della-cultura-calendario.php",
-   "free": null,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Per chi si chiede quando una scelta è giusta, e che cosa fare della colpa quando sbagliamo.",
-   "id": "e027",
-   "key": "2026-12-16-salvatore-natoli-l-azione-appropriata-responsabi",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    45.4655,
-    9.199
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "19:15",
-   "title": "Maria Cassi e Leonardo Brizzi: Recital, 40 anni di teatro comico musicale",
-   "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
-   "cat": "teatro",
-   "desc": "Lo storico duo comico-musicale fiorentino festeggia quarant'anni di palcoscenici. Da 15 €, under 30 da 12 €.",
-   "url": "https://teatrofrancoparenti.it/spettacolo/recital-i-nostri-primi-40-anni-di-teatro-comico-musicale/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e028",
-   "key": "2026-12-16-maria-cassi-e-leonardo-brizzi-recital-40-anni-di",
-   "moods": [
-    "emozionarmi",
-    "ridere"
-   ],
-   "geo": [
-    45.453,
-    9.208
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "19:30",
-   "title": "La lettera, di e con Paolo Nani",
-   "venue": "Teatro Filodrammatici (piazza Paolo Ferrari 6)",
-   "cat": "teatro",
-   "desc": "Il celebre spettacolo muto di Paolo Nani: la stessa piccola scena ripetuta in quindici stili diversi. Per tutte le età.",
-   "url": "https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutte-le-et-di-e-con-paolo-nani.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e029",
-   "key": "2026-12-16-la-lettera-di-e-con-paolo-nani",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4677,
-    9.188
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "19:45",
-   "title": "La Reginetta di Leenane, con Ambra Angiolini e Ivana Monti",
-   "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
-   "cat": "teatro",
-   "desc": "Il testo feroce di Martin McDonagh su una madre e una figlia, regia di Raphael Tobia Vogel. Da 25 €, under 30 da 18 €.",
-   "url": "https://teatrofrancoparenti.it/spettacolo/la-reginetta-di-leenane-con-ambra-angiolini-e-ivana-monti/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e030",
-   "key": "2026-12-16-la-reginetta-di-leenane-con-ambra-angiolini-e-iv",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.453,
-    9.208
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:00",
-   "title": "Otello di Giuseppe Verdi",
-   "venue": "Teatro alla Scala",
-   "cat": "classica",
-   "desc": "Il dramma della gelosia di Verdi, nel cartellone della stagione d'opera.",
-   "url": "https://www.teatroallascala.org/it/calendario.html",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e031",
-   "key": "2026-12-16-otello-di-giuseppe-verdi",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4674,
-    9.1895
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:00",
-   "title": "Salām/Shalom. Due padri",
-   "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
-   "cat": "teatro",
-   "desc": "Dal romanzo Apeirogon di Colum McCann: un padre israeliano e uno palestinese, entrambi in lutto per una figlia, scelgono la pace.",
-   "url": "https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "why": "Per chi si chiede se dal dolore più grande possa nascere qualcosa che non sia vendetta.",
-   "status": "esaurito",
-   "id": "e032",
-   "key": "2026-12-16-salam-shalom-due-padri",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    45.479,
-    9.2105
-   ],
-   "zona": "Porta Venezia · Città Studi"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:15",
-   "title": "Bullet Catch",
-   "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
-   "cat": "teatro",
-   "desc": "Un illusionista deve afferrare un proiettile con i denti, con l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond, con Alex Cendron. 25 €, under 30 18 €.",
-   "url": "https://teatrofrancoparenti.it/spettacolo/bullet-catch/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e033",
-   "key": "2026-12-16-bullet-catch",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.453,
-    9.208
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:30",
-   "title": "Che cosa si vede al buio?",
-   "venue": "Teatro degli Angeli (via Pietro Colletta 21)",
-   "cat": "teatro",
-   "desc": "Monologo di Bianca Montanaro con Giulia Villa: un angelo custode prende corpo umano e scopre fame, desiderio e solitudine.",
-   "url": "https://www.mentelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e034",
-   "key": "2026-12-16-che-cosa-si-vede-al-buio",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4519,
-    9.2098
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:30",
-   "title": "Chi come me",
-   "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
-   "cat": "teatro",
-   "desc": "Adolescenti in un centro di salute mentale ritrovano se stessi grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah, nella nuova Sala A2A.",
-   "url": "https://teatrofrancoparenti.it/spettacolo/chi-come-me/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e035",
-   "key": "2026-12-16-chi-come-me",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    45.453,
-    9.208
-   ],
-   "zona": "Porta Romana · Vittoria"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:30",
-   "title": "Don Chisciotte senza Mancia",
-   "venue": "Teatro della Cooperativa (via Hermada 8)",
-   "cat": "teatro",
-   "desc": "Prima nazionale con Laura Curino e Anna Marcato.",
-   "url": "https://www.mentelocale.it/milano/137383-don-chisciotte-senza-mancia.htm",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e036",
-   "key": "2026-12-16-don-chisciotte-senza-mancia",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.5162,
-    9.1937
-   ],
-   "zona": "Fuori centro"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:30",
-   "title": "Nicola Piovani: Note a margine",
-   "venue": "Conservatorio di Milano, Sala Verdi (via Conservatorio 12)",
-   "cat": "classica",
-   "desc": "Il premio Oscar racconta al pianoforte, con sax e contrabbasso e le immagini di Milo Manara, quarant'anni di musica con Fellini, i Taviani, Cerami e Benigni. L'incasso va al Centro Ustioni di Niguarda.",
-   "url": "https://www.mentelocale.it/milano/136181-note-a-margine.htm",
-   "free": false,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Quarant'anni di cinema italiano raccontati da chi ne ha scritto la musica.",
-   "id": "e037",
-   "key": "2026-12-16-nicola-piovani-note-a-margine",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4655,
-    9.201
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:30",
-   "title": "Uno, nessuno e centomila",
-   "venue": "Teatro Leonardo (via Ampère 1)",
-   "cat": "teatro",
-   "desc": "Pirandello e la crisi d'identità di Vitangelo Moscarda, in una versione pensata soprattutto per i giovani.",
-   "url": "https://www.mentelocale.it/milano/132940-uno-nessuno-e-centomila.htm",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e038",
-   "key": "2026-12-16-uno-nessuno-e-centomila",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    45.48,
-    9.228
-   ],
-   "zona": "Porta Venezia · Città Studi"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "21:00",
-   "title": "Forbici e follia, con Max Pisu e Nino Formicola",
-   "venue": "Teatro Martinitt (via Pitteri 58)",
-   "cat": "comedy",
-   "desc": "La commedia gialla in cui è il pubblico a scegliere il colpevole. Ultime repliche.",
-   "url": "https://www.mentelocale.it/milano/131099-04-forbici-e-follia.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "e039",
-   "key": "2026-12-16-forbici-e-follia-con-max-pisu-e-nino-formicola",
-   "moods": [
-    "ridere"
-   ],
-   "geo": [
-    45.4862,
-    9.2468
-   ],
-   "zona": "Fuori centro"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "21:00",
-   "title": "Puntuale Festival: Music for Airports di Brian Eno",
-   "venue": "Arci Biko (via Ettore Ponti 40)",
-   "cat": "jazz",
-   "desc": "Il capolavoro ambient suonato dal vivo, con disegni in diretta di Pietro Puccio. 10-12 €. Ingresso con tessera ARCI.",
-   "url": "https://dice.fm/event/yo5oev-puntuale-festival-4-brian-enos-music-for-airports-16th-dec-biko-milano-tickets",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "e040",
-   "key": "2026-12-16-puntuale-festival-music-for-airports-di-brian-en",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4448,
-    9.156
-   ],
-   "zona": "Navigli · Tortona · S. Ambrogio"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "",
-   "title": "Matt Johnson al Blue Note",
-   "venue": "Blue Note (via Borsieri 37)",
-   "cat": "jazz",
-   "desc": "Concerto in via Borsieri.",
-   "url": "https://www.bluenotemilano.com/programma/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "e041",
-   "key": "2026-12-16-matt-johnson-al-blue-note",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.4877,
-    9.1878
-   ],
-   "zona": "Brera · Garibaldi · Isola"
-  },
   {
    "date": "2026-12-17",
    "time": "15:30",
@@ -960,7 +16,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e042",
+   "id": "e000",
    "key": "2026-12-17-le-opere-e-i-giorni-voci-e-dialoghi-fra-culture-",
    "moods": [
     "pensare"
@@ -984,7 +40,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e043",
+   "id": "e001",
    "key": "2026-12-17-i-concerti-del-conservatorio-a-casa-verdi",
    "moods": [
     "emozionarmi"
@@ -1008,7 +64,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e044",
+   "id": "e002",
    "key": "2026-12-17-anti-illuminismo-nella-storia-e-nei-tempi-presen",
    "moods": [
     "dentro",
@@ -1033,7 +89,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e045",
+   "id": "e003",
    "key": "2026-12-17-c-e-chi-dice-no-renzo-lucia-i-giovani",
    "moods": [
     "emozionarmi"
@@ -1057,7 +113,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e046",
+   "id": "e004",
    "key": "2026-12-17-concerto-di-natale-con-gli-archi-della-sinfonica",
    "moods": [
     "emozionarmi"
@@ -1073,6 +129,34 @@
   {
    "date": "2026-12-17",
    "time": "20:00",
+   "title": "Concerto di Natale in Duomo con laBarocca e la Schola Cantorum",
+   "venue": "Duomo di Milano (piazza del Duomo)",
+   "cat": "classica",
+   "desc": "laBarocca diretta da Ruben Jais con la Schola Cantorum della Veneranda Fabbrica e l'organista Tiziano Poli. Gratis con prenotazione obbligatoria su ticket.duomomilano.it; ingresso dalle 19:15.",
+   "url": "https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/",
+   "free": true,
+   "tags": [
+    "chiese",
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Christmas Concert in Milan Cathedral",
+   "desc_en": "laBarocca (cond. Ruben Jais), the Cathedral's Schola Cantorum and organist Tiziano Poli. Free, booking required on ticket.duomomilano.it; doors 19:15.",
+   "why": "Per sentire il Natale sotto le volte del Duomo, senza pagare il biglietto",
+   "id": "e005",
+   "key": "2026-12-17-concerto-di-natale-in-duomo-con-labarocca-e-la-s",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4641,
+    9.1919
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "20:00",
    "title": "Don Chisciotte senza Mancia",
    "venue": "Teatro della Cooperativa (via Hermada 8)",
    "cat": "teatro",
@@ -1081,7 +165,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e047",
+   "id": "e006",
    "key": "2026-12-17-don-chisciotte-senza-mancia",
    "moods": [
     "emozionarmi"
@@ -1097,6 +181,32 @@
   {
    "date": "2026-12-17",
    "time": "20:00",
+   "title": "La Musica dei Cieli: Carolina Deslandes in acustico",
+   "venue": "Tempio Civico di San Sebastiano (via Torino 28)",
+   "cat": "jazz",
+   "desc": "La cantautrice portoghese presenta in trio voce, chitarra e violoncello le canzoni dell'album Chorar no Club. Ingresso libero fino a esaurimento posti.",
+   "url": "https://zero.eu/it/eventi/387351-la-musica-dei-cieli-carolina-deslandes,milano/",
+   "free": true,
+   "tags": [
+    "chiese"
+   ],
+   "verify": false,
+   "title_en": "La Musica dei Cieli: Carolina Deslandes unplugged",
+   "desc_en": "Portuguese singer-songwriter Carolina Deslandes performs her album Chorar no Club as an acoustic trio (voice, guitar, cello). Free while seats last.",
+   "id": "e007",
+   "key": "2026-12-17-la-musica-dei-cieli-carolina-deslandes-in-acusti",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4618,
+    9.1859
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "20:00",
    "title": "Lo schiaccianoci di Nureyev: la prima",
    "venue": "Teatro alla Scala",
    "cat": "teatro",
@@ -1105,7 +215,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e048",
+   "id": "e008",
    "key": "2026-12-17-lo-schiaccianoci-di-nureyev-la-prima",
    "moods": [
     "emozionarmi"
@@ -1131,7 +241,7 @@
    "verify": false,
    "why": "Per chi si chiede se dal dolore più grande possa nascere qualcosa che non sia vendetta.",
    "status": "esaurito",
-   "id": "e049",
+   "id": "e009",
    "key": "2026-12-17-salam-shalom-due-padri",
    "moods": [
     "dentro",
@@ -1157,7 +267,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e050",
+   "id": "e010",
    "key": "2026-12-17-maria-cassi-e-leonardo-brizzi-recital-40-anni-di",
    "moods": [
     "emozionarmi",
@@ -1182,7 +292,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e051",
+   "id": "e011",
    "key": "2026-12-17-bullet-catch",
    "moods": [
     "emozionarmi"
@@ -1206,7 +316,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e052",
+   "id": "e012",
    "key": "2026-12-17-che-cosa-si-vede-al-buio",
    "moods": [
     "emozionarmi"
@@ -1230,7 +340,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e053",
+   "id": "e013",
    "key": "2026-12-17-la-lettera-di-e-con-paolo-nani",
    "moods": [
     "emozionarmi"
@@ -1254,7 +364,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e054",
+   "id": "e014",
    "key": "2026-12-17-uno-nessuno-e-centomila",
    "moods": [
     "dentro",
@@ -1279,7 +389,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e055",
+   "id": "e015",
    "key": "2026-12-17-forbici-e-follia-con-max-pisu-e-nino-formicola",
    "moods": [
     "ridere"
@@ -1303,7 +413,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e056",
+   "id": "e016",
    "key": "2026-12-17-la-reginetta-di-leenane-con-ambra-angiolini-e-iv",
    "moods": [
     "emozionarmi"
@@ -1327,7 +437,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e057",
+   "id": "e017",
    "key": "2026-12-17-sa-roc-con-malasartoria-milano",
    "moods": [
     "emozionarmi"
@@ -1343,6 +453,103 @@
   {
    "date": "2026-12-17",
    "time": "",
+   "title": "A che serve il petrolio?, lettura scenica",
+   "venue": "Teatro Elfo Puccini (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Lettura del testo di Luca Cardetta con Giovanni Franzoni e Toni Bia: un adolescente e un insegnante, l'inquinamento come metafora di ferite e fallimenti. Regia di Francesco Frongia.",
+   "url": "https://www.elfo.org/static/repository/EP%2026-27%20PROGRAMMA_GIUGNO_WEB.pdf",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "What Is Oil For?, staged reading",
+   "desc_en": "Luca Cardetta's text read by Giovanni Franzoni and Toni Bia: a teenager and a teacher, with pollution as a metaphor for wounds and failures. Directed by Francesco Frongia. In Italian.",
+   "id": "e018",
+   "key": "2026-12-17-a-che-serve-il-petrolio-lettura-scenica",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "",
+   "title": "Cenerentola, balletto degli allievi dell'Accademia Teatro alla Scala",
+   "venue": "Piccolo Teatro Strehler (largo Greppi 1)",
+   "cat": "famiglie",
+   "desc": "Il balletto di Prokof'ev danzato dagli allievi della Scuola di Ballo dell'Accademia della Scala, coreografia di Frédéric Olivieri. Biglietti da 18 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Cinderella, ballet by La Scala Academy students",
+   "desc_en": "Prokofiev's ballet performed by students of La Scala Academy ballet school, choreography by Frédéric Olivieri. Tickets from €18.",
+   "id": "e019",
+   "key": "2026-12-17-cenerentola-balletto-degli-allievi-dell-accademi",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4723,
+    9.1824
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "",
+   "title": "Di madre in figlia, con Concita De Gregorio",
+   "venue": "Piccolo Teatro Grassi (via Rovello 2)",
+   "cat": "teatro",
+   "desc": "Concita De Gregorio scrive e interpreta un racconto su tre generazioni di donne, tra parole e silenzi, con la regia di Gaia Saitta. Da 21 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Di madre in figlia (From Mother to Daughter), with Concita De Gregorio",
+   "desc_en": "Concita De Gregorio writes and performs a piece about three generations of women, directed by Gaia Saitta. From €21. In Italian.",
+   "id": "e020",
+   "key": "2026-12-17-di-madre-in-figlia-con-concita-de-gregorio",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4664,
+    9.1846
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "",
+   "title": "La Medium, di e con Marta Cuscunà",
+   "venue": "Piccolo Teatro Studio Melato (via Rivoli 6)",
+   "cat": "teatro",
+   "desc": "Spettacolo di mentalismo femminista ispirato alla storia vera di Hersilie Rouy, internata nell'Ottocento. Da 18 €. Dopo lo spettacolo incontro con gli artisti.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "La Medium, by and with Marta Cuscunà",
+   "desc_en": "A feminist mentalism show drawn from the true story of Hersilie Rouy, confined to asylums in the 19th century. From €18. Post-show talk with the artists. In Italian.",
+   "id": "e021",
+   "key": "2026-12-17-la-medium-di-e-con-marta-cuscuna",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4725,
+    9.183
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "",
    "title": "Nick The Nightfly Orchestra: A Funky Christmas Party",
    "venue": "Blue Note (via Borsieri 37)",
    "cat": "jazz",
@@ -1351,7 +558,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e058",
+   "id": "e022",
    "key": "2026-12-17-nick-the-nightfly-orchestra-a-funky-christmas-pa",
    "moods": [
     "emozionarmi"
@@ -1375,7 +582,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e059",
+   "id": "e023",
    "key": "2026-12-18-capitalismo-e-democrazia-ridurre-le-disuguaglian",
    "moods": [
     "pensare"
@@ -1399,7 +606,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e060",
+   "id": "e024",
    "key": "2026-12-18-bullet-catch",
    "moods": [
     "emozionarmi"
@@ -1423,7 +630,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e061",
+   "id": "e025",
    "key": "2026-12-18-maria-cassi-e-leonardo-brizzi-recital-40-anni-di",
    "moods": [
     "emozionarmi",
@@ -1448,7 +655,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e062",
+   "id": "e026",
    "key": "2026-12-18-c-e-chi-dice-no-renzo-lucia-i-giovani",
    "moods": [
     "emozionarmi"
@@ -1472,7 +679,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e063",
+   "id": "e027",
    "key": "2026-12-18-la-reginetta-di-leenane-con-ambra-angiolini-e-iv",
    "moods": [
     "emozionarmi"
@@ -1496,7 +703,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e064",
+   "id": "e028",
    "key": "2026-12-18-concerto-di-natale-con-gli-archi-della-sinfonica",
    "moods": [
     "emozionarmi"
@@ -1520,7 +727,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e065",
+   "id": "e029",
    "key": "2026-12-18-don-chisciotte-senza-mancia",
    "moods": [
     "emozionarmi"
@@ -1544,7 +751,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e066",
+   "id": "e030",
    "key": "2026-12-18-lo-schiaccianoci-di-nureyev",
    "moods": [
     "emozionarmi"
@@ -1560,6 +767,30 @@
   {
    "date": "2026-12-18",
    "time": "20:00",
+   "title": "Messiah di Händel con l'Orchestra Sinfonica di Milano",
+   "venue": "Auditorium di Milano (largo Mahler)",
+   "cat": "classica",
+   "desc": "Giulio Cilona dirige Orchestra e Coro Sinfonico di Milano con Lilit Davtyan, Iestyn Davies, Anthony Gregory e Dingle Yandell. Platea 32 euro, galleria 24, under 35 da 15.",
+   "url": "https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA%20DI%20MILANO%20-%20EVENTI%20DICEMBRE-GENNAIO.pdf",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e031",
+   "key": "2026-12-18-messiah-di-handel-con-l-orchestra-sinfonica-di-m",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.447,
+    9.1745
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio",
+   "title_en": "Handel's Messiah with the Orchestra Sinfonica di Milano",
+   "desc_en": "Handel's Christmas oratorio conducted by Giulio Cilona. Check times on the orchestra's website."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "20:00",
    "title": "Moni Ovadia legge la Laudato si'",
    "venue": "Basilica di San Vittore al Corpo (via San Vittore 25)",
    "cat": "talk",
@@ -1570,7 +801,7 @@
     "chiese"
    ],
    "verify": false,
-   "id": "e067",
+   "id": "e032",
    "key": "2026-12-18-moni-ovadia-legge-la-laudato-si",
    "moods": [
     "pensare"
@@ -1596,7 +827,7 @@
    "verify": false,
    "why": "Per chi si chiede se dal dolore più grande possa nascere qualcosa che non sia vendetta.",
    "status": "esaurito",
-   "id": "e068",
+   "id": "e033",
    "key": "2026-12-18-salam-shalom-due-padri",
    "moods": [
     "dentro",
@@ -1622,7 +853,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e069",
+   "id": "e034",
    "key": "2026-12-18-chi-come-me",
    "moods": [
     "dentro",
@@ -1647,7 +878,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e070",
+   "id": "e035",
    "key": "2026-12-18-che-cosa-si-vede-al-buio",
    "moods": [
     "emozionarmi"
@@ -1671,7 +902,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e071",
+   "id": "e036",
    "key": "2026-12-18-la-lettera-di-e-con-paolo-nani",
    "moods": [
     "emozionarmi"
@@ -1695,7 +926,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e072",
+   "id": "e037",
    "key": "2026-12-18-uno-nessuno-e-centomila",
    "moods": [
     "dentro",
@@ -1721,8 +952,8 @@
    "tags": [
     "chiese"
    ],
-   "verify": true,
-   "id": "e073",
+   "verify": false,
+   "id": "e038",
    "key": "2026-12-18-baltimora-gospel-singers-a-san-gregorio",
    "moods": [
     "emozionarmi"
@@ -1746,7 +977,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e074",
+   "id": "e039",
    "key": "2026-12-18-forbici-e-follia-con-max-pisu-e-nino-formicola",
    "moods": [
     "ridere"
@@ -1770,7 +1001,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e075",
+   "id": "e040",
    "key": "2026-12-18-soul-circus-christmas-party",
    "moods": [
     "emozionarmi",
@@ -1787,26 +1018,99 @@
   {
    "date": "2026-12-18",
    "time": "",
-   "title": "Messiah di Händel con l'Orchestra Sinfonica di Milano",
-   "venue": "Auditorium di Milano (largo Mahler)",
-   "cat": "classica",
-   "desc": "L'oratorio natalizio di Händel diretto da Giulio Cilona. Orari da verificare sul sito dell'orchestra.",
-   "url": "https://www.mentelocale.it/milano/134927-messiah-haendel-cilona.htm",
-   "free": null,
+   "title": "A che serve il petrolio?, lettura scenica",
+   "venue": "Teatro Elfo Puccini (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Lettura del testo di Luca Cardetta con Giovanni Franzoni e Toni Bia: un adolescente e un insegnante, l'inquinamento come metafora di ferite e fallimenti. Regia di Francesco Frongia.",
+   "url": "https://www.elfo.org/static/repository/EP%2026-27%20PROGRAMMA_GIUGNO_WEB.pdf",
+   "free": false,
    "tags": [],
    "verify": true,
-   "id": "e076",
-   "key": "2026-12-18-messiah-di-handel-con-l-orchestra-sinfonica-di-m",
+   "title_en": "What Is Oil For?, staged reading",
+   "desc_en": "Luca Cardetta's text read by Giovanni Franzoni and Toni Bia: a teenager and a teacher, with pollution as a metaphor for wounds and failures. Directed by Francesco Frongia. In Italian.",
+   "id": "e041",
+   "key": "2026-12-18-a-che-serve-il-petrolio-lettura-scenica",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Cenerentola, balletto degli allievi dell'Accademia Teatro alla Scala",
+   "venue": "Piccolo Teatro Strehler (largo Greppi 1)",
+   "cat": "famiglie",
+   "desc": "Il balletto di Prokof'ev danzato dagli allievi della Scuola di Ballo dell'Accademia della Scala, coreografia di Frédéric Olivieri. Biglietti da 18 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Cinderella, ballet by La Scala Academy students",
+   "desc_en": "Prokofiev's ballet performed by students of La Scala Academy ballet school, choreography by Frédéric Olivieri. Tickets from €18.",
+   "id": "e042",
+   "key": "2026-12-18-cenerentola-balletto-degli-allievi-dell-accademi",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4723,
+    9.1824
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Di madre in figlia, con Concita De Gregorio",
+   "venue": "Piccolo Teatro Grassi (via Rovello 2)",
+   "cat": "teatro",
+   "desc": "Concita De Gregorio scrive e interpreta un racconto su tre generazioni di donne, tra parole e silenzi, con la regia di Gaia Saitta. Da 21 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Di madre in figlia (From Mother to Daughter), with Concita De Gregorio",
+   "desc_en": "Concita De Gregorio writes and performs a piece about three generations of women, directed by Gaia Saitta. From €21. In Italian.",
+   "id": "e043",
+   "key": "2026-12-18-di-madre-in-figlia-con-concita-de-gregorio",
    "moods": [
     "emozionarmi"
    ],
    "geo": [
-    45.447,
-    9.1745
+    45.4664,
+    9.1846
    ],
-   "zona": "Navigli · Tortona · S. Ambrogio",
-   "title_en": "Handel's Messiah with the Orchestra Sinfonica di Milano",
-   "desc_en": "Handel's Christmas oratorio conducted by Giulio Cilona. Check times on the orchestra's website."
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "La Medium, di e con Marta Cuscunà",
+   "venue": "Piccolo Teatro Studio Melato (via Rivoli 6)",
+   "cat": "teatro",
+   "desc": "Spettacolo di mentalismo femminista ispirato alla storia vera di Hersilie Rouy, internata nell'Ottocento. Da 18 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "La Medium, by and with Marta Cuscunà",
+   "desc_en": "A feminist mentalism show drawn from the true story of Hersilie Rouy, confined to asylums in the 19th century. From €18. In Italian.",
+   "id": "e044",
+   "key": "2026-12-18-la-medium-di-e-con-marta-cuscuna",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4725,
+    9.183
+   ],
+   "zona": "Brera · Garibaldi · Isola"
   },
   {
    "date": "2026-12-18",
@@ -1819,7 +1123,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e077",
+   "id": "e045",
    "key": "2026-12-18-nick-the-nightfly-orchestra-a-funky-christmas-pa",
    "moods": [
     "emozionarmi"
@@ -1831,6 +1135,31 @@
    "zona": "Brera · Garibaldi · Isola",
    "title_en": "Nick The Nightfly Orchestra: A Funky Christmas Party",
    "desc_en": "Nick The Nightfly's big band in a funky Christmas mood."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Un marito ideale, di Oscar Wilde",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "La commedia di Wilde sul politico irreprensibile ricattato per un vecchio segreto, nella regia di Bruni e Frongia (Elfo con LAC Lugano). In scena fino al 6 gennaio.",
+   "url": "https://invitoateatro.elfo.org/list/events",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "An Ideal Husband, by Oscar Wilde",
+   "desc_en": "Wilde's comedy about a model politician blackmailed over an old secret, directed by Bruni and Frongia (Elfo with LAC Lugano). Runs to 6 January. In Italian.",
+   "id": "e046",
+   "key": "2026-12-18-un-marito-ideale-di-oscar-wilde",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
   },
   {
    "date": "2026-12-19",
@@ -1845,7 +1174,7 @@
     "chiese"
    ],
    "verify": false,
-   "id": "e078",
+   "id": "e047",
    "key": "2026-12-19-giovanni-lindo-ferretti-percuotendo-in-cadenza",
    "moods": [
     "emozionarmi"
@@ -1869,7 +1198,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e079",
+   "id": "e048",
    "key": "2026-12-19-chi-come-me",
    "moods": [
     "dentro",
@@ -1894,7 +1223,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e080",
+   "id": "e049",
    "key": "2026-12-19-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann",
    "moods": [
     "bambini"
@@ -1920,7 +1249,7 @@
     "chiese"
    ],
    "verify": true,
-   "id": "e081",
+   "id": "e050",
    "key": "2026-12-19-concerto-spirituale-d-avvento-in-san-satiro-ulti",
    "moods": [
     "dentro",
@@ -1937,6 +1266,54 @@
   },
   {
    "date": "2026-12-19",
+   "time": "16:30",
+   "title": "Gran Galà Lyric-Pop natalizio (La Lirica in Periferia)",
+   "venue": "Fondazione Ambrosianeum (via delle Ore 3)",
+   "cat": "classica",
+   "desc": "Arie d'opera e brani pop natalizi con il soprano Ekaterina Adamova, il tenore Euanchan Lee, il baritono Valerio Sgargi, violino e pianoforte. Ingresso libero fino a esaurimento posti.",
+   "url": "https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/",
+   "free": true,
+   "tags": [],
+   "verify": false,
+   "title_en": "Christmas Lyric-Pop Gala (La Lirica in Periferia)",
+   "desc_en": "Opera arias and Christmas pop songs with soprano Ekaterina Adamova, tenor Euanchan Lee, baritone Valerio Sgargi, violin and piano. Free while seats last.",
+   "id": "e051",
+   "key": "2026-12-19-gran-gala-lyric-pop-natalizio-la-lirica-in-perif",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4623,
+    9.1932
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "16:30",
+   "title": "Il baule di Natale (3-7 anni)",
+   "venue": "Teatro Munari (via Giovanni Bovio 5)",
+   "cat": "famiglie",
+   "desc": "Due bambini trovano in soffitta un vecchio baule che li porta tra tempeste di neve, pacchi misteriosi e la Stella Polare. Teatro del Buratto, per 3-7 anni.",
+   "url": "https://www.mentelocale.it/milano/132354-il-baule-di-natale",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Il baule di Natale (The Christmas Trunk), ages 3-7",
+   "desc_en": "Two kids find an old trunk in the attic that opens onto snowstorms, mystery parcels and the Pole Star. Teatro del Buratto, for ages 3-7. In Italian.",
+   "id": "e052",
+   "key": "2026-12-19-il-baule-di-natale-3-7-anni",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4968,
+    9.1617
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-19",
    "time": "18:30",
    "title": "Salām/Shalom. Due padri",
    "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
@@ -1948,7 +1325,7 @@
    "verify": false,
    "why": "Per chi si chiede se dal dolore più grande possa nascere qualcosa che non sia vendetta.",
    "status": "esaurito",
-   "id": "e082",
+   "id": "e053",
    "key": "2026-12-19-salam-shalom-due-padri",
    "moods": [
     "dentro",
@@ -1974,7 +1351,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e083",
+   "id": "e054",
    "key": "2026-12-19-bullet-catch",
    "moods": [
     "emozionarmi"
@@ -1989,6 +1366,30 @@
   },
   {
    "date": "2026-12-19",
+   "time": "19:00",
+   "title": "The Jazz Room: omaggio a Marvin Gaye",
+   "venue": "Auditorium San Fedele (via Hoepli 3/b)",
+   "cat": "jazz",
+   "desc": "Stefano della Grotta (voce e chitarra) con piano, batteria, basso e sax ripercorre il soul di Marvin Gaye. Replica alle 21; biglietti su Fever.",
+   "url": "https://www.mentelocale.it/milano/143062-the-jazz-room-omaggio-marvin-gaye-concerto-soul-stefano-grotta.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "The Jazz Room: a tribute to Marvin Gaye",
+   "desc_en": "Stefano della Grotta (vocals, guitar) and a quintet revisit Marvin Gaye's soul classics. Second show at 21:00; tickets on Fever.",
+   "id": "e055",
+   "key": "2026-12-19-the-jazz-room-omaggio-a-marvin-gaye",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.467,
+    9.1915
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-19",
    "time": "19:15",
    "title": "Maria Cassi e Leonardo Brizzi: Recital, 40 anni di teatro comico musicale",
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
@@ -1998,7 +1399,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e084",
+   "id": "e056",
    "key": "2026-12-19-maria-cassi-e-leonardo-brizzi-recital-40-anni-di",
    "moods": [
     "emozionarmi",
@@ -2023,7 +1424,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e085",
+   "id": "e057",
    "key": "2026-12-19-la-reginetta-di-leenane-con-ambra-angiolini-e-iv",
    "moods": [
     "emozionarmi"
@@ -2047,7 +1448,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e086",
+   "id": "e058",
    "key": "2026-12-19-concerto-di-natale-con-gli-archi-della-sinfonica",
    "moods": [
     "emozionarmi"
@@ -2071,7 +1472,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e087",
+   "id": "e059",
    "key": "2026-12-19-don-chisciotte-senza-mancia",
    "moods": [
     "emozionarmi"
@@ -2095,7 +1496,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e088",
+   "id": "e060",
    "key": "2026-12-19-otello-di-giuseppe-verdi",
    "moods": [
     "emozionarmi"
@@ -2119,7 +1520,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e089",
+   "id": "e061",
    "key": "2026-12-19-c-e-chi-dice-no-renzo-lucia-i-giovani",
    "moods": [
     "emozionarmi"
@@ -2143,7 +1544,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e090",
+   "id": "e062",
    "key": "2026-12-19-la-lettera-di-e-con-paolo-nani",
    "moods": [
     "emozionarmi"
@@ -2167,7 +1568,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e091",
+   "id": "e063",
    "key": "2026-12-19-uno-nessuno-e-centomila",
    "moods": [
     "dentro",
@@ -2193,8 +1594,8 @@
    "tags": [
     "chiese"
    ],
-   "verify": true,
-   "id": "e092",
+   "verify": false,
+   "id": "e064",
    "key": "2026-12-19-baltimora-gospel-singers-a-san-gregorio",
    "moods": [
     "emozionarmi"
@@ -2218,7 +1619,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e093",
+   "id": "e065",
    "key": "2026-12-19-forbici-e-follia-con-max-pisu-e-nino-formicola",
    "moods": [
     "ridere"
@@ -2242,7 +1643,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e094",
+   "id": "e066",
    "key": "2026-12-19-milano-oldies-club-con-tiny-t",
    "moods": [
     "emozionarmi"
@@ -2258,26 +1659,99 @@
   {
    "date": "2026-12-19",
    "time": "",
-   "title": "Messiah di Händel con l'Orchestra Sinfonica di Milano",
-   "venue": "Auditorium di Milano (largo Mahler)",
-   "cat": "classica",
-   "desc": "L'oratorio natalizio di Händel diretto da Giulio Cilona. Orari da verificare sul sito dell'orchestra.",
-   "url": "https://www.mentelocale.it/milano/134927-messiah-haendel-cilona.htm",
-   "free": null,
+   "title": "A che serve il petrolio?, lettura scenica",
+   "venue": "Teatro Elfo Puccini (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Lettura del testo di Luca Cardetta con Giovanni Franzoni e Toni Bia: un adolescente e un insegnante, l'inquinamento come metafora di ferite e fallimenti. Regia di Francesco Frongia.",
+   "url": "https://www.elfo.org/static/repository/EP%2026-27%20PROGRAMMA_GIUGNO_WEB.pdf",
+   "free": false,
    "tags": [],
    "verify": true,
-   "id": "e095",
-   "key": "2026-12-19-messiah-di-handel-con-l-orchestra-sinfonica-di-m",
+   "title_en": "What Is Oil For?, staged reading",
+   "desc_en": "Luca Cardetta's text read by Giovanni Franzoni and Toni Bia: a teenager and a teacher, with pollution as a metaphor for wounds and failures. Directed by Francesco Frongia. In Italian.",
+   "id": "e067",
+   "key": "2026-12-19-a-che-serve-il-petrolio-lettura-scenica",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Cenerentola, balletto degli allievi dell'Accademia Teatro alla Scala",
+   "venue": "Piccolo Teatro Strehler (largo Greppi 1)",
+   "cat": "famiglie",
+   "desc": "Il balletto di Prokof'ev danzato dagli allievi della Scuola di Ballo dell'Accademia della Scala, coreografia di Frédéric Olivieri. Biglietti da 18 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Cinderella, ballet by La Scala Academy students",
+   "desc_en": "Prokofiev's ballet performed by students of La Scala Academy ballet school, choreography by Frédéric Olivieri. Tickets from €18.",
+   "id": "e068",
+   "key": "2026-12-19-cenerentola-balletto-degli-allievi-dell-accademi",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4723,
+    9.1824
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Di madre in figlia, con Concita De Gregorio",
+   "venue": "Piccolo Teatro Grassi (via Rovello 2)",
+   "cat": "teatro",
+   "desc": "Concita De Gregorio scrive e interpreta un racconto su tre generazioni di donne, tra parole e silenzi, con la regia di Gaia Saitta. Da 21 €. Sovratitoli in inglese.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Di madre in figlia (From Mother to Daughter), with Concita De Gregorio",
+   "desc_en": "Concita De Gregorio writes and performs a piece about three generations of women, directed by Gaia Saitta. From €21. English surtitles.",
+   "id": "e069",
+   "key": "2026-12-19-di-madre-in-figlia-con-concita-de-gregorio",
    "moods": [
     "emozionarmi"
    ],
    "geo": [
-    45.447,
-    9.1745
+    45.4664,
+    9.1846
    ],
-   "zona": "Navigli · Tortona · S. Ambrogio",
-   "title_en": "Handel's Messiah with the Orchestra Sinfonica di Milano",
-   "desc_en": "Handel's Christmas oratorio conducted by Giulio Cilona. Check times on the orchestra's website."
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "La Medium, di e con Marta Cuscunà",
+   "venue": "Piccolo Teatro Studio Melato (via Rivoli 6)",
+   "cat": "teatro",
+   "desc": "Spettacolo di mentalismo femminista ispirato alla storia vera di Hersilie Rouy, internata nell'Ottocento. Da 18 €. Sovratitoli in inglese.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "La Medium, by and with Marta Cuscunà",
+   "desc_en": "A feminist mentalism show drawn from the true story of Hersilie Rouy, confined to asylums in the 19th century. From €18. English surtitles.",
+   "id": "e070",
+   "key": "2026-12-19-la-medium-di-e-con-marta-cuscuna",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4725,
+    9.183
+   ],
+   "zona": "Brera · Garibaldi · Isola"
   },
   {
    "date": "2026-12-19",
@@ -2290,7 +1764,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e096",
+   "id": "e071",
    "key": "2026-12-19-nick-the-nightfly-orchestra-a-funky-christmas-pa",
    "moods": [
     "emozionarmi"
@@ -2304,6 +1778,55 @@
    "desc_en": "Nick The Nightfly's big band in a funky Christmas mood."
   },
   {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Un marito ideale, di Oscar Wilde",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "La commedia di Wilde sul politico irreprensibile ricattato per un vecchio segreto, nella regia di Bruni e Frongia (Elfo con LAC Lugano). In scena fino al 6 gennaio.",
+   "url": "https://invitoateatro.elfo.org/list/events",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "An Ideal Husband, by Oscar Wilde",
+   "desc_en": "Wilde's comedy about a model politician blackmailed over an old secret, directed by Bruni and Frongia (Elfo with LAC Lugano). Runs to 6 January. In Italian.",
+   "id": "e072",
+   "key": "2026-12-19-un-marito-ideale-di-oscar-wilde",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "10:30",
+   "title": "Colazione al cinema: Fjord",
+   "venue": "Anteo Palazzo del Cinema (via Milazzo 9)",
+   "cat": "cinema",
+   "desc": "Proiezione domenicale del mattino con colazione nella rassegna Colazione al cinema di Anteo, in programma Fjord.",
+   "url": "https://www.spaziocinema.info/milano/eventi-e-rassegne/colazione-al-cinema/at_download/programma",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Breakfast at the cinema: Fjord",
+   "desc_en": "Sunday-morning screening with breakfast in Anteo's Colazione al cinema series, showing Fjord.",
+   "id": "e073",
+   "key": "2026-12-20-colazione-al-cinema-fjord",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.481,
+    9.187
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
    "date": "2026-12-20",
    "time": "11:00",
    "title": "Music Time: Piano Time",
@@ -2314,7 +1837,7 @@
    "free": true,
    "tags": [],
    "verify": false,
-   "id": "e097",
+   "id": "e074",
    "key": "2026-12-20-music-time-piano-time",
    "moods": [
     "emozionarmi"
@@ -2329,6 +1852,30 @@
   },
   {
    "date": "2026-12-20",
+   "time": "11:30",
+   "title": "Il signor Nielsen e lo spirito del Natale",
+   "venue": "Teatro Martinitt (via Pitteri 58)",
+   "cat": "famiglie",
+   "desc": "Il burbero signor Nielsen, che detesta il Natale, deve aiutare un elfo sfinito a ritrovare lo spirito delle feste. FantaTeatro, per famiglie.",
+   "url": "https://www.mentelocale.it/milano/125809-bm-08-il-signor-nielsen-e-lo-spirito-del-natale",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mr Nielsen and the Christmas Spirit",
+   "desc_en": "Grumpy Mr Nielsen, who hates Christmas, must help an exhausted elf restore the holiday spirit. FantaTeatro family show. In Italian.",
+   "id": "e075",
+   "key": "2026-12-20-il-signor-nielsen-e-lo-spirito-del-natale",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4838,
+    9.2445
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-20",
    "time": "15:00",
    "title": "Mimì & Teo e... La camera dei regali",
    "venue": "Teatro alla Scala",
@@ -2338,7 +1885,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e098",
+   "id": "e076",
    "key": "2026-12-20-mimi-teo-e-la-camera-dei-regali",
    "moods": [
     "bambini"
@@ -2362,7 +1909,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e099",
+   "id": "e077",
    "key": "2026-12-20-maria-cassi-e-leonardo-brizzi-recital-40-anni-di",
    "moods": [
     "emozionarmi",
@@ -2387,7 +1934,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e100",
+   "id": "e078",
    "key": "2026-12-20-concerto-di-natale-con-gli-archi-della-sinfonica",
    "moods": [
     "emozionarmi"
@@ -2411,7 +1958,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e101",
+   "id": "e079",
    "key": "2026-12-20-la-lettera-di-e-con-paolo-nani",
    "moods": [
     "emozionarmi"
@@ -2427,6 +1974,54 @@
   {
    "date": "2026-12-20",
    "time": "16:00",
+   "title": "Lo schiaccianoci, balletto per famiglie",
+   "venue": "Teatro Oscar (via Lattanzio 58a)",
+   "cat": "famiglie",
+   "desc": "La fiaba di Clara e del principe schiaccianoci danzata sulle musiche di Čajkovskij, coreografie di Monica Cagnani e regia di Vera Di Marco.",
+   "url": "https://www.mentelocale.it/milano/128369-lo-schiaccianoci-spettacolo-di-danza-con-le-coreografie-di-monica-cagnani-e-la-regia-di-vera-di-marco",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "The Nutcracker, dance show for families",
+   "desc_en": "Clara and the Nutcracker prince danced to Tchaikovsky's score, choreography by Monica Cagnani, directed by Vera Di Marco.",
+   "id": "e080",
+   "key": "2026-12-20-lo-schiaccianoci-balletto-per-famiglie",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.456,
+    9.2215
+   ],
+   "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:00",
+   "title": "Messiah di Händel con l'Orchestra Sinfonica di Milano",
+   "venue": "Auditorium di Milano (largo Mahler)",
+   "cat": "classica",
+   "desc": "Giulio Cilona dirige Orchestra e Coro Sinfonico di Milano con Lilit Davtyan, Iestyn Davies, Anthony Gregory e Dingle Yandell. Platea 32 euro, galleria 24, under 35 da 15.",
+   "url": "https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA%20DI%20MILANO%20-%20EVENTI%20DICEMBRE-GENNAIO.pdf",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "e081",
+   "key": "2026-12-20-messiah-di-handel-con-l-orchestra-sinfonica-di-m",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.447,
+    9.1745
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio",
+   "title_en": "Handel's Messiah with the Orchestra Sinfonica di Milano",
+   "desc_en": "Handel's Christmas oratorio conducted by Giulio Cilona. Check times on the orchestra's website."
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:00",
    "title": "Salām/Shalom. Due padri",
    "venue": "Teatro Elfo Puccini, Sala Fassbinder (corso Buenos Aires 33)",
    "cat": "teatro",
@@ -2437,7 +2032,7 @@
    "verify": false,
    "why": "Per chi si chiede se dal dolore più grande possa nascere qualcosa che non sia vendetta.",
    "status": "esaurito",
-   "id": "e102",
+   "id": "e082",
    "key": "2026-12-20-salam-shalom-due-padri",
    "moods": [
     "dentro",
@@ -2455,6 +2050,30 @@
   {
    "date": "2026-12-20",
    "time": "16:00",
+   "title": "Un Natale da favola",
+   "venue": "Teatro Guanella (via Duprè 19)",
+   "cat": "famiglie",
+   "desc": "Glenda parte con i suoi personaggi preferiti a salvare il papà, risucchiato nella tv dalle streghe della principessa Mandragola che vuole cancellare il Natale. Cuori con le Ali.",
+   "url": "https://www.mentelocale.it/milano/135061-un-natale-da-favola",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "A Fairy-tale Christmas",
+   "desc_en": "Glenda and her favourite storybook characters set out to rescue her dad, pulled into the TV by witches who want to erase Christmas. Family show, in Italian. In Italian.",
+   "id": "e083",
+   "key": "2026-12-20-un-natale-da-favola",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4985,
+    9.1575
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:00",
    "title": "Uno, nessuno e centomila",
    "venue": "Teatro Leonardo (via Ampère 1)",
    "cat": "teatro",
@@ -2463,7 +2082,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e103",
+   "id": "e084",
    "key": "2026-12-20-uno-nessuno-e-centomila",
    "moods": [
     "dentro",
@@ -2488,7 +2107,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e104",
+   "id": "e085",
    "key": "2026-12-20-la-reginetta-di-leenane-con-ambra-angiolini-e-iv",
    "moods": [
     "emozionarmi"
@@ -2512,7 +2131,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e105",
+   "id": "e086",
    "key": "2026-12-20-bullet-catch",
    "moods": [
     "emozionarmi"
@@ -2536,7 +2155,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e106",
+   "id": "e087",
    "key": "2026-12-20-c-e-chi-dice-no-renzo-lucia-i-giovani",
    "moods": [
     "emozionarmi"
@@ -2560,7 +2179,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e107",
+   "id": "e088",
    "key": "2026-12-20-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann",
    "moods": [
     "bambini"
@@ -2575,6 +2194,30 @@
   },
   {
    "date": "2026-12-20",
+   "time": "16:30",
+   "title": "Il baule di Natale (3-7 anni)",
+   "venue": "Teatro Munari (via Giovanni Bovio 5)",
+   "cat": "famiglie",
+   "desc": "Due bambini trovano in soffitta un vecchio baule che li porta tra tempeste di neve, pacchi misteriosi e la Stella Polare. Teatro del Buratto, per 3-7 anni.",
+   "url": "https://www.mentelocale.it/milano/132354-il-baule-di-natale",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Il baule di Natale (The Christmas Trunk), ages 3-7",
+   "desc_en": "Two kids find an old trunk in the attic that opens onto snowstorms, mystery parcels and the Pole Star. Teatro del Buratto, for ages 3-7. In Italian.",
+   "id": "e089",
+   "key": "2026-12-20-il-baule-di-natale-3-7-anni",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4968,
+    9.1617
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-20",
    "time": "17:00",
    "title": "Chi come me",
    "venue": "Teatro Franco Parenti (via Pier Lombardo 14)",
@@ -2584,7 +2227,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e108",
+   "id": "e090",
    "key": "2026-12-20-chi-come-me",
    "moods": [
     "dentro",
@@ -2609,7 +2252,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e109",
+   "id": "e091",
    "key": "2026-12-20-don-chisciotte-senza-mancia",
    "moods": [
     "emozionarmi"
@@ -2624,6 +2267,57 @@
   },
   {
    "date": "2026-12-20",
+   "time": "17:00",
+   "title": "Reading Party di Natale: lettura silenziosa e BookCrossing",
+   "venue": "21 Navigli – House of Stories (via Ascanio Sforza 7)",
+   "cat": "silent",
+   "desc": "Libri Sottolineati alterna mezz'ore di lettura silenziosa con musica e chiacchiere a coppie e in gruppo; porta il tuo libro e uno da scambiare. Fino alle 19:30, a pagamento, iscrizione su Luma.",
+   "url": "https://www.mentelocale.it/milano/150682-reading-party-di-natale-ai-navigli-lettura-silenziosa-e-bookcrossing-al-21-house-of-stories.htm",
+   "free": false,
+   "tags": [
+    "silentreading"
+   ],
+   "verify": false,
+   "title_en": "Christmas Reading Party: silent reading and book swap",
+   "desc_en": "Libri Sottolineati alternates half-hours of silent reading to music with conversation in pairs and groups; bring your book and one to swap. Until 19:30, paid, sign up on Luma. In Italian.",
+   "why": "Per chi vuole leggere in pace, ma in compagnia",
+   "id": "e092",
+   "key": "2026-12-20-reading-party-di-natale-lettura-silenziosa-e-boo",
+   "moods": [
+    "gente"
+   ],
+   "geo": [
+    45.4526,
+    9.1752
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:30",
+   "title": "Candlelight: le colonne sonore del Natale",
+   "venue": "Auditorium San Fedele (via Hoepli 3/b)",
+   "cat": "classica",
+   "desc": "Quartetto d'archi a lume di candela con le musiche dei film di Natale. Replica alle 19:30; biglietti su Fever da circa 25 euro.",
+   "url": "https://moveo.telepass.com/concerti-candlelight-milano-dicembre-2026/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Candlelight: Christmas film soundtracks",
+   "desc_en": "A string quartet plays Christmas movie music by candlelight. Repeat at 19:30; Fever tickets from about €25.",
+   "id": "e093",
+   "key": "2026-12-20-candlelight-le-colonne-sonore-del-natale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.467,
+    9.1915
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-20",
    "time": "18:00",
    "title": "Forbici e follia, con Max Pisu e Nino Formicola",
    "venue": "Teatro Martinitt (via Pitteri 58)",
@@ -2633,7 +2327,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e110",
+   "id": "e094",
    "key": "2026-12-20-forbici-e-follia-con-max-pisu-e-nino-formicola",
    "moods": [
     "ridere"
@@ -2657,7 +2351,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e111",
+   "id": "e095",
    "key": "2026-12-20-concerto-di-natale-del-conservatorio",
    "moods": [
     "emozionarmi"
@@ -2684,7 +2378,7 @@
    ],
    "verify": false,
    "why": "Se vuoi un rito per entrare nelle feste, questo è quello della città.",
-   "id": "e112",
+   "id": "e096",
    "key": "2026-12-20-concerto-di-natale-diretto-da-myung-whun-chung",
    "moods": [
     "emozionarmi"
@@ -2701,26 +2395,99 @@
   {
    "date": "2026-12-20",
    "time": "",
-   "title": "Messiah di Händel con l'Orchestra Sinfonica di Milano",
-   "venue": "Auditorium di Milano (largo Mahler)",
-   "cat": "classica",
-   "desc": "L'oratorio natalizio di Händel diretto da Giulio Cilona. Orari da verificare sul sito dell'orchestra.",
-   "url": "https://www.mentelocale.it/milano/134927-messiah-haendel-cilona.htm",
-   "free": null,
+   "title": "A che serve il petrolio?, lettura scenica",
+   "venue": "Teatro Elfo Puccini (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "Lettura del testo di Luca Cardetta con Giovanni Franzoni e Toni Bia: un adolescente e un insegnante, l'inquinamento come metafora di ferite e fallimenti. Regia di Francesco Frongia.",
+   "url": "https://www.elfo.org/static/repository/EP%2026-27%20PROGRAMMA_GIUGNO_WEB.pdf",
+   "free": false,
    "tags": [],
    "verify": true,
-   "id": "e113",
-   "key": "2026-12-20-messiah-di-handel-con-l-orchestra-sinfonica-di-m",
+   "title_en": "What Is Oil For?, staged reading",
+   "desc_en": "Luca Cardetta's text read by Giovanni Franzoni and Toni Bia: a teenager and a teacher, with pollution as a metaphor for wounds and failures. Directed by Francesco Frongia. In Italian.",
+   "id": "e097",
+   "key": "2026-12-20-a-che-serve-il-petrolio-lettura-scenica",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Cenerentola, balletto degli allievi dell'Accademia Teatro alla Scala",
+   "venue": "Piccolo Teatro Strehler (largo Greppi 1)",
+   "cat": "famiglie",
+   "desc": "Il balletto di Prokof'ev danzato dagli allievi della Scuola di Ballo dell'Accademia della Scala, coreografia di Frédéric Olivieri. Biglietti da 18 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Cinderella, ballet by La Scala Academy students",
+   "desc_en": "Prokofiev's ballet performed by students of La Scala Academy ballet school, choreography by Frédéric Olivieri. Tickets from €18.",
+   "id": "e098",
+   "key": "2026-12-20-cenerentola-balletto-degli-allievi-dell-accademi",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4723,
+    9.1824
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Di madre in figlia, con Concita De Gregorio",
+   "venue": "Piccolo Teatro Grassi (via Rovello 2)",
+   "cat": "teatro",
+   "desc": "Concita De Gregorio scrive e interpreta un racconto su tre generazioni di donne, tra parole e silenzi, con la regia di Gaia Saitta. Da 21 €. Sovratitoli in inglese.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Di madre in figlia (From Mother to Daughter), with Concita De Gregorio",
+   "desc_en": "Concita De Gregorio writes and performs a piece about three generations of women, directed by Gaia Saitta. From €21. English surtitles.",
+   "id": "e099",
+   "key": "2026-12-20-di-madre-in-figlia-con-concita-de-gregorio",
    "moods": [
     "emozionarmi"
    ],
    "geo": [
-    45.447,
-    9.1745
+    45.4664,
+    9.1846
    ],
-   "zona": "Navigli · Tortona · S. Ambrogio",
-   "title_en": "Handel's Messiah with the Orchestra Sinfonica di Milano",
-   "desc_en": "Handel's Christmas oratorio conducted by Giulio Cilona. Check times on the orchestra's website."
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "La Medium, di e con Marta Cuscunà",
+   "venue": "Piccolo Teatro Studio Melato (via Rivoli 6)",
+   "cat": "teatro",
+   "desc": "Spettacolo di mentalismo femminista ispirato alla storia vera di Hersilie Rouy, internata nell'Ottocento. Da 18 €. Sovratitoli in inglese.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "La Medium, by and with Marta Cuscunà",
+   "desc_en": "A feminist mentalism show drawn from the true story of Hersilie Rouy, confined to asylums in the 19th century. From €18. English surtitles.",
+   "id": "e100",
+   "key": "2026-12-20-la-medium-di-e-con-marta-cuscuna",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4725,
+    9.183
+   ],
+   "zona": "Brera · Garibaldi · Isola"
   },
   {
    "date": "2026-12-20",
@@ -2733,7 +2500,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e114",
+   "id": "e101",
    "key": "2026-12-20-roberto-gatto-4tet-feat-pietro-tonolo-around-mil",
    "moods": [
     "emozionarmi"
@@ -2747,6 +2514,31 @@
    "desc_en": "Roberto Gatto's quartet revisits Miles Davis and John Coltrane."
   },
   {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Un marito ideale, di Oscar Wilde",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "La commedia di Wilde sul politico irreprensibile ricattato per un vecchio segreto, nella regia di Bruni e Frongia (Elfo con LAC Lugano). In scena fino al 6 gennaio.",
+   "url": "https://invitoateatro.elfo.org/list/events",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "An Ideal Husband, by Oscar Wilde",
+   "desc_en": "Wilde's comedy about a model politician blackmailed over an old secret, directed by Bruni and Frongia (Elfo with LAC Lugano). Runs to 6 January. In Italian.",
+   "id": "e102",
+   "key": "2026-12-20-un-marito-ideale-di-oscar-wilde",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
    "date": "2026-12-21",
    "time": "18:00",
    "title": "Aventino: storia di un'opposizione al regime",
@@ -2757,7 +2549,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e115",
+   "id": "e103",
    "key": "2026-12-21-aventino-storia-di-un-opposizione-al-regime",
    "moods": [
     "pensare"
@@ -2781,7 +2573,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e116",
+   "id": "e104",
    "key": "2026-12-21-canto-di-natale-con-arianna-scommegna",
    "moods": [
     "emozionarmi"
@@ -2796,6 +2588,104 @@
   },
   {
    "date": "2026-12-21",
+   "time": "20:30",
+   "title": "La notte del Gospel: Vincent Bohanan & The Victorious Army",
+   "venue": "Teatro Carcano (corso di Porta Romana 63)",
+   "cat": "jazz",
+   "desc": "Il direttore e cantante gospel americano con il suo coro per una serata di Natale ad alta energia. Biglietti da circa 38 euro.",
+   "url": "https://www.eventimilano.it/concerti-gospel-natale-milano/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Gospel Night: Vincent Bohanan & The Victorious Army",
+   "desc_en": "The American gospel choir leader and his ensemble bring a high-energy Christmas night. Tickets from about €38.",
+   "id": "e105",
+   "key": "2026-12-21-la-notte-del-gospel-vincent-bohanan-the-victorio",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4547,
+    9.1966
+   ],
+   "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "20:30",
+   "title": "Radio Classica: concerto di Natale con il Trio Duettango",
+   "venue": "Piccolo Teatro Grassi (via Rovello 2)",
+   "cat": "classica",
+   "desc": "Per i 25 anni di Radio Classica, tango e jazz per pianoforte, bandoneón e violino; drink dalle 19. Iscrizione su classagora.it.",
+   "url": "https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "title_en": "Radio Classica Christmas concert with Trio Duettango",
+   "desc_en": "For Radio Classica's 25th birthday, tango and jazz for piano, bandoneón and violin; drinks from 19:00. Register on classagora.it.",
+   "id": "e106",
+   "key": "2026-12-21-radio-classica-concerto-di-natale-con-il-trio-du",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4664,
+    9.1846
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "20:30",
+   "title": "The Medium, opera da camera di Gian Carlo Menotti",
+   "venue": "Piccolo Teatro Studio Melato (via Rivoli 6)",
+   "cat": "classica",
+   "desc": "L'opera breve di Menotti sulla finta medium Madame Flora, travolta dalle sue stesse sedute, al Teatro Studio Melato.",
+   "url": "https://ticketshop.piccoloteatro.org/list/events",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "The Medium, chamber opera by Gian Carlo Menotti",
+   "desc_en": "Menotti's short opera about the fake medium Madame Flora, undone by her own séances, at Teatro Studio Melato.",
+   "id": "e107",
+   "key": "2026-12-21-the-medium-opera-da-camera-di-gian-carlo-menotti",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4725,
+    9.183
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "20:45",
+   "title": "Concerto di Natale gospel con gli Old Spirit Gospel Singers",
+   "venue": "Chiesa di San Pier Giuliano Eymard (via Valsesia 96)",
+   "cat": "jazz",
+   "desc": "Trentasettesimo concerto di Natale de Il Diciotto con il Municipio 7: il coro diretto da Alice Garavaglia. Ingresso libero.",
+   "url": "https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/",
+   "free": true,
+   "tags": [
+    "chiese"
+   ],
+   "verify": false,
+   "title_en": "Christmas gospel concert with the Old Spirit Gospel Singers",
+   "desc_en": "The 37th Christmas concert by Il Diciotto and Municipio 7, with the choir led by Alice Garavaglia. Free entry.",
+   "id": "e108",
+   "key": "2026-12-21-concerto-di-natale-gospel-con-gli-old-spirit-gos",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4517,
+    9.1253
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-21",
    "time": "20:45",
    "title": "Serate Musicali: concerto di Natale dell'Ensemble Felice De Giardini",
    "venue": "Conservatorio di Milano, Sala Verdi (via Conservatorio 12)",
@@ -2805,7 +2695,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e117",
+   "id": "e109",
    "key": "2026-12-21-serate-musicali-concerto-di-natale-dell-ensemble",
    "moods": [
     "emozionarmi"
@@ -2829,7 +2719,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e118",
+   "id": "e110",
    "key": "2026-12-21-chicago-blues-night",
    "moods": [
     "emozionarmi"
@@ -2844,6 +2734,54 @@
   },
   {
    "date": "2026-12-22",
+   "time": "15:00",
+   "title": "Al cinema con te: Una storia",
+   "venue": "Cinema CityLife (piazza Tre Torri)",
+   "cat": "cinema",
+   "desc": "Proiezione pomeridiana della rassegna Al cinema con te di Anteo, pensata per chi ha tempo il martedì: Una storia di A. Foglietta, poi tè e biscotti. 4,50 €.",
+   "url": "https://www.spaziocinema.info/milano/eventi-e-rassegne/al-cinema-con-te-a-citylife-anteo/at_download/programma",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Al cinema con te: Una storia",
+   "desc_en": "Tuesday-afternoon screening in Anteo's Al cinema con te series: Una storia by A. Foglietta, followed by tea and biscuits. €4.50. In Italian.",
+   "id": "e111",
+   "key": "2026-12-22-al-cinema-con-te-una-storia",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4775,
+    9.1555
+   ],
+   "zona": "Sempione · CityLife"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:30",
+   "title": "Le voci della pietra. Servillo nelle chiese di Lombardia",
+   "venue": "Piccolo Teatro Grassi (via Rovello 2)",
+   "cat": "teatro",
+   "desc": "Serata al Teatro Grassi legata al progetto del Piccolo che ha portato Toni Servillo a leggere Dante nelle chiese lombarde.",
+   "url": "https://ticketshop.piccoloteatro.org/list/events",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Voices of Stone: Servillo in the churches of Lombardy",
+   "desc_en": "An evening at Teatro Grassi tied to the Piccolo project that took Toni Servillo's Dante readings into Lombard churches. In Italian.",
+   "id": "e112",
+   "key": "2026-12-22-le-voci-della-pietra-servillo-nelle-chiese-di-lo",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4664,
+    9.1846
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-22",
    "time": "20:00",
    "title": "Otello di Giuseppe Verdi",
    "venue": "Teatro alla Scala",
@@ -2853,7 +2791,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e119",
+   "id": "e113",
    "key": "2026-12-22-otello-di-giuseppe-verdi",
    "moods": [
     "emozionarmi"
@@ -2877,7 +2815,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e120",
+   "id": "e114",
    "key": "2026-12-22-la-storia-di-natale-con-maria-paiato",
    "moods": [
     "emozionarmi"
@@ -2892,6 +2830,32 @@
   },
   {
    "date": "2026-12-22",
+   "time": "20:30",
+   "title": "Milano Arte Musica: Sacrae Cantiones a Roma con Concerto Romano",
+   "venue": "Basilica di Santa Maria della Passione (via Conservatorio 16)",
+   "cat": "classica",
+   "desc": "L'ensemble di Alessandro Quarta esegue Carissimi, Foggia, Kapsberger e Frescobaldi: il Barocco romano per il concerto di Natale che chiude la rassegna. Biglietti su Happyticket.",
+   "url": "https://www.mentelocale.it/milano/146893-concerto-natale-sacrae-cantiones-roma.htm",
+   "free": false,
+   "tags": [
+    "chiese"
+   ],
+   "verify": false,
+   "title_en": "Milano Arte Musica: Sacred songs in Baroque Rome by Concerto Romano",
+   "desc_en": "Alessandro Quarta's ensemble sings Carissimi, Foggia, Kapsberger and Frescobaldi in a Roman Baroque Christmas concert closing the series. Tickets on Happyticket.",
+   "id": "e115",
+   "key": "2026-12-22-milano-arte-musica-sacrae-cantiones-a-roma-con-c",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4665,
+    9.2025
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-22",
    "time": "21:00",
    "title": "Una razza in estinzione: tributo a Giorgio Gaber",
    "venue": "Teatro Carcano (corso di Porta Romana 63)",
@@ -2901,7 +2865,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e121",
+   "id": "e116",
    "key": "2026-12-22-una-razza-in-estinzione-tributo-a-giorgio-gaber",
    "moods": [
     "emozionarmi"
@@ -2925,7 +2889,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e122",
+   "id": "e117",
    "key": "2026-12-22-black-ball-boogie",
    "moods": [
     "emozionarmi"
@@ -2949,7 +2913,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e123",
+   "id": "e118",
    "key": "2026-12-23-risate-senza-tempo-stanlio-e-olio-cineconcerto",
    "moods": [
     "bambini",
@@ -2974,7 +2938,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e124",
+   "id": "e119",
    "key": "2026-12-23-i-concerti-del-conservatorio-al-planetario",
    "moods": [
     "emozionarmi"
@@ -2997,8 +2961,8 @@
    "url": "https://www.teatroallascala.org/it/calendario.html",
    "free": null,
    "tags": [],
-   "verify": false,
-   "id": "e125",
+   "verify": true,
+   "id": "e120",
    "key": "2026-12-23-lo-schiaccianoci-di-nureyev",
    "moods": [
     "emozionarmi"
@@ -3022,7 +2986,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e126",
+   "id": "e121",
    "key": "2026-12-23-a-christmas-carol-il-musical",
    "moods": [
     "emozionarmi"
@@ -3036,6 +3000,30 @@
    "desc_en": "Dickens's A Christmas Carol as a holiday musical. In Italian."
   },
   {
+   "date": "2026-12-23",
+   "time": "",
+   "title": "Peter Pan, il musical",
+   "venue": "Teatro Arcimboldi (viale dell'Innovazione 20)",
+   "cat": "famiglie",
+   "desc": "Il musical di Peter Pan debutta per le feste all'Arcimboldi, in scena dal 23 dicembre al 10 gennaio.",
+   "url": "https://www.ilgiorno.it/cultura/classici-santi-e-favole-sorpresa-87e79bbd",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Peter Pan, the musical",
+   "desc_en": "The Peter Pan musical opens at the Arcimboldi for the holidays, running 23 December to 10 January. In Italian.",
+   "id": "e122",
+   "key": "2026-12-23-peter-pan-il-musical",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.5113,
+    9.2117
+   ],
+   "zona": "Fuori centro"
+  },
+  {
    "date": "2026-12-24",
    "time": "17:00",
    "title": "A Christmas Carol, il musical",
@@ -3046,7 +3034,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e127",
+   "id": "e123",
    "key": "2026-12-24-a-christmas-carol-il-musical",
    "moods": [
     "emozionarmi"
@@ -3070,7 +3058,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e128",
+   "id": "e124",
    "key": "2026-12-26-a-christmas-carol-il-musical",
    "moods": [
     "emozionarmi"
@@ -3086,6 +3074,30 @@
   {
    "date": "2026-12-26",
    "time": "21:00",
+   "title": "A Christmas Carol, il musical (replica serale)",
+   "venue": "Teatro Carcano (corso di Porta Romana 63)",
+   "cat": "famiglie",
+   "desc": "Seconda replica di Santo Stefano del musical da Dickens scritto e diretto da Melina Pellicano, con oltre 20 interpreti anche giovanissimi.",
+   "url": "https://www.mentelocale.it/milano/125185-a-christmas-carol-musical",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "A Christmas Carol, the musical (evening show)",
+   "desc_en": "Second Boxing Day performance of the Dickens musical written and directed by Melina Pellicano, with a cast of 20+ including young performers. In Italian.",
+   "id": "e125",
+   "key": "2026-12-26-a-christmas-carol-il-musical-replica-serale",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4547,
+    9.1966
+   ],
+   "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "21:00",
    "title": "Due cuori in chat, di Ray Cooney",
    "venue": "Teatro Martinitt (via Pitteri 58)",
    "cat": "comedy",
@@ -3094,7 +3106,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e129",
+   "id": "e126",
    "key": "2026-12-26-due-cuori-in-chat-di-ray-cooney",
    "moods": [
     "ridere"
@@ -3108,6 +3120,30 @@
    "desc_en": "A Ray Cooney comedy of errors, directed by Matteo Vacca, for the holidays. In Italian."
   },
   {
+   "date": "2026-12-26",
+   "time": "23:00",
+   "title": "Harlem Gospel Choir: Christmas show",
+   "venue": "Blue Note (via Borsieri 37)",
+   "cat": "jazz",
+   "desc": "Il celebre coro di Harlem nel concerto di Natale al Blue Note. Il set delle 20:30 risulta esaurito; il secondo set costa 36 euro online, 41 alla porta.",
+   "url": "https://www.eventimilano.it/concerti-gospel-natale-milano/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Harlem Gospel Choir: Christmas show",
+   "desc_en": "Harlem's famous choir in its Christmas show at Blue Note. The 20:30 set is sold out; the late set is €36 online, €41 at the door.",
+   "id": "e127",
+   "key": "2026-12-26-harlem-gospel-choir-christmas-show",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4877,
+    9.1878
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
    "date": "2026-12-27",
    "time": "15:00",
    "title": "A Christmas Carol, il musical",
@@ -3118,7 +3154,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e130",
+   "id": "e128",
    "key": "2026-12-27-a-christmas-carol-il-musical",
    "moods": [
     "emozionarmi"
@@ -3142,7 +3178,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e131",
+   "id": "e129",
    "key": "2026-12-27-qualcuno-ha-visto-babbo-natale",
    "moods": [
     "bambini",
@@ -3159,6 +3195,30 @@
   {
    "date": "2026-12-27",
    "time": "18:00",
+   "title": "A Christmas Carol, il musical (replica serale)",
+   "venue": "Teatro Carcano (corso di Porta Romana 63)",
+   "cat": "famiglie",
+   "desc": "Ultima replica del musical natalizio da Dickens: Scrooge e i tre spiriti nella versione di Melina Pellicano, musiche di Stefano Lori e Marco Caselle.",
+   "url": "https://www.mentelocale.it/milano/125185-a-christmas-carol-musical",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "A Christmas Carol, the musical (evening show)",
+   "desc_en": "Last performance of the Dickens Christmas musical: Scrooge and the three spirits, by Melina Pellicano, music by Stefano Lori and Marco Caselle. In Italian.",
+   "id": "e130",
+   "key": "2026-12-27-a-christmas-carol-il-musical-replica-serale",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4547,
+    9.1966
+   ],
+   "zona": "Porta Romana · Vittoria"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "18:00",
    "title": "Due cuori in chat, di Ray Cooney",
    "venue": "Teatro Martinitt (via Pitteri 58)",
    "cat": "comedy",
@@ -3167,7 +3227,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e132",
+   "id": "e131",
    "key": "2026-12-27-due-cuori-in-chat-di-ray-cooney",
    "moods": [
     "ridere"
@@ -3179,6 +3239,449 @@
    "zona": "Fuori centro",
    "title_en": "Two Hearts in Chat, by Ray Cooney",
    "desc_en": "A Ray Cooney comedy of errors, directed by Matteo Vacca, for the holidays. In Italian."
+  },
+  {
+   "date": "2026-12-27",
+   "time": "20:00",
+   "title": "Candlelight: Queen vs ABBA",
+   "venue": "Casa Cardinale Ildefonso Schuster (via Sant'Antonio 5)",
+   "cat": "classica",
+   "desc": "Quartetto d'archi a lume di candela con gli arrangiamenti delle hit dei Queen e degli ABBA. Alle 21:45 tributo ai Coldplay; biglietti su Fever da circa 25 euro.",
+   "url": "https://moveo.telepass.com/concerti-candlelight-milano-dicembre-2026/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Candlelight: Queen vs ABBA",
+   "desc_en": "A string quartet plays Queen and ABBA hits by candlelight. Coldplay tribute at 21:45; Fever tickets from about €25.",
+   "id": "e132",
+   "key": "2026-12-27-candlelight-queen-vs-abba",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4598,
+    9.1938
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "22:30",
+   "title": "Harlem Gospel Choir: Christmas show",
+   "venue": "Blue Note (via Borsieri 37)",
+   "cat": "jazz",
+   "desc": "Il celebre coro di Harlem nel concerto di Natale al Blue Note: entrambi i set (20:30 e 22:30) risultano esauriti.",
+   "url": "https://www.eventimilano.it/concerti-gospel-natale-milano/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Harlem Gospel Choir: Christmas show",
+   "desc_en": "Harlem's famous choir in its Christmas show at Blue Note: both sets (20:30 and 22:30) are reported sold out.",
+   "status": "esaurito",
+   "id": "e133",
+   "key": "2026-12-27-harlem-gospel-choir-christmas-show",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4877,
+    9.1878
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "",
+   "title": "La lampada di Aladino, marionette della Compagnia Carlo Colla & Figli",
+   "venue": "Piccolo Teatro Grassi (via Rovello 2)",
+   "cat": "famiglie",
+   "desc": "La fiaba delle Mille e una notte raccontata con le storiche marionette a fili dei Colla, in scena per le feste fino al 6 gennaio. Da 22 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Aladdin's Lamp, Carlo Colla & Figli string puppets",
+   "desc_en": "The Arabian Nights tale told with the historic Colla string marionettes, running through 6 January. From €22. In Italian.",
+   "id": "e134",
+   "key": "2026-12-27-la-lampada-di-aladino-marionette-della-compagnia",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4664,
+    9.1846
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "22:30",
+   "title": "Harlem Gospel Choir: Christmas show",
+   "venue": "Blue Note (via Borsieri 37)",
+   "cat": "jazz",
+   "desc": "Il celebre coro di Harlem nel concerto di Natale al Blue Note. Il set delle 20:30 risulta esaurito; il secondo set costa 36 euro online, 41 alla porta.",
+   "url": "https://www.eventimilano.it/concerti-gospel-natale-milano/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Harlem Gospel Choir: Christmas show",
+   "desc_en": "Harlem's famous choir in its Christmas show at Blue Note. The 20:30 set is sold out; the late set is €36 online, €41 at the door.",
+   "id": "e135",
+   "key": "2026-12-28-harlem-gospel-choir-christmas-show",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4877,
+    9.1878
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:00",
+   "title": "Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Milano",
+   "venue": "Auditorium di Milano (largo Mahler)",
+   "cat": "classica",
+   "desc": "Case Scaglione dirige Orchestra e Coro Sinfonico di Milano nella Nona Sinfonia, con Fiorani, Verrecchia, Mancini e Ravizza. Platea 52 euro, galleria 42, ridotti under 35.",
+   "url": "https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA%20DI%20MILANO%20-%20EVENTI%20DICEMBRE-GENNAIO.pdf",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "New Year Concert: Beethoven's Ninth with the Sinfonica di Milano",
+   "desc_en": "Case Scaglione conducts the Milan Symphony Orchestra and Chorus in Beethoven's Ninth with Fiorani, Verrecchia, Mancini and Ravizza. Stalls €52, gallery €42, under-35 discounts.",
+   "id": "e136",
+   "key": "2026-12-29-concerto-di-capodanno-la-nona-di-beethoven-con-l",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.447,
+    9.1745
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:30",
+   "title": "Tape, di Stephen Belber",
+   "venue": "Teatro Filodrammatici (piazza Paolo Ferrari 6)",
+   "cat": "teatro",
+   "desc": "In una stanza di motel tre ex compagni di liceo si contendono la verità su una vecchia notte ambigua. Regia di Bruno Fornasari, 60 minuti. Intero 25 €, ridotti da 9 €.",
+   "url": "https://www.mentelocale.it/milano/150342-le-feste-al-teatro-filodrammatici-di-milano-tape-di-stephen-belber-fino-alla-notte-di-capodanno.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Tape, by Stephen Belber",
+   "desc_en": "In a motel room three former high-school friends fight over the truth of an ambiguous night years ago. Directed by Bruno Fornasari, 60 min. From €9 to €25. In Italian.",
+   "id": "e137",
+   "key": "2026-12-29-tape-di-stephen-belber",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4677,
+    9.188
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "21:00",
+   "title": "Due cuori in chat, di Ray Cooney",
+   "venue": "Teatro Martinitt (via Pitteri 58)",
+   "cat": "teatro",
+   "desc": "Commedia degli equivoci di Ray Cooney diretta da Matteo Vacca, tra doppie vite e incontri online. Platea 26 €, galleria 22 €.",
+   "url": "https://www.unibocconi.it/sites/default/files/media/attachments/Teatro%20Martinitt%20locandina%2026-27.pdf",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Two Hearts in a Chat, by Ray Cooney",
+   "desc_en": "A Ray Cooney farce directed by Matteo Vacca, full of double lives and online encounters. Stalls €26, gallery €22. In Italian.",
+   "id": "e138",
+   "key": "2026-12-29-due-cuori-in-chat-di-ray-cooney",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.4838,
+    9.2445
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "22:30",
+   "title": "Harlem Gospel Choir: Christmas show",
+   "venue": "Blue Note (via Borsieri 37)",
+   "cat": "jazz",
+   "desc": "Il celebre coro di Harlem nel concerto di Natale al Blue Note. Il set delle 20:30 risulta esaurito; il secondo set costa 36 euro online, 41 alla porta.",
+   "url": "https://www.eventimilano.it/concerti-gospel-natale-milano/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Harlem Gospel Choir: Christmas show",
+   "desc_en": "Harlem's famous choir in its Christmas show at Blue Note. The 20:30 set is sold out; the late set is €36 online, €41 at the door.",
+   "id": "e139",
+   "key": "2026-12-29-harlem-gospel-choir-christmas-show",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4877,
+    9.1878
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "La lampada di Aladino, marionette della Compagnia Carlo Colla & Figli",
+   "venue": "Piccolo Teatro Grassi (via Rovello 2)",
+   "cat": "famiglie",
+   "desc": "La fiaba delle Mille e una notte raccontata con le storiche marionette a fili dei Colla, in scena per le feste fino al 6 gennaio. Da 22 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Aladdin's Lamp, Carlo Colla & Figli string puppets",
+   "desc_en": "The Arabian Nights tale told with the historic Colla string marionettes, running through 6 January. From €22. In Italian.",
+   "id": "e140",
+   "key": "2026-12-29-la-lampada-di-aladino-marionette-della-compagnia",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4664,
+    9.1846
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "La noce d'Alfonse, Cirque Alfonse",
+   "venue": "Piccolo Teatro Strehler (largo Greppi 1)",
+   "cat": "famiglie",
+   "desc": "Il collettivo circense del Québec porta in scena una festa di nozze fatta di acrobazie e musica dal vivo, fino al 10 gennaio. Da 21 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": true,
+   "title_en": "La Noce d'Alfonse, Cirque Alfonse",
+   "desc_en": "The Quebec circus collective stages a wedding party of acrobatics and live music, running to 10 January. From €21.",
+   "id": "e141",
+   "key": "2026-12-29-la-noce-d-alfonse-cirque-alfonse",
+   "moods": [
+    "bambini",
+    "gente"
+   ],
+   "geo": [
+    45.4723,
+    9.1824
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "Un marito ideale, di Oscar Wilde",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "La commedia di Wilde sul politico irreprensibile ricattato per un vecchio segreto, nella regia di Bruni e Frongia (Elfo con LAC Lugano). In scena fino al 6 gennaio.",
+   "url": "https://invitoateatro.elfo.org/list/events",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "An Ideal Husband, by Oscar Wilde",
+   "desc_en": "Wilde's comedy about a model politician blackmailed over an old secret, directed by Bruni and Frongia (Elfo with LAC Lugano). Runs to 6 January. In Italian.",
+   "id": "e142",
+   "key": "2026-12-29-un-marito-ideale-di-oscar-wilde",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "19:30",
+   "title": "Tape, di Stephen Belber",
+   "venue": "Teatro Filodrammatici (piazza Paolo Ferrari 6)",
+   "cat": "teatro",
+   "desc": "In una stanza di motel tre ex compagni di liceo si contendono la verità su una vecchia notte ambigua. Regia di Bruno Fornasari, 60 minuti. Intero 25 €, ridotti da 9 €.",
+   "url": "https://www.mentelocale.it/milano/150342-le-feste-al-teatro-filodrammatici-di-milano-tape-di-stephen-belber-fino-alla-notte-di-capodanno.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Tape, by Stephen Belber",
+   "desc_en": "In a motel room three former high-school friends fight over the truth of an ambiguous night years ago. Directed by Bruno Fornasari, 60 min. From €9 to €25. In Italian.",
+   "id": "e143",
+   "key": "2026-12-30-tape-di-stephen-belber",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4677,
+    9.188
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:00",
+   "title": "Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Milano",
+   "venue": "Auditorium di Milano (largo Mahler)",
+   "cat": "classica",
+   "desc": "Case Scaglione dirige Orchestra e Coro Sinfonico di Milano nella Nona Sinfonia, con Fiorani, Verrecchia, Mancini e Ravizza. Platea 52 euro, galleria 42, ridotti under 35.",
+   "url": "https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA%20DI%20MILANO%20-%20EVENTI%20DICEMBRE-GENNAIO.pdf",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "New Year Concert: Beethoven's Ninth with the Sinfonica di Milano",
+   "desc_en": "Case Scaglione conducts the Milan Symphony Orchestra and Chorus in Beethoven's Ninth with Fiorani, Verrecchia, Mancini and Ravizza. Stalls €52, gallery €42, under-35 discounts.",
+   "id": "e144",
+   "key": "2026-12-30-concerto-di-capodanno-la-nona-di-beethoven-con-l",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.447,
+    9.1745
+   ],
+   "zona": "Navigli · Tortona · S. Ambrogio"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "21:00",
+   "title": "Due cuori in chat, di Ray Cooney",
+   "venue": "Teatro Martinitt (via Pitteri 58)",
+   "cat": "teatro",
+   "desc": "Commedia degli equivoci di Ray Cooney diretta da Matteo Vacca, tra doppie vite e incontri online. Platea 26 €, galleria 22 €.",
+   "url": "https://www.unibocconi.it/sites/default/files/media/attachments/Teatro%20Martinitt%20locandina%2026-27.pdf",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Two Hearts in a Chat, by Ray Cooney",
+   "desc_en": "A Ray Cooney farce directed by Matteo Vacca, full of double lives and online encounters. Stalls €26, gallery €22. In Italian.",
+   "id": "e145",
+   "key": "2026-12-30-due-cuori-in-chat-di-ray-cooney",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.4838,
+    9.2445
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "22:30",
+   "title": "Harlem Gospel Choir: Christmas show",
+   "venue": "Blue Note (via Borsieri 37)",
+   "cat": "jazz",
+   "desc": "Il celebre coro di Harlem nel concerto di Natale al Blue Note. Il set delle 20:30 risulta esaurito; il secondo set costa 36 euro online, 41 alla porta.",
+   "url": "https://www.eventimilano.it/concerti-gospel-natale-milano/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Harlem Gospel Choir: Christmas show",
+   "desc_en": "Harlem's famous choir in its Christmas show at Blue Note. The 20:30 set is sold out; the late set is €36 online, €41 at the door.",
+   "id": "e146",
+   "key": "2026-12-30-harlem-gospel-choir-christmas-show",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4877,
+    9.1878
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "La lampada di Aladino, marionette della Compagnia Carlo Colla & Figli",
+   "venue": "Piccolo Teatro Grassi (via Rovello 2)",
+   "cat": "famiglie",
+   "desc": "La fiaba delle Mille e una notte raccontata con le storiche marionette a fili dei Colla, in scena per le feste fino al 6 gennaio. Da 22 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Aladdin's Lamp, Carlo Colla & Figli string puppets",
+   "desc_en": "The Arabian Nights tale told with the historic Colla string marionettes, running through 6 January. From €22. In Italian.",
+   "id": "e147",
+   "key": "2026-12-30-la-lampada-di-aladino-marionette-della-compagnia",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.4664,
+    9.1846
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "La noce d'Alfonse, Cirque Alfonse",
+   "venue": "Piccolo Teatro Strehler (largo Greppi 1)",
+   "cat": "famiglie",
+   "desc": "Il collettivo circense del Québec porta in scena una festa di nozze fatta di acrobazie e musica dal vivo, fino al 10 gennaio. Da 21 €.",
+   "url": "https://www.piccoloteatro.org/en/node/198984",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "La Noce d'Alfonse, Cirque Alfonse",
+   "desc_en": "The Quebec circus collective stages a wedding party of acrobatics and live music, running to 10 January. From €21.",
+   "id": "e148",
+   "key": "2026-12-30-la-noce-d-alfonse-cirque-alfonse",
+   "moods": [
+    "bambini",
+    "gente"
+   ],
+   "geo": [
+    45.4723,
+    9.1824
+   ],
+   "zona": "Brera · Garibaldi · Isola"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "Un marito ideale, di Oscar Wilde",
+   "venue": "Teatro Elfo Puccini, Sala Shakespeare (corso Buenos Aires 33)",
+   "cat": "teatro",
+   "desc": "La commedia di Wilde sul politico irreprensibile ricattato per un vecchio segreto, nella regia di Bruni e Frongia (Elfo con LAC Lugano). In scena fino al 6 gennaio.",
+   "url": "https://invitoateatro.elfo.org/list/events",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "An Ideal Husband, by Oscar Wilde",
+   "desc_en": "Wilde's comedy about a model politician blackmailed over an old secret, directed by Bruni and Frongia (Elfo with LAC Lugano). Runs to 6 January. In Italian.",
+   "id": "e149",
+   "key": "2026-12-30-un-marito-ideale-di-oscar-wilde",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.479,
+    9.2105
+   ],
+   "zona": "Porta Venezia · Città Studi"
   }
  ],
  "mostre": [

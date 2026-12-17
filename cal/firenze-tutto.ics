@@ -25,176 +25,37 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-14-giuliano-poletti-il-ministro-con-la-falce@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T173000
-DTEND;TZID=Europe/Rome:20261214T193000
-SUMMARY:Giuliano Poletti: Il ministro con la falce
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
- trozzi)
-DESCRIPTION:Presentazione del libro di Poletti e Guicciardini sulla storia 
- della cooperazione\, con Riccardo Nencini e Giovanni Cipriani. https://www
- .vieusseux.it/eventi/
-URL:https://www.vieusseux.it/eventi/
-CATEGORIES:Arte e storia
+UID:2026-12-17-una-parte-per-il-tutto-performance-di-danza-nell@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T160000
+DTEND;TZID=Europe/Rome:20261217T180000
+SUMMARY:Una parte per il tutto: performance di danza nella mostra Broken
+LOCATION:Palazzo Strozzi (piazza degli Strozzi)
+DESCRIPTION:Performance di danza che attraversa le sale della mostra Broken
+ . Il potere del frammento\, tra sculture spezzate e frammenti. https://ma.
+ to/venue/palazzostrozzi
+URL:https://ma.to/venue/palazzostrozzi
+CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-14-jonathan-canini-te-lo-giuro-sul-tuo-ex@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T210000
-DTEND;TZID=Europe/Rome:20261214T230000
-SUMMARY:Jonathan Canini: Te lo giuro sul tuo ex
-LOCATION:Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Il nuovo spettacolo comico di Jonathan Canini. Da 17 euro. http
- s://www.ticketone.it/city/firenze-220/teatro-58/stand-up-comedy-3037/
-URL:https://www.ticketone.it/city/firenze-220/teatro-58/stand-up-comedy-303
- 7/
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15-roberto-cotroneo-presenta-umberto@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T173000
-DTEND;TZID=Europe/Rome:20261215T193000
-SUMMARY:Roberto Cotroneo presenta Umberto
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
- trozzi)
-DESCRIPTION:Lo scrittore dialoga con Nicola Turi sul suo nuovo libro. https
- ://www.vieusseux.it/eventi/
-URL:https://www.vieusseux.it/eventi/
+UID:2026-12-17-parlando-di-opera-les-contes-d-hoffmann-con-marc@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T163000
+DTEND;TZID=Europe/Rome:20261217T183000
+SUMMARY:Parlando di opera: Les contes d'Hoffmann con Marco Mangani
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:Incontro di introduzione all'opera di Offenbach in scena al Mag
+ gio\, guidato dal musicologo Marco Mangani. Ingresso libero fino a esaurim
+ ento posti. https://www.maggiofiorentino.com/en/events/les-contes-dhoffman
+ n
+URL:https://www.maggiofiorentino.com/en/events/les-contes-dhoffmann
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-15-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T203000
-DTEND;TZID=Europe/Rome:20261215T223000
-SUMMARY:Piero Pelù: Profumo d'inferno\, i diari di Kurt Cobain
-LOCATION:Teatro della Pergola (via della Pergola 18)
-DESCRIPTION:Per chi ha avuto vent'anni con i Nirvana e si chiede ancora che
-  cosa resti di quella rabbia. Debutto teatrale di Pelù: i diari di Cobain
-  detti in prima persona\, tra musica e parola. https://www.mentelocale.it/
- firenze/137766-profumo-inferno.htm
-URL:https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15-jonathan-canini-te-lo-giuro-sul-tuo-ex@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T210000
-DTEND;TZID=Europe/Rome:20261215T230000
-SUMMARY:Jonathan Canini: Te lo giuro sul tuo ex
-LOCATION:Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Il nuovo spettacolo comico di Jonathan Canini. Da 17 euro. http
- s://www.ticketone.it/city/firenze-220/teatro-58/stand-up-comedy-3037/
-URL:https://www.ticketone.it/city/firenze-220/teatro-58/stand-up-comedy-303
- 7/
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-death-cafe-al-conventino@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T100000
-DTEND;TZID=Europe/Rome:20261216T120000
-SUMMARY:Death Cafe al Conventino
-LOCATION:Il Conventino Caffè Letterario (via Giano della Bella 20)
-DESCRIPTION:Un caffè per parlare di morte e di lutto\, ascoltare e condivi
- dere esperienze\, guidato da Lucy De Fazio. Ogni terzo mercoledì del mese
- \, prenotazione su WhatsApp al 329 6049911. https://ma.to/event/death-cafe
- -al-conventino-16-dec-2026
-URL:https://ma.to/event/death-cafe-al-conventino-16-dec-2026
-CATEGORIES:Psiche e salute
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-conversazioni-musicali-i-racconti-di-hoffmann-di@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T163000
-DTEND;TZID=Europe/Rome:20261216T183000
-SUMMARY:Conversazioni musicali: I racconti di Hoffmann di Offenbach
-LOCATION:Biblioteca Mario Luzi (via Ugo Schiff 8)
-DESCRIPTION:Guida all'opera in scena al Maggio dal 20 dicembre\, con gli Am
- ici del Teatro del Maggio. Gratuito\, prenotazione consigliata. https://qu
- artieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-biblioteche-del-qu
- artiere-2
-URL:https://quartieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-bibli
- oteche-del-quartiere-2
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-grazia-deledda-a-cento-anni-dal-nobel@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T173000
-DTEND;TZID=Europe/Rome:20261216T193000
-SUMMARY:Grazia Deledda a cento anni dal Nobel
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
- trozzi)
-DESCRIPTION:Daniela Brogi e Dino Manca rileggono la scrittrice sarda\, Nobe
- l nel 1926. Ingresso libero. https://www.vieusseux.it/eventi/
-URL:https://www.vieusseux.it/eventi/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-ricostruire-il-passato-visita-speciale-alla-most@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T180000
-DTEND;TZID=Europe/Rome:20261216T200000
-SUMMARY:Ricostruire il passato: visita speciale alla mostra Broken
-LOCATION:Palazzo Strozzi (piazza degli Strozzi)
-DESCRIPTION:Ultima visita speciale alla mostra sul frammento nella scultura
- . Gratis per i residenti della Città Metropolitana\, prenotazione obbliga
- toria. https://www.palazzostrozzi.org/evento/ricostruire-il-passato/
-URL:https://www.palazzostrozzi.org/evento/ricostruire-il-passato/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T190000
-DTEND;TZID=Europe/Rome:20261216T210000
-SUMMARY:Piero Pelù: Profumo d'inferno\, i diari di Kurt Cobain
-LOCATION:Teatro della Pergola (via della Pergola 18)
-DESCRIPTION:Seconda serata del debutto teatrale di Pelù sui diari di Cobai
- n. https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
-URL:https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-canto-gregoriano-a-santa-croce-christus-natus-es@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T203000
-DTEND;TZID=Europe/Rome:20261216T223000
-SUMMARY:Canto gregoriano a Santa Croce: Christus natus est nobis
-LOCATION:Basilica di Santa Croce (piazza Santa Croce 16)
-DESCRIPTION:Il Coro Viri Galilaei diretto da Enzo Ventroni canta vespri e b
- rani natalizi gregoriani. Ingresso libero fino a esaurimento posti\, poco 
- meno di un'ora. https://www.destinationflorence.com/it/eventi/canto-gregor
- iano-nella-basilica-di-santa-croce-coro-viri-galilaei
-URL:https://www.destinationflorence.com/it/eventi/canto-gregoriano-nella-ba
- silica-di-santa-croce-coro-viri-galilaei
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-padre-guidalberto-bormolini-il-fuoco-delle-passi@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T210000
-DTEND;TZID=Europe/Rome:20261216T230000
-SUMMARY:Padre Guidalberto Bormolini: Il fuoco delle passioni
-LOCATION:Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Per chi sente che le proprie passioni lo trascinano e cerca un 
- modo per abitarle invece di subirle. Il monaco e tanatologo porta in teatr
- o una riflessione su desideri e passioni. https://www.teatropuccini.it/
-URL:https://www.teatropuccini.it/
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-i-tempieri-di-firenze-i-templari-in-citta@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T170000
 DTEND;TZID=Europe/Rome:20261217T190000
 SUMMARY:I Tempieri di Firenze: i Templari in città
@@ -209,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-raccontare-il-racconto-sandro-lombardi-legge-dar@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T173000
 DTEND;TZID=Europe/Rome:20261217T193000
 SUMMARY:Raccontare il racconto: Sandro Lombardi legge Dario Fo
@@ -222,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-lodo-guenzi-in-morte-accidentale-di-un-anarchico@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Lodo Guenzi in Morte accidentale di un anarchico
@@ -233,9 +94,52 @@ URL:https://www.teatropuccini.it/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-i-leoni-in-palazzo-e-in-citta@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T170000
+DTEND;TZID=Europe/Rome:20261218T190000
+SUMMARY:I leoni in palazzo e in città
+LOCATION:Palazzo Vecchio\, Sala dei Gigli (piazza della Signoria)
+DESCRIPTION:Conferenza dei curatori Carlo Francini e Valentina Zucchi sul s
+ ignificato civico del leone per Firenze\, legata alla mostra I leoni di Fi
+ renze. Gratuita\, prenotazione 055 0541450. https://ma.to/event/i-leoni-in
+ -palazzo-e-in-citta-18-dec-2026
+URL:https://ma.to/event/i-leoni-in-palazzo-e-in-citta-18-dec-2026
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-candlelight-i-classici-del-natale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T193000
+DTEND;TZID=Europe/Rome:20261218T213000
+SUMMARY:Candlelight: I classici del Natale
+LOCATION:Sala Vanni (piazza del Carmine 14)
+DESCRIPTION:Brani natalizi e classici (Schiaccianoci\, Clair de lune\, Ave 
+ Maria di Schubert) per archi a lume di candela\; repliche alle 21:30\, da 
+ 27 €. https://www.mentelocale.it/firenze/143255-candlelight-classici-nat
+ ale-concerto-natalizio-luce-delle-candele
+URL:https://www.mentelocale.it/firenze/143255-candlelight-classici-natale-c
+ oncerto-natalizio-luce-delle-candele
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-amelie-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T204500
+DTEND;TZID=Europe/Rome:20261218T224500
+SUMMARY:Amélie\, il musical
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Musical tratto dal film di Jeunet\, con Giulia Ottonello nel ru
+ olo di Amélie e 14 interpreti\; regia e coreografie di Eugenio Contenti. 
+ Biglietti 20-55 €. https://www.teatroverdifirenze.it/programma/amelie-il
+ -musical/
+URL:https://www.teatroverdifirenze.it/programma/amelie-il-musical/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-federica-camba-e-gianluca-fubelli-io-marte-tu-me@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Federica Camba e Gianluca Fubelli: Io marte tu mercole R-Evolution
@@ -247,7 +151,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-ape-regina-una-giornata-per-molly-bloom@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T213000
 DTEND;TZID=Europe/Rome:20261218T233000
 SUMMARY:Ape Regina\, una giornata per Molly Bloom
@@ -258,8 +162,35 @@ URL:https://www.teatropuccini.it/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-sculture-senza-tempo-talk-degli-studenti-su-mark@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T150000
+DTEND;TZID=Europe/Rome:20261219T170000
+SUMMARY:Sculture senza tempo: talk degli studenti su Mark Manders
+LOCATION:Palazzo Strozzi (piazza degli Strozzi)
+DESCRIPTION:Studenti dell'Accademia di Belle Arti e dell'Università di Fir
+ enze raccontano la Tilted Head di Mark Manders nel cortile\, dalle 15 alle
+  18. Gratuito\, senza prenotazione. https://ma.to/venue/palazzostrozzi
+URL:https://ma.to/venue/palazzostrozzi
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-il-canto-di-natale-i-pinguini-theater@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T170000
+DTEND;TZID=Europe/Rome:20261219T190000
+SUMMARY:Il canto di Natale - I Pinguini Theater
+LOCATION:Teatro La Lucciola\, Sesto Fiorentino (piazza IV Novembre 55)
+DESCRIPTION:Pietro Venè racconta Scrooge con pupazzi e figure di legno e s
+ toffa: versione per famiglie del Canto di Natale\, dai 1 anno. Biglietti 8
+ -12 €. https://iltaccodibacco.it/toscana/eventi/332522.html
+URL:https://iltaccodibacco.it/toscana/eventi/332522.html
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-daniele-gatti-dirige-elias-di-mendelssohn@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Daniele Gatti dirige Elias di Mendelssohn
@@ -270,8 +201,22 @@ URL:https://www.maggiofiorentino.com/calendario/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-don-chisciotte-con-le-marionette@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T180000
+DTEND;TZID=Europe/Rome:20261219T200000
+SUMMARY:Don Chisciotte con le marionette
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Le marionette della Compagnia Carlo Colla & Figli in un Don Chi
+ sciotte da un manoscritto inedito dell'archivio di famiglia\; dai 6 anni. 
+ 20 €\, under 14 13 €. https://www.teatrodellatoscana.it/it/evento/spet
+ tacolo/donchisciotte
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/donchisciotte
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-paolo-borzacchiello-usa-il-cervello@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Paolo Borzacchiello: Usa il cervello
@@ -282,21 +227,22 @@ URL:https://www.teatropuccini.it/
 CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-don-chisciotte-con-le-marionette@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Don Chisciotte con le marionette
-LOCATION:Teatro della Pergola (via della Pergola 18)
-DESCRIPTION:Spettacolo di marionette da un copione d'archivio mai messo in 
- scena: Sancio è Gerolamo\, la maschera milanese. Orario da verificare. ht
- tps://www.mentelocale.it/firenze/130838-don-chisciotte.htm
-URL:https://www.mentelocale.it/firenze/130838-don-chisciotte.htm
-CATEGORIES:Famiglie
+UID:2026-12-19-amelie-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T204500
+DTEND;TZID=Europe/Rome:20261219T224500
+SUMMARY:Amélie\, il musical
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Musical tratto dal film di Jeunet\, con Giulia Ottonello nel ru
+ olo di Amélie e 14 interpreti\; regia e coreografie di Eugenio Contenti. 
+ Biglietti 20-55 €. https://www.teatroverdifirenze.it/programma/amelie-il
+ -musical/
+URL:https://www.teatroverdifirenze.it/programma/amelie-il-musical/
+CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-astrolabio@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T113000
 DTEND;TZID=Europe/Rome:20261220T133000
 SUMMARY:Concerto Astrolabio
@@ -307,8 +253,36 @@ URL:https://www.maggiofiorentino.com/calendario/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-don-chisciotte-con-le-marionette@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T163000
+DTEND;TZID=Europe/Rome:20261220T183000
+SUMMARY:Don Chisciotte con le marionette
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Le marionette della Compagnia Carlo Colla & Figli in un Don Chi
+ sciotte da un manoscritto inedito dell'archivio di famiglia\; dai 6 anni. 
+ 20 €\, under 14 13 €. https://www.teatrodellatoscana.it/it/evento/spet
+ tacolo/donchisciotte
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/donchisciotte
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-amelie-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T164500
+DTEND;TZID=Europe/Rome:20261220T184500
+SUMMARY:Amélie\, il musical
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Musical tratto dal film di Jeunet\, con Giulia Ottonello nel ru
+ olo di Amélie e 14 interpreti\; regia e coreografie di Eugenio Contenti. 
+ Biglietti 20-55 €. https://www.teatroverdifirenze.it/programma/amelie-il
+ -musical/
+URL:https://www.teatroverdifirenze.it/programma/amelie-il-musical/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Les contes d'Hoffmann di Offenbach
@@ -319,21 +293,109 @@ URL:https://www.maggiofiorentino.com/calendario/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-don-chisciotte-con-le-marionette@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+UID:2026-12-20-christmas-rock-con-stef-burns-fede-poggipollini-@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T210000
+DTEND;TZID=Europe/Rome:20261220T230000
+SUMMARY:Christmas Rock con Stef Burns\, Fede Poggipollini e Giuseppe Scarpa
+ to
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Serata rock natalizia con tre chitarristi storici della scena i
+ taliana\, da Vasco a Ligabue a Bennato. https://www.teatropuccini.it/chris
+ tmas-rock-2026/
+URL:https://www.teatropuccini.it/christmas-rock-2026/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-cielo-di-babbo-natale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:Don Chisciotte con le marionette
-LOCATION:Teatro della Pergola (via della Pergola 18)
-DESCRIPTION:Seconda recita dello spettacolo di marionette. Orario da verifi
- care. https://www.mentelocale.it/firenze/130838-don-chisciotte.htm
-URL:https://www.mentelocale.it/firenze/130838-don-chisciotte.htm
+SUMMARY:Il Cielo di Babbo Natale
+LOCATION:Fondazione Scienza e Tecnica\, Planetario (via Giusti 29)
+DESCRIPTION:Spettacolo al planetario per bambini: dove si trova la casa di 
+ Babbo Natale? Il segreto è scritto tra le stelle. Biglietti online. https
+ ://www.mentelocale.it/firenze/136446-cielo-babbo-natale.htm
+URL:https://www.mentelocale.it/firenze/136446-cielo-babbo-natale.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-musei-in-musica-concerto-diffuso-a-palazzo-vecch@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Musei in musica: Concerto diffuso a Palazzo Vecchio
+LOCATION:Palazzo Vecchio (piazza della Signoria)
+DESCRIPTION:Appuntamento finale di Musei in musica: musicisti disposti nell
+ e sale del museo\, tra musica e storia. Prenotazione 055 0541450. https://
+ ma.to/event/concerto-diffuso-palazzo-vecchio-20-dec-2026
+URL:https://ma.to/event/concerto-diffuso-palazzo-vecchio-20-dec-2026
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-vinicio-capossela-e-morte-non-avra-dominio@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T204500
+DTEND;TZID=Europe/Rome:20261221T224500
+SUMMARY:Vinicio Capossela: E morte non avrà dominio
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Capossela porta a Firenze il nuovo tour teatrale tra canzone d'
+ autore\, rock e world. Biglietti 27-60 €. https://www.teatroverdifirenze
+ .it/programma/vinicio-capossela-4/
+URL:https://www.teatroverdifirenze.it/programma/vinicio-capossela-4/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-professori-dell-orchestra-del-maggio-da-jobim-a-@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T211500
+DTEND;TZID=Europe/Rome:20261221T231500
+SUMMARY:Professori dell'Orchestra del Maggio: da Jobim a Cole Porter
+LOCATION:Teatro Manzoni\, Calenzano (via Mascagni 18)
+DESCRIPTION:Quintetto di musicisti del Maggio tra bossa nova e standard jaz
+ z (Jobim\, Cole Porter\, Bruno Martino). Ingresso libero con prenotazione 
+ via email. https://www.maggiofiorentino.com/en/events/professori-dellorche
+ stra-del-maggio-calenzano-dicembre
+URL:https://www.maggiofiorentino.com/en/events/professori-dellorchestra-del
+ -maggio-calenzano-dicembre
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-canti-di-natale-fantastici-presentazione-con-giu@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261222T170000
+DTEND;TZID=Europe/Rome:20261222T190000
+SUMMARY:Canti di Natale fantastici: presentazione con Giulia Pratelli
+LOCATION:Biblioteca Mario Luzi (via Ugo Schiff 8)
+DESCRIPTION:Presentazione del libro di Giulia Pratelli nell'ambito del Nata
+ le al Quartiere 2. https://www.radiocittafujiko.it/eventi-a-firenze-dal-21
+ -al-27-dicembre-2026/
+URL:https://www.radiocittafujiko.it/eventi-a-firenze-dal-21-al-27-dicembre-
+ 2026/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-il-natale-del-grinch@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261223T154500
+DTEND;TZID=Europe/Rome:20261223T174500
+SUMMARY:Il Natale del Grinch
+LOCATION:Teatro di Cestello (piazza di Cestello 4)
+DESCRIPTION:Spettacolo natalizio per bambini e famiglie ispirato al Grinch.
+  Biglietti su TicketOne. https://www.ticketone.it/event/il-natale-del-grin
+ ch-teatro-di-cestello-22159341/
+URL:https://www.ticketone.it/event/il-natale-del-grinch-teatro-di-cestello-
+ 22159341/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-gianandrea-noseda-lo-schiaccianoci-in-forma-di-c@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261223T200000
 DTEND;TZID=Europe/Rome:20261223T220000
 SUMMARY:Gianandrea Noseda: Lo schiaccianoci in forma di concerto
@@ -344,8 +406,55 @@ URL:https://www.maggiofiorentino.com/calendario/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-il-telescopio-spaziale-james-webb@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Il Telescopio Spaziale James Webb
+LOCATION:Fondazione Scienza e Tecnica\, Planetario (via Giusti 29)
+DESCRIPTION:Spettacolo al planetario dedicato alle immagini e alle scoperte
+  del telescopio spaziale James Webb. https://www.mentelocale.it/firenze/13
+ 6447-telescopio-spaziale-james-webb.htm
+URL:https://www.mentelocale.it/firenze/136447-telescopio-spaziale-james-web
+ b.htm
+CATEGORIES:Scienza
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-ort-concerto-di-natale-diretto-da-diego-ceretta@acculturiamo
+ ci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261224T170000
+DTEND;TZID=Europe/Rome:20261224T190000
+SUMMARY:ORT: Concerto di Natale diretto da Diego Ceretta
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Per chi vuole una vigilia con la musica prima della cena L'Orch
+ estra della Toscana con Diego Ceretta: corali di Bach orchestrati da Respi
+ ghi\, Variazioni su Haydn di Brahms\, Sinfonia Primavera di Schumann. 5-22
+  €. https://www.orchestradellatoscana.it/en/eventi/christmas-concert-flo
+ rence-24dicembre2026-eng/
+URL:https://www.orchestradellatoscana.it/en/eventi/christmas-concert-floren
+ ce-24dicembre2026-eng/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-paolo-ruffini-din-don-down-alla-ricerca-di-d-io@acculturiamo
+ ci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261226T164500
+DTEND;TZID=Europe/Rome:20261226T184500
+SUMMARY:Paolo Ruffini: Din Don Down - Alla ricerca di (D)io
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Paolo Ruffini con la Compagnia Mayor Von Frinzius\, attori con 
+ disabilità\, in un rito comico e poetico sull'idea di Dio. Repliche 16:45
+  e 20:45\; 27-44 €. https://www.teatroverdifirenze.it/programma/din-don-
+ down-alla-ricerca-di-dio-2/
+URL:https://www.teatroverdifirenze.it/programma/din-don-down-alla-ricerca-d
+ i-dio-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-pimpa-il-musical-a-pois@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261226T164500
 DTEND;TZID=Europe/Rome:20261226T184500
 SUMMARY:Pimpa\, il musical a pois
@@ -357,7 +466,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261227T153000
 DTEND;TZID=Europe/Rome:20261227T173000
 SUMMARY:Les contes d'Hoffmann di Offenbach
@@ -368,8 +477,24 @@ URL:https://www.maggiofiorentino.com/calendario/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-paolo-ruffini-din-don-down-alla-ricerca-di-d-io@acculturiamo
+ ci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T164500
+DTEND;TZID=Europe/Rome:20261227T184500
+SUMMARY:Paolo Ruffini: Din Don Down - Alla ricerca di (D)io
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Paolo Ruffini con la Compagnia Mayor Von Frinzius\, attori con 
+ disabilità\, in un rito comico e poetico sull'idea di Dio. Repliche 16:45
+  e 20:45\; 27-44 €. https://www.teatroverdifirenze.it/programma/din-don-
+ down-alla-ricerca-di-dio-2/
+URL:https://www.teatroverdifirenze.it/programma/din-don-down-alla-ricerca-d
+ i-dio-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-pimpa-il-musical-a-pois@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261227T164500
 DTEND;TZID=Europe/Rome:20261227T184500
 SUMMARY:Pimpa\, il musical a pois
@@ -378,5 +503,117 @@ DESCRIPTION:Seconda recita del musical della Pimpa. https://www.teatropucci
  ni.it/
 URL:https://www.teatropuccini.it/
 CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-lo-schiaccianoci-roma-city-ballet-company@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261228T204500
+DTEND;TZID=Europe/Rome:20261228T224500
+SUMMARY:Lo Schiaccianoci - Roma City Ballet Company
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Il balletto di Čajkovskij nella versione di Luciano Cannito da
+  Petipa\, con 32 danzatori ed étoile ospiti. Biglietti 23-37 €. https:/
+ /www.teatroverdifirenze.it/programma/lo-schiaccianoci-4/
+URL:https://www.teatroverdifirenze.it/programma/lo-schiaccianoci-4/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-ritorno-a-casa-gori-con-alessandro-benvenuti@acculturiamoci.
+ it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T203000
+DTEND;TZID=Europe/Rome:20261229T223000
+SUMMARY:Ritorno a casa Gori con Alessandro Benvenuti
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Alessandro Benvenuti\, da solo in scena\, dà voce a tutta la f
+ amiglia Gori nel testo scritto con Ugo Chiti\; musiche di Patrizio Farisel
+ li. Biglietti 19-37 €. https://www.teatrodellatoscana.it/it/evento/spett
+ acolo/ritorno-a-casa-gori
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/ritorno-a-casa-g
+ ori
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-benvenuti-in-casa-esposito@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T204500
+DTEND;TZID=Europe/Rome:20261229T224500
+SUMMARY:Benvenuti in casa Esposito
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Commedia diretta da Alessandro Siani dal romanzo di Pino Impera
+ tore: Giovanni Esposito è un aspirante boss goffo perseguitato dal fantas
+ ma del padre. https://www.teatroverdifirenze.it/programma/benvenuti-in-cas
+ a-esposito/
+URL:https://www.teatroverdifirenze.it/programma/benvenuti-in-casa-esposito/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-il-piccolo-principe-al-planetario@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Il Piccolo Principe al planetario
+LOCATION:Fondazione Scienza e Tecnica\, Planetario (via Giusti 29)
+DESCRIPTION:Spettacolo al planetario ispirato al Piccolo Principe di Saint-
+ Exupéry\, tra stelle e pianeti. https://www.mentelocale.it/firenze/136448
+ -piccolo-principe.htm
+URL:https://www.mentelocale.it/firenze/136448-piccolo-principe.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-ritorno-a-casa-gori-con-alessandro-benvenuti@acculturiamoci.
+ it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T190000
+DTEND;TZID=Europe/Rome:20261230T210000
+SUMMARY:Ritorno a casa Gori con Alessandro Benvenuti
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Alessandro Benvenuti\, da solo in scena\, dà voce a tutta la f
+ amiglia Gori nel testo scritto con Ugo Chiti\; musiche di Patrizio Farisel
+ li. Biglietti 19-37 €. https://www.teatrodellatoscana.it/it/evento/spett
+ acolo/ritorno-a-casa-gori
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/ritorno-a-casa-g
+ ori
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T200000
+DTEND;TZID=Europe/Rome:20261230T220000
+SUMMARY:Les contes d'Hoffmann di Offenbach
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:Kent Nagano dirige l'opera di Offenbach nella regia di Laurent 
+ Pelly\, con Jessica Pratt\, Saimir Pirgu e Alex Esposito\; in diretta su R
+ ai Radio 3. Da 15 €. https://www.maggiofiorentino.com/en/events/les-cont
+ es-dhoffmann
+URL:https://www.maggiofiorentino.com/en/events/les-contes-dhoffmann
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-benvenuti-in-casa-esposito@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T204500
+DTEND;TZID=Europe/Rome:20261230T224500
+SUMMARY:Benvenuti in casa Esposito
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Commedia diretta da Alessandro Siani dal romanzo di Pino Impera
+ tore: Giovanni Esposito è un aspirante boss goffo perseguitato dal fantas
+ ma del padre. https://www.teatroverdifirenze.it/programma/benvenuti-in-cas
+ a-esposito/
+URL:https://www.teatroverdifirenze.it/programma/benvenuti-in-casa-esposito/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-banda-osiris-finale-e-gran-finale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T210000
+DTEND;TZID=Europe/Rome:20261230T230000
+SUMMARY:Banda Osiris: Finale e Gran Finale
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:La Banda Osiris tra musica e comicità nel suo spettacolo di fi
+ ne anno. https://www.teatropuccini.it/banda-osiris-finale-e-gran-finale/
+URL:https://www.teatropuccini.it/banda-osiris-finale-e-gran-finale/
+CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR

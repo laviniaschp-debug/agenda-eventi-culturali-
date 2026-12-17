@@ -25,20 +25,183 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-15-strappo-alla-regola@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Strappo alla regola
+UID:2026-12-17-strappo-alla-regola-con-maria-amelia-monti@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T170000
+DTEND;TZID=Europe/Rome:20261217T190000
+SUMMARY:Strappo alla regola\, con Maria Amelia Monti
 LOCATION:Teatro Quirino (via delle Vergini 7)
-DESCRIPTION:In scena al Quirino. Orario da verificare. https://www.teatroqu
- irino.it/
-URL:https://www.teatroquirino.it/
+DESCRIPTION:Commedia di Edoardo Erba tra teatro e cinema: un'eroina horror 
+ esce dallo schermo e aiuta una maschera a liberarsi da una relazione tossi
+ ca. https://www.turismoroma.it/it/node/180895
+URL:https://www.turismoroma.it/it/node/180895
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. https://www.turism
+ oroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T203000
+DTEND;TZID=Europe/Rome:20261217T223000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-hospitality-suite-con-francesco-scianna@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Hospitality Suite\, con Francesco Scianna
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Francesco Scianna protagonista di Hospitality Suite al Vascello
+ \; ultime repliche\, orari da verificare. https://www.turismoroma.it/es/ti
+ po-evento/teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-teatrodilina-meno-di-due@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Teatrodilina: Meno di due
+LOCATION:Teatro Piccolo Eliseo (via Nazionale 182)
+DESCRIPTION:La compagnia Teatrodilina porta in scena Meno di due al Piccolo
+  Eliseo\; ultime repliche\, orari da verificare. https://turismoroma.it/it
+ /tipo-evento/teatro?page=1
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=1
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T200000
+DTEND;TZID=Europe/Rome:20261218T220000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. https://www.turism
+ oroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T203000
+DTEND;TZID=Europe/Rome:20261218T223000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-strappo-alla-regola-con-maria-amelia-monti@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T210000
+DTEND;TZID=Europe/Rome:20261218T230000
+SUMMARY:Strappo alla regola\, con Maria Amelia Monti
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:Commedia di Edoardo Erba tra teatro e cinema: un'eroina horror 
+ esce dallo schermo e aiuta una maschera a liberarsi da una relazione tossi
+ ca. https://www.turismoroma.it/it/node/180895
+URL:https://www.turismoroma.it/it/node/180895
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-hospitality-suite-con-francesco-scianna@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Hospitality Suite\, con Francesco Scianna
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Francesco Scianna protagonista di Hospitality Suite al Vascello
+ \; ultime repliche\, orari da verificare. https://www.turismoroma.it/es/ti
+ po-evento/teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-per-questo-mi-chiamo-giovanni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Per questo mi chiamo Giovanni
+LOCATION:Teatro Vittoria (piazza di Santa Maria Liberatrice 10)
+DESCRIPTION:Dal libro di Luigi Garlando: un padre racconta al figlio la vit
+ a di Giovanni Falcone e cosa significa opporsi alla mafia. https://turismo
+ roma.it/it/tipo-evento/teatro?page=1
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=1
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-silvia-gallerano-la-rivolta-della-gioia@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Silvia Gallerano: La rivolta della gioia
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Silvia Gallerano in scena con il nuovo testo di Cristian Cereso
+ li\, dopo il successo de La merda\; orario da verificare. https://en.ilsol
+ e24ore.com/art/christmas-sunday-kicks-off-at-the-auditorium-with-music-and
+ -spectacular-shows-AJdRPObC
+URL:https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-audito
+ rium-with-music-and-spectacular-shows-AJdRPObC
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-teatrodilina-meno-di-due@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Teatrodilina: Meno di due
+LOCATION:Teatro Piccolo Eliseo (via Nazionale 182)
+DESCRIPTION:La compagnia Teatrodilina porta in scena Meno di due al Piccolo
+  Eliseo\; ultime repliche\, orari da verificare. https://turismoroma.it/it
+ /tipo-evento/teatro?page=1
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=1
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T150000
+DTEND;TZID=Europe/Rome:20261219T170000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. Seconda recita all
+ e 20:30. https://www.turismoroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-giorgio-barberio-corsetti-questa-e-la-fine@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Giorgio Barberio Corsetti: Questa è la fine
@@ -51,8 +214,142 @@ URL:https://turismoroma.it/it/eventi/giorgio-barberio-corsetti-questa-%C3%A
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T203000
+DTEND;TZID=Europe/Rome:20261219T223000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-strappo-alla-regola-con-maria-amelia-monti@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T210000
+DTEND;TZID=Europe/Rome:20261219T230000
+SUMMARY:Strappo alla regola\, con Maria Amelia Monti
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:Commedia di Edoardo Erba tra teatro e cinema: un'eroina horror 
+ esce dallo schermo e aiuta una maschera a liberarsi da una relazione tossi
+ ca. https://www.turismoroma.it/it/node/180895
+URL:https://www.turismoroma.it/it/node/180895
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-bardo@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bardo
+LOCATION:Nuovo Teatro Ateneo (piazzale Aldo Moro 5)
+DESCRIPTION:Spettacolo ospitato al Nuovo Teatro Ateneo\, il teatro dell'Uni
+ versità Sapienza\; orario da verificare. https://turismoroma.it/it/tipo-e
+ vento/teatro?page=1
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=1
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-hospitality-suite-con-francesco-scianna@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Hospitality Suite\, con Francesco Scianna
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Francesco Scianna protagonista di Hospitality Suite al Vascello
+ \; ultime repliche\, orari da verificare. https://www.turismoroma.it/es/ti
+ po-evento/teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-per-questo-mi-chiamo-giovanni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Per questo mi chiamo Giovanni
+LOCATION:Teatro Vittoria (piazza di Santa Maria Liberatrice 10)
+DESCRIPTION:Dal libro di Luigi Garlando: un padre racconta al figlio la vit
+ a di Giovanni Falcone e cosa significa opporsi alla mafia. https://turismo
+ roma.it/it/tipo-evento/teatro?page=1
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=1
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-silvia-gallerano-la-rivolta-della-gioia@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Silvia Gallerano: La rivolta della gioia
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Silvia Gallerano in scena con il nuovo testo di Cristian Cereso
+ li\, dopo il successo de La merda\; orario da verificare. https://en.ilsol
+ e24ore.com/art/christmas-sunday-kicks-off-at-the-auditorium-with-music-and
+ -spectacular-shows-AJdRPObC
+URL:https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-audito
+ rium-with-music-and-spectacular-shows-AJdRPObC
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-teatrodilina-meno-di-due@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Teatrodilina: Meno di due
+LOCATION:Teatro Piccolo Eliseo (via Nazionale 182)
+DESCRIPTION:La compagnia Teatrodilina porta in scena Meno di due al Piccolo
+  Eliseo\; ultime repliche\, orari da verificare. https://turismoroma.it/it
+ /tipo-evento/teatro?page=1
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=1
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T163000
+DTEND;TZID=Europe/Rome:20261220T183000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. https://www.turism
+ oroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-strappo-alla-regola-con-maria-amelia-monti@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T170000
+DTEND;TZID=Europe/Rome:20261220T190000
+SUMMARY:Strappo alla regola\, con Maria Amelia Monti
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:Commedia di Edoardo Erba tra teatro e cinema: un'eroina horror 
+ esce dallo schermo e aiuta una maschera a liberarsi da una relazione tossi
+ ca. https://www.turismoroma.it/it/node/180895
+URL:https://www.turismoroma.it/it/node/180895
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-silvia-gallerano-la-rivolta-della-gioia@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
 SUMMARY:Silvia Gallerano: La rivolta della gioia
@@ -68,7 +365,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-giorgio-barberio-corsetti-questa-e-la-fine@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T203000
 DTEND;TZID=Europe/Rome:20261220T223000
 SUMMARY:Giorgio Barberio Corsetti: Questa è la fine
@@ -81,9 +378,88 @@ URL:https://turismoroma.it/it/eventi/giorgio-barberio-corsetti-questa-%C3%A
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-bardo@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Bardo
+LOCATION:Nuovo Teatro Ateneo (piazzale Aldo Moro 5)
+DESCRIPTION:Spettacolo ospitato al Nuovo Teatro Ateneo\, il teatro dell'Uni
+ versità Sapienza\; orario da verificare. https://turismoroma.it/it/tipo-e
+ vento/teatro?page=1
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=1
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-hospitality-suite-con-francesco-scianna@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Hospitality Suite\, con Francesco Scianna
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Francesco Scianna protagonista di Hospitality Suite al Vascello
+ \; ultime repliche\, orari da verificare. https://www.turismoroma.it/es/ti
+ po-evento/teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-per-questo-mi-chiamo-giovanni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Per questo mi chiamo Giovanni
+LOCATION:Teatro Vittoria (piazza di Santa Maria Liberatrice 10)
+DESCRIPTION:Dal libro di Luigi Garlando: un padre racconta al figlio la vit
+ a di Giovanni Falcone e cosa significa opporsi alla mafia. https://turismo
+ roma.it/it/tipo-evento/teatro?page=1
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=1
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-teatrodilina-meno-di-due@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Teatrodilina: Meno di due
+LOCATION:Teatro Piccolo Eliseo (via Nazionale 182)
+DESCRIPTION:La compagnia Teatrodilina porta in scena Meno di due al Piccolo
+  Eliseo\; ultime repliche\, orari da verificare. https://turismoroma.it/it
+ /tipo-evento/teatro?page=1
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=1
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261222T200000
+DTEND;TZID=Europe/Rome:20261222T220000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. https://www.turism
+ oroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261222T203000
+DTEND;TZID=Europe/Rome:20261222T223000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
  t
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261222T210000
 DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
@@ -92,41 +468,69 @@ DESCRIPTION:Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideog
  rammi mobili\, sculture e lingua spezzata. https://turismoroma.it/it/event
  i/7-14-21-28
 URL:https://turismoroma.it/it/eventi/7-14-21-28
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-22-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261222T210000
-DTEND;TZID=Europe/Rome:20261222T230000
-SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
-LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
-DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
- e e ironia. https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spet
- tacolo-di-ferzan-ozpetek
-URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
- -ferzan-ozpetek
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-malinconico-moderatamente-felice-con-massimilian@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261222T210000
+DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:Malinconico. Moderatamente felice\, con Massimiliano Gallo
 LOCATION:Teatro Quirino (via delle Vergini 7)
 DESCRIPTION:Debutto romano dello spettacolo dal personaggio dell'avvocato M
- alinconico. Orario da verificare. https://turismoroma.it/it/eventi/malinco
- nico-moderatamente-felice
-URL:https://turismoroma.it/it/eventi/malinconico-moderatamente-felice
+ alinconico. Orario da verificare. https://www.mentelocale.it/roma/137726-m
+ alinconico-moderatamente-felice.htm
+URL:https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice
+ .htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261222T210000
+DTEND;TZID=Europe/Rome:20261222T230000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
+ e e ironia. https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spet
+ tacolo-di-ferzan-ozpetek
+URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
+ -ferzan-ozpetek
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261223T200000
+DTEND;TZID=Europe/Rome:20261223T220000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. https://www.turism
+ oroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261223T203000
+DTEND;TZID=Europe/Rome:20261223T223000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
  t
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261223T210000
 DTEND;TZID=Europe/Rome:20261223T230000
 SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
@@ -138,9 +542,24 @@ URL:https://turismoroma.it/it/eventi/7-14-21-28
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-malinconico-moderatamente-felice-con-massimilian@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261223T210000
+DTEND;TZID=Europe/Rome:20261223T230000
+SUMMARY:Malinconico. Moderatamente felice\, con Massimiliano Gallo
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:Massimiliano Gallo riporta in scena l'avvocato Vincenzo Malinco
+ nico nato dai romanzi di Diego De Silva. https://www.mentelocale.it/roma/1
+ 37726-malinconico-moderatamente-felice.htm
+URL:https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice
+ .htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261223T210000
 DTEND;TZID=Europe/Rome:20261223T230000
 SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
@@ -153,9 +572,77 @@ URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-24-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261224T110000
+DTEND;TZID=Europe/Rome:20261224T130000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. https://www.turism
+ oroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261224T203000
+DTEND;TZID=Europe/Rome:20261224T223000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261225T180000
+DTEND;TZID=Europe/Rome:20261225T200000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261226T160000
+DTEND;TZID=Europe/Rome:20261226T180000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-malinconico-moderatamente-felice-con-massimilian@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261226T170000
+DTEND;TZID=Europe/Rome:20261226T190000
+SUMMARY:Malinconico. Moderatamente felice\, con Massimiliano Gallo
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:Massimiliano Gallo riporta in scena l'avvocato Vincenzo Malinco
+ nico nato dai romanzi di Diego De Silva. https://www.mentelocale.it/roma/1
+ 37726-malinconico-moderatamente-felice.htm
+URL:https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice
+ .htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261226T180000
 DTEND;TZID=Europe/Rome:20261226T200000
 SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
@@ -170,7 +657,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
  t
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261226T190000
 DTEND;TZID=Europe/Rome:20261226T210000
 SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
@@ -182,9 +669,75 @@ URL:https://turismoroma.it/it/eventi/7-14-21-28
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-assassinio-sull-orient-express@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Assassinio sull'Orient Express
+LOCATION:Teatro Brancaccio (via Merulana 244)
+DESCRIPTION:Il giallo di Agatha Christie con Hercule Poirot portato in scen
+ a al Brancaccio per le feste. https://www.turismoroma.it/es/tipo-evento/te
+ atro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-dracula-a-comedy-of-terrors@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Dracula: a comedy of terrors
+LOCATION:Teatro Piccolo Eliseo (via Nazionale 182)
+DESCRIPTION:Il vampiro di Stoker in versione commedia al Piccolo Eliseo per
+  le feste\; orari da verificare. https://www.turismoroma.it/es/tipo-evento
+ /teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-l-imbarazzo-della-scelta@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:L'imbarazzo della scelta
+LOCATION:Teatro Vittoria (piazza di Santa Maria Liberatrice 10)
+DESCRIPTION:Spettacolo per le feste al Teatro Vittoria\, in scena dal 26 di
+ cembre al 13 gennaio\; orari da verificare. https://www.turismoroma.it/es/
+ tipo-evento/teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T160000
+DTEND;TZID=Europe/Rome:20261227T180000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T163000
+DTEND;TZID=Europe/Rome:20261227T183000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. https://www.turism
+ oroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
  t
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261227T170000
 DTEND;TZID=Europe/Rome:20261227T190000
 SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
@@ -196,9 +749,24 @@ URL:https://turismoroma.it/it/eventi/7-14-21-28
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-malinconico-moderatamente-felice-con-massimilian@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T170000
+DTEND;TZID=Europe/Rome:20261227T190000
+SUMMARY:Malinconico. Moderatamente felice\, con Massimiliano Gallo
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:Massimiliano Gallo riporta in scena l'avvocato Vincenzo Malinco
+ nico nato dai romanzi di Diego De Silva. https://www.mentelocale.it/roma/1
+ 37726-malinconico-moderatamente-felice.htm
+URL:https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice
+ .htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261227T170000
 DTEND;TZID=Europe/Rome:20261227T190000
 SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
@@ -208,6 +776,237 @@ DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
  tacolo-di-ferzan-ozpetek
 URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
  -ferzan-ozpetek
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-assassinio-sull-orient-express@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Assassinio sull'Orient Express
+LOCATION:Teatro Brancaccio (via Merulana 244)
+DESCRIPTION:Il giallo di Agatha Christie con Hercule Poirot portato in scen
+ a al Brancaccio per le feste. https://www.turismoroma.it/es/tipo-evento/te
+ atro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-dracula-a-comedy-of-terrors@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Dracula: a comedy of terrors
+LOCATION:Teatro Piccolo Eliseo (via Nazionale 182)
+DESCRIPTION:Il vampiro di Stoker in versione commedia al Piccolo Eliseo per
+  le feste\; orari da verificare. https://www.turismoroma.it/es/tipo-evento
+ /teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-l-imbarazzo-della-scelta@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:L'imbarazzo della scelta
+LOCATION:Teatro Vittoria (piazza di Santa Maria Liberatrice 10)
+DESCRIPTION:Spettacolo per le feste al Teatro Vittoria\, in scena dal 26 di
+ cembre al 13 gennaio\; orari da verificare. https://www.turismoroma.it/es/
+ tipo-evento/teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T200000
+DTEND;TZID=Europe/Rome:20261229T220000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. https://www.turism
+ oroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T203000
+DTEND;TZID=Europe/Rome:20261229T223000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-malinconico-moderatamente-felice-con-massimilian@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T210000
+DTEND;TZID=Europe/Rome:20261229T230000
+SUMMARY:Malinconico. Moderatamente felice\, con Massimiliano Gallo
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:Massimiliano Gallo riporta in scena l'avvocato Vincenzo Malinco
+ nico nato dai romanzi di Diego De Silva. https://www.mentelocale.it/roma/1
+ 37726-malinconico-moderatamente-felice.htm
+URL:https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice
+ .htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T210000
+DTEND;TZID=Europe/Rome:20261229T230000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Il nuovo lavoro teatrale scritto e diretto da Ferzan Ozpetek\, 
+ in scena all'Ambra Jovinelli per le feste. https://www.turismoroma.it/it/e
+ venti/ruoli-secondari-il-nuovo-spettacolo-di-ferzan-ozpetek
+URL:https://www.turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacol
+ o-di-ferzan-ozpetek
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-assassinio-sull-orient-express@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Assassinio sull'Orient Express
+LOCATION:Teatro Brancaccio (via Merulana 244)
+DESCRIPTION:Il giallo di Agatha Christie con Hercule Poirot portato in scen
+ a al Brancaccio per le feste. https://www.turismoroma.it/es/tipo-evento/te
+ atro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-dracula-a-comedy-of-terrors@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Dracula: a comedy of terrors
+LOCATION:Teatro Piccolo Eliseo (via Nazionale 182)
+DESCRIPTION:Il vampiro di Stoker in versione commedia al Piccolo Eliseo per
+  le feste\; orari da verificare. https://www.turismoroma.it/es/tipo-evento
+ /teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-l-imbarazzo-della-scelta@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:L'imbarazzo della scelta
+LOCATION:Teatro Vittoria (piazza di Santa Maria Liberatrice 10)
+DESCRIPTION:Spettacolo per le feste al Teatro Vittoria\, in scena dal 26 di
+ cembre al 13 gennaio\; orari da verificare. https://www.turismoroma.it/es/
+ tipo-evento/teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T150000
+DTEND;TZID=Europe/Rome:20261230T170000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. Seconda recita all
+ e 20:30. https://www.turismoroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T193000
+DTEND;TZID=Europe/Rome:20261230T213000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Il nuovo lavoro teatrale scritto e diretto da Ferzan Ozpetek\, 
+ in scena all'Ambra Jovinelli per le feste. https://www.turismoroma.it/it/e
+ venti/ruoli-secondari-il-nuovo-spettacolo-di-ferzan-ozpetek
+URL:https://www.turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacol
+ o-di-ferzan-ozpetek
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-mamma-mia-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T203000
+DTEND;TZID=Europe/Rome:20261230T223000
+SUMMARY:Mamma Mia! Il musical
+LOCATION:Teatro Sistina (via Sistina 129)
+DESCRIPTION:Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Pi
+ paro\, con Luca Ward\, Paolo Conticini e Sabrina Marciano. Biglietti 39-79
+  euro. https://iltaccodibacco.it/lazio/eventi/340370.html
+URL:https://iltaccodibacco.it/lazio/eventi/340370.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-malinconico-moderatamente-felice-con-massimilian@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T210000
+DTEND;TZID=Europe/Rome:20261230T230000
+SUMMARY:Malinconico. Moderatamente felice\, con Massimiliano Gallo
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:Massimiliano Gallo riporta in scena l'avvocato Vincenzo Malinco
+ nico nato dai romanzi di Diego De Silva. https://www.mentelocale.it/roma/1
+ 37726-malinconico-moderatamente-felice.htm
+URL:https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice
+ .htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-assassinio-sull-orient-express@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Assassinio sull'Orient Express
+LOCATION:Teatro Brancaccio (via Merulana 244)
+DESCRIPTION:Il giallo di Agatha Christie con Hercule Poirot portato in scen
+ a al Brancaccio per le feste. https://www.turismoroma.it/es/tipo-evento/te
+ atro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-dracula-a-comedy-of-terrors@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Dracula: a comedy of terrors
+LOCATION:Teatro Piccolo Eliseo (via Nazionale 182)
+DESCRIPTION:Il vampiro di Stoker in versione commedia al Piccolo Eliseo per
+  le feste\; orari da verificare. https://www.turismoroma.it/es/tipo-evento
+ /teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-l-imbarazzo-della-scelta@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:L'imbarazzo della scelta
+LOCATION:Teatro Vittoria (piazza di Santa Maria Liberatrice 10)
+DESCRIPTION:Spettacolo per le feste al Teatro Vittoria\, in scena dal 26 di
+ cembre al 13 gennaio\; orari da verificare. https://www.turismoroma.it/es/
+ tipo-evento/teatro?page=2
+URL:https://www.turismoroma.it/es/tipo-evento/teatro?page=2
 CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR

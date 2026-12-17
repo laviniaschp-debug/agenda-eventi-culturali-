@@ -24,17 +24,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-15-il-medio-oriente-nel-caos-multipolare@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T203000
-DTEND;TZID=Europe/Rome:20261215T223000
-SUMMARY:Il Medio Oriente nel caos multipolare
-LOCATION:Casa della Cultura (via Borgogna 3)
-DESCRIPTION:Conferenza sulla regione dentro il nuovo disordine mondiale. An
- che in streaming. https://www.casadellacultura.it/casa-della-cultura-calen
- dario.php
-URL:https://www.casadellacultura.it/casa-della-cultura-calendario.php
-CATEGORIES:Geopolitica
-END:VEVENT
 END:VCALENDAR

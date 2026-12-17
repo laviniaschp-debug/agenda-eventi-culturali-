@@ -25,33 +25,43 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-14-amiche-mie-il-gruppo-di-lettura-di-senza-rossett@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T190000
-DTEND;TZID=Europe/Rome:20261214T210000
-SUMMARY:Amiche mie: il gruppo di lettura di Senza Rossetto
+UID:2026-12-17-incontro-con-katja-petrowskaja@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T180000
+DTEND;TZID=Europe/Rome:20261217T200000
+SUMMARY:Incontro con Katja Petrowskaja
 LOCATION:Circolo dei lettori (via Bogino 9)
-DESCRIPTION:Gruppo di lettura con Giulia Cuter e Giulia Perona. https://tor
- ino.circololettori.it/amiche-mie-il-gruppo-di-lettura-di-senza-rossetto-di
- cembre/
-URL:https://torino.circololettori.it/amiche-mie-il-gruppo-di-lettura-di-sen
- za-rossetto-dicembre/
+DESCRIPTION:La scrittrice ucraino-tedesca di 'Forse Esther' ospite del Circ
+ olo nell'ambito del Sotto18+ Film Festival. https://torino.circololettori.
+ it/incontro-con-katja-petrowskaja/
+URL:https://torino.circololettori.it/incontro-con-katja-petrowskaja/
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-15-annabella-abbondante-non-fidarti-della-luna-nel-@acculturiam
+UID:2026-12-19-i-giornali-spiegati-bene-la-rassegna-stampa-del-@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T180000
-DTEND;TZID=Europe/Rome:20261215T200000
-SUMMARY:Annabella Abbondante: Non fidarti della luna nel pozzo
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T110000
+DTEND;TZID=Europe/Rome:20261219T130000
+SUMMARY:I giornali\, spiegati bene: la rassegna stampa del Post
 LOCATION:Circolo dei lettori (via Bogino 9)
-DESCRIPTION:Presentazione del romanzo (Giunti) con Barbara Perna. https://t
- orino.circololettori.it/annabella-abbondante-non-fidarti-della-luna-nel-po
- zzo/
-URL:https://torino.circololettori.it/annabella-abbondante-non-fidarti-della
- -luna-nel-pozzo/
+DESCRIPTION:Luca Sofri e Laura Fasani del Post leggono e commentano dal viv
+ o i giornali della settimana. Su prenotazione. https://torino.circololetto
+ ri.it/i-giornali-spiegati-bene-8/
+URL:https://torino.circololettori.it/i-giornali-spiegati-bene-8/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-wikicampus-talkin-bout-my-generation-media@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T170000
+DTEND;TZID=Europe/Rome:20261221T190000
+SUMMARY:Wikicampus. Talkin' 'bout My Generation: Media
+LOCATION:Circolo dei lettori (via Bogino 9)
+DESCRIPTION:Lezione aperta su media e generazioni con il sociologo Cristoph
+ er Cepernich e il giornalista Paolo Piacenza. https://torino.circololettor
+ i.it/wikicampus-2/
+URL:https://torino.circololettori.it/wikicampus-2/
 CATEGORIES:Incontri e talk
 END:VEVENT
 END:VCALENDAR

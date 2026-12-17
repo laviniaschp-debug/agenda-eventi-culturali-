@@ -25,24 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-16-salvatore-di-gesualdo-la-fisarmonica-nobile@acculturiamoci.i
- t
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T180000
-DTEND;TZID=Europe/Rome:20261216T200000
-SUMMARY:Salvatore di Gesualdo. La fisarmonica nobile
-LOCATION:Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Presentazione del volume di Patrizia Angeloni su un protagonist
- a della fisarmonica da concerto. https://culture.roma.it/appuntamento/salv
- atore-di-gesualdo-la-fisarmonica-nobile/
-URL:https://culture.roma.it/appuntamento/salvatore-di-gesualdo-la-fisarmoni
- ca-nobile/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-verdi-wagner-e-musorgskij-nella-sacrestia-del-bo@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T174500
 DTEND;TZID=Europe/Rome:20261217T194500
 SUMMARY:Verdi\, Wagner e Musorgskij nella Sacrestia del Borromini
@@ -58,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -71,7 +56,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-mozart-mendelssohn-e-handel-a@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Concerto di Natale: Mozart\, Mendelssohn e Händel a San Paolo entr
@@ -86,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-una-messa-per-il-natale-coro-femminile-eos-al-go@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Una Messa per il Natale: Coro Femminile EOS al Gonfalone
@@ -98,7 +83,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-enciclopedia-della-musica-contemporanea@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T180000
 DTEND;TZID=Europe/Rome:20261218T200000
 SUMMARY:Enciclopedia della Musica Contemporanea
@@ -113,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-natale-austriaco-rafael-fingerlos-sascha-el-moui@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Natale austriaco: Rafael Fingerlos\, Sascha El Mouissi e Fabian Ste
@@ -127,7 +112,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-christmas-in-jazz-lino-patruno-jazz-show@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T193000
 DTEND;TZID=Europe/Rome:20261218T213000
 SUMMARY:Christmas in Jazz: Lino Patruno Jazz Show
@@ -140,7 +125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -151,9 +136,50 @@ URL:https://santacecilia.it/stagione/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-christmas-gala-petite-messe-solennelle-di-rossin@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Christmas Gala: Petite Messe Solennelle di Rossini a Colle Salario
+LOCATION:Chiesa di San Giovanni della Croce (via Apecchio 4)
+DESCRIPTION:Coro e solisti del Teatro dell'Opera diretti da Ciro Visco nell
+ a Petite Messe Solennelle. Ingresso libero fino a esaurimento posti. https
+ ://www.turismoroma.it/it/eventi/christmas-gala-2026
+URL:https://www.turismoroma.it/it/eventi/christmas-gala-2026
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-dialoghi-sinfonici-di-europa-incanto-la-quinta-d@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dialoghi Sinfonici di Europa InCanto: la Quinta di Beethoven
+LOCATION:Cartiera Latina (via Appia Antica 42)
+DESCRIPTION:La Sinfonia n. 5 di Beethoven nei Dialoghi Sinfonici di Europa 
+ InCanto\, alla Cartiera Latina nel parco dell'Appia Antica. https://www.tu
+ rismoroma.it/de/tipo-evento/musik?page=2
+URL:https://www.turismoroma.it/de/tipo-evento/musik?page=2
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-frances-alina-e-rinky-tinky-jazz-orchestra@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Frances Alina e Rinky Tinky Jazz Orchestra
+LOCATION:Officina delle Arti Pier Paolo Pasolini (viale Antonino di San Giu
+ liano 782)
+DESCRIPTION:La cantante Frances Alina con la Rinky Tinky Jazz Orchestra all
+ 'Officina Pasolini. https://www.turismoroma.it/de/tipo-evento/musik?page=2
+URL:https://www.turismoroma.it/de/tipo-evento/musik?page=2
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -164,9 +190,25 @@ URL:https://santacecilia.it/stagione/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-natale-sotto-l-albero-musa-blues@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T190000
+DTEND;TZID=Europe/Rome:20261219T210000
+SUMMARY:Natale sotto l'albero: MuSa Blues
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Concerto blues gratuito nella Cavea per la rassegna natalizia d
+ ell'Auditorium\, fino a esaurimento posti. https://en.ilsole24ore.com/art/
+ christmas-sunday-kicks-off-at-the-auditorium-with-music-and-spectacular-sh
+ ows-AJdRPObC
+URL:https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-audito
+ rium-with-music-and-spectacular-shows-AJdRPObC
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-christmas-in-jazz-michael-supnick-dixieland@acculturiamoci.i
  t
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T193000
 DTEND;TZID=Europe/Rome:20261219T213000
 SUMMARY:Christmas in Jazz: Michael Supnick Dixieland
@@ -177,9 +219,66 @@ URL:https://www.casadeljazz.com/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-christmas-gala-petite-messe-solennelle-di-rossin@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Christmas Gala: Petite Messe Solennelle di Rossini ad Appio Latino
+LOCATION:Chiesa di San Giovanni Battista de Rossi (via Cesare Baronio 127)
+DESCRIPTION:Coro e solisti del Teatro dell'Opera diretti da Ciro Visco nell
+ a Petite Messe Solennelle. Ingresso libero fino a esaurimento posti. https
+ ://www.turismoroma.it/it/eventi/christmas-gala-2026
+URL:https://www.turismoroma.it/it/eventi/christmas-gala-2026
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-concerto-di-natale-dell-orchestra-giovanile-cesm@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Concerto di Natale dell'Orchestra Giovanile Cesmi
+LOCATION:Basilica di San Vitale (via Nazionale 194)
+DESCRIPTION:I giovani musicisti dell'orchestra Cesmi in un concerto nataliz
+ io nella basilica di San Vitale. https://turismoroma.it/es/tipo-evento/m%C
+ 3%BAsica?page=5
+URL:https://turismoroma.it/es/tipo-evento/m%C3%BAsica?page=5
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-concerto-n-1-di-chopin-in-salotto@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Concerto n. 1 di Chopin in salotto
+LOCATION:Chiesa di San Silvestro al Quirinale (via XXIV Maggio 10)
+DESCRIPTION:Il Primo concerto di Chopin in versione cameristica\, da salott
+ o\, nella chiesa di San Silvestro al Quirinale. https://www.turismoroma.it
+ /de/tipo-evento/musik?page=2
+URL:https://www.turismoroma.it/de/tipo-evento/musik?page=2
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-natale-con-il-laboratorio-corale-di-santa-cecili@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Natale con il Laboratorio Corale di Santa Cecilia
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro 
+ de Coubertin 30)
+DESCRIPTION:Concerto natalizio del Laboratorio Corale dell'Accademia di San
+ ta Cecilia\; orario da verificare. https://www.eroicafenice.com/roma/natal
+ e-a-roma-2026-guida-a-concerti-luminarie-mercatini-e-alberi/
+URL:https://www.eroicafenice.com/roma/natale-a-roma-2026-guida-a-concerti-l
+ uminarie-mercatini-e-alberi/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-il-gonfalone-si-racconta-concerto-e-visita-guida@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Il Gonfalone si racconta: concerto e visita guidata
@@ -192,7 +291,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-i-pastori-di-betlemme-di-kapsberger@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:I Pastori di Betlemme di Kapsberger
@@ -206,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-christmas-in-jazz-buddy-s-place-big-band-feat-pa@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
 SUMMARY:Christmas in Jazz: Buddy's Place Big Band feat. Patrizia Conte
@@ -217,9 +316,165 @@ URL:https://www.casadeljazz.com/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-roma-gospel-festival-eric-waddell-the-abundant-l@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T180000
+DTEND;TZID=Europe/Rome:20261220T200000
+SUMMARY:Roma Gospel Festival: Eric Waddell & The Abundant Life Singers
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Serata del Roma Gospel Festival\, 27ª edizione: Eric Waddell &
+  The Abundant Life Singers dal vivo per le feste. Biglietti su TicketOne. 
+ https://turismoroma.it/it/node/179104
+URL:https://turismoroma.it/it/node/179104
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-christmas-gala-a-ceremony-of-carols-a-portuense@acculturiamo
+ ci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Christmas Gala: A Ceremony of Carols a Portuense
+LOCATION:Chiesa di Santa Silvia (viale Giuseppe Sirtori 2)
+DESCRIPTION:Le voci della Scuola di Canto Corale dell'Opera di Roma in Brit
+ ten e canti natalizi dal mondo. Ingresso libero. https://www.turismoroma.i
+ t/it/eventi/christmas-gala-2026
+URL:https://www.turismoroma.it/it/eventi/christmas-gala-2026
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-concerto-n-1-di-chopin-in-salotto@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Concerto n. 1 di Chopin in salotto
+LOCATION:Chiesa di San Silvestro al Quirinale (via XXIV Maggio 10)
+DESCRIPTION:Il Primo concerto di Chopin in versione cameristica\, da salott
+ o\, nella chiesa di San Silvestro al Quirinale. https://www.turismoroma.it
+ /de/tipo-evento/musik?page=2
+URL:https://www.turismoroma.it/de/tipo-evento/musik?page=2
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-santa-cecilia-jazz-orchestra-omaggio-a-chico-bua@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Santa Cecilia Jazz Orchestra: omaggio a Chico Buarque
+LOCATION:Conservatorio di Santa Cecilia (via dei Greci 18)
+DESCRIPTION:Concerto gratuito della big band del Conservatorio\, con Susann
+ a Stivali\, dedicato a Chico Buarque. https://turismoroma.it/it/tipo-event
+ o/musica?page=5
+URL:https://turismoroma.it/it/tipo-evento/musica?page=5
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-roma-gospel-festival-florida-inspirational-singe@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T200000
+DTEND;TZID=Europe/Rome:20261221T220000
+SUMMARY:Roma Gospel Festival: Florida Inspirational Singers
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Serata del Roma Gospel Festival\, 27ª edizione: Florida Inspir
+ ational Singers dal vivo per le feste. Biglietti su TicketOne. https://tur
+ ismoroma.it/en/node/179105
+URL:https://turismoroma.it/en/node/179105
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-roma-gospel-festival-john-lakin-friends@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261222T200000
+DTEND;TZID=Europe/Rome:20261222T220000
+SUMMARY:Roma Gospel Festival: John Lakin & Friends
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Serata del Roma Gospel Festival\, 27ª edizione: John Lakin & F
+ riends dal vivo per le feste. Biglietti su TicketOne. https://turismoroma.
+ it/it/node/179107
+URL:https://turismoroma.it/it/node/179107
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-roma-gospel-festival-the-new-york-city-gospel-ch@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261223T200000
+DTEND;TZID=Europe/Rome:20261223T220000
+SUMMARY:Roma Gospel Festival: The New York City Gospel Choir
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Serata del Roma Gospel Festival\, 27ª edizione: The New York C
+ ity Gospel Choir dal vivo per le feste. Biglietti su TicketOne. https://tu
+ rismoroma.it/it/node/179110
+URL:https://turismoroma.it/it/node/179110
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-stefano-bollani-ed-enrico-rava@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261223T200000
+DTEND;TZID=Europe/Rome:20261223T220000
+SUMMARY:Stefano Bollani ed Enrico Rava
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro 
+ de Coubertin 30)
+DESCRIPTION:Il pianoforte di Bollani e la tromba di Rava in duo: standard\,
+  musica brasiliana\, canzone italiana e brani originali. https://www.turis
+ moroma.it/it/eventi/stefano-bollani-enrico-rava
+URL:https://www.turismoroma.it/it/eventi/stefano-bollani-enrico-rava
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-christmas-gala-recital-lirico-a-trionfale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Christmas Gala: recital lirico a Trionfale
+LOCATION:Chiesa di Santa Paola Romana (via Duccio Galimberti 9)
+DESCRIPTION:Giovani cantanti del progetto Fabbrica dell'Opera di Roma in ar
+ ie di Mozart\, Puccini\, Bizet e Offenbach. Ingresso libero. https://www.t
+ urismoroma.it/it/eventi/christmas-gala-2026
+URL:https://www.turismoroma.it/it/eventi/christmas-gala-2026
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-gli-ottoni-romani@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Gli Ottoni Romani
+LOCATION:Auditorium Albergotti (via Francesco Albergotti)
+DESCRIPTION:L'ensemble di ottoni Gli Ottoni Romani in concerto prenatalizio
+  all'Auditorium Albergotti. https://www.turismoroma.it/en/tipo-evento/musi
+ c?page=5
+URL:https://www.turismoroma.it/en/tipo-evento/music?page=5
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-harlem-gospel-choir-remembering-whitney-tina@acculturiamoci.
+ it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261225T173000
+DTEND;TZID=Europe/Rome:20261225T193000
+SUMMARY:Harlem Gospel Choir: Remembering Whitney & Tina
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Per chi a Natale vuole una festa di voci\, non solo una tavola 
+ Il celebre coro di Harlem omaggia Whitney Houston e Tina Turner nel pomeri
+ ggio di Natale (replica alle 21). Roma Gospel Festival. https://turismorom
+ a.it/it/node/179112
+URL:https://turismoroma.it/it/node/179112
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-christmas-in-jazz-silvia-manco-xmas-special-quar@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261225T180000
 DTEND;TZID=Europe/Rome:20261225T200000
 SUMMARY:Christmas in Jazz: Silvia Manco Xmas Special Quartet
@@ -230,9 +485,27 @@ URL:https://www.casadeljazz.com/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-natale-sotto-l-albero-casa-del-jazz-orchestra-di@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261226T170000
+DTEND;TZID=Europe/Rome:20261226T190000
+SUMMARY:Natale sotto l'albero: Casa del Jazz Orchestra diretta da Mario Cor
+ vini
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:La big band della Casa del Jazz guidata da Mario Corvini in con
+ certo gratuito a Santo Stefano. https://en.ilsole24ore.com/art/christmas-s
+ unday-kicks-off-at-the-auditorium-with-music-and-spectacular-shows-AJdRPOb
+ C
+URL:https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-audito
+ rium-with-music-and-spectacular-shows-AJdRPObC
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-christmas-in-jazz-vera-dragone-e-i-five-freshmen@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261226T180000
 DTEND;TZID=Europe/Rome:20261226T200000
 SUMMARY:Christmas in Jazz: Vera Dragone e i Five Freshmen
@@ -244,7 +517,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-giovanni-allevi-christmas-concert@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261226T180000
 DTEND;TZID=Europe/Rome:20261226T200000
 SUMMARY:Giovanni Allevi: Christmas Concert
@@ -253,6 +526,266 @@ LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro
 DESCRIPTION:Il pianista e compositore nel suo concerto di Santo Stefano. ht
  tps://turismoroma.it/it/node/180087
 URL:https://turismoroma.it/it/node/180087
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-max-gazze-l-ornamento-delle-cose-secondarie@acculturiamoci.i
+ t
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261226T200000
+DTEND;TZID=Europe/Rome:20261226T220000
+SUMMARY:Max Gazzè: L'ornamento delle cose secondarie
+LOCATION:Auditorium Parco della Musica · Sala Petrassi (viale Pietro de Co
+ ubertin 30)
+DESCRIPTION:Residenza di cinque sere per Max Gazzè\, che chiude a Roma il 
+ tour del nuovo album tra brani inediti e successi. https://www.turismoroma
+ .it/it/node/179114
+URL:https://www.turismoroma.it/it/node/179114
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-roma-gospel-festival-arthur-gremillion-friends-c@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261226T200000
+DTEND;TZID=Europe/Rome:20261226T220000
+SUMMARY:Roma Gospel Festival: Arthur Gremillion & Friends Community Choir
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Serata del Roma Gospel Festival\, 27ª edizione: Arthur Gremill
+ ion & Friends Community Choir dal vivo per le feste. Biglietti su TicketOn
+ e. https://turismoroma.it/en/node/179115
+URL:https://turismoroma.it/en/node/179115
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-natale-sotto-l-albero-musa-jazz-orchestra@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T170000
+DTEND;TZID=Europe/Rome:20261227T190000
+SUMMARY:Natale sotto l'albero: MuSa Jazz Orchestra
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Concerto gratuito della MuSa Jazz Orchestra all'Auditorium per 
+ le feste\, fino a esaurimento posti. https://en.ilsole24ore.com/art/christ
+ mas-sunday-kicks-off-at-the-auditorium-with-music-and-spectacular-shows-AJ
+ dRPObC
+URL:https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-audito
+ rium-with-music-and-spectacular-shows-AJdRPObC
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-christmas-in-jazz-emanuele-urso-his-sextet@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T180000
+DTEND;TZID=Europe/Rome:20261227T200000
+SUMMARY:Christmas in Jazz: Emanuele Urso & His Sextet
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Il clarinettista Emanuele Urso con il suo sestetto nella rasseg
+ na natalizia della Casa del Jazz. https://www.romeing.it/?p=107897
+URL:https://www.romeing.it/?p=107897
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-fabio-concato-altro-di-me@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T180000
+DTEND;TZID=Europe/Rome:20261227T200000
+SUMMARY:Fabio Concato: Altro di me
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Concato riprende canzoni del suo repertorio che non suonava da 
+ anni accanto ai successi più amati. https://turismoroma.it/it/node/180091
+URL:https://turismoroma.it/it/node/180091
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-roma-gospel-festival-arthur-gremillion-friends-c@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T180000
+DTEND;TZID=Europe/Rome:20261227T200000
+SUMMARY:Roma Gospel Festival: Arthur Gremillion & Friends Community Choir
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Serata del Roma Gospel Festival\, 27ª edizione: Arthur Gremill
+ ion & Friends Community Choir dal vivo per le feste. Biglietti su TicketOn
+ e. https://turismoroma.it/en/node/179117
+URL:https://turismoroma.it/en/node/179117
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-max-gazze-l-ornamento-delle-cose-secondarie@acculturiamoci.i
+ t
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T200000
+DTEND;TZID=Europe/Rome:20261227T220000
+SUMMARY:Max Gazzè: L'ornamento delle cose secondarie
+LOCATION:Auditorium Parco della Musica · Sala Petrassi (viale Pietro de Co
+ ubertin 30)
+DESCRIPTION:Residenza di cinque sere per Max Gazzè\, che chiude a Roma il 
+ tour del nuovo album tra brani inediti e successi. https://www.turismoroma
+ .it/it/node/179116
+URL:https://www.turismoroma.it/it/node/179116
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-christmas-in-jazz-the-dixieland-roman-legion@acculturiamoci.
+ it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261228T193000
+DTEND;TZID=Europe/Rome:20261228T213000
+SUMMARY:Christmas in Jazz: The Dixieland Roman Legion
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Dixieland con Red Pellini e Giorgio Cùscito per la rassegna Ch
+ ristmas in Jazz. https://www.romeing.it/?p=107897
+URL:https://www.romeing.it/?p=107897
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-max-gazze-l-ornamento-delle-cose-secondarie@acculturiamoci.i
+ t
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261228T200000
+DTEND;TZID=Europe/Rome:20261228T220000
+SUMMARY:Max Gazzè: L'ornamento delle cose secondarie
+LOCATION:Auditorium Parco della Musica · Sala Petrassi (viale Pietro de Co
+ ubertin 30)
+DESCRIPTION:Residenza di cinque sere per Max Gazzè\, che chiude a Roma il 
+ tour del nuovo album tra brani inediti e successi. https://turismoroma.it/
+ it/node/179118
+URL:https://turismoroma.it/it/node/179118
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-roma-gospel-festival-arthur-gremillion-friends-c@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261228T200000
+DTEND;TZID=Europe/Rome:20261228T220000
+SUMMARY:Roma Gospel Festival: Arthur Gremillion & Friends Community Choir
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Serata del Roma Gospel Festival\, 27ª edizione: Arthur Gremill
+ ion & Friends Community Choir dal vivo per le feste. Biglietti su TicketOn
+ e. https://turismoroma.it/en/node/179119
+URL:https://turismoroma.it/en/node/179119
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-natale-sotto-l-albero-p-funking-band@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T190000
+DTEND;TZID=Europe/Rome:20261229T210000
+SUMMARY:Natale sotto l'albero: P-Funking Band
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Fiati e groove funk della P-Funking Band nella Cavea\, concerto
+  gratuito. https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-th
+ e-auditorium-with-music-and-spectacular-shows-AJdRPObC
+URL:https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-audito
+ rium-with-music-and-spectacular-shows-AJdRPObC
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-christmas-in-jazz-gianluca-galvani-art-ensemble-@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T193000
+DTEND;TZID=Europe/Rome:20261229T213000
+SUMMARY:Christmas in Jazz: Gianluca Galvani Art Ensemble\, omaggio a Fats W
+ aller
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Stride piano e jazz classico in omaggio a Fats Waller con l'ens
+ emble di Gianluca Galvani. https://www.romeing.it/?p=107897
+URL:https://www.romeing.it/?p=107897
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-max-gazze-l-ornamento-delle-cose-secondarie@acculturiamoci.i
+ t
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T200000
+DTEND;TZID=Europe/Rome:20261229T220000
+SUMMARY:Max Gazzè: L'ornamento delle cose secondarie
+LOCATION:Auditorium Parco della Musica · Sala Petrassi (viale Pietro de Co
+ ubertin 30)
+DESCRIPTION:Residenza di cinque sere per Max Gazzè\, che chiude a Roma il 
+ tour del nuovo album tra brani inediti e successi. https://turismoroma.it/
+ it/node/179120
+URL:https://turismoroma.it/it/node/179120
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-roma-gospel-festival-vincent-bohanan-the-victori@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T200000
+DTEND;TZID=Europe/Rome:20261229T220000
+SUMMARY:Roma Gospel Festival: Vincent Bohanan & The Victorious Army
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Serata del Roma Gospel Festival\, 27ª edizione: Vincent Bohana
+ n & The Victorious Army dal vivo per le feste. Biglietti su TicketOne. htt
+ ps://turismoroma.it/it/node/179121
+URL:https://turismoroma.it/it/node/179121
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-operette-le-grandi-melodie-di-franz-lehar@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Operette: le grandi melodie di Franz Lehár
+LOCATION:Teatro Valle (via del Teatro Valle 21)
+DESCRIPTION:Le grandi melodie delle operette di Franz Lehár per chiudere l
+ 'anno al Teatro Valle\; orario da verificare. https://turismoroma.it/es/ti
+ po-evento/m%C3%BAsica?page=9
+URL:https://turismoroma.it/es/tipo-evento/m%C3%BAsica?page=9
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-max-gazze-l-ornamento-delle-cose-secondarie@acculturiamoci.i
+ t
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T200000
+DTEND;TZID=Europe/Rome:20261230T220000
+SUMMARY:Max Gazzè: L'ornamento delle cose secondarie
+LOCATION:Auditorium Parco della Musica · Sala Petrassi (viale Pietro de Co
+ ubertin 30)
+DESCRIPTION:Residenza di cinque sere per Max Gazzè\, che chiude a Roma il 
+ tour del nuovo album tra brani inediti e successi. https://turismoroma.it/
+ it/node/179122
+URL:https://turismoroma.it/it/node/179122
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-roma-gospel-festival-emmanuel-pi-djob-feelin-9-t@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T200000
+DTEND;TZID=Europe/Rome:20261230T220000
+SUMMARY:Roma Gospel Festival: Emmanuel Pi Djob\, Feelin' 9 & The Soul Siste
+ rs of Gospel
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Serata del Roma Gospel Festival\, 27ª edizione: Emmanuel Pi Dj
+ ob\, Feelin' 9 & The Soul Sisters of Gospel dal vivo per le feste. Bigliet
+ ti su TicketOne. https://turismoroma.it/de/node/179123
+URL:https://turismoroma.it/de/node/179123
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-operette-le-grandi-melodie-di-franz-lehar@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Operette: le grandi melodie di Franz Lehár
+LOCATION:Teatro Valle (via del Teatro Valle 21)
+DESCRIPTION:Le grandi melodie delle operette di Franz Lehár per chiudere l
+ 'anno al Teatro Valle\; orario da verificare. https://turismoroma.it/es/ti
+ po-evento/m%C3%BAsica?page=9
+URL:https://turismoroma.it/es/tipo-evento/m%C3%BAsica?page=9
 CATEGORIES:Classica e chiese
 END:VEVENT
 END:VCALENDAR

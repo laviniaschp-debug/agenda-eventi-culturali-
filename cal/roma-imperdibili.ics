@@ -25,20 +25,60 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-15-antonio-spadaro-presenta-il-romanzo-di-gesu@acculturiamoci.i
- t
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T183000
-DTEND;TZID=Europe/Rome:20261215T203000
-SUMMARY:Antonio Spadaro presenta Il romanzo di Gesù
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Per chi\, a ridosso del Natale\, vuole tornare a chiedersi chi 
- fosse davvero quell'uomo\, credente o no. Il gesuita e scrittore racconta 
- la figura di Gesù come una storia da leggere da capo. https://www.palazzo
- esposizioniroma.it/evento/presentazione-del-libro-il-romanzo-di-gesu-di-an
- tonio-spadaro
-URL:https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-il
- -romanzo-di-gesu-di-antonio-spadaro
-CATEGORIES:Filosofia
+UID:2026-12-17-il-lago-dei-cigni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Teatro Costanzi (piazza Beniamino Gigl
+ i 7)
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Benjamin Pech\,
+  con il Corpo di Ballo dell'Opera e Ido Arad sul podio. https://www.turism
+ oroma.it/it/node/179806
+URL:https://www.turismoroma.it/it/node/179806
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-stefano-bollani-ed-enrico-rava@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261223T200000
+DTEND;TZID=Europe/Rome:20261223T220000
+SUMMARY:Stefano Bollani ed Enrico Rava
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro 
+ de Coubertin 30)
+DESCRIPTION:Il pianoforte di Bollani e la tromba di Rava in duo: standard\,
+  musica brasiliana\, canzone italiana e brani originali. https://www.turis
+ moroma.it/it/eventi/stefano-bollani-enrico-rava
+URL:https://www.turismoroma.it/it/eventi/stefano-bollani-enrico-rava
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-harlem-gospel-choir-remembering-whitney-tina@acculturiamoci.
+ it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261225T173000
+DTEND;TZID=Europe/Rome:20261225T193000
+SUMMARY:Harlem Gospel Choir: Remembering Whitney & Tina
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Per chi a Natale vuole una festa di voci\, non solo una tavola 
+ Il celebre coro di Harlem omaggia Whitney Houston e Tina Turner nel pomeri
+ ggio di Natale (replica alle 21). Roma Gospel Festival. https://turismorom
+ a.it/it/node/179112
+URL:https://turismoroma.it/it/node/179112
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-la-mosca-verdolina@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T170000
+DTEND;TZID=Europe/Rome:20261227T190000
+SUMMARY:La mosca verdolina
+LOCATION:Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)
+DESCRIPTION:Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno s
+ cienziato\, formule e animali parlanti per scoprire che ognuno vola a modo
+  suo. https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+URL:https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+CATEGORIES:Famiglie
 END:VEVENT
 END:VCALENDAR

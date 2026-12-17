@@ -24,4 +24,22 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-20-reading-party-di-natale-lettura-silenziosa-e-boo@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T170000
+DTEND;TZID=Europe/Rome:20261220T190000
+SUMMARY:Reading Party di Natale: lettura silenziosa e BookCrossing
+LOCATION:21 Navigli – House of Stories (via Ascanio Sforza 7)
+DESCRIPTION:Per chi vuole leggere in pace\, ma in compagnia Libri Sottoline
+ ati alterna mezz'ore di lettura silenziosa con musica e chiacchiere a copp
+ ie e in gruppo\; porta il tuo libro e uno da scambiare. Fino alle 19:30\, 
+ a pagamento\, iscrizione su Luma. https://www.mentelocale.it/milano/150682
+ -reading-party-di-natale-ai-navigli-lettura-silenziosa-e-bookcrossing-al-2
+ 1-house-of-stories.htm
+URL:https://www.mentelocale.it/milano/150682-reading-party-di-natale-ai-nav
+ igli-lettura-silenziosa-e-bookcrossing-al-21-house-of-stories.htm
+CATEGORIES:Silent reading
+END:VEVENT
 END:VCALENDAR

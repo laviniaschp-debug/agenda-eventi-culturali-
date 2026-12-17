@@ -25,8 +25,186 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-17-winx-club-the-magic-is-back-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Winx Club: The Magic is Back\, il musical
+LOCATION:Teatro Alfieri (piazza Solferino 4)
+DESCRIPTION:Il musical dedicato alle fatine del cartone animato Winx Club\,
+  per bambini e famiglie. https://www.guidatorino.com/eventi-torino/winx-cl
+ ub-musical-torino-2026/
+URL:https://www.guidatorino.com/eventi-torino/winx-club-musical-torino-2026
+ /
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-lo-specchio-di-alice@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T210000
+DTEND;TZID=Europe/Rome:20261218T230000
+SUMMARY:Lo specchio di Alice
+LOCATION:Teatro Principessa Isabella (via Verolengo 212)
+DESCRIPTION:Le due Alice di Lewis Carroll tra attori dal vivo\, voci narran
+ ti e fondali illustrati animati\; per bambini e amanti di enigmi e logica.
+  https://www.mentelocale.it/torino/144649-specchio-alice.htm
+URL:https://www.mentelocale.it/torino/144649-specchio-alice.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-winx-club-the-magic-is-back-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Winx Club: The Magic is Back\, il musical
+LOCATION:Teatro Alfieri (piazza Solferino 4)
+DESCRIPTION:Il musical dedicato alle fatine del cartone animato Winx Club\,
+  per bambini e famiglie. https://www.guidatorino.com/eventi-torino/winx-cl
+ ub-musical-torino-2026/
+URL:https://www.guidatorino.com/eventi-torino/winx-club-musical-torino-2026
+ /
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-metamorfosi-di-e-con-barbara-mazzi@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T110000
+DTEND;TZID=Europe/Rome:20261219T130000
+SUMMARY:Metamorfosi\, di e con Barbara Mazzi
+LOCATION:Astra Cafè\, Teatro Astra (via Rosolino Pilo 6)
+DESCRIPTION:Spettacolo per bambini e famiglie all'Astra Cafè\, ultimo week
+ end di repliche. https://www.mentelocale.it/torino/135681-metamorfosi
+URL:https://www.mentelocale.it/torino/135681-metamorfosi
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-il-piccolo-spazzacamino@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T160000
+DTEND;TZID=Europe/Rome:20261219T180000
+SUMMARY:Il piccolo spazzacamino
+LOCATION:Piccolo Regio Giacomo Puccini (piazza Castello 215)
+DESCRIPTION:L'opera per ragazzi di Benjamin Britten in cui il pubblico cant
+ a con l'orchestra del Teatro Regio: un classico natalizio per famiglie. ht
+ tps://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-spettac
+ olo-natalizio-di-marionette.htm
+URL:https://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-sp
+ ettacolo-natalizio-di-marionette.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-pinocchio-e-giannettino-due-monelli-a-confronto@acculturiamo
+ ci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T160000
+DTEND;TZID=Europe/Rome:20261219T180000
+SUMMARY:Pinocchio e Giannettino\, due monelli a confronto
+LOCATION:Circolo dei lettori (via Bogino 9)
+DESCRIPTION:Laboratorio per bambine e bambini dai 5 ai 9 anni con Claudia B
+ ellin sui due monelli della letteratura per l'infanzia. https://torino.cir
+ cololettori.it/pinocchio-e-giannettino-due-monelli-a-confronto/
+URL:https://torino.circololettori.it/pinocchio-e-giannettino-due-monelli-a-
+ confronto/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-lo-specchio-di-alice@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T190000
+DTEND;TZID=Europe/Rome:20261219T210000
+SUMMARY:Lo specchio di Alice
+LOCATION:Teatro Principessa Isabella (via Verolengo 212)
+DESCRIPTION:Le due Alice di Lewis Carroll tra attori dal vivo\, voci narran
+ ti e fondali illustrati animati\; per bambini e amanti di enigmi e logica.
+  https://www.mentelocale.it/torino/144649-specchio-alice.htm
+URL:https://www.mentelocale.it/torino/144649-specchio-alice.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-winx-club-the-magic-is-back-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Winx Club: The Magic is Back\, il musical
+LOCATION:Teatro Alfieri (piazza Solferino 4)
+DESCRIPTION:Il musical dedicato alle fatine del cartone animato Winx Club\,
+  per bambini e famiglie. https://www.guidatorino.com/eventi-torino/winx-cl
+ ub-musical-torino-2026/
+URL:https://www.guidatorino.com/eventi-torino/winx-club-musical-torino-2026
+ /
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-metamorfosi-di-e-con-barbara-mazzi@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T150000
+DTEND;TZID=Europe/Rome:20261220T170000
+SUMMARY:Metamorfosi\, di e con Barbara Mazzi
+LOCATION:Astra Cafè\, Teatro Astra (via Rosolino Pilo 6)
+DESCRIPTION:Spettacolo per bambini e famiglie all'Astra Cafè\, ultima repl
+ ica. https://www.mentelocale.it/torino/135681-metamorfosi
+URL:https://www.mentelocale.it/torino/135681-metamorfosi
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-piccolo-spazzacamino@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Il piccolo spazzacamino
+LOCATION:Piccolo Regio Giacomo Puccini (piazza Castello 215)
+DESCRIPTION:L'opera per ragazzi di Benjamin Britten in cui il pubblico cant
+ a con l'orchestra del Teatro Regio: un classico natalizio per famiglie. ht
+ tps://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-spettac
+ olo-natalizio-di-marionette.htm
+URL:https://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-sp
+ ettacolo-natalizio-di-marionette.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-lo-specchio-di-alice@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Lo specchio di Alice
+LOCATION:Teatro Principessa Isabella (via Verolengo 212)
+DESCRIPTION:Le due Alice di Lewis Carroll tra attori dal vivo\, voci narran
+ ti e fondali illustrati animati\; per bambini e amanti di enigmi e logica.
+  https://www.mentelocale.it/torino/144649-specchio-alice.htm
+URL:https://www.mentelocale.it/torino/144649-specchio-alice.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-babbo-natale-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T210000
+DTEND;TZID=Europe/Rome:20261220T230000
+SUMMARY:Babbo Natale\, il musical
+LOCATION:Teatro Grande Valdocco (via Maria Ausiliatrice 32)
+DESCRIPTION:Musical natalizio per tutta la famiglia con canzoni e coreograf
+ ie. https://www.guidatorino.com/eventi-torino/babbo-natale-musical-torino-
+ 2026/
+URL:https://www.guidatorino.com/eventi-torino/babbo-natale-musical-torino-2
+ 026/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-winx-club-the-magic-is-back-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Winx Club: The Magic is Back\, il musical
+LOCATION:Teatro Alfieri (piazza Solferino 4)
+DESCRIPTION:Il musical dedicato alle fatine del cartone animato Winx Club\,
+  per bambini e famiglie. https://www.guidatorino.com/eventi-torino/winx-cl
+ ub-musical-torino-2026/
+URL:https://www.guidatorino.com/eventi-torino/winx-club-musical-torino-2026
+ /
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-concerto-di-chiusura-dell-anno-suzuki@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:Concerto di chiusura dell'Anno Suzuki
@@ -34,6 +212,49 @@ LOCATION:Auditorium Giovanni Agnelli del Lingotto (via Nizza 280)
 DESCRIPTION:Le orchestre di bambini e ragazzi del metodo Suzuki in concerto
  . https://www.lingottomusica.it/
 URL:https://www.lingottomusica.it/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-il-piccolo-spazzacamino@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261222T160000
+DTEND;TZID=Europe/Rome:20261222T180000
+SUMMARY:Il piccolo spazzacamino
+LOCATION:Piccolo Regio Giacomo Puccini (piazza Castello 215)
+DESCRIPTION:L'opera per ragazzi di Benjamin Britten in cui il pubblico cant
+ a con l'orchestra del Teatro Regio: un classico natalizio per famiglie. ht
+ tps://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-spettac
+ olo-natalizio-di-marionette.htm
+URL:https://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-sp
+ ettacolo-natalizio-di-marionette.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-il-piccolo-spazzacamino@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261223T160000
+DTEND;TZID=Europe/Rome:20261223T180000
+SUMMARY:Il piccolo spazzacamino
+LOCATION:Piccolo Regio Giacomo Puccini (piazza Castello 215)
+DESCRIPTION:L'opera per ragazzi di Benjamin Britten in cui il pubblico cant
+ a con l'orchestra del Teatro Regio: un classico natalizio per famiglie. ht
+ tps://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-spettac
+ olo-natalizio-di-marionette.htm
+URL:https://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-sp
+ ettacolo-natalizio-di-marionette.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-sparkly-magic-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Sparkly Magic Show
+LOCATION:Casa del Teatro Ragazzi e Giovani (corso Galileo Ferraris 266/C)
+DESCRIPTION:Spettacolo di magia per le feste\, dai 5 anni in su\; repliche 
+ fino al 6 gennaio. https://turismotorino.org/en/visit/events/sparkly-magic
+ -show-2026
+URL:https://turismotorino.org/en/visit/events/sparkly-magic-show-2026
 CATEGORIES:Famiglie
 END:VEVENT
 END:VCALENDAR

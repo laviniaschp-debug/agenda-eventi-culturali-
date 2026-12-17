@@ -25,26 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-15-antonio-spadaro-presenta-il-romanzo-di-gesu@acculturiamoci.i
- t
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T183000
-DTEND;TZID=Europe/Rome:20261215T203000
-SUMMARY:Antonio Spadaro presenta Il romanzo di Gesù
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Per chi\, a ridosso del Natale\, vuole tornare a chiedersi chi 
- fosse davvero quell'uomo\, credente o no. Il gesuita e scrittore racconta 
- la figura di Gesù come una storia da leggere da capo. https://www.palazzo
- esposizioniroma.it/evento/presentazione-del-libro-il-romanzo-di-gesu-di-an
- tonio-spadaro
-URL:https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-il
- -romanzo-di-gesu-di-antonio-spadaro
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-occhio-per-occhio-la-vendetta-da-omero-a-tom-jer@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T183000
 DTEND;TZID=Europe/Rome:20261217T203000
 SUMMARY:Occhio per occhio: la vendetta da Omero a Tom & Jerry

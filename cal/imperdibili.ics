@@ -25,40 +25,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-16-salvatore-natoli-l-azione-appropriata-responsabi@acculturiam
+UID:2026-12-17-concerto-di-natale-in-duomo-con-labarocca-e-la-s@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T183000
-DTEND;TZID=Europe/Rome:20261216T203000
-SUMMARY:Salvatore Natoli: L'azione appropriata. Responsabilità\, colpa\, g
- iustizia
-LOCATION:Casa della Cultura (via Borgogna 3)
-DESCRIPTION:Per chi si chiede quando una scelta è giusta\, e che cosa fare
-  della colpa quando sbagliamo. Il filosofo presenta il suo libro su che co
- sa significa agire bene e rispondere delle proprie azioni. https://www.cas
- adellacultura.it/casa-della-cultura-calendario.php
-URL:https://www.casadellacultura.it/casa-della-cultura-calendario.php
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-nicola-piovani-note-a-margine@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T203000
-DTEND;TZID=Europe/Rome:20261216T223000
-SUMMARY:Nicola Piovani: Note a margine
-LOCATION:Conservatorio di Milano\, Sala Verdi (via Conservatorio 12)
-DESCRIPTION:Quarant'anni di cinema italiano raccontati da chi ne ha scritto
-  la musica. Il premio Oscar racconta al pianoforte\, con sax e contrabbass
- o e le immagini di Milo Manara\, quarant'anni di musica con Fellini\, i Ta
- viani\, Cerami e Benigni. L'incasso va al Centro Ustioni di Niguarda. http
- s://www.mentelocale.it/milano/136181-note-a-margine.htm
-URL:https://www.mentelocale.it/milano/136181-note-a-margine.htm
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:Concerto di Natale in Duomo con laBarocca e la Schola Cantorum
+LOCATION:Duomo di Milano (piazza del Duomo)
+DESCRIPTION:Per sentire il Natale sotto le volte del Duomo\, senza pagare i
+ l biglietto laBarocca diretta da Ruben Jais con la Schola Cantorum della V
+ eneranda Fabbrica e l'organista Tiziano Poli. Gratis con prenotazione obbl
+ igatoria su ticket.duomomilano.it\; ingresso dalle 19:15. https://www.even
+ tiatmilano.it/2026/12/concerti-di-natale-milano-2026/
+URL:https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-diretto-da-myung-whun-chung@acculturiamoc
  i.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale diretto da Myung-Whun Chung
@@ -68,5 +53,36 @@ DESCRIPTION:Se vuoi un rito per entrare nelle feste\, questo è quello dell
  Chung sul podio. https://www.teatroallascala.org/it/calendario.html
 URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T200000
+DTEND;TZID=Europe/Rome:20261229T220000
+SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil
+ ano
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:Case Scaglione dirige Orchestra e Coro Sinfonico di Milano nell
+ a Nona Sinfonia\, con Fiorani\, Verrecchia\, Mancini e Ravizza. Platea 52 
+ euro\, galleria 42\, ridotti under 35. https://www.unimib.it/sites/default
+ /files/2026-11/ORCHESTRA%20SINFONICA%20DI%20MILANO%20-%20EVENTI%20DICEMBRE
+ -GENNAIO.pdf
+URL:https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA
+ %20DI%20MILANO%20-%20EVENTI%20DICEMBRE-GENNAIO.pdf
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:La noce d'Alfonse\, Cirque Alfonse
+LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
+DESCRIPTION:Il collettivo circense del Québec porta in scena una festa di 
+ nozze fatta di acrobazie e musica dal vivo\, fino al 10 gennaio. Da 21 €
+ . https://www.piccoloteatro.org/en/node/198984
+URL:https://www.piccoloteatro.org/en/node/198984
+CATEGORIES:Famiglie
 END:VEVENT
 END:VCALENDAR

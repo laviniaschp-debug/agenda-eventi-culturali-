@@ -24,4 +24,19 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-18-a-libro-aperto-il-book-party-del-circolo-con-ali@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T180000
+DTEND;TZID=Europe/Rome:20261218T200000
+SUMMARY:A libro aperto: il Book Party del Circolo\, con Alice Basso
+LOCATION:Circolo dei lettori (via Bogino 9)
+DESCRIPTION:Per chi vuole ritrovare il tempo lungo della lettura\, lontano 
+ dallo schermo Lettura condivisa in silenzio\, telefono spento e ciascuno c
+ ol proprio libro\, con la scrittrice Alice Basso. Su prenotazione. https:/
+ /torino.circololettori.it/a-libro-aperto-novembre-2026-2/
+URL:https://torino.circololettori.it/a-libro-aperto-novembre-2026-2/
+CATEGORIES:Silent reading
+END:VEVENT
 END:VCALENDAR

@@ -25,53 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-14-il-tempo-dell-appartenenza-lotta-continua-con-li@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T183000
-DTEND;TZID=Europe/Rome:20261214T203000
-SUMMARY:Il tempo dell'appartenenza: Lotta Continua con Lidia Ravera\, Marin
- o Sinibaldi e Guido Viale
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:A cinquant'anni dallo scioglimento\, una generazione racconta c
- osa voleva dire sentirsi parte di qualcosa. Gratis\, prenotazione consigli
- ata. https://teatrofrancoparenti.it/spettacolo/il-tempo-dellappartenenza-f
- p/
-URL:https://teatrofrancoparenti.it/spettacolo/il-tempo-dellappartenenza-fp/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15-da-firenze-a-milano-elio-vittorini-diventa-edito@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T180000
-DTEND;TZID=Europe/Rome:20261215T200000
-SUMMARY:Da Firenze a Milano: Elio Vittorini diventa editore
-LOCATION:Casa della Cultura (via Borgogna 3)
-DESCRIPTION:A partire dal volume L'azzardo del tradurre\, a cura di Edoardo
-  Esposito: Vittorini tra traduzione ed editoria. https://www.casadellacult
- ura.it/casa-della-cultura-calendario.php
-URL:https://www.casadellacultura.it/casa-della-cultura-calendario.php
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15-uno-spritz-con-alfabeto-milanese-con-alberto-sai@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T190000
-DTEND;TZID=Europe/Rome:20261215T210000
-SUMMARY:Uno spritz con: Alfabeto milanese\, con Alberto Saibene ed Emi Liga
- bue
-LOCATION:Libreria Verso (corso di Porta Ticinese 40)
-DESCRIPTION:Milano raccontata in ordine alfabetico\, con firmacopie e uno s
- pritz (Casagrande). https://www.libreriaverso.com/appuntamenti/
-URL:https://www.libreriaverso.com/appuntamenti/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-21-aventino-storia-di-un-opposizione-al-regime@acculturiamoci.i
  t
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261221T180000
 DTEND;TZID=Europe/Rome:20261221T200000
 SUMMARY:Aventino: storia di un'opposizione al regime

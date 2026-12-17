@@ -25,22 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-16-stand-up-comedy-al-b-folk@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T213000
-DTEND;TZID=Europe/Rome:20261216T233000
-SUMMARY:Stand-up comedy al B-Folk
-LOCATION:B-Folk (via dei Faggi 129/A)
-DESCRIPTION:Ogni mercoledì il B-Folk apre il palco alla stand-up. 5 euro c
- on tessera. https://zero.eu/en/eventi/377061-stand-up-comedy-roma-2026-14\
- ,roma/
-URL:https://zero.eu/en/eventi/377061-stand-up-comedy-roma-2026-14,roma/
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-an-idiot-s-guide-to-wine-stand-up-e-degustazione@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:An Idiot's Guide to Wine: stand-up e degustazione
@@ -54,8 +41,20 @@ URL:https://www.roma-events.it/2026/11/12/risate-e-serate-comiche-spettacol
 CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-alcazar-comedy-club@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Alcazar Comedy Club
+LOCATION:Alcazar Live (via Cardinale Merry del Val 14)
+DESCRIPTION:Serata comica all'Alcazar Live di Trastevere\; orario e line-up
+  da verificare. https://turismoroma.it/it/tipo-evento/teatro?page=1
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=1
+CATEGORIES:Stand-up comedy
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-maccio-capatonda-a-teatro@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:Maccio Capatonda a teatro
@@ -69,7 +68,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-maccio-capatonda-a-teatro@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Maccio Capatonda a teatro
@@ -78,6 +77,58 @@ DESCRIPTION:Seconda serata romana di Maccio Capatonda. https://turismoroma.
  it/it/eventi/maccio-capatonda-%E2%80%93-spettacolo-teatrale
 URL:https://turismoroma.it/it/eventi/maccio-capatonda-%E2%80%93-spettacolo-
  teatrale
+CATEGORIES:Stand-up comedy
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-i-migliori-danni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:I migliori danni
+LOCATION:Teatro Parioli (via Giosuè Borsi 20)
+DESCRIPTION:Spettacolo comico dichiaratamente inutile tra canzoncine\, ripi
+ cche e sfide: si ride delle assurdità del presente. https://www.menteloca
+ le.it/roma/141033-migliori-danni.htm
+URL:https://www.mentelocale.it/roma/141033-migliori-danni.htm
+CATEGORIES:Stand-up comedy
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-niccolo-fettarappa-la-sparanoia@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Niccolò Fettarappa: La sparanoia
+LOCATION:Spazio Diamante (via Prenestina 230)
+DESCRIPTION:Niccolò Fettarappa in scena con il suo nuovo spettacolo comico
+ \, La sparanoia\, fino al 3 gennaio. https://turismoroma.it/it/tipo-evento
+ /teatro?page=3
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=3
+CATEGORIES:Stand-up comedy
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-i-migliori-danni@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:I migliori danni
+LOCATION:Teatro Parioli (via Giosuè Borsi 20)
+DESCRIPTION:Spettacolo comico dichiaratamente inutile tra canzoncine\, ripi
+ cche e sfide: si ride delle assurdità del presente. https://www.menteloca
+ le.it/roma/141033-migliori-danni.htm
+URL:https://www.mentelocale.it/roma/141033-migliori-danni.htm
+CATEGORIES:Stand-up comedy
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-niccolo-fettarappa-la-sparanoia@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Niccolò Fettarappa: La sparanoia
+LOCATION:Spazio Diamante (via Prenestina 230)
+DESCRIPTION:Niccolò Fettarappa in scena con il suo nuovo spettacolo comico
+ \, La sparanoia\, fino al 3 gennaio. https://turismoroma.it/it/tipo-evento
+ /teatro?page=3
+URL:https://turismoroma.it/it/tipo-evento/teatro?page=3
 CATEGORIES:Stand-up comedy
 END:VEVENT
 END:VCALENDAR

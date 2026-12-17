@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-19-paolo-borzacchiello-usa-il-cervello@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Paolo Borzacchiello: Usa il cervello
@@ -34,6 +34,20 @@ LOCATION:Teatro Puccini (via delle Cascine 41)
 DESCRIPTION:Spettacolo divulgativo su linguaggio\, cervello e comportamento
  . https://www.teatropuccini.it/
 URL:https://www.teatropuccini.it/
+CATEGORIES:Scienza
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-il-telescopio-spaziale-james-webb@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Il Telescopio Spaziale James Webb
+LOCATION:Fondazione Scienza e Tecnica\, Planetario (via Giusti 29)
+DESCRIPTION:Spettacolo al planetario dedicato alle immagini e alle scoperte
+  del telescopio spaziale James Webb. https://www.mentelocale.it/firenze/13
+ 6447-telescopio-spaziale-james-webb.htm
+URL:https://www.mentelocale.it/firenze/136447-telescopio-spaziale-james-web
+ b.htm
 CATEGORIES:Scienza
 END:VEVENT
 END:VCALENDAR

@@ -24,4 +24,252 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-17-la-mosca-verdolina@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T170000
+DTEND;TZID=Europe/Rome:20261217T190000
+SUMMARY:La mosca verdolina
+LOCATION:Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)
+DESCRIPTION:Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno s
+ cienziato\, formule e animali parlanti per scoprire che ognuno vola a modo
+  suo. https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+URL:https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-la-mosca-verdolina@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T170000
+DTEND;TZID=Europe/Rome:20261219T190000
+SUMMARY:La mosca verdolina
+LOCATION:Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)
+DESCRIPTION:Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno s
+ cienziato\, formule e animali parlanti per scoprire che ognuno vola a modo
+  suo. https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+URL:https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-natale-sotto-l-albero-megalocoro-con-barbara-era@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T163000
+DTEND;TZID=Europe/Rome:20261220T183000
+SUMMARY:Natale sotto l'albero: Megalocoro con Barbara Eramo ed Emanuele Bul
+ trini
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Grande coro aperto con Barbara Eramo ed Emanuele Bultrini nella
+  Cavea: concerto gratuito fino a esaurimento posti. https://en.ilsole24ore
+ .com/art/christmas-sunday-kicks-off-at-the-auditorium-with-music-and-spect
+ acular-shows-AJdRPObC
+URL:https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-audito
+ rium-with-music-and-spectacular-shows-AJdRPObC
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-la-mosca-verdolina@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T170000
+DTEND;TZID=Europe/Rome:20261220T190000
+SUMMARY:La mosca verdolina
+LOCATION:Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)
+DESCRIPTION:Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno s
+ cienziato\, formule e animali parlanti per scoprire che ognuno vola a modo
+  suo. https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+URL:https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-ambrogio-sparagna-pinocchio-le-storie-cantate@acculturiamoci
+ .it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Ambrogio Sparagna: Pinocchio\, le storie cantate
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Pinocchio raccontato in musica popolare da Ambrogio Sparagna ed
+  Erasmo Treglia con i burattini di Maurizio Stammati. https://www.romeing.
+ it/christmas-at-the-auditorium
+URL:https://www.romeing.it/christmas-at-the-auditorium
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-natale-con-la-juniorchestra-kids-e-teen@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Natale con la JuniOrchestra Kids e Teen
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro 
+ de Coubertin 30)
+DESCRIPTION:Le orchestre giovanili di Santa Cecilia in un concerto di Natal
+ e pensato per le famiglie\; orario da verificare. https://www.eroicafenice
+ .com/roma/natale-a-roma-2026-guida-a-concerti-luminarie-mercatini-e-alberi
+ /
+URL:https://www.eroicafenice.com/roma/natale-a-roma-2026-guida-a-concerti-l
+ uminarie-mercatini-e-alberi/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-la-mosca-verdolina@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261226T170000
+DTEND;TZID=Europe/Rome:20261226T190000
+SUMMARY:La mosca verdolina
+LOCATION:Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)
+DESCRIPTION:Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno s
+ cienziato\, formule e animali parlanti per scoprire che ognuno vola a modo
+  suo. https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+URL:https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-ops-dittico-circense@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:OPS!: Dittico circense
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Apertura della rassegna di circo contemporaneo OPS! con La vert
+ igine del desiderio e Time to Loop\; orario da verificare. https://www.tur
+ ismoroma.it/en/events/dittico-circense-la-vertigine-del-desiderio-e-time-l
+ oop
+URL:https://www.turismoroma.it/en/events/dittico-circense-la-vertigine-del-
+ desiderio-e-time-loop
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-storie-di-natale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T103000
+DTEND;TZID=Europe/Rome:20261227T123000
+SUMMARY:Storie di Natale
+LOCATION:Teatro India (lungotevere Vittorio Gassman 1)
+DESCRIPTION:Letture e storie inventate con i bambini sotto l'albero\, da Ro
+ dari a Bernard Friot\, con la Piccola Compagnia del Piero Gabrielli. https
+ ://www.turismoroma.it/it/eventi/storie-di-natale-4
+URL:https://www.turismoroma.it/it/eventi/storie-di-natale-4
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-la-mosca-verdolina@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T170000
+DTEND;TZID=Europe/Rome:20261227T190000
+SUMMARY:La mosca verdolina
+LOCATION:Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)
+DESCRIPTION:Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno s
+ cienziato\, formule e animali parlanti per scoprire che ognuno vola a modo
+  suo. https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+URL:https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-la-mosca-verdolina@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261228T170000
+DTEND;TZID=Europe/Rome:20261228T190000
+SUMMARY:La mosca verdolina
+LOCATION:Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)
+DESCRIPTION:Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno s
+ cienziato\, formule e animali parlanti per scoprire che ognuno vola a modo
+  suo. https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+URL:https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-storie-di-natale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T103000
+DTEND;TZID=Europe/Rome:20261229T123000
+SUMMARY:Storie di Natale
+LOCATION:Teatro India (lungotevere Vittorio Gassman 1)
+DESCRIPTION:Letture e storie inventate con i bambini sotto l'albero\, da Ro
+ dari a Bernard Friot\, con la Piccola Compagnia del Piero Gabrielli. https
+ ://www.turismoroma.it/it/eventi/storie-di-natale-4
+URL:https://www.turismoroma.it/it/eventi/storie-di-natale-4
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-mamma-ho-perso-l-aereo-in-concerto@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T160000
+DTEND;TZID=Europe/Rome:20261229T180000
+SUMMARY:Mamma ho perso l'aereo in concerto
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro 
+ de Coubertin 30)
+DESCRIPTION:Proiezione integrale del film con l'Orchestra Italiana del Cine
+ ma che esegue dal vivo la colonna sonora di John Williams (replica alle 20
+ :30). https://www.romeing.it/christmas-at-the-auditorium
+URL:https://www.romeing.it/christmas-at-the-auditorium
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-la-mosca-verdolina@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T170000
+DTEND;TZID=Europe/Rome:20261229T190000
+SUMMARY:La mosca verdolina
+LOCATION:Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)
+DESCRIPTION:Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno s
+ cienziato\, formule e animali parlanti per scoprire che ognuno vola a modo
+  suo. https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+URL:https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-ops-novas-ricordati@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:OPS!: Novas\, Ricordati
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Spettacolo di circo contemporaneo della rassegna OPS! all'Audit
+ orium\; orario da verificare. https://turismoroma.it/es/node/179551
+URL:https://turismoroma.it/es/node/179551
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-storie-di-natale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T103000
+DTEND;TZID=Europe/Rome:20261230T123000
+SUMMARY:Storie di Natale
+LOCATION:Teatro India (lungotevere Vittorio Gassman 1)
+DESCRIPTION:Letture e storie inventate con i bambini sotto l'albero\, da Ro
+ dari a Bernard Friot\, con la Piccola Compagnia del Piero Gabrielli. https
+ ://www.turismoroma.it/it/eventi/storie-di-natale-4
+URL:https://www.turismoroma.it/it/eventi/storie-di-natale-4
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-la-mosca-verdolina@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T170000
+DTEND;TZID=Europe/Rome:20261230T190000
+SUMMARY:La mosca verdolina
+LOCATION:Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)
+DESCRIPTION:Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno s
+ cienziato\, formule e animali parlanti per scoprire che ognuno vola a modo
+  suo. https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+URL:https://www.turismoroma.it/it/eventi/la-mosca-verdolina
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-ops-novas-ricordati@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:OPS!: Novas\, Ricordati
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Spettacolo di circo contemporaneo della rassegna OPS! all'Audit
+ orium\; orario da verificare. https://turismoroma.it/es/node/179551
+URL:https://turismoroma.it/es/node/179551
+CATEGORIES:Famiglie
+END:VEVENT
 END:VCALENDAR

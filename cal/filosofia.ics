@@ -25,25 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-16-salvatore-natoli-l-azione-appropriata-responsabi@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T183000
-DTEND;TZID=Europe/Rome:20261216T203000
-SUMMARY:Salvatore Natoli: L'azione appropriata. Responsabilità\, colpa\, g
- iustizia
-LOCATION:Casa della Cultura (via Borgogna 3)
-DESCRIPTION:Per chi si chiede quando una scelta è giusta\, e che cosa fare
-  della colpa quando sbagliamo. Il filosofo presenta il suo libro su che co
- sa significa agire bene e rispondere delle proprie azioni. https://www.cas
- adellacultura.it/casa-della-cultura-calendario.php
-URL:https://www.casadellacultura.it/casa-della-cultura-calendario.php
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-anti-illuminismo-nella-storia-e-nei-tempi-presen@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T180000
 DTEND;TZID=Europe/Rome:20261217T200000
 SUMMARY:Anti-illuminismo: nella storia e nei tempi presenti

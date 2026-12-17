@@ -25,37 +25,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-15-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob@acculturiam
+UID:2026-12-17-una-parte-per-il-tutto-performance-di-danza-nell@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T203000
-DTEND;TZID=Europe/Rome:20261215T223000
-SUMMARY:Piero Pelù: Profumo d'inferno\, i diari di Kurt Cobain
-LOCATION:Teatro della Pergola (via della Pergola 18)
-DESCRIPTION:Per chi ha avuto vent'anni con i Nirvana e si chiede ancora che
-  cosa resti di quella rabbia. Debutto teatrale di Pelù: i diari di Cobain
-  detti in prima persona\, tra musica e parola. https://www.mentelocale.it/
- firenze/137766-profumo-inferno.htm
-URL:https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T190000
-DTEND;TZID=Europe/Rome:20261216T210000
-SUMMARY:Piero Pelù: Profumo d'inferno\, i diari di Kurt Cobain
-LOCATION:Teatro della Pergola (via della Pergola 18)
-DESCRIPTION:Seconda serata del debutto teatrale di Pelù sui diari di Cobai
- n. https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
-URL:https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T160000
+DTEND;TZID=Europe/Rome:20261217T180000
+SUMMARY:Una parte per il tutto: performance di danza nella mostra Broken
+LOCATION:Palazzo Strozzi (piazza degli Strozzi)
+DESCRIPTION:Performance di danza che attraversa le sale della mostra Broken
+ . Il potere del frammento\, tra sculture spezzate e frammenti. https://ma.
+ to/venue/palazzostrozzi
+URL:https://ma.to/venue/palazzostrozzi
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-lodo-guenzi-in-morte-accidentale-di-un-anarchico@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Lodo Guenzi in Morte accidentale di un anarchico
@@ -66,8 +52,22 @@ URL:https://www.teatropuccini.it/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-amelie-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T204500
+DTEND;TZID=Europe/Rome:20261218T224500
+SUMMARY:Amélie\, il musical
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Musical tratto dal film di Jeunet\, con Giulia Ottonello nel ru
+ olo di Amélie e 14 interpreti\; regia e coreografie di Eugenio Contenti. 
+ Biglietti 20-55 €. https://www.teatroverdifirenze.it/programma/amelie-il
+ -musical/
+URL:https://www.teatroverdifirenze.it/programma/amelie-il-musical/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-ape-regina-una-giornata-per-molly-bloom@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T213000
 DTEND;TZID=Europe/Rome:20261218T233000
 SUMMARY:Ape Regina\, una giornata per Molly Bloom
@@ -75,6 +75,151 @@ LOCATION:Teatro Puccini\, Laboratorio (via delle Cascine 41)
 DESCRIPTION:Giorgia Cerruti e il monologo di Molly Bloom dall'Ulisse di Joy
  ce. https://www.teatropuccini.it/
 URL:https://www.teatropuccini.it/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-amelie-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T204500
+DTEND;TZID=Europe/Rome:20261219T224500
+SUMMARY:Amélie\, il musical
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Musical tratto dal film di Jeunet\, con Giulia Ottonello nel ru
+ olo di Amélie e 14 interpreti\; regia e coreografie di Eugenio Contenti. 
+ Biglietti 20-55 €. https://www.teatroverdifirenze.it/programma/amelie-il
+ -musical/
+URL:https://www.teatroverdifirenze.it/programma/amelie-il-musical/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-amelie-il-musical@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T164500
+DTEND;TZID=Europe/Rome:20261220T184500
+SUMMARY:Amélie\, il musical
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Musical tratto dal film di Jeunet\, con Giulia Ottonello nel ru
+ olo di Amélie e 14 interpreti\; regia e coreografie di Eugenio Contenti. 
+ Biglietti 20-55 €. https://www.teatroverdifirenze.it/programma/amelie-il
+ -musical/
+URL:https://www.teatroverdifirenze.it/programma/amelie-il-musical/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-paolo-ruffini-din-don-down-alla-ricerca-di-d-io@acculturiamo
+ ci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261226T164500
+DTEND;TZID=Europe/Rome:20261226T184500
+SUMMARY:Paolo Ruffini: Din Don Down - Alla ricerca di (D)io
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Paolo Ruffini con la Compagnia Mayor Von Frinzius\, attori con 
+ disabilità\, in un rito comico e poetico sull'idea di Dio. Repliche 16:45
+  e 20:45\; 27-44 €. https://www.teatroverdifirenze.it/programma/din-don-
+ down-alla-ricerca-di-dio-2/
+URL:https://www.teatroverdifirenze.it/programma/din-don-down-alla-ricerca-d
+ i-dio-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-paolo-ruffini-din-don-down-alla-ricerca-di-d-io@acculturiamo
+ ci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T164500
+DTEND;TZID=Europe/Rome:20261227T184500
+SUMMARY:Paolo Ruffini: Din Don Down - Alla ricerca di (D)io
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Paolo Ruffini con la Compagnia Mayor Von Frinzius\, attori con 
+ disabilità\, in un rito comico e poetico sull'idea di Dio. Repliche 16:45
+  e 20:45\; 27-44 €. https://www.teatroverdifirenze.it/programma/din-don-
+ down-alla-ricerca-di-dio-2/
+URL:https://www.teatroverdifirenze.it/programma/din-don-down-alla-ricerca-d
+ i-dio-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-lo-schiaccianoci-roma-city-ballet-company@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261228T204500
+DTEND;TZID=Europe/Rome:20261228T224500
+SUMMARY:Lo Schiaccianoci - Roma City Ballet Company
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Il balletto di Čajkovskij nella versione di Luciano Cannito da
+  Petipa\, con 32 danzatori ed étoile ospiti. Biglietti 23-37 €. https:/
+ /www.teatroverdifirenze.it/programma/lo-schiaccianoci-4/
+URL:https://www.teatroverdifirenze.it/programma/lo-schiaccianoci-4/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-ritorno-a-casa-gori-con-alessandro-benvenuti@acculturiamoci.
+ it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T203000
+DTEND;TZID=Europe/Rome:20261229T223000
+SUMMARY:Ritorno a casa Gori con Alessandro Benvenuti
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Alessandro Benvenuti\, da solo in scena\, dà voce a tutta la f
+ amiglia Gori nel testo scritto con Ugo Chiti\; musiche di Patrizio Farisel
+ li. Biglietti 19-37 €. https://www.teatrodellatoscana.it/it/evento/spett
+ acolo/ritorno-a-casa-gori
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/ritorno-a-casa-g
+ ori
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-benvenuti-in-casa-esposito@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T204500
+DTEND;TZID=Europe/Rome:20261229T224500
+SUMMARY:Benvenuti in casa Esposito
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Commedia diretta da Alessandro Siani dal romanzo di Pino Impera
+ tore: Giovanni Esposito è un aspirante boss goffo perseguitato dal fantas
+ ma del padre. https://www.teatroverdifirenze.it/programma/benvenuti-in-cas
+ a-esposito/
+URL:https://www.teatroverdifirenze.it/programma/benvenuti-in-casa-esposito/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-ritorno-a-casa-gori-con-alessandro-benvenuti@acculturiamoci.
+ it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T190000
+DTEND;TZID=Europe/Rome:20261230T210000
+SUMMARY:Ritorno a casa Gori con Alessandro Benvenuti
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Alessandro Benvenuti\, da solo in scena\, dà voce a tutta la f
+ amiglia Gori nel testo scritto con Ugo Chiti\; musiche di Patrizio Farisel
+ li. Biglietti 19-37 €. https://www.teatrodellatoscana.it/it/evento/spett
+ acolo/ritorno-a-casa-gori
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/ritorno-a-casa-g
+ ori
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-benvenuti-in-casa-esposito@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T204500
+DTEND;TZID=Europe/Rome:20261230T224500
+SUMMARY:Benvenuti in casa Esposito
+LOCATION:Teatro Verdi (via Ghibellina 99)
+DESCRIPTION:Commedia diretta da Alessandro Siani dal romanzo di Pino Impera
+ tore: Giovanni Esposito è un aspirante boss goffo perseguitato dal fantas
+ ma del padre. https://www.teatroverdifirenze.it/programma/benvenuti-in-cas
+ a-esposito/
+URL:https://www.teatroverdifirenze.it/programma/benvenuti-in-casa-esposito/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-banda-osiris-finale-e-gran-finale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T210000
+DTEND;TZID=Europe/Rome:20261230T230000
+SUMMARY:Banda Osiris: Finale e Gran Finale
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:La Banda Osiris tra musica e comicità nel suo spettacolo di fi
+ ne anno. https://www.teatropuccini.it/banda-osiris-finale-e-gran-finale/
+URL:https://www.teatropuccini.it/banda-osiris-finale-e-gran-finale/
 CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR

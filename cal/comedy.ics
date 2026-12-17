@@ -25,50 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-15-luca-ravenna-allo-sbagliato@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T203000
-DTEND;TZID=Europe/Rome:20261215T223000
-SUMMARY:Luca Ravenna Allo Sbagliato
-LOCATION:Allo Sbagliato · Teatro Principe (viale Bligny 52)
-DESCRIPTION:Stand-up tra attualità e racconto personale\, nel club off-lin
- e senza telefoni. https://www.mentelocale.it/milano/141485-luca-ravenna.ht
- m
-URL:https://www.mentelocale.it/milano/141485-luca-ravenna.htm
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
- i.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T210000
-DTEND;TZID=Europe/Rome:20261215T230000
-SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
-LOCATION:Teatro Martinitt (via Pitteri 58)
-DESCRIPTION:La commedia gialla in cui è il pubblico a scegliere il colpevo
- le. Ultime repliche. https://www.mentelocale.it/milano/131099-04-forbici-e
- -follia.htm
-URL:https://www.mentelocale.it/milano/131099-04-forbici-e-follia.htm
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
- i.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T210000
-DTEND;TZID=Europe/Rome:20261216T230000
-SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
-LOCATION:Teatro Martinitt (via Pitteri 58)
-DESCRIPTION:La commedia gialla in cui è il pubblico a scegliere il colpevo
- le. Ultime repliche. https://www.mentelocale.it/milano/131099-04-forbici-e
- -follia.htm
-URL:https://www.mentelocale.it/milano/131099-04-forbici-e-follia.htm
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -82,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -96,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -110,7 +69,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -123,7 +82,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261226T210000
 DTEND;TZID=Europe/Rome:20261226T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -136,7 +95,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:Due cuori in chat\, di Ray Cooney

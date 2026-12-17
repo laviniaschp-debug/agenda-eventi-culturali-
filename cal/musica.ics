@@ -25,144 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-14-dischi-e-tasti-le-sonate-op-7-13-e-49-di-beethov@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T180000
-DTEND;TZID=Europe/Rome:20261214T200000
-SUMMARY:Dischi e tasti: le Sonate op. 7\, 13 e 49 di Beethoven
-LOCATION:Teatro alla Scala
-DESCRIPTION:Appuntamento del ciclo dedicato al pianoforte di Beethoven: tre
-  sonate giovanili\, compresa la Patetica. https://www.teatroallascala.org/
- it/calendario.html
-URL:https://www.teatroallascala.org/it/calendario.html
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-14-filarmonica-della-scala-diretta-da-michele-gamba@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T200000
-DTEND;TZID=Europe/Rome:20261214T220000
-SUMMARY:Filarmonica della Scala diretta da Michele Gamba\, concerto benefic
- o
-LOCATION:Teatro alla Scala
-DESCRIPTION:Serata della Filarmonica a sostegno della Fondazione Italiana D
- iabete. https://www.mentelocale.it/milano/145371-fondazione-italiana-diabe
- te-concerto-filarmonica-scala-michele-gamba.htm
-URL:https://www.mentelocale.it/milano/145371-fondazione-italiana-diabete-co
- ncerto-filarmonica-scala-michele-gamba.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-14-charity-christmas-night-con-stefano-e-frida-boll@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Charity Christmas Night con Stefano e Frida Bollani
-LOCATION:Blue Note (via Borsieri 37)
-DESCRIPTION:Serata natalizia di beneficenza con Stefano Bollani e la figlia
-  Frida. https://www.bluenotemilano.com/programma/
-URL:https://www.bluenotemilano.com/programma/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15-il-conservatorio-al-museo-teatrale-alla-scala@acculturiamoci
- .it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T180000
-DTEND;TZID=Europe/Rome:20261215T200000
-SUMMARY:Il Conservatorio al Museo Teatrale alla Scala
-LOCATION:Museo Teatrale alla Scala
-DESCRIPTION:Giovani musicisti del Conservatorio in concerto tra le sale del
-  museo. https://www.consmi.it/en/events/settimana/2026-12-14/
-URL:https://www.consmi.it/en/events/settimana/2026-12-14/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15-letture-e-note-al-museo-verdi-e-l-opera-italiana@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T180000
-DTEND;TZID=Europe/Rome:20261215T200000
-SUMMARY:Letture e note al museo: Verdi e l'opera italiana
-LOCATION:Museo Teatrale alla Scala
-DESCRIPTION:Letture e musica nelle sale del Museo Teatrale\, dedicate a Ver
- di. https://www.teatroallascala.org/it/calendario.html
-URL:https://www.teatroallascala.org/it/calendario.html
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-i-concerti-del-conservatorio-al-planetario@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T173000
-DTEND;TZID=Europe/Rome:20261216T193000
-SUMMARY:I concerti del Conservatorio al Planetario
-LOCATION:Civico Planetario Ulrico Hoepli (Corso Venezia 57)
-DESCRIPTION:Musica dal vivo sotto la cupola del Planetario. https://www.con
- smi.it/en/events/settimana/2026-12-14/
-URL:https://www.consmi.it/en/events/settimana/2026-12-14/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-otello-di-giuseppe-verdi@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T200000
-DTEND;TZID=Europe/Rome:20261216T220000
-SUMMARY:Otello di Giuseppe Verdi
-LOCATION:Teatro alla Scala
-DESCRIPTION:Il dramma della gelosia di Verdi\, nel cartellone della stagion
- e d'opera. https://www.teatroallascala.org/it/calendario.html
-URL:https://www.teatroallascala.org/it/calendario.html
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-nicola-piovani-note-a-margine@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T203000
-DTEND;TZID=Europe/Rome:20261216T223000
-SUMMARY:Nicola Piovani: Note a margine
-LOCATION:Conservatorio di Milano\, Sala Verdi (via Conservatorio 12)
-DESCRIPTION:Quarant'anni di cinema italiano raccontati da chi ne ha scritto
-  la musica. Il premio Oscar racconta al pianoforte\, con sax e contrabbass
- o e le immagini di Milo Manara\, quarant'anni di musica con Fellini\, i Ta
- viani\, Cerami e Benigni. L'incasso va al Centro Ustioni di Niguarda. http
- s://www.mentelocale.it/milano/136181-note-a-margine.htm
-URL:https://www.mentelocale.it/milano/136181-note-a-margine.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-puntuale-festival-music-for-airports-di-brian-en@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T210000
-DTEND;TZID=Europe/Rome:20261216T230000
-SUMMARY:Puntuale Festival: Music for Airports di Brian Eno
-LOCATION:Arci Biko (via Ettore Ponti 40)
-DESCRIPTION:Il capolavoro ambient suonato dal vivo\, con disegni in diretta
-  di Pietro Puccio. 10-12 €. Ingresso con tessera ARCI. https://dice.fm/e
- vent/yo5oev-puntuale-festival-4-brian-enos-music-for-airports-16th-dec-bik
- o-milano-tickets
-URL:https://dice.fm/event/yo5oev-puntuale-festival-4-brian-enos-music-for-a
- irports-16th-dec-biko-milano-tickets
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-matt-johnson-al-blue-note@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Matt Johnson al Blue Note
-LOCATION:Blue Note (via Borsieri 37)
-DESCRIPTION:Concerto in via Borsieri. https://www.bluenotemilano.com/progra
- mma/
-URL:https://www.bluenotemilano.com/programma/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-i-concerti-del-conservatorio-a-casa-verdi@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T163000
 DTEND;TZID=Europe/Rome:20261217T183000
 SUMMARY:I concerti del Conservatorio a Casa Verdi
@@ -176,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -188,8 +52,40 @@ URL:https://www.mentelocale.it/milano/139934-concerto-natale.htm
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-concerto-di-natale-in-duomo-con-labarocca-e-la-s@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:Concerto di Natale in Duomo con laBarocca e la Schola Cantorum
+LOCATION:Duomo di Milano (piazza del Duomo)
+DESCRIPTION:Per sentire il Natale sotto le volte del Duomo\, senza pagare i
+ l biglietto laBarocca diretta da Ruben Jais con la Schola Cantorum della V
+ eneranda Fabbrica e l'organista Tiziano Poli. Gratis con prenotazione obbl
+ igatoria su ticket.duomomilano.it\; ingresso dalle 19:15. https://www.even
+ tiatmilano.it/2026/12/concerti-di-natale-milano-2026/
+URL:https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-la-musica-dei-cieli-carolina-deslandes-in-acusti@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:La Musica dei Cieli: Carolina Deslandes in acustico
+LOCATION:Tempio Civico di San Sebastiano (via Torino 28)
+DESCRIPTION:La cantautrice portoghese presenta in trio voce\, chitarra e vi
+ oloncello le canzoni dell'album Chorar no Club. Ingresso libero fino a esa
+ urimento posti. https://zero.eu/it/eventi/387351-la-musica-dei-cieli-carol
+ ina-deslandes\,milano/
+URL:https://zero.eu/it/eventi/387351-la-musica-dei-cieli-carolina-deslandes
+ ,milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-sa-roc-con-malasartoria-milano@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Sa-Roc con Malasartoria Milano
@@ -202,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -215,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -227,8 +123,25 @@ URL:https://www.mentelocale.it/milano/139934-concerto-natale.htm
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T200000
+DTEND;TZID=Europe/Rome:20261218T220000
+SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:Giulio Cilona dirige Orchestra e Coro Sinfonico di Milano con L
+ ilit Davtyan\, Iestyn Davies\, Anthony Gregory e Dingle Yandell. Platea 32
+  euro\, galleria 24\, under 35 da 15. https://www.unimib.it/sites/default/
+ files/2026-11/ORCHESTRA%20SINFONICA%20DI%20MILANO%20-%20EVENTI%20DICEMBRE-
+ GENNAIO.pdf
+URL:https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA
+ %20DI%20MILANO%20-%20EVENTI%20DICEMBRE-GENNAIO.pdf
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -241,7 +154,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-soul-circus-christmas-party@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261218T220000
 DTEND;TZID=Europe/Rome:20261219T000000
 SUMMARY:Soul Circus Christmas Party
@@ -252,23 +165,9 @@ URL:https://www.bikoclub.net/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-18-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
-LOCATION:Auditorium di Milano (largo Mahler)
-DESCRIPTION:L'oratorio natalizio di Händel diretto da Giulio Cilona. Orari
-  da verificare sul sito dell'orchestra. https://www.mentelocale.it/milano/
- 134927-messiah-haendel-cilona.htm
-URL:https://www.mentelocale.it/milano/134927-messiah-haendel-cilona.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -281,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-giovanni-lindo-ferretti-percuotendo-in-cadenza@acculturiamoc
  i.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T143000
 DTEND;TZID=Europe/Rome:20261219T163000
 SUMMARY:Giovanni Lindo Ferretti: Percuotendo\, in cadenza
@@ -296,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-spirituale-d-avvento-in-san-satiro-ulti@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Concerto spirituale d'Avvento in San Satiro (ultimo della rassegna)
@@ -309,9 +208,39 @@ URL:https://www.centroculturaledellebasiliche.it/parola-e-musica-in-avvento
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-gran-gala-lyric-pop-natalizio-la-lirica-in-perif@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T163000
+DTEND;TZID=Europe/Rome:20261219T183000
+SUMMARY:Gran Galà Lyric-Pop natalizio (La Lirica in Periferia)
+LOCATION:Fondazione Ambrosianeum (via delle Ore 3)
+DESCRIPTION:Arie d'opera e brani pop natalizi con il soprano Ekaterina Adam
+ ova\, il tenore Euanchan Lee\, il baritono Valerio Sgargi\, violino e pian
+ oforte. Ingresso libero fino a esaurimento posti. https://www.eventiatmila
+ no.it/2026/12/concerti-di-natale-milano-2026/
+URL:https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-the-jazz-room-omaggio-a-marvin-gaye@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T190000
+DTEND;TZID=Europe/Rome:20261219T210000
+SUMMARY:The Jazz Room: omaggio a Marvin Gaye
+LOCATION:Auditorium San Fedele (via Hoepli 3/b)
+DESCRIPTION:Stefano della Grotta (voce e chitarra) con piano\, batteria\, b
+ asso e sax ripercorre il soul di Marvin Gaye. Replica alle 21\; biglietti 
+ su Fever. https://www.mentelocale.it/milano/143062-the-jazz-room-omaggio-m
+ arvin-gaye-concerto-soul-stefano-grotta.htm
+URL:https://www.mentelocale.it/milano/143062-the-jazz-room-omaggio-marvin-g
+ aye-concerto-soul-stefano-grotta.htm
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -324,7 +253,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-otello-di-giuseppe-verdi@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Otello di Giuseppe Verdi
@@ -336,7 +265,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -348,7 +277,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-milano-oldies-club-con-tiny-t@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T220000
 DTEND;TZID=Europe/Rome:20261220T000000
 SUMMARY:Milano Oldies Club con Tiny T
@@ -359,23 +288,9 @@ URL:https://www.bikoclub.net/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
-LOCATION:Auditorium di Milano (largo Mahler)
-DESCRIPTION:L'oratorio natalizio di Händel diretto da Giulio Cilona. Orari
-  da verificare sul sito dell'orchestra. https://www.mentelocale.it/milano/
- 134927-messiah-haendel-cilona.htm
-URL:https://www.mentelocale.it/milano/134927-messiah-haendel-cilona.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-19-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -387,7 +302,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-music-time-piano-time@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Music Time: Piano Time
@@ -402,7 +317,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -414,8 +329,38 @@ URL:https://www.mentelocale.it/milano/139934-concerto-natale.htm
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:Giulio Cilona dirige Orchestra e Coro Sinfonico di Milano con L
+ ilit Davtyan\, Iestyn Davies\, Anthony Gregory e Dingle Yandell. Platea 32
+  euro\, galleria 24\, under 35 da 15. https://www.unimib.it/sites/default/
+ files/2026-11/ORCHESTRA%20SINFONICA%20DI%20MILANO%20-%20EVENTI%20DICEMBRE-
+ GENNAIO.pdf
+URL:https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA
+ %20DI%20MILANO%20-%20EVENTI%20DICEMBRE-GENNAIO.pdf
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-candlelight-le-colonne-sonore-del-natale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T173000
+DTEND;TZID=Europe/Rome:20261220T193000
+SUMMARY:Candlelight: le colonne sonore del Natale
+LOCATION:Auditorium San Fedele (via Hoepli 3/b)
+DESCRIPTION:Quartetto d'archi a lume di candela con le musiche dei film di 
+ Natale. Replica alle 19:30\; biglietti su Fever da circa 25 euro. https://
+ moveo.telepass.com/concerti-candlelight-milano-dicembre-2026/
+URL:https://moveo.telepass.com/concerti-candlelight-milano-dicembre-2026/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-del-conservatorio@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale del Conservatorio
@@ -428,7 +373,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-diretto-da-myung-whun-chung@acculturiamoc
  i.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale diretto da Myung-Whun Chung
@@ -440,23 +385,9 @@ URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
-LOCATION:Auditorium di Milano (largo Mahler)
-DESCRIPTION:L'oratorio natalizio di Händel diretto da Giulio Cilona. Orari
-  da verificare sul sito dell'orchestra. https://www.mentelocale.it/milano/
- 134927-messiah-haendel-cilona.htm
-URL:https://www.mentelocale.it/milano/134927-messiah-haendel-cilona.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-roberto-gatto-4tet-feat-pietro-tonolo-around-mil@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Roberto Gatto 4tet feat. Pietro Tonolo: Around Miles & Trane
@@ -467,9 +398,65 @@ URL:https://www.bluenotemilano.com/programma/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-21-la-notte-del-gospel-vincent-bohanan-the-victorio@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T203000
+DTEND;TZID=Europe/Rome:20261221T223000
+SUMMARY:La notte del Gospel: Vincent Bohanan & The Victorious Army
+LOCATION:Teatro Carcano (corso di Porta Romana 63)
+DESCRIPTION:Il direttore e cantante gospel americano con il suo coro per un
+ a serata di Natale ad alta energia. Biglietti da circa 38 euro. https://ww
+ w.eventimilano.it/concerti-gospel-natale-milano/
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-radio-classica-concerto-di-natale-con-il-trio-du@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T203000
+DTEND;TZID=Europe/Rome:20261221T223000
+SUMMARY:Radio Classica: concerto di Natale con il Trio Duettango
+LOCATION:Piccolo Teatro Grassi (via Rovello 2)
+DESCRIPTION:Per i 25 anni di Radio Classica\, tango e jazz per pianoforte\,
+  bandoneón e violino\; drink dalle 19. Iscrizione su classagora.it. https
+ ://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
+URL:https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-the-medium-opera-da-camera-di-gian-carlo-menotti@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T203000
+DTEND;TZID=Europe/Rome:20261221T223000
+SUMMARY:The Medium\, opera da camera di Gian Carlo Menotti
+LOCATION:Piccolo Teatro Studio Melato (via Rivoli 6)
+DESCRIPTION:L'opera breve di Menotti sulla finta medium Madame Flora\, trav
+ olta dalle sue stesse sedute\, al Teatro Studio Melato. https://ticketshop
+ .piccoloteatro.org/list/events
+URL:https://ticketshop.piccoloteatro.org/list/events
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-concerto-di-natale-gospel-con-gli-old-spirit-gos@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261221T204500
+DTEND;TZID=Europe/Rome:20261221T224500
+SUMMARY:Concerto di Natale gospel con gli Old Spirit Gospel Singers
+LOCATION:Chiesa di San Pier Giuliano Eymard (via Valsesia 96)
+DESCRIPTION:Trentasettesimo concerto di Natale de Il Diciotto con il Munici
+ pio 7: il coro diretto da Alice Garavaglia. Ingresso libero. https://www.e
+ ventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
+URL:https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-serate-musicali-concerto-di-natale-dell-ensemble@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261221T204500
 DTEND;TZID=Europe/Rome:20261221T224500
 SUMMARY:Serate Musicali: concerto di Natale dell'Ensemble Felice De Giardin
@@ -483,7 +470,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-chicago-blues-night@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Chicago Blues Night
@@ -495,7 +482,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-otello-di-giuseppe-verdi@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261222T200000
 DTEND;TZID=Europe/Rome:20261222T220000
 SUMMARY:Otello di Giuseppe Verdi
@@ -506,9 +493,25 @@ URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-milano-arte-musica-sacrae-cantiones-a-roma-con-c@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261222T203000
+DTEND;TZID=Europe/Rome:20261222T223000
+SUMMARY:Milano Arte Musica: Sacrae Cantiones a Roma con Concerto Romano
+LOCATION:Basilica di Santa Maria della Passione (via Conservatorio 16)
+DESCRIPTION:L'ensemble di Alessandro Quarta esegue Carissimi\, Foggia\, Kap
+ sberger e Frescobaldi: il Barocco romano per il concerto di Natale che chi
+ ude la rassegna. Biglietti su Happyticket. https://www.mentelocale.it/mila
+ no/146893-concerto-natale-sacrae-cantiones-roma.htm
+URL:https://www.mentelocale.it/milano/146893-concerto-natale-sacrae-cantion
+ es-roma.htm
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-una-razza-in-estinzione-tributo-a-giorgio-gaber@acculturiamo
  ci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261222T210000
 DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:Una razza in estinzione: tributo a Giorgio Gaber
@@ -520,7 +523,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-black-ball-boogie@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Black Ball Boogie
@@ -532,7 +535,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-i-concerti-del-conservatorio-al-planetario@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261223T173000
 DTEND;TZID=Europe/Rome:20261223T193000
 SUMMARY:I concerti del Conservatorio al Planetario
@@ -541,5 +544,124 @@ DESCRIPTION:Ultimo concerto prima di Natale sotto la cupola del Planetario.
   https://www.consmi.it/en/events/settimana/2026-12-21/
 URL:https://www.consmi.it/en/events/settimana/2026-12-21/
 CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-harlem-gospel-choir-christmas-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261226T230000
+DTEND;TZID=Europe/Rome:20261227T010000
+SUMMARY:Harlem Gospel Choir: Christmas show
+LOCATION:Blue Note (via Borsieri 37)
+DESCRIPTION:Il celebre coro di Harlem nel concerto di Natale al Blue Note. 
+ Il set delle 20:30 risulta esaurito\; il secondo set costa 36 euro online\
+ , 41 alla porta. https://www.eventimilano.it/concerti-gospel-natale-milano
+ /
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-candlelight-queen-vs-abba@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T200000
+DTEND;TZID=Europe/Rome:20261227T220000
+SUMMARY:Candlelight: Queen vs ABBA
+LOCATION:Casa Cardinale Ildefonso Schuster (via Sant'Antonio 5)
+DESCRIPTION:Quartetto d'archi a lume di candela con gli arrangiamenti delle
+  hit dei Queen e degli ABBA. Alle 21:45 tributo ai Coldplay\; biglietti su
+  Fever da circa 25 euro. https://moveo.telepass.com/concerti-candlelight-m
+ ilano-dicembre-2026/
+URL:https://moveo.telepass.com/concerti-candlelight-milano-dicembre-2026/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-harlem-gospel-choir-christmas-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261227T223000
+DTEND;TZID=Europe/Rome:20261228T003000
+SUMMARY:Harlem Gospel Choir: Christmas show
+LOCATION:Blue Note (via Borsieri 37)
+DESCRIPTION:Il celebre coro di Harlem nel concerto di Natale al Blue Note: 
+ entrambi i set (20:30 e 22:30) risultano esauriti. https://www.eventimilan
+ o.it/concerti-gospel-natale-milano/
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-harlem-gospel-choir-christmas-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261228T223000
+DTEND;TZID=Europe/Rome:20261229T003000
+SUMMARY:Harlem Gospel Choir: Christmas show
+LOCATION:Blue Note (via Borsieri 37)
+DESCRIPTION:Il celebre coro di Harlem nel concerto di Natale al Blue Note. 
+ Il set delle 20:30 risulta esaurito\; il secondo set costa 36 euro online\
+ , 41 alla porta. https://www.eventimilano.it/concerti-gospel-natale-milano
+ /
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T200000
+DTEND;TZID=Europe/Rome:20261229T220000
+SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil
+ ano
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:Case Scaglione dirige Orchestra e Coro Sinfonico di Milano nell
+ a Nona Sinfonia\, con Fiorani\, Verrecchia\, Mancini e Ravizza. Platea 52 
+ euro\, galleria 42\, ridotti under 35. https://www.unimib.it/sites/default
+ /files/2026-11/ORCHESTRA%20SINFONICA%20DI%20MILANO%20-%20EVENTI%20DICEMBRE
+ -GENNAIO.pdf
+URL:https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA
+ %20DI%20MILANO%20-%20EVENTI%20DICEMBRE-GENNAIO.pdf
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-harlem-gospel-choir-christmas-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261229T223000
+DTEND;TZID=Europe/Rome:20261230T003000
+SUMMARY:Harlem Gospel Choir: Christmas show
+LOCATION:Blue Note (via Borsieri 37)
+DESCRIPTION:Il celebre coro di Harlem nel concerto di Natale al Blue Note. 
+ Il set delle 20:30 risulta esaurito\; il secondo set costa 36 euro online\
+ , 41 alla porta. https://www.eventimilano.it/concerti-gospel-natale-milano
+ /
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T200000
+DTEND;TZID=Europe/Rome:20261230T220000
+SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil
+ ano
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:Case Scaglione dirige Orchestra e Coro Sinfonico di Milano nell
+ a Nona Sinfonia\, con Fiorani\, Verrecchia\, Mancini e Ravizza. Platea 52 
+ euro\, galleria 42\, ridotti under 35. https://www.unimib.it/sites/default
+ /files/2026-11/ORCHESTRA%20SINFONICA%20DI%20MILANO%20-%20EVENTI%20DICEMBRE
+ -GENNAIO.pdf
+URL:https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA
+ %20DI%20MILANO%20-%20EVENTI%20DICEMBRE-GENNAIO.pdf
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-harlem-gospel-choir-christmas-show@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261230T223000
+DTEND;TZID=Europe/Rome:20261231T003000
+SUMMARY:Harlem Gospel Choir: Christmas show
+LOCATION:Blue Note (via Borsieri 37)
+DESCRIPTION:Il celebre coro di Harlem nel concerto di Natale al Blue Note. 
+ Il set delle 20:30 risulta esaurito\; il secondo set costa 36 euro online\
+ , 41 alla porta. https://www.eventimilano.it/concerti-gospel-natale-milano
+ /
+URL:https://www.eventimilano.it/concerti-gospel-natale-milano/
+CATEGORIES:Jazz e live
 END:VEVENT
 END:VCALENDAR

@@ -24,4 +24,18 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-18-wikicampus-talkin-bout-my-generation-cinema@acculturiamoci.i
+ t
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T170000
+DTEND;TZID=Europe/Rome:20261218T190000
+SUMMARY:Wikicampus. Talkin' 'bout My Generation: Cinema
+LOCATION:Circolo dei lettori (via Bogino 9)
+DESCRIPTION:Lezione aperta sul cinema e le generazioni con la regista Irene
+  Dionisio e la studiosa Mariapaola Pierini. https://torino.circololettori.
+ it/wikicampus/
+URL:https://torino.circololettori.it/wikicampus/
+CATEGORIES:Cinema
+END:VEVENT
 END:VCALENDAR

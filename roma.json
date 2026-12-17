@@ -1,236 +1,60 @@
 {
  "city": "roma",
- "updated": "2026-12-14T07:47:00+01:00",
+ "updated": "2026-12-17T08:57:00+01:00",
  "range": [
-  "2026-12-14",
-  "2026-12-27"
+  "2026-12-17",
+  "2026-12-30"
  ],
  "events": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-17",
    "time": "17:00",
-   "title": "Teatro al di qua e al di là dell'Oceano",
-   "venue": "Centro Studi Americani (via Michelangelo Caetani 32)",
-   "cat": "talk",
-   "desc": "Presentazione del volume a cura di Francesco Cotticelli sugli scambi teatrali tra Italia e Americhe.",
-   "url": "https://centrostudiamericani.org/event/presentazione-teatro-al-di-qua-e-al-di-la-delloceano-a-cura-di-francesco-cotticelli/",
-   "free": null,
+   "title": "La mosca verdolina",
+   "venue": "Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)",
+   "cat": "famiglie",
+   "desc": "Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno scienziato, formule e animali parlanti per scoprire che ognuno vola a modo suo.",
+   "url": "https://www.turismoroma.it/it/eventi/la-mosca-verdolina",
+   "free": false,
    "tags": [],
    "verify": false,
+   "title_en": "La mosca verdolina (The little green fly)",
+   "desc_en": "Family show from Nobel laureate Giorgio Parisi's book: a scientist grandfather, formulas and talking animals. In Italian.",
    "id": "r000",
-   "key": "2026-12-14-teatro-al-di-qua-e-al-di-la-dell-oceano",
+   "key": "2026-12-17-la-mosca-verdolina",
    "moods": [
-    "pensare"
+    "bambini"
    ],
    "geo": [
-    41.8945,
-    12.4778
+    41.9137,
+    12.5108
    ],
-   "zona": "Centro storico"
+   "zona": "Parioli · Villa Borghese · Nomentano"
   },
   {
-   "date": "2026-12-15",
-   "time": "17:30",
-   "title": "Checks and Balances: l'equilibrio dei poteri nella democrazia americana",
-   "venue": "Centro Studi Americani (via Michelangelo Caetani 32)",
-   "cat": "geo",
-   "desc": "Incontro sui contrappesi istituzionali negli Stati Uniti, tema caldo del presente.",
-   "url": "https://centrostudiamericani.org/event/checks-and-balances-equilibrio-dei-poteri-nella-democrazia-americana/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r001",
-   "key": "2026-12-15-checks-and-balances-l-equilibrio-dei-poteri-nell",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8945,
-    12.4778
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:30",
-   "title": "Antonio Spadaro presenta Il romanzo di Gesù",
-   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
-   "cat": "filosofia",
-   "desc": "Il gesuita e scrittore racconta la figura di Gesù come una storia da leggere da capo.",
-   "url": "https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-il-romanzo-di-gesu-di-antonio-spadaro",
-   "free": null,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Per chi, a ridosso del Natale, vuole tornare a chiedersi chi fosse davvero quell'uomo, credente o no.",
-   "id": "r002",
-   "key": "2026-12-15-antonio-spadaro-presenta-il-romanzo-di-gesu",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.8995,
-    12.49
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:00",
-   "title": "Hitchcock a Palazzo: Il ladro",
-   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
-   "cat": "cinema",
-   "desc": "Proiezione nel ciclo dedicato ad Alfred Hitchcock.",
-   "url": "https://www.palazzoesposizioniroma.it/evento/il-ladro",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r003",
-   "key": "2026-12-15-hitchcock-a-palazzo-il-ladro",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8995,
-    12.49
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "",
-   "title": "Strappo alla regola",
+   "date": "2026-12-17",
+   "time": "17:00",
+   "title": "Strappo alla regola, con Maria Amelia Monti",
    "venue": "Teatro Quirino (via delle Vergini 7)",
    "cat": "teatro",
-   "desc": "In scena al Quirino. Orario da verificare.",
-   "url": "https://www.teatroquirino.it/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r004",
-   "key": "2026-12-15-strappo-alla-regola",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8995,
-    12.482
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "17:30",
-   "title": "Bright Lights Bookclub: Due o tre cose che so di sicuro di Dorothy Allison",
-   "venue": "Centro Studi Americani (via Michelangelo Caetani 32)",
-   "cat": "talk",
-   "desc": "Ultimo incontro del gruppo di lettura sulla letteratura americana.",
-   "url": "https://centrostudiamericani.org/event/bright-lights-bookclub-6/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r005",
-   "key": "2026-12-16-bright-lights-bookclub-due-o-tre-cose-che-so-di-",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8945,
-    12.4778
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:00",
-   "title": "Salvatore di Gesualdo. La fisarmonica nobile",
-   "venue": "Mattatoio di Testaccio (piazza Orazio Giustiniani 4)",
-   "cat": "classica",
-   "desc": "Presentazione del volume di Patrizia Angeloni su un protagonista della fisarmonica da concerto.",
-   "url": "https://culture.roma.it/appuntamento/salvatore-di-gesualdo-la-fisarmonica-nobile/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r006",
-   "key": "2026-12-16-salvatore-di-gesualdo-la-fisarmonica-nobile",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.876,
-    12.475
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:00",
-   "title": "Hitchcock a Palazzo: La donna che visse due volte",
-   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
-   "cat": "cinema",
-   "desc": "Vertigo sul grande schermo, nel ciclo dedicato a Hitchcock.",
-   "url": "https://www.palazzoesposizioniroma.it/evento/la-donna-che-visse-due-volte-sudori-freddi",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r007",
-   "key": "2026-12-16-hitchcock-a-palazzo-la-donna-che-visse-due-volte",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8995,
-    12.49
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "21:00",
-   "title": "Mario Natangelo e Marco Travaglio: Lo sai come fa il cuore",
-   "venue": "Nuovo Cinema Aquila (via L'Aquila 66)",
-   "cat": "talk",
-   "desc": "Il vignettista presenta il suo libro in dialogo con Marco Travaglio.",
-   "url": "https://culture.roma.it/appuntamento/lo-sai-come-fa-il-cuore/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r008",
-   "key": "2026-12-16-mario-natangelo-e-marco-travaglio-lo-sai-come-fa",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8882,
-    12.526
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "21:30",
-   "title": "Stand-up comedy al B-Folk",
-   "venue": "B-Folk (via dei Faggi 129/A)",
-   "desc": "Ogni mercoledì il B-Folk apre il palco alla stand-up. 5 euro con tessera.",
-   "url": "https://zero.eu/en/eventi/377061-stand-up-comedy-roma-2026-14,roma/",
+   "desc": "Commedia di Edoardo Erba tra teatro e cinema: un'eroina horror esce dallo schermo e aiuta una maschera a liberarsi da una relazione tossica.",
+   "url": "https://www.turismoroma.it/it/node/180895",
    "free": false,
+   "tags": [],
    "verify": false,
-   "cat": "comedy",
-   "tags": [
-    "standup"
-   ],
-   "id": "r009",
-   "key": "2026-12-16-stand-up-comedy-al-b-folk",
+   "title_en": "Strappo alla regola, with Maria Amelia Monti",
+   "desc_en": "Edoardo Erba's comedy blending stage and screen: a horror heroine steps out of the film to help an usher escape a toxic relationship. In Italian.",
+   "id": "r001",
+   "key": "2026-12-17-strappo-alla-regola-con-maria-amelia-monti",
    "moods": [
+    "dentro",
+    "emozionarmi",
     "ridere"
    ],
    "geo": [
-    41.8775,
-    12.5655
+    41.8998,
+    12.4823
    ],
-   "zona": "Esquilino · Monti · San Lorenzo"
+   "zona": "Centro storico"
   },
   {
    "date": "2026-12-17",
@@ -245,7 +69,7 @@
     "chiese"
    ],
    "verify": false,
-   "id": "r010",
+   "id": "r002",
    "key": "2026-12-17-verdi-wagner-e-musorgskij-nella-sacrestia-del-bo",
    "moods": [
     "emozionarmi"
@@ -270,7 +94,7 @@
    "tags": [],
    "verify": false,
    "why": "Per chi si chiede perché il desiderio di vendetta ci attragga tanto, nelle storie come nella vita.",
-   "id": "r011",
+   "id": "r003",
    "key": "2026-12-17-occhio-per-occhio-la-vendetta-da-omero-a-tom-jer",
    "moods": [
     "dentro",
@@ -297,7 +121,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "r012",
+   "id": "r004",
    "key": "2026-12-17-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d",
    "moods": [
     "emozionarmi"
@@ -321,7 +145,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r013",
+   "id": "r005",
    "key": "2026-12-17-hitchcock-a-palazzo-intrigo-internazionale",
    "moods": [
     "emozionarmi"
@@ -336,6 +160,33 @@
   },
   {
    "date": "2026-12-17",
+   "time": "20:00",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro dell'Opera di Roma, Teatro Costanzi (piazza Beniamino Gigli 7)",
+   "cat": "teatro",
+   "desc": "Il balletto di Čajkovskij nella coreografia di Benjamin Pech, con il Corpo di Ballo dell'Opera e Ido Arad sul podio.",
+   "url": "https://www.turismoroma.it/it/node/179806",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Swan Lake",
+   "desc_en": "Tchaikovsky's ballet choreographed by Benjamin Pech, with the Opera's Corps de Ballet and Ido Arad conducting.",
+   "id": "r006",
+   "key": "2026-12-17-il-lago-dei-cigni",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.9008,
+    12.4962
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-17",
    "time": "20:30",
    "title": "Concerto di Natale: Mozart, Mendelssohn e Händel a San Paolo entro le Mura",
    "venue": "Chiesa di San Paolo entro le Mura (via Nazionale 16/A)",
@@ -347,7 +198,7 @@
     "chiese"
    ],
    "verify": false,
-   "id": "r014",
+   "id": "r007",
    "key": "2026-12-17-concerto-di-natale-mozart-mendelssohn-e-handel-a",
    "moods": [
     "emozionarmi"
@@ -363,6 +214,30 @@
   {
    "date": "2026-12-17",
    "time": "20:30",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r008",
+   "key": "2026-12-17-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "20:30",
    "title": "Una Messa per il Natale: Coro Femminile EOS al Gonfalone",
    "venue": "Oratorio del Gonfalone (via del Gonfalone 32/a)",
    "cat": "classica",
@@ -373,7 +248,7 @@
     "chiese"
    ],
    "verify": false,
-   "id": "r015",
+   "id": "r009",
    "key": "2026-12-17-una-messa-per-il-natale-coro-femminile-eos-al-go",
    "moods": [
     "emozionarmi"
@@ -385,6 +260,30 @@
    "zona": "Centro storico",
    "title_en": "A Mass for Christmas: EOS Women's Choir at the Gonfalone",
    "desc_en": "Purcell, Britten, Chilcott and traditional carols, conducted by Fabrizio Barchi. All seats €30."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "",
+   "title": "Hospitality Suite, con Francesco Scianna",
+   "venue": "Teatro Vascello (via Giacinto Carini 78)",
+   "cat": "teatro",
+   "desc": "Francesco Scianna protagonista di Hospitality Suite al Vascello; ultime repliche, orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Hospitality Suite, with Francesco Scianna",
+   "desc_en": "Francesco Scianna stars in Hospitality Suite at the Vascello; final performances, times to be confirmed. In Italian.",
+   "id": "r010",
+   "key": "2026-12-17-hospitality-suite-con-francesco-scianna",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8827,
+    12.4609
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
   },
   {
    "date": "2026-12-17",
@@ -406,10 +305,34 @@
     "gente",
     "pensare"
    ],
-   "id": "r016",
+   "id": "r011",
    "key": "2026-12-17-spritzalibro-i-giovedi-della-letteratura",
    "title_en": "Spritzalibro: literature Thursdays",
    "desc_en": "Readings from contemporary authors, open discussion and a closing spritz in the foyer, hosted by Cristina Cau and Lavinia Polzella. In Italian."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "",
+   "title": "Teatrodilina: Meno di due",
+   "venue": "Teatro Piccolo Eliseo (via Nazionale 182)",
+   "cat": "teatro",
+   "desc": "La compagnia Teatrodilina porta in scena Meno di due al Piccolo Eliseo; ultime repliche, orari da verificare.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=1",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Teatrodilina: Meno di due",
+   "desc_en": "The Teatrodilina company stages Meno di due at the Piccolo Eliseo; final performances, times to be confirmed. In Italian.",
+   "id": "r012",
+   "key": "2026-12-17-teatrodilina-meno-di-due",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8997,
+    12.4919
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
   },
   {
    "date": "2026-12-18",
@@ -422,7 +345,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r017",
+   "id": "r013",
    "key": "2026-12-18-canonica-e-la-sua-musica-impressioni-di-un-artis",
    "moods": [
     "pensare"
@@ -446,7 +369,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r018",
+   "id": "r014",
    "key": "2026-12-18-enciclopedia-della-musica-contemporanea",
    "moods": [
     "emozionarmi"
@@ -475,7 +398,7 @@
     12.4855
    ],
    "zona": "Parioli · Villa Borghese · Nomentano",
-   "id": "r019",
+   "id": "r015",
    "key": "2026-12-18-natale-austriaco-rafael-fingerlos-sascha-el-moui",
    "moods": [
     "emozionarmi"
@@ -494,7 +417,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r020",
+   "id": "r016",
    "key": "2026-12-18-christmas-in-jazz-lino-patruno-jazz-show",
    "moods": [
     "emozionarmi"
@@ -510,6 +433,31 @@
   {
    "date": "2026-12-18",
    "time": "20:00",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro dell'Opera di Roma, Teatro Costanzi (piazza Beniamino Gigli 7)",
+   "cat": "teatro",
+   "desc": "Il balletto di Čajkovskij nella coreografia di Benjamin Pech, con il Corpo di Ballo dell'Opera e Ido Arad sul podio.",
+   "url": "https://www.turismoroma.it/it/node/179806",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Swan Lake",
+   "desc_en": "Tchaikovsky's ballet choreographed by Benjamin Pech, with the Opera's Corps de Ballet and Ido Arad conducting.",
+   "id": "r017",
+   "key": "2026-12-18-il-lago-dei-cigni",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.9008,
+    12.4962
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "20:00",
    "title": "Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia",
    "venue": "Auditorium Parco della Musica · Sala Santa Cecilia",
    "cat": "classica",
@@ -518,7 +466,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "r021",
+   "id": "r018",
    "key": "2026-12-18-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d",
    "moods": [
     "emozionarmi"
@@ -533,6 +481,56 @@
   },
   {
    "date": "2026-12-18",
+   "time": "20:30",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r019",
+   "key": "2026-12-18-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "21:00",
+   "title": "Strappo alla regola, con Maria Amelia Monti",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "cat": "teatro",
+   "desc": "Commedia di Edoardo Erba tra teatro e cinema: un'eroina horror esce dallo schermo e aiuta una maschera a liberarsi da una relazione tossica.",
+   "url": "https://www.turismoroma.it/it/node/180895",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Strappo alla regola, with Maria Amelia Monti",
+   "desc_en": "Edoardo Erba's comedy blending stage and screen: a horror heroine steps out of the film to help an usher escape a toxic relationship. In Italian.",
+   "id": "r020",
+   "key": "2026-12-18-strappo-alla-regola-con-maria-amelia-monti",
+   "moods": [
+    "dentro",
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.8998,
+    12.4823
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-18",
    "time": "",
    "title": "An Idiot's Guide to Wine: stand-up e degustazione",
    "venue": "Teatro Centrale (via Celsa 6)",
@@ -544,7 +542,7 @@
    "tags": [
     "standup"
    ],
-   "id": "r022",
+   "id": "r021",
    "key": "2026-12-18-an-idiot-s-guide-to-wine-stand-up-e-degustazione",
    "moods": [
     "ridere"
@@ -558,6 +556,176 @@
    "desc_en": "Stand-up comedy with a wine tasting, in Italian, about 70 minutes. Over-18s only, from €32. Start time on the ticket page."
   },
   {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Christmas Gala: Petite Messe Solennelle di Rossini a Colle Salario",
+   "venue": "Chiesa di San Giovanni della Croce (via Apecchio 4)",
+   "cat": "classica",
+   "desc": "Coro e solisti del Teatro dell'Opera diretti da Ciro Visco nella Petite Messe Solennelle. Ingresso libero fino a esaurimento posti.",
+   "url": "https://www.turismoroma.it/it/eventi/christmas-gala-2026",
+   "free": true,
+   "tags": [
+    "chiese"
+   ],
+   "verify": true,
+   "title_en": "Christmas Gala: Rossini's Petite Messe Solennelle",
+   "desc_en": "Chorus and soloists of the Rome Opera conducted by Ciro Visco. Free entry while seats last.",
+   "id": "r022",
+   "key": "2026-12-18-christmas-gala-petite-messe-solennelle-di-rossin",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9655,
+    12.532
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Dialoghi Sinfonici di Europa InCanto: la Quinta di Beethoven",
+   "venue": "Cartiera Latina (via Appia Antica 42)",
+   "cat": "classica",
+   "desc": "La Sinfonia n. 5 di Beethoven nei Dialoghi Sinfonici di Europa InCanto, alla Cartiera Latina nel parco dell'Appia Antica.",
+   "url": "https://www.turismoroma.it/de/tipo-evento/musik?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Symphonic dialogues: Beethoven's Fifth",
+   "desc_en": "Beethoven's Fifth Symphony in Europa InCanto's Symphonic Dialogues, at Cartiera Latina in the Appia Antica park.",
+   "id": "r023",
+   "key": "2026-12-18-dialoghi-sinfonici-di-europa-incanto-la-quinta-d",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8688,
+    12.5038
+   ],
+   "zona": "EUR e sud"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Frances Alina e Rinky Tinky Jazz Orchestra",
+   "venue": "Officina delle Arti Pier Paolo Pasolini (viale Antonino di San Giuliano 782)",
+   "cat": "jazz",
+   "desc": "La cantante Frances Alina con la Rinky Tinky Jazz Orchestra all'Officina Pasolini.",
+   "url": "https://www.turismoroma.it/de/tipo-evento/musik?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Frances Alina and the Rinky Tinky Jazz Orchestra",
+   "desc_en": "Singer Frances Alina with the Rinky Tinky Jazz Orchestra at Officina Pasolini.",
+   "id": "r024",
+   "key": "2026-12-18-frances-alina-e-rinky-tinky-jazz-orchestra",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9372,
+    12.4625
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Hospitality Suite, con Francesco Scianna",
+   "venue": "Teatro Vascello (via Giacinto Carini 78)",
+   "cat": "teatro",
+   "desc": "Francesco Scianna protagonista di Hospitality Suite al Vascello; ultime repliche, orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Hospitality Suite, with Francesco Scianna",
+   "desc_en": "Francesco Scianna stars in Hospitality Suite at the Vascello; final performances, times to be confirmed. In Italian.",
+   "id": "r025",
+   "key": "2026-12-18-hospitality-suite-con-francesco-scianna",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8827,
+    12.4609
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Per questo mi chiamo Giovanni",
+   "venue": "Teatro Vittoria (piazza di Santa Maria Liberatrice 10)",
+   "cat": "teatro",
+   "desc": "Dal libro di Luigi Garlando: un padre racconta al figlio la vita di Giovanni Falcone e cosa significa opporsi alla mafia.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=1",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Per questo mi chiamo Giovanni",
+   "desc_en": "From Luigi Garlando's book: a father tells his son about Giovanni Falcone and standing up to the Mafia. In Italian.",
+   "id": "r026",
+   "key": "2026-12-18-per-questo-mi-chiamo-giovanni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8781,
+    12.4757
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Silvia Gallerano: La rivolta della gioia",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "teatro",
+   "desc": "Silvia Gallerano in scena con il nuovo testo di Cristian Ceresoli, dopo il successo de La merda; orario da verificare.",
+   "url": "https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-auditorium-with-music-and-spectacular-shows-AJdRPObC",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Silvia Gallerano: La rivolta della gioia",
+   "desc_en": "Silvia Gallerano performs Cristian Ceresoli's new text, after their acclaimed La merda; time to be confirmed. In Italian.",
+   "id": "r027",
+   "key": "2026-12-18-silvia-gallerano-la-rivolta-della-gioia",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Teatrodilina: Meno di due",
+   "venue": "Teatro Piccolo Eliseo (via Nazionale 182)",
+   "cat": "teatro",
+   "desc": "La compagnia Teatrodilina porta in scena Meno di due al Piccolo Eliseo; ultime repliche, orari da verificare.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=1",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Teatrodilina: Meno di due",
+   "desc_en": "The Teatrodilina company stages Meno di due at the Piccolo Eliseo; final performances, times to be confirmed. In Italian.",
+   "id": "r028",
+   "key": "2026-12-18-teatrodilina-meno-di-due",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8997,
+    12.4919
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
    "date": "2026-12-19",
    "time": "10:30",
    "title": "Chiara Gamberale firma Liberi tutti",
@@ -568,7 +736,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r023",
+   "id": "r029",
    "key": "2026-12-19-chiara-gamberale-firma-liberi-tutti",
    "moods": [
     "pensare"
@@ -583,6 +751,55 @@
   },
   {
    "date": "2026-12-19",
+   "time": "15:00",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro dell'Opera di Roma, Teatro Costanzi (piazza Beniamino Gigli 7)",
+   "cat": "teatro",
+   "desc": "Il balletto di Čajkovskij nella coreografia di Benjamin Pech, con il Corpo di Ballo dell'Opera e Ido Arad sul podio. Seconda recita alle 20:30.",
+   "url": "https://www.turismoroma.it/it/node/179806",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Swan Lake",
+   "desc_en": "Tchaikovsky's ballet choreographed by Benjamin Pech, with the Opera's Corps de Ballet and Ido Arad conducting. Second show at 8:30pm.",
+   "id": "r030",
+   "key": "2026-12-19-il-lago-dei-cigni",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.9008,
+    12.4962
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "17:00",
+   "title": "La mosca verdolina",
+   "venue": "Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)",
+   "cat": "famiglie",
+   "desc": "Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno scienziato, formule e animali parlanti per scoprire che ognuno vola a modo suo.",
+   "url": "https://www.turismoroma.it/it/eventi/la-mosca-verdolina",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "La mosca verdolina (The little green fly)",
+   "desc_en": "Family show from Nobel laureate Giorgio Parisi's book: a scientist grandfather, formulas and talking animals. In Italian.",
+   "id": "r031",
+   "key": "2026-12-19-la-mosca-verdolina",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.9137,
+    12.5108
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano"
+  },
+  {
+   "date": "2026-12-19",
    "time": "18:00",
    "title": "Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia",
    "venue": "Auditorium Parco della Musica · Sala Santa Cecilia",
@@ -592,7 +809,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "r024",
+   "id": "r032",
    "key": "2026-12-19-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d",
    "moods": [
     "emozionarmi"
@@ -607,6 +824,30 @@
   },
   {
    "date": "2026-12-19",
+   "time": "19:00",
+   "title": "Natale sotto l'albero: MuSa Blues",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Concerto blues gratuito nella Cavea per la rassegna natalizia dell'Auditorium, fino a esaurimento posti.",
+   "url": "https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-auditorium-with-music-and-spectacular-shows-AJdRPObC",
+   "free": true,
+   "tags": [],
+   "verify": false,
+   "title_en": "Christmas under the tree: MuSa Blues",
+   "desc_en": "Free blues concert in the Cavea for the Auditorium's Christmas season, while seats last.",
+   "id": "r033",
+   "key": "2026-12-19-natale-sotto-l-albero-musa-blues",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-19",
    "time": "19:30",
    "title": "Christmas in Jazz: Michael Supnick Dixieland",
    "venue": "Casa del Jazz, Sala Trovajoli (viale di Porta Ardeatina 55)",
@@ -616,7 +857,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r025",
+   "id": "r034",
    "key": "2026-12-19-christmas-in-jazz-michael-supnick-dixieland",
    "moods": [
     "emozionarmi"
@@ -640,7 +881,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r026",
+   "id": "r035",
    "key": "2026-12-19-giorgio-barberio-corsetti-questa-e-la-fine",
    "moods": [
     "emozionarmi"
@@ -652,6 +893,305 @@
    "zona": "Esquilino · Monti · San Lorenzo",
    "title_en": "Giorgio Barberio Corsetti: This Is the End",
    "desc_en": "Third part of the Bardo Project: a deformable screen, two actors and images from an imaginary diary. In Italian."
+  },
+  {
+   "date": "2026-12-19",
+   "time": "20:30",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r036",
+   "key": "2026-12-19-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "21:00",
+   "title": "Strappo alla regola, con Maria Amelia Monti",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "cat": "teatro",
+   "desc": "Commedia di Edoardo Erba tra teatro e cinema: un'eroina horror esce dallo schermo e aiuta una maschera a liberarsi da una relazione tossica.",
+   "url": "https://www.turismoroma.it/it/node/180895",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Strappo alla regola, with Maria Amelia Monti",
+   "desc_en": "Edoardo Erba's comedy blending stage and screen: a horror heroine steps out of the film to help an usher escape a toxic relationship. In Italian.",
+   "id": "r037",
+   "key": "2026-12-19-strappo-alla-regola-con-maria-amelia-monti",
+   "moods": [
+    "dentro",
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.8998,
+    12.4823
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Alcazar Comedy Club",
+   "venue": "Alcazar Live (via Cardinale Merry del Val 14)",
+   "cat": "comedy",
+   "desc": "Serata comica all'Alcazar Live di Trastevere; orario e line-up da verificare.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=1",
+   "free": false,
+   "tags": [
+    "standup"
+   ],
+   "verify": true,
+   "title_en": "Alcazar Comedy Club",
+   "desc_en": "Comedy night at Alcazar Live in Trastevere; time and line-up to be confirmed. In Italian.",
+   "id": "r038",
+   "key": "2026-12-19-alcazar-comedy-club",
+   "moods": [
+    "ridere"
+   ],
+   "geo": [
+    41.8885,
+    12.4705
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Bardo",
+   "venue": "Nuovo Teatro Ateneo (piazzale Aldo Moro 5)",
+   "cat": "teatro",
+   "desc": "Spettacolo ospitato al Nuovo Teatro Ateneo, il teatro dell'Università Sapienza; orario da verificare.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=1",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Bardo",
+   "desc_en": "A performance at Nuovo Teatro Ateneo, Sapienza University's theatre; time to be confirmed. In Italian.",
+   "id": "r039",
+   "key": "2026-12-19-bardo",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9027,
+    12.5139
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Christmas Gala: Petite Messe Solennelle di Rossini ad Appio Latino",
+   "venue": "Chiesa di San Giovanni Battista de Rossi (via Cesare Baronio 127)",
+   "cat": "classica",
+   "desc": "Coro e solisti del Teatro dell'Opera diretti da Ciro Visco nella Petite Messe Solennelle. Ingresso libero fino a esaurimento posti.",
+   "url": "https://www.turismoroma.it/it/eventi/christmas-gala-2026",
+   "free": true,
+   "tags": [
+    "chiese"
+   ],
+   "verify": true,
+   "title_en": "Christmas Gala: Rossini's Petite Messe Solennelle",
+   "desc_en": "Chorus and soloists of the Rome Opera conducted by Ciro Visco. Free entry while seats last.",
+   "id": "r040",
+   "key": "2026-12-19-christmas-gala-petite-messe-solennelle-di-rossin",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8706,
+    12.5208
+   ],
+   "zona": "EUR e sud"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Concerto di Natale dell'Orchestra Giovanile Cesmi",
+   "venue": "Basilica di San Vitale (via Nazionale 194)",
+   "cat": "classica",
+   "desc": "I giovani musicisti dell'orchestra Cesmi in un concerto natalizio nella basilica di San Vitale.",
+   "url": "https://turismoroma.it/es/tipo-evento/m%C3%BAsica?page=5",
+   "free": null,
+   "tags": [
+    "chiese"
+   ],
+   "verify": true,
+   "title_en": "Christmas concert of the Cesmi Youth Orchestra",
+   "desc_en": "Young musicians of the Cesmi orchestra in a Christmas concert at the Basilica of San Vitale.",
+   "id": "r041",
+   "key": "2026-12-19-concerto-di-natale-dell-orchestra-giovanile-cesm",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8996,
+    12.4922
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Concerto n. 1 di Chopin in salotto",
+   "venue": "Chiesa di San Silvestro al Quirinale (via XXIV Maggio 10)",
+   "cat": "classica",
+   "desc": "Il Primo concerto di Chopin in versione cameristica, da salotto, nella chiesa di San Silvestro al Quirinale.",
+   "url": "https://www.turismoroma.it/de/tipo-evento/musik?page=2",
+   "free": null,
+   "tags": [
+    "chiese"
+   ],
+   "verify": true,
+   "title_en": "Chopin's Piano Concerto No. 1, salon version",
+   "desc_en": "Chopin's First Piano Concerto in a chamber 'salon' version at San Silvestro al Quirinale.",
+   "id": "r042",
+   "key": "2026-12-19-concerto-n-1-di-chopin-in-salotto",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8976,
+    12.4862
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Hospitality Suite, con Francesco Scianna",
+   "venue": "Teatro Vascello (via Giacinto Carini 78)",
+   "cat": "teatro",
+   "desc": "Francesco Scianna protagonista di Hospitality Suite al Vascello; ultime repliche, orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Hospitality Suite, with Francesco Scianna",
+   "desc_en": "Francesco Scianna stars in Hospitality Suite at the Vascello; final performances, times to be confirmed. In Italian.",
+   "id": "r043",
+   "key": "2026-12-19-hospitality-suite-con-francesco-scianna",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8827,
+    12.4609
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Natale con il Laboratorio Corale di Santa Cecilia",
+   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro de Coubertin 30)",
+   "cat": "classica",
+   "desc": "Concerto natalizio del Laboratorio Corale dell'Accademia di Santa Cecilia; orario da verificare.",
+   "url": "https://www.eroicafenice.com/roma/natale-a-roma-2026-guida-a-concerti-luminarie-mercatini-e-alberi/",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Christmas with the Santa Cecilia Choral Workshop",
+   "desc_en": "Christmas concert by the Choral Workshop of the Accademia di Santa Cecilia; time to be confirmed.",
+   "id": "r044",
+   "key": "2026-12-19-natale-con-il-laboratorio-corale-di-santa-cecili",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Per questo mi chiamo Giovanni",
+   "venue": "Teatro Vittoria (piazza di Santa Maria Liberatrice 10)",
+   "cat": "teatro",
+   "desc": "Dal libro di Luigi Garlando: un padre racconta al figlio la vita di Giovanni Falcone e cosa significa opporsi alla mafia.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=1",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Per questo mi chiamo Giovanni",
+   "desc_en": "From Luigi Garlando's book: a father tells his son about Giovanni Falcone and standing up to the Mafia. In Italian.",
+   "id": "r045",
+   "key": "2026-12-19-per-questo-mi-chiamo-giovanni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8781,
+    12.4757
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Silvia Gallerano: La rivolta della gioia",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "teatro",
+   "desc": "Silvia Gallerano in scena con il nuovo testo di Cristian Ceresoli, dopo il successo de La merda; orario da verificare.",
+   "url": "https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-auditorium-with-music-and-spectacular-shows-AJdRPObC",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Silvia Gallerano: La rivolta della gioia",
+   "desc_en": "Silvia Gallerano performs Cristian Ceresoli's new text, after their acclaimed La merda; time to be confirmed. In Italian.",
+   "id": "r046",
+   "key": "2026-12-19-silvia-gallerano-la-rivolta-della-gioia",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Teatrodilina: Meno di due",
+   "venue": "Teatro Piccolo Eliseo (via Nazionale 182)",
+   "cat": "teatro",
+   "desc": "La compagnia Teatrodilina porta in scena Meno di due al Piccolo Eliseo; ultime repliche, orari da verificare.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=1",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Teatrodilina: Meno di due",
+   "desc_en": "The Teatrodilina company stages Meno di due at the Piccolo Eliseo; final performances, times to be confirmed. In Italian.",
+   "id": "r047",
+   "key": "2026-12-19-teatrodilina-meno-di-due",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8997,
+    12.4919
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
   },
   {
    "date": "2026-12-20",
@@ -666,7 +1206,7 @@
     "chiese"
    ],
    "verify": false,
-   "id": "r027",
+   "id": "r048",
    "key": "2026-12-20-il-gonfalone-si-racconta-concerto-e-visita-guida",
    "moods": [
     "emozionarmi"
@@ -681,6 +1221,79 @@
   },
   {
    "date": "2026-12-20",
+   "time": "16:00",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r049",
+   "key": "2026-12-20-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:30",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro dell'Opera di Roma, Teatro Costanzi (piazza Beniamino Gigli 7)",
+   "cat": "teatro",
+   "desc": "Il balletto di Čajkovskij nella coreografia di Benjamin Pech, con il Corpo di Ballo dell'Opera e Ido Arad sul podio.",
+   "url": "https://www.turismoroma.it/it/node/179806",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Swan Lake",
+   "desc_en": "Tchaikovsky's ballet choreographed by Benjamin Pech, with the Opera's Corps de Ballet and Ido Arad conducting.",
+   "id": "r050",
+   "key": "2026-12-20-il-lago-dei-cigni",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.9008,
+    12.4962
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:30",
+   "title": "Natale sotto l'albero: Megalocoro con Barbara Eramo ed Emanuele Bultrini",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "famiglie",
+   "desc": "Grande coro aperto con Barbara Eramo ed Emanuele Bultrini nella Cavea: concerto gratuito fino a esaurimento posti.",
+   "url": "https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-auditorium-with-music-and-spectacular-shows-AJdRPObC",
+   "free": true,
+   "tags": [],
+   "verify": false,
+   "title_en": "Christmas under the tree: Megalocoro",
+   "desc_en": "Large open choir with Barbara Eramo and Emanuele Bultrini in the Cavea: free concert while seats last.",
+   "id": "r051",
+   "key": "2026-12-20-natale-sotto-l-albero-megalocoro-con-barbara-era",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-20",
    "time": "17:00",
    "title": "I Pastori di Betlemme di Kapsberger",
    "venue": "Teatro Valle (via del Teatro Valle 21)",
@@ -690,7 +1303,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "r028",
+   "id": "r052",
    "key": "2026-12-20-i-pastori-di-betlemme-di-kapsberger",
    "moods": [
     "emozionarmi"
@@ -705,6 +1318,56 @@
   },
   {
    "date": "2026-12-20",
+   "time": "17:00",
+   "title": "La mosca verdolina",
+   "venue": "Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)",
+   "cat": "famiglie",
+   "desc": "Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno scienziato, formule e animali parlanti per scoprire che ognuno vola a modo suo.",
+   "url": "https://www.turismoroma.it/it/eventi/la-mosca-verdolina",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "La mosca verdolina (The little green fly)",
+   "desc_en": "Family show from Nobel laureate Giorgio Parisi's book: a scientist grandfather, formulas and talking animals. In Italian.",
+   "id": "r053",
+   "key": "2026-12-20-la-mosca-verdolina",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.9137,
+    12.5108
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:00",
+   "title": "Strappo alla regola, con Maria Amelia Monti",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "cat": "teatro",
+   "desc": "Commedia di Edoardo Erba tra teatro e cinema: un'eroina horror esce dallo schermo e aiuta una maschera a liberarsi da una relazione tossica.",
+   "url": "https://www.turismoroma.it/it/node/180895",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Strappo alla regola, with Maria Amelia Monti",
+   "desc_en": "Edoardo Erba's comedy blending stage and screen: a horror heroine steps out of the film to help an usher escape a toxic relationship. In Italian.",
+   "id": "r054",
+   "key": "2026-12-20-strappo-alla-regola-con-maria-amelia-monti",
+   "moods": [
+    "dentro",
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.8998,
+    12.4823
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-20",
    "time": "18:00",
    "title": "Christmas in Jazz: Buddy's Place Big Band feat. Patrizia Conte",
    "venue": "Casa del Jazz, Sala Trovajoli (viale di Porta Ardeatina 55)",
@@ -714,7 +1377,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r029",
+   "id": "r055",
    "key": "2026-12-20-christmas-in-jazz-buddy-s-place-big-band-feat-pa",
    "moods": [
     "emozionarmi",
@@ -731,6 +1394,30 @@
   {
    "date": "2026-12-20",
    "time": "18:00",
+   "title": "Roma Gospel Festival: Eric Waddell & The Abundant Life Singers",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Serata del Roma Gospel Festival, 27ª edizione: Eric Waddell & The Abundant Life Singers dal vivo per le feste. Biglietti su TicketOne.",
+   "url": "https://turismoroma.it/it/node/179104",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Roma Gospel Festival: Eric Waddell & The Abundant Life Singers",
+   "desc_en": "A night of the 27th Roma Gospel Festival with Eric Waddell & The Abundant Life Singers live for the holidays. Tickets via TicketOne.",
+   "id": "r056",
+   "key": "2026-12-20-roma-gospel-festival-eric-waddell-the-abundant-l",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "18:00",
    "title": "Silvia Gallerano: La rivolta della gioia",
    "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
    "cat": "teatro",
@@ -739,7 +1426,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r030",
+   "id": "r057",
    "key": "2026-12-20-silvia-gallerano-la-rivolta-della-gioia",
    "moods": [
     "emozionarmi"
@@ -763,7 +1450,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r031",
+   "id": "r058",
    "key": "2026-12-20-giorgio-barberio-corsetti-questa-e-la-fine",
    "moods": [
     "emozionarmi"
@@ -777,6 +1464,250 @@
    "desc_en": "Second and last night of the third chapter of the Bardo Project. In Italian."
   },
   {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Ambrogio Sparagna: Pinocchio, le storie cantate",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "famiglie",
+   "desc": "Pinocchio raccontato in musica popolare da Ambrogio Sparagna ed Erasmo Treglia con i burattini di Maurizio Stammati.",
+   "url": "https://www.romeing.it/christmas-at-the-auditorium",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Ambrogio Sparagna: Pinocchio, sung stories",
+   "desc_en": "Pinocchio told through folk music by Ambrogio Sparagna and Erasmo Treglia with Maurizio Stammati's puppets.",
+   "id": "r059",
+   "key": "2026-12-20-ambrogio-sparagna-pinocchio-le-storie-cantate",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Bardo",
+   "venue": "Nuovo Teatro Ateneo (piazzale Aldo Moro 5)",
+   "cat": "teatro",
+   "desc": "Spettacolo ospitato al Nuovo Teatro Ateneo, il teatro dell'Università Sapienza; orario da verificare.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=1",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Bardo",
+   "desc_en": "A performance at Nuovo Teatro Ateneo, Sapienza University's theatre; time to be confirmed. In Italian.",
+   "id": "r060",
+   "key": "2026-12-20-bardo",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9027,
+    12.5139
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Christmas Gala: A Ceremony of Carols a Portuense",
+   "venue": "Chiesa di Santa Silvia (viale Giuseppe Sirtori 2)",
+   "cat": "classica",
+   "desc": "Le voci della Scuola di Canto Corale dell'Opera di Roma in Britten e canti natalizi dal mondo. Ingresso libero.",
+   "url": "https://www.turismoroma.it/it/eventi/christmas-gala-2026",
+   "free": true,
+   "tags": [
+    "chiese"
+   ],
+   "verify": true,
+   "title_en": "Christmas Gala: A Ceremony of Carols",
+   "desc_en": "The Rome Opera's children's choral school sings Britten and Christmas songs from around the world. Free entry.",
+   "id": "r061",
+   "key": "2026-12-20-christmas-gala-a-ceremony-of-carols-a-portuense",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8592,
+    12.4582
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Concerto n. 1 di Chopin in salotto",
+   "venue": "Chiesa di San Silvestro al Quirinale (via XXIV Maggio 10)",
+   "cat": "classica",
+   "desc": "Il Primo concerto di Chopin in versione cameristica, da salotto, nella chiesa di San Silvestro al Quirinale.",
+   "url": "https://www.turismoroma.it/de/tipo-evento/musik?page=2",
+   "free": null,
+   "tags": [
+    "chiese"
+   ],
+   "verify": true,
+   "title_en": "Chopin's Piano Concerto No. 1, salon version",
+   "desc_en": "Chopin's First Piano Concerto in a chamber 'salon' version at San Silvestro al Quirinale.",
+   "id": "r062",
+   "key": "2026-12-20-concerto-n-1-di-chopin-in-salotto",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8976,
+    12.4862
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Hospitality Suite, con Francesco Scianna",
+   "venue": "Teatro Vascello (via Giacinto Carini 78)",
+   "cat": "teatro",
+   "desc": "Francesco Scianna protagonista di Hospitality Suite al Vascello; ultime repliche, orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Hospitality Suite, with Francesco Scianna",
+   "desc_en": "Francesco Scianna stars in Hospitality Suite at the Vascello; final performances, times to be confirmed. In Italian.",
+   "id": "r063",
+   "key": "2026-12-20-hospitality-suite-con-francesco-scianna",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8827,
+    12.4609
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Natale con la JuniOrchestra Kids e Teen",
+   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro de Coubertin 30)",
+   "cat": "famiglie",
+   "desc": "Le orchestre giovanili di Santa Cecilia in un concerto di Natale pensato per le famiglie; orario da verificare.",
+   "url": "https://www.eroicafenice.com/roma/natale-a-roma-2026-guida-a-concerti-luminarie-mercatini-e-alberi/",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Christmas with the JuniOrchestra Kids and Teen",
+   "desc_en": "Santa Cecilia's youth orchestras in a family Christmas concert; time to be confirmed.",
+   "id": "r064",
+   "key": "2026-12-20-natale-con-la-juniorchestra-kids-e-teen",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Per questo mi chiamo Giovanni",
+   "venue": "Teatro Vittoria (piazza di Santa Maria Liberatrice 10)",
+   "cat": "teatro",
+   "desc": "Dal libro di Luigi Garlando: un padre racconta al figlio la vita di Giovanni Falcone e cosa significa opporsi alla mafia.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=1",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Per questo mi chiamo Giovanni",
+   "desc_en": "From Luigi Garlando's book: a father tells his son about Giovanni Falcone and standing up to the Mafia. In Italian.",
+   "id": "r065",
+   "key": "2026-12-20-per-questo-mi-chiamo-giovanni",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8781,
+    12.4757
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Santa Cecilia Jazz Orchestra: omaggio a Chico Buarque",
+   "venue": "Conservatorio di Santa Cecilia (via dei Greci 18)",
+   "cat": "jazz",
+   "desc": "Concerto gratuito della big band del Conservatorio, con Susanna Stivali, dedicato a Chico Buarque.",
+   "url": "https://turismoroma.it/it/tipo-evento/musica?page=5",
+   "free": true,
+   "tags": [],
+   "verify": true,
+   "title_en": "Santa Cecilia Jazz Orchestra: tribute to Chico Buarque",
+   "desc_en": "Free concert by the Conservatory big band with singer Susanna Stivali, devoted to Chico Buarque.",
+   "id": "r066",
+   "key": "2026-12-20-santa-cecilia-jazz-orchestra-omaggio-a-chico-bua",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9072,
+    12.4786
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Teatrodilina: Meno di due",
+   "venue": "Teatro Piccolo Eliseo (via Nazionale 182)",
+   "cat": "teatro",
+   "desc": "La compagnia Teatrodilina porta in scena Meno di due al Piccolo Eliseo; ultime repliche, orari da verificare.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=1",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Teatrodilina: Meno di due",
+   "desc_en": "The Teatrodilina company stages Meno di due at the Piccolo Eliseo; final performances, times to be confirmed. In Italian.",
+   "id": "r067",
+   "key": "2026-12-20-teatrodilina-meno-di-due",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8997,
+    12.4919
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "20:00",
+   "title": "Roma Gospel Festival: Florida Inspirational Singers",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Serata del Roma Gospel Festival, 27ª edizione: Florida Inspirational Singers dal vivo per le feste. Biglietti su TicketOne.",
+   "url": "https://turismoroma.it/en/node/179105",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Roma Gospel Festival: Florida Inspirational Singers",
+   "desc_en": "A night of the 27th Roma Gospel Festival with Florida Inspirational Singers live for the holidays. Tickets via TicketOne.",
+   "id": "r068",
+   "key": "2026-12-21-roma-gospel-festival-florida-inspirational-singe",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
    "date": "2026-12-21",
    "time": "20:30",
    "title": "Maccio Capatonda a teatro",
@@ -787,7 +1718,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r032",
+   "id": "r069",
    "key": "2026-12-21-maccio-capatonda-a-teatro",
    "moods": [
     "ridere"
@@ -811,7 +1742,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r033",
+   "id": "r070",
    "key": "2026-12-22-restituire-interrogare-rilanciare",
    "moods": [
     "pensare"
@@ -826,6 +1757,55 @@
   },
   {
    "date": "2026-12-22",
+   "time": "20:00",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro dell'Opera di Roma, Teatro Costanzi (piazza Beniamino Gigli 7)",
+   "cat": "teatro",
+   "desc": "Il balletto di Čajkovskij nella coreografia di Benjamin Pech, con il Corpo di Ballo dell'Opera e Ido Arad sul podio.",
+   "url": "https://www.turismoroma.it/it/node/179806",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Swan Lake",
+   "desc_en": "Tchaikovsky's ballet choreographed by Benjamin Pech, with the Opera's Corps de Ballet and Ido Arad conducting.",
+   "id": "r071",
+   "key": "2026-12-22-il-lago-dei-cigni",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.9008,
+    12.4962
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "20:00",
+   "title": "Roma Gospel Festival: John Lakin & Friends",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Serata del Roma Gospel Festival, 27ª edizione: John Lakin & Friends dal vivo per le feste. Biglietti su TicketOne.",
+   "url": "https://turismoroma.it/it/node/179107",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Roma Gospel Festival: John Lakin & Friends",
+   "desc_en": "A night of the 27th Roma Gospel Festival with John Lakin & Friends live for the holidays. Tickets via TicketOne.",
+   "id": "r072",
+   "key": "2026-12-22-roma-gospel-festival-john-lakin-friends",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-22",
    "time": "20:30",
    "title": "Maccio Capatonda a teatro",
    "venue": "Teatro Olimpico (piazza Gentile da Fabriano 17)",
@@ -835,7 +1815,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r034",
+   "id": "r073",
    "key": "2026-12-22-maccio-capatonda-a-teatro",
    "moods": [
     "ridere"
@@ -850,6 +1830,30 @@
   },
   {
    "date": "2026-12-22",
+   "time": "20:30",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r074",
+   "key": "2026-12-22-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-22",
    "time": "21:00",
    "title": "Antonio Rezza e Flavia Mastrella: 7-14-21-28",
    "venue": "Teatro Vascello (via Giacinto Carini 78)",
@@ -859,7 +1863,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r035",
+   "id": "r075",
    "key": "2026-12-22-antonio-rezza-e-flavia-mastrella-7-14-21-28",
    "moods": [
     "emozionarmi"
@@ -875,6 +1879,30 @@
   {
    "date": "2026-12-22",
    "time": "21:00",
+   "title": "Malinconico. Moderatamente felice, con Massimiliano Gallo",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "cat": "teatro",
+   "desc": "Debutto romano dello spettacolo dal personaggio dell'avvocato Malinconico. Orario da verificare.",
+   "url": "https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice.htm",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r076",
+   "key": "2026-12-22-malinconico-moderatamente-felice-con-massimilian",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8995,
+    12.482
+   ],
+   "zona": "Centro storico",
+   "title_en": "Malinconico. Moderately Happy, with Massimiliano Gallo",
+   "desc_en": "Rome debut of the show based on the character of the lawyer Malinconico. Time to be confirmed. In Italian."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "21:00",
    "title": "Ruoli secondari, il nuovo spettacolo di Ferzan Ozpetek",
    "venue": "Teatro Ambra Jovinelli (via Guglielmo Pepe 43)",
    "cat": "teatro",
@@ -883,7 +1911,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r036",
+   "id": "r077",
    "key": "2026-12-22-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz",
    "moods": [
     "emozionarmi",
@@ -898,28 +1926,103 @@
    "desc_en": "Ferzan Ozpetek writes and directs a new show balancing emotion and irony. In Italian."
   },
   {
-   "date": "2026-12-22",
-   "time": "",
-   "title": "Malinconico. Moderatamente felice, con Massimiliano Gallo",
-   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "date": "2026-12-23",
+   "time": "20:00",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro dell'Opera di Roma, Teatro Costanzi (piazza Beniamino Gigli 7)",
    "cat": "teatro",
-   "desc": "Debutto romano dello spettacolo dal personaggio dell'avvocato Malinconico. Orario da verificare.",
-   "url": "https://turismoroma.it/it/eventi/malinconico-moderatamente-felice",
-   "free": null,
+   "desc": "Il balletto di Čajkovskij nella coreografia di Benjamin Pech, con il Corpo di Ballo dell'Opera e Ido Arad sul podio.",
+   "url": "https://www.turismoroma.it/it/node/179806",
+   "free": false,
    "tags": [],
-   "verify": true,
-   "id": "r037",
-   "key": "2026-12-22-malinconico-moderatamente-felice-con-massimilian",
+   "verify": false,
+   "title_en": "Swan Lake",
+   "desc_en": "Tchaikovsky's ballet choreographed by Benjamin Pech, with the Opera's Corps de Ballet and Ido Arad conducting.",
+   "id": "r078",
+   "key": "2026-12-23-il-lago-dei-cigni",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.9008,
+    12.4962
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "20:00",
+   "title": "Roma Gospel Festival: The New York City Gospel Choir",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Serata del Roma Gospel Festival, 27ª edizione: The New York City Gospel Choir dal vivo per le feste. Biglietti su TicketOne.",
+   "url": "https://turismoroma.it/it/node/179110",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Roma Gospel Festival: The New York City Gospel Choir",
+   "desc_en": "A night of the 27th Roma Gospel Festival with The New York City Gospel Choir live for the holidays. Tickets via TicketOne.",
+   "id": "r079",
+   "key": "2026-12-23-roma-gospel-festival-the-new-york-city-gospel-ch",
    "moods": [
     "emozionarmi"
    ],
    "geo": [
-    41.8995,
-    12.482
+    41.929,
+    12.474
    ],
-   "zona": "Centro storico",
-   "title_en": "Malinconico. Moderately Happy, with Massimiliano Gallo",
-   "desc_en": "Rome debut of the show based on the character of the lawyer Malinconico. Time to be confirmed. In Italian."
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "20:00",
+   "title": "Stefano Bollani ed Enrico Rava",
+   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Il pianoforte di Bollani e la tromba di Rava in duo: standard, musica brasiliana, canzone italiana e brani originali.",
+   "url": "https://www.turismoroma.it/it/eventi/stefano-bollani-enrico-rava",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Stefano Bollani and Enrico Rava",
+   "desc_en": "Bollani's piano and Rava's trumpet in duo: jazz standards, Brazilian music, Italian song and originals.",
+   "id": "r080",
+   "key": "2026-12-23-stefano-bollani-ed-enrico-rava",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "20:30",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r081",
+   "key": "2026-12-23-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
   },
   {
    "date": "2026-12-23",
@@ -932,7 +2035,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r038",
+   "id": "r082",
    "key": "2026-12-23-antonio-rezza-e-flavia-mastrella-7-14-21-28",
    "moods": [
     "emozionarmi"
@@ -948,6 +2051,30 @@
   {
    "date": "2026-12-23",
    "time": "21:00",
+   "title": "Malinconico. Moderatamente felice, con Massimiliano Gallo",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "cat": "teatro",
+   "desc": "Massimiliano Gallo riporta in scena l'avvocato Vincenzo Malinconico nato dai romanzi di Diego De Silva.",
+   "url": "https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Malinconico. Moderately happy, with Massimiliano Gallo",
+   "desc_en": "Massimiliano Gallo brings back lawyer Vincenzo Malinconico from Diego De Silva's novels. In Italian.",
+   "id": "r083",
+   "key": "2026-12-23-malinconico-moderatamente-felice-con-massimilian",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8998,
+    12.4823
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "21:00",
    "title": "Ruoli secondari, il nuovo spettacolo di Ferzan Ozpetek",
    "venue": "Teatro Ambra Jovinelli (via Guglielmo Pepe 43)",
    "cat": "teatro",
@@ -956,7 +2083,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r039",
+   "id": "r084",
    "key": "2026-12-23-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz",
    "moods": [
     "emozionarmi",
@@ -971,6 +2098,132 @@
    "desc_en": "Ferzan Ozpetek writes and directs a new show balancing emotion and irony. In Italian."
   },
   {
+   "date": "2026-12-23",
+   "time": "",
+   "title": "Christmas Gala: recital lirico a Trionfale",
+   "venue": "Chiesa di Santa Paola Romana (via Duccio Galimberti 9)",
+   "cat": "classica",
+   "desc": "Giovani cantanti del progetto Fabbrica dell'Opera di Roma in arie di Mozart, Puccini, Bizet e Offenbach. Ingresso libero.",
+   "url": "https://www.turismoroma.it/it/eventi/christmas-gala-2026",
+   "free": true,
+   "tags": [
+    "chiese"
+   ],
+   "verify": true,
+   "title_en": "Christmas Gala: opera recital",
+   "desc_en": "Young singers of the Rome Opera's Fabbrica programme in arias by Mozart, Puccini, Bizet and Offenbach. Free entry.",
+   "id": "r085",
+   "key": "2026-12-23-christmas-gala-recital-lirico-a-trionfale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9108,
+    12.4508
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "",
+   "title": "Gli Ottoni Romani",
+   "venue": "Auditorium Albergotti (via Francesco Albergotti)",
+   "cat": "classica",
+   "desc": "L'ensemble di ottoni Gli Ottoni Romani in concerto prenatalizio all'Auditorium Albergotti.",
+   "url": "https://www.turismoroma.it/en/tipo-evento/music?page=5",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Gli Ottoni Romani brass quintet",
+   "desc_en": "The Gli Ottoni Romani brass ensemble in a pre-Christmas concert at the Auditorium Albergotti.",
+   "id": "r086",
+   "key": "2026-12-23-gli-ottoni-romani",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9085,
+    12.419
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:00",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro dell'Opera di Roma, Teatro Costanzi (piazza Beniamino Gigli 7)",
+   "cat": "teatro",
+   "desc": "Il balletto di Čajkovskij nella coreografia di Benjamin Pech, con il Corpo di Ballo dell'Opera e Ido Arad sul podio.",
+   "url": "https://www.turismoroma.it/it/node/179806",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Swan Lake",
+   "desc_en": "Tchaikovsky's ballet choreographed by Benjamin Pech, with the Opera's Corps de Ballet and Ido Arad conducting.",
+   "id": "r087",
+   "key": "2026-12-24-il-lago-dei-cigni",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.9008,
+    12.4962
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "20:30",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r088",
+   "key": "2026-12-24-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "17:30",
+   "title": "Harlem Gospel Choir: Remembering Whitney & Tina",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Il celebre coro di Harlem omaggia Whitney Houston e Tina Turner nel pomeriggio di Natale (replica alle 21). Roma Gospel Festival.",
+   "url": "https://turismoroma.it/it/node/179112",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Harlem Gospel Choir: Remembering Whitney & Tina",
+   "desc_en": "The famous Harlem choir pays tribute to Whitney Houston and Tina Turner on Christmas afternoon (repeat at 9pm). Roma Gospel Festival.",
+   "why": "Per chi a Natale vuole una festa di voci, non solo una tavola",
+   "id": "r089",
+   "key": "2026-12-25-harlem-gospel-choir-remembering-whitney-tina",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
    "date": "2026-12-25",
    "time": "18:00",
    "title": "Christmas in Jazz: Silvia Manco Xmas Special Quartet",
@@ -981,7 +2234,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r040",
+   "id": "r090",
    "key": "2026-12-25-christmas-in-jazz-silvia-manco-xmas-special-quar",
    "moods": [
     "emozionarmi"
@@ -995,6 +2248,126 @@
    "desc_en": "A jazz Christmas afternoon, with Silvia Manco on piano and vocals."
   },
   {
+   "date": "2026-12-25",
+   "time": "18:00",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r091",
+   "key": "2026-12-25-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "16:00",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r092",
+   "key": "2026-12-26-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "17:00",
+   "title": "La mosca verdolina",
+   "venue": "Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)",
+   "cat": "famiglie",
+   "desc": "Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno scienziato, formule e animali parlanti per scoprire che ognuno vola a modo suo.",
+   "url": "https://www.turismoroma.it/it/eventi/la-mosca-verdolina",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "La mosca verdolina (The little green fly)",
+   "desc_en": "Family show from Nobel laureate Giorgio Parisi's book: a scientist grandfather, formulas and talking animals. In Italian.",
+   "id": "r093",
+   "key": "2026-12-26-la-mosca-verdolina",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.9137,
+    12.5108
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "17:00",
+   "title": "Malinconico. Moderatamente felice, con Massimiliano Gallo",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "cat": "teatro",
+   "desc": "Massimiliano Gallo riporta in scena l'avvocato Vincenzo Malinconico nato dai romanzi di Diego De Silva.",
+   "url": "https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Malinconico. Moderately happy, with Massimiliano Gallo",
+   "desc_en": "Massimiliano Gallo brings back lawyer Vincenzo Malinconico from Diego De Silva's novels. In Italian.",
+   "id": "r094",
+   "key": "2026-12-26-malinconico-moderatamente-felice-con-massimilian",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8998,
+    12.4823
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "17:00",
+   "title": "Natale sotto l'albero: Casa del Jazz Orchestra diretta da Mario Corvini",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "La big band della Casa del Jazz guidata da Mario Corvini in concerto gratuito a Santo Stefano.",
+   "url": "https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-auditorium-with-music-and-spectacular-shows-AJdRPObC",
+   "free": true,
+   "tags": [],
+   "verify": false,
+   "title_en": "Christmas under the tree: Casa del Jazz Orchestra",
+   "desc_en": "The Casa del Jazz big band led by Mario Corvini in a free St Stephen's Day concert.",
+   "id": "r095",
+   "key": "2026-12-26-natale-sotto-l-albero-casa-del-jazz-orchestra-di",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
    "date": "2026-12-26",
    "time": "18:00",
    "title": "Christmas in Jazz: Vera Dragone e i Five Freshmen",
@@ -1005,7 +2378,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r041",
+   "id": "r096",
    "key": "2026-12-26-christmas-in-jazz-vera-dragone-e-i-five-freshmen",
    "moods": [
     "emozionarmi"
@@ -1029,7 +2402,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r042",
+   "id": "r097",
    "key": "2026-12-26-giovanni-allevi-christmas-concert",
    "moods": [
     "emozionarmi"
@@ -1053,7 +2426,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r043",
+   "id": "r098",
    "key": "2026-12-26-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz",
    "moods": [
     "emozionarmi",
@@ -1078,7 +2451,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r044",
+   "id": "r099",
    "key": "2026-12-26-antonio-rezza-e-flavia-mastrella-7-14-21-28",
    "moods": [
     "emozionarmi"
@@ -1092,6 +2465,225 @@
    "desc_en": "Rezza and Mastrella's new piece with Ivan Bellavista: moving ideograms, sculptures and broken language. In Italian."
   },
   {
+   "date": "2026-12-26",
+   "time": "20:00",
+   "title": "Max Gazzè: L'ornamento delle cose secondarie",
+   "venue": "Auditorium Parco della Musica · Sala Petrassi (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Residenza di cinque sere per Max Gazzè, che chiude a Roma il tour del nuovo album tra brani inediti e successi.",
+   "url": "https://www.turismoroma.it/it/node/179114",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Max Gazzè: L'ornamento delle cose secondarie",
+   "desc_en": "Five-night residency closing Max Gazzè's tour in Rome, mixing new album songs and hits.",
+   "id": "r100",
+   "key": "2026-12-26-max-gazze-l-ornamento-delle-cose-secondarie",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "20:00",
+   "title": "Roma Gospel Festival: Arthur Gremillion & Friends Community Choir",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Serata del Roma Gospel Festival, 27ª edizione: Arthur Gremillion & Friends Community Choir dal vivo per le feste. Biglietti su TicketOne.",
+   "url": "https://turismoroma.it/en/node/179115",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Roma Gospel Festival: Arthur Gremillion & Friends Community Choir",
+   "desc_en": "A night of the 27th Roma Gospel Festival with Arthur Gremillion & Friends Community Choir live for the holidays. Tickets via TicketOne.",
+   "id": "r101",
+   "key": "2026-12-26-roma-gospel-festival-arthur-gremillion-friends-c",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "",
+   "title": "Assassinio sull'Orient Express",
+   "venue": "Teatro Brancaccio (via Merulana 244)",
+   "cat": "teatro",
+   "desc": "Il giallo di Agatha Christie con Hercule Poirot portato in scena al Brancaccio per le feste.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Murder on the Orient Express",
+   "desc_en": "Agatha Christie's Hercule Poirot mystery staged at the Brancaccio for the holidays. In Italian.",
+   "id": "r102",
+   "key": "2026-12-26-assassinio-sull-orient-express",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8949,
+    12.5009
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "",
+   "title": "Dracula: a comedy of terrors",
+   "venue": "Teatro Piccolo Eliseo (via Nazionale 182)",
+   "cat": "teatro",
+   "desc": "Il vampiro di Stoker in versione commedia al Piccolo Eliseo per le feste; orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Dracula: a comedy of terrors",
+   "desc_en": "Stoker's vampire as a comedy at the Piccolo Eliseo for the holidays; times to be confirmed. In Italian.",
+   "id": "r103",
+   "key": "2026-12-26-dracula-a-comedy-of-terrors",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.8997,
+    12.4919
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "",
+   "title": "L'imbarazzo della scelta",
+   "venue": "Teatro Vittoria (piazza di Santa Maria Liberatrice 10)",
+   "cat": "teatro",
+   "desc": "Spettacolo per le feste al Teatro Vittoria, in scena dal 26 dicembre al 13 gennaio; orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "L'imbarazzo della scelta",
+   "desc_en": "Holiday show at Teatro Vittoria, running 26 December to 13 January; times to be confirmed. In Italian.",
+   "id": "r104",
+   "key": "2026-12-26-l-imbarazzo-della-scelta",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8781,
+    12.4757
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "",
+   "title": "OPS!: Dittico circense",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "famiglie",
+   "desc": "Apertura della rassegna di circo contemporaneo OPS! con La vertigine del desiderio e Time to Loop; orario da verificare.",
+   "url": "https://www.turismoroma.it/en/events/dittico-circense-la-vertigine-del-desiderio-e-time-loop",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "OPS!: Circus diptych",
+   "desc_en": "Opening of the OPS! contemporary circus festival with La vertigine del desiderio and Time to Loop; time to be confirmed.",
+   "id": "r105",
+   "key": "2026-12-26-ops-dittico-circense",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "10:30",
+   "title": "Storie di Natale",
+   "venue": "Teatro India (lungotevere Vittorio Gassman 1)",
+   "cat": "famiglie",
+   "desc": "Letture e storie inventate con i bambini sotto l'albero, da Rodari a Bernard Friot, con la Piccola Compagnia del Piero Gabrielli.",
+   "url": "https://www.turismoroma.it/it/eventi/storie-di-natale-4",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Christmas stories",
+   "desc_en": "Readings and stories improvised with children under the tree, from Rodari to Bernard Friot. In Italian.",
+   "id": "r106",
+   "key": "2026-12-27-storie-di-natale",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.869,
+    12.471
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "16:00",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r107",
+   "key": "2026-12-27-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "16:30",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro dell'Opera di Roma, Teatro Costanzi (piazza Beniamino Gigli 7)",
+   "cat": "teatro",
+   "desc": "Il balletto di Čajkovskij nella coreografia di Benjamin Pech, con il Corpo di Ballo dell'Opera e Ido Arad sul podio.",
+   "url": "https://www.turismoroma.it/it/node/179806",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Swan Lake",
+   "desc_en": "Tchaikovsky's ballet choreographed by Benjamin Pech, with the Opera's Corps de Ballet and Ido Arad conducting.",
+   "id": "r108",
+   "key": "2026-12-27-il-lago-dei-cigni",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.9008,
+    12.4962
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
    "date": "2026-12-27",
    "time": "17:00",
    "title": "Antonio Rezza e Flavia Mastrella: 7-14-21-28",
@@ -1102,7 +2694,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r045",
+   "id": "r109",
    "key": "2026-12-27-antonio-rezza-e-flavia-mastrella-7-14-21-28",
    "moods": [
     "emozionarmi"
@@ -1118,6 +2710,80 @@
   {
    "date": "2026-12-27",
    "time": "17:00",
+   "title": "La mosca verdolina",
+   "venue": "Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)",
+   "cat": "famiglie",
+   "desc": "Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno scienziato, formule e animali parlanti per scoprire che ognuno vola a modo suo.",
+   "url": "https://www.turismoroma.it/it/eventi/la-mosca-verdolina",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "La mosca verdolina (The little green fly)",
+   "desc_en": "Family show from Nobel laureate Giorgio Parisi's book: a scientist grandfather, formulas and talking animals. In Italian.",
+   "id": "r110",
+   "key": "2026-12-27-la-mosca-verdolina",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.9137,
+    12.5108
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "17:00",
+   "title": "Malinconico. Moderatamente felice, con Massimiliano Gallo",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "cat": "teatro",
+   "desc": "Massimiliano Gallo riporta in scena l'avvocato Vincenzo Malinconico nato dai romanzi di Diego De Silva.",
+   "url": "https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Malinconico. Moderately happy, with Massimiliano Gallo",
+   "desc_en": "Massimiliano Gallo brings back lawyer Vincenzo Malinconico from Diego De Silva's novels. In Italian.",
+   "id": "r111",
+   "key": "2026-12-27-malinconico-moderatamente-felice-con-massimilian",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8998,
+    12.4823
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "17:00",
+   "title": "Natale sotto l'albero: MuSa Jazz Orchestra",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Concerto gratuito della MuSa Jazz Orchestra all'Auditorium per le feste, fino a esaurimento posti.",
+   "url": "https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-auditorium-with-music-and-spectacular-shows-AJdRPObC",
+   "free": true,
+   "tags": [],
+   "verify": true,
+   "title_en": "Christmas under the tree: MuSa Jazz Orchestra",
+   "desc_en": "Free holiday concert by the MuSa Jazz Orchestra at the Auditorium, while seats last.",
+   "id": "r112",
+   "key": "2026-12-27-natale-sotto-l-albero-musa-jazz-orchestra",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "17:00",
    "title": "Ruoli secondari, il nuovo spettacolo di Ferzan Ozpetek",
    "venue": "Teatro Ambra Jovinelli (via Guglielmo Pepe 43)",
    "cat": "teatro",
@@ -1126,7 +2792,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r046",
+   "id": "r113",
    "key": "2026-12-27-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz",
    "moods": [
     "emozionarmi",
@@ -1139,6 +2805,1073 @@
    "zona": "Esquilino · Monti · San Lorenzo",
    "title_en": "Supporting Roles, Ferzan Ozpetek's new show",
    "desc_en": "Ferzan Ozpetek writes and directs a new show balancing emotion and irony. In Italian."
+  },
+  {
+   "date": "2026-12-27",
+   "time": "18:00",
+   "title": "Christmas in Jazz: Emanuele Urso & His Sextet",
+   "venue": "Casa del Jazz, Sala Trovajoli (viale di Porta Ardeatina 55)",
+   "cat": "jazz",
+   "desc": "Il clarinettista Emanuele Urso con il suo sestetto nella rassegna natalizia della Casa del Jazz.",
+   "url": "https://www.romeing.it/?p=107897",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Christmas in Jazz: Emanuele Urso & His Sextet",
+   "desc_en": "Clarinettist Emanuele Urso and his sextet in Casa del Jazz's Christmas series.",
+   "id": "r114",
+   "key": "2026-12-27-christmas-in-jazz-emanuele-urso-his-sextet",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8727,
+    12.4952
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "18:00",
+   "title": "Fabio Concato: Altro di me",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Concato riprende canzoni del suo repertorio che non suonava da anni accanto ai successi più amati.",
+   "url": "https://turismoroma.it/it/node/180091",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Fabio Concato: Altro di me",
+   "desc_en": "Concato revives long-unplayed songs from his catalogue alongside his best-loved hits.",
+   "id": "r115",
+   "key": "2026-12-27-fabio-concato-altro-di-me",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "18:00",
+   "title": "Roma Gospel Festival: Arthur Gremillion & Friends Community Choir",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Serata del Roma Gospel Festival, 27ª edizione: Arthur Gremillion & Friends Community Choir dal vivo per le feste. Biglietti su TicketOne.",
+   "url": "https://turismoroma.it/en/node/179117",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Roma Gospel Festival: Arthur Gremillion & Friends Community Choir",
+   "desc_en": "A night of the 27th Roma Gospel Festival with Arthur Gremillion & Friends Community Choir live for the holidays. Tickets via TicketOne.",
+   "id": "r116",
+   "key": "2026-12-27-roma-gospel-festival-arthur-gremillion-friends-c",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "20:00",
+   "title": "Max Gazzè: L'ornamento delle cose secondarie",
+   "venue": "Auditorium Parco della Musica · Sala Petrassi (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Residenza di cinque sere per Max Gazzè, che chiude a Roma il tour del nuovo album tra brani inediti e successi.",
+   "url": "https://www.turismoroma.it/it/node/179116",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Max Gazzè: L'ornamento delle cose secondarie",
+   "desc_en": "Five-night residency closing Max Gazzè's tour in Rome, mixing new album songs and hits.",
+   "id": "r117",
+   "key": "2026-12-27-max-gazze-l-ornamento-delle-cose-secondarie",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "",
+   "title": "Assassinio sull'Orient Express",
+   "venue": "Teatro Brancaccio (via Merulana 244)",
+   "cat": "teatro",
+   "desc": "Il giallo di Agatha Christie con Hercule Poirot portato in scena al Brancaccio per le feste.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Murder on the Orient Express",
+   "desc_en": "Agatha Christie's Hercule Poirot mystery staged at the Brancaccio for the holidays. In Italian.",
+   "id": "r118",
+   "key": "2026-12-27-assassinio-sull-orient-express",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8949,
+    12.5009
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "",
+   "title": "Dracula: a comedy of terrors",
+   "venue": "Teatro Piccolo Eliseo (via Nazionale 182)",
+   "cat": "teatro",
+   "desc": "Il vampiro di Stoker in versione commedia al Piccolo Eliseo per le feste; orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Dracula: a comedy of terrors",
+   "desc_en": "Stoker's vampire as a comedy at the Piccolo Eliseo for the holidays; times to be confirmed. In Italian.",
+   "id": "r119",
+   "key": "2026-12-27-dracula-a-comedy-of-terrors",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.8997,
+    12.4919
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "",
+   "title": "L'imbarazzo della scelta",
+   "venue": "Teatro Vittoria (piazza di Santa Maria Liberatrice 10)",
+   "cat": "teatro",
+   "desc": "Spettacolo per le feste al Teatro Vittoria, in scena dal 26 dicembre al 13 gennaio; orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "L'imbarazzo della scelta",
+   "desc_en": "Holiday show at Teatro Vittoria, running 26 December to 13 January; times to be confirmed. In Italian.",
+   "id": "r120",
+   "key": "2026-12-27-l-imbarazzo-della-scelta",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8781,
+    12.4757
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "17:00",
+   "title": "La mosca verdolina",
+   "venue": "Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)",
+   "cat": "famiglie",
+   "desc": "Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno scienziato, formule e animali parlanti per scoprire che ognuno vola a modo suo.",
+   "url": "https://www.turismoroma.it/it/eventi/la-mosca-verdolina",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "La mosca verdolina (The little green fly)",
+   "desc_en": "Family show from Nobel laureate Giorgio Parisi's book: a scientist grandfather, formulas and talking animals. In Italian.",
+   "id": "r121",
+   "key": "2026-12-28-la-mosca-verdolina",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.9137,
+    12.5108
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "19:30",
+   "title": "Christmas in Jazz: The Dixieland Roman Legion",
+   "venue": "Casa del Jazz, Sala Trovajoli (viale di Porta Ardeatina 55)",
+   "cat": "jazz",
+   "desc": "Dixieland con Red Pellini e Giorgio Cùscito per la rassegna Christmas in Jazz.",
+   "url": "https://www.romeing.it/?p=107897",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Christmas in Jazz: The Dixieland Roman Legion",
+   "desc_en": "Dixieland with Red Pellini and Giorgio Cùscito in the Christmas in Jazz series.",
+   "id": "r122",
+   "key": "2026-12-28-christmas-in-jazz-the-dixieland-roman-legion",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8727,
+    12.4952
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "20:00",
+   "title": "Max Gazzè: L'ornamento delle cose secondarie",
+   "venue": "Auditorium Parco della Musica · Sala Petrassi (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Residenza di cinque sere per Max Gazzè, che chiude a Roma il tour del nuovo album tra brani inediti e successi.",
+   "url": "https://turismoroma.it/it/node/179118",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Max Gazzè: L'ornamento delle cose secondarie",
+   "desc_en": "Five-night residency closing Max Gazzè's tour in Rome, mixing new album songs and hits.",
+   "id": "r123",
+   "key": "2026-12-28-max-gazze-l-ornamento-delle-cose-secondarie",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "20:00",
+   "title": "Roma Gospel Festival: Arthur Gremillion & Friends Community Choir",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Serata del Roma Gospel Festival, 27ª edizione: Arthur Gremillion & Friends Community Choir dal vivo per le feste. Biglietti su TicketOne.",
+   "url": "https://turismoroma.it/en/node/179119",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Roma Gospel Festival: Arthur Gremillion & Friends Community Choir",
+   "desc_en": "A night of the 27th Roma Gospel Festival with Arthur Gremillion & Friends Community Choir live for the holidays. Tickets via TicketOne.",
+   "id": "r124",
+   "key": "2026-12-28-roma-gospel-festival-arthur-gremillion-friends-c",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "10:30",
+   "title": "Storie di Natale",
+   "venue": "Teatro India (lungotevere Vittorio Gassman 1)",
+   "cat": "famiglie",
+   "desc": "Letture e storie inventate con i bambini sotto l'albero, da Rodari a Bernard Friot, con la Piccola Compagnia del Piero Gabrielli.",
+   "url": "https://www.turismoroma.it/it/eventi/storie-di-natale-4",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Christmas stories",
+   "desc_en": "Readings and stories improvised with children under the tree, from Rodari to Bernard Friot. In Italian.",
+   "id": "r125",
+   "key": "2026-12-29-storie-di-natale",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.869,
+    12.471
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "16:00",
+   "title": "Mamma ho perso l'aereo in concerto",
+   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro de Coubertin 30)",
+   "cat": "famiglie",
+   "desc": "Proiezione integrale del film con l'Orchestra Italiana del Cinema che esegue dal vivo la colonna sonora di John Williams (replica alle 20:30).",
+   "url": "https://www.romeing.it/christmas-at-the-auditorium",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Home Alone in Concert",
+   "desc_en": "Full screening of the film with the Orchestra Italiana del Cinema playing John Williams' score live (repeat at 8:30pm).",
+   "id": "r126",
+   "key": "2026-12-29-mamma-ho-perso-l-aereo-in-concerto",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "17:00",
+   "title": "La mosca verdolina",
+   "venue": "Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)",
+   "cat": "famiglie",
+   "desc": "Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno scienziato, formule e animali parlanti per scoprire che ognuno vola a modo suo.",
+   "url": "https://www.turismoroma.it/it/eventi/la-mosca-verdolina",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "La mosca verdolina (The little green fly)",
+   "desc_en": "Family show from Nobel laureate Giorgio Parisi's book: a scientist grandfather, formulas and talking animals. In Italian.",
+   "id": "r127",
+   "key": "2026-12-29-la-mosca-verdolina",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.9137,
+    12.5108
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "19:00",
+   "title": "Natale sotto l'albero: P-Funking Band",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Fiati e groove funk della P-Funking Band nella Cavea, concerto gratuito.",
+   "url": "https://en.ilsole24ore.com/art/christmas-sunday-kicks-off-at-the-auditorium-with-music-and-spectacular-shows-AJdRPObC",
+   "free": true,
+   "tags": [],
+   "verify": false,
+   "title_en": "Christmas under the tree: P-Funking Band",
+   "desc_en": "Brass and funk grooves by the P-Funking Band in the Cavea, free concert.",
+   "id": "r128",
+   "key": "2026-12-29-natale-sotto-l-albero-p-funking-band",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "19:30",
+   "title": "Christmas in Jazz: Gianluca Galvani Art Ensemble, omaggio a Fats Waller",
+   "venue": "Casa del Jazz, Sala Trovajoli (viale di Porta Ardeatina 55)",
+   "cat": "jazz",
+   "desc": "Stride piano e jazz classico in omaggio a Fats Waller con l'ensemble di Gianluca Galvani.",
+   "url": "https://www.romeing.it/?p=107897",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Christmas in Jazz: Gianluca Galvani Art Ensemble plays Fats Waller",
+   "desc_en": "Stride piano and classic jazz honouring Fats Waller with Gianluca Galvani's ensemble.",
+   "id": "r129",
+   "key": "2026-12-29-christmas-in-jazz-gianluca-galvani-art-ensemble-",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8727,
+    12.4952
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:00",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro dell'Opera di Roma, Teatro Costanzi (piazza Beniamino Gigli 7)",
+   "cat": "teatro",
+   "desc": "Il balletto di Čajkovskij nella coreografia di Benjamin Pech, con il Corpo di Ballo dell'Opera e Ido Arad sul podio.",
+   "url": "https://www.turismoroma.it/it/node/179806",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Swan Lake",
+   "desc_en": "Tchaikovsky's ballet choreographed by Benjamin Pech, with the Opera's Corps de Ballet and Ido Arad conducting.",
+   "id": "r130",
+   "key": "2026-12-29-il-lago-dei-cigni",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.9008,
+    12.4962
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:00",
+   "title": "Max Gazzè: L'ornamento delle cose secondarie",
+   "venue": "Auditorium Parco della Musica · Sala Petrassi (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Residenza di cinque sere per Max Gazzè, che chiude a Roma il tour del nuovo album tra brani inediti e successi.",
+   "url": "https://turismoroma.it/it/node/179120",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Max Gazzè: L'ornamento delle cose secondarie",
+   "desc_en": "Five-night residency closing Max Gazzè's tour in Rome, mixing new album songs and hits.",
+   "id": "r131",
+   "key": "2026-12-29-max-gazze-l-ornamento-delle-cose-secondarie",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:00",
+   "title": "Roma Gospel Festival: Vincent Bohanan & The Victorious Army",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Serata del Roma Gospel Festival, 27ª edizione: Vincent Bohanan & The Victorious Army dal vivo per le feste. Biglietti su TicketOne.",
+   "url": "https://turismoroma.it/it/node/179121",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Roma Gospel Festival: Vincent Bohanan & The Victorious Army",
+   "desc_en": "A night of the 27th Roma Gospel Festival with Vincent Bohanan & The Victorious Army live for the holidays. Tickets via TicketOne.",
+   "id": "r132",
+   "key": "2026-12-29-roma-gospel-festival-vincent-bohanan-the-victori",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:30",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r133",
+   "key": "2026-12-29-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "21:00",
+   "title": "Malinconico. Moderatamente felice, con Massimiliano Gallo",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "cat": "teatro",
+   "desc": "Massimiliano Gallo riporta in scena l'avvocato Vincenzo Malinconico nato dai romanzi di Diego De Silva.",
+   "url": "https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Malinconico. Moderately happy, with Massimiliano Gallo",
+   "desc_en": "Massimiliano Gallo brings back lawyer Vincenzo Malinconico from Diego De Silva's novels. In Italian.",
+   "id": "r134",
+   "key": "2026-12-29-malinconico-moderatamente-felice-con-massimilian",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8998,
+    12.4823
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "21:00",
+   "title": "Ruoli secondari, il nuovo spettacolo di Ferzan Ozpetek",
+   "venue": "Teatro Ambra Jovinelli (via Guglielmo Pepe 43)",
+   "cat": "teatro",
+   "desc": "Il nuovo lavoro teatrale scritto e diretto da Ferzan Ozpetek, in scena all'Ambra Jovinelli per le feste.",
+   "url": "https://www.turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di-ferzan-ozpetek",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Ruoli secondari, Ferzan Ozpetek's new play",
+   "desc_en": "Ferzan Ozpetek's new play, written and directed by him, at the Ambra Jovinelli for the holidays. In Italian.",
+   "id": "r135",
+   "key": "2026-12-29-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8946,
+    12.5088
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "Assassinio sull'Orient Express",
+   "venue": "Teatro Brancaccio (via Merulana 244)",
+   "cat": "teatro",
+   "desc": "Il giallo di Agatha Christie con Hercule Poirot portato in scena al Brancaccio per le feste.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Murder on the Orient Express",
+   "desc_en": "Agatha Christie's Hercule Poirot mystery staged at the Brancaccio for the holidays. In Italian.",
+   "id": "r136",
+   "key": "2026-12-29-assassinio-sull-orient-express",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8949,
+    12.5009
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "Dracula: a comedy of terrors",
+   "venue": "Teatro Piccolo Eliseo (via Nazionale 182)",
+   "cat": "teatro",
+   "desc": "Il vampiro di Stoker in versione commedia al Piccolo Eliseo per le feste; orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Dracula: a comedy of terrors",
+   "desc_en": "Stoker's vampire as a comedy at the Piccolo Eliseo for the holidays; times to be confirmed. In Italian.",
+   "id": "r137",
+   "key": "2026-12-29-dracula-a-comedy-of-terrors",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.8997,
+    12.4919
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "I migliori danni",
+   "venue": "Teatro Parioli (via Giosuè Borsi 20)",
+   "cat": "comedy",
+   "desc": "Spettacolo comico dichiaratamente inutile tra canzoncine, ripicche e sfide: si ride delle assurdità del presente.",
+   "url": "https://www.mentelocale.it/roma/141033-migliori-danni.htm",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "I migliori danni",
+   "desc_en": "A self-declared pointless comedy show of little songs, feuds and dares, laughing at today's absurdities. In Italian.",
+   "id": "r138",
+   "key": "2026-12-29-i-migliori-danni",
+   "moods": [
+    "ridere"
+   ],
+   "geo": [
+    41.9262,
+    12.488
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "L'imbarazzo della scelta",
+   "venue": "Teatro Vittoria (piazza di Santa Maria Liberatrice 10)",
+   "cat": "teatro",
+   "desc": "Spettacolo per le feste al Teatro Vittoria, in scena dal 26 dicembre al 13 gennaio; orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "L'imbarazzo della scelta",
+   "desc_en": "Holiday show at Teatro Vittoria, running 26 December to 13 January; times to be confirmed. In Italian.",
+   "id": "r139",
+   "key": "2026-12-29-l-imbarazzo-della-scelta",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8781,
+    12.4757
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "Niccolò Fettarappa: La sparanoia",
+   "venue": "Spazio Diamante (via Prenestina 230)",
+   "cat": "comedy",
+   "desc": "Niccolò Fettarappa in scena con il suo nuovo spettacolo comico, La sparanoia, fino al 3 gennaio.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=3",
+   "free": null,
+   "tags": [
+    "standup"
+   ],
+   "verify": true,
+   "title_en": "Niccolò Fettarappa: La sparanoia",
+   "desc_en": "Niccolò Fettarappa performs his new comic show, La sparanoia, running until 3 January. In Italian.",
+   "id": "r140",
+   "key": "2026-12-29-niccolo-fettarappa-la-sparanoia",
+   "moods": [
+    "ridere"
+   ],
+   "geo": [
+    41.8922,
+    12.5405
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "OPS!: Novas, Ricordati",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "famiglie",
+   "desc": "Spettacolo di circo contemporaneo della rassegna OPS! all'Auditorium; orario da verificare.",
+   "url": "https://turismoroma.it/es/node/179551",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "OPS!: Novas, Ricordati",
+   "desc_en": "Contemporary circus show in the OPS! festival at the Auditorium; time to be confirmed.",
+   "id": "r141",
+   "key": "2026-12-29-ops-novas-ricordati",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "Operette: le grandi melodie di Franz Lehár",
+   "venue": "Teatro Valle (via del Teatro Valle 21)",
+   "cat": "classica",
+   "desc": "Le grandi melodie delle operette di Franz Lehár per chiudere l'anno al Teatro Valle; orario da verificare.",
+   "url": "https://turismoroma.it/es/tipo-evento/m%C3%BAsica?page=9",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Operettas: Franz Lehár's great melodies",
+   "desc_en": "The great melodies of Franz Lehár's operettas to close the year at Teatro Valle; time to be confirmed.",
+   "id": "r142",
+   "key": "2026-12-29-operette-le-grandi-melodie-di-franz-lehar",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8985,
+    12.475
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "10:30",
+   "title": "Storie di Natale",
+   "venue": "Teatro India (lungotevere Vittorio Gassman 1)",
+   "cat": "famiglie",
+   "desc": "Letture e storie inventate con i bambini sotto l'albero, da Rodari a Bernard Friot, con la Piccola Compagnia del Piero Gabrielli.",
+   "url": "https://www.turismoroma.it/it/eventi/storie-di-natale-4",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Christmas stories",
+   "desc_en": "Readings and stories improvised with children under the tree, from Rodari to Bernard Friot. In Italian.",
+   "id": "r143",
+   "key": "2026-12-30-storie-di-natale",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.869,
+    12.471
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "15:00",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro dell'Opera di Roma, Teatro Costanzi (piazza Beniamino Gigli 7)",
+   "cat": "teatro",
+   "desc": "Il balletto di Čajkovskij nella coreografia di Benjamin Pech, con il Corpo di Ballo dell'Opera e Ido Arad sul podio. Seconda recita alle 20:30.",
+   "url": "https://www.turismoroma.it/it/node/179806",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Swan Lake",
+   "desc_en": "Tchaikovsky's ballet choreographed by Benjamin Pech, with the Opera's Corps de Ballet and Ido Arad conducting. Second show at 8:30pm.",
+   "id": "r144",
+   "key": "2026-12-30-il-lago-dei-cigni",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.9008,
+    12.4962
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:00",
+   "title": "La mosca verdolina",
+   "venue": "Teatro di Villa Torlonia (via Lazzaro Spallanzani 1)",
+   "cat": "famiglie",
+   "desc": "Spettacolo per famiglie dal libro di Giorgio Parisi: un nonno scienziato, formule e animali parlanti per scoprire che ognuno vola a modo suo.",
+   "url": "https://www.turismoroma.it/it/eventi/la-mosca-verdolina",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "La mosca verdolina (The little green fly)",
+   "desc_en": "Family show from Nobel laureate Giorgio Parisi's book: a scientist grandfather, formulas and talking animals. In Italian.",
+   "id": "r145",
+   "key": "2026-12-30-la-mosca-verdolina",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.9137,
+    12.5108
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "19:30",
+   "title": "Ruoli secondari, il nuovo spettacolo di Ferzan Ozpetek",
+   "venue": "Teatro Ambra Jovinelli (via Guglielmo Pepe 43)",
+   "cat": "teatro",
+   "desc": "Il nuovo lavoro teatrale scritto e diretto da Ferzan Ozpetek, in scena all'Ambra Jovinelli per le feste.",
+   "url": "https://www.turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di-ferzan-ozpetek",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Ruoli secondari, Ferzan Ozpetek's new play",
+   "desc_en": "Ferzan Ozpetek's new play, written and directed by him, at the Ambra Jovinelli for the holidays. In Italian.",
+   "id": "r146",
+   "key": "2026-12-30-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8946,
+    12.5088
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:00",
+   "title": "Max Gazzè: L'ornamento delle cose secondarie",
+   "venue": "Auditorium Parco della Musica · Sala Petrassi (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Residenza di cinque sere per Max Gazzè, che chiude a Roma il tour del nuovo album tra brani inediti e successi.",
+   "url": "https://turismoroma.it/it/node/179122",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Max Gazzè: L'ornamento delle cose secondarie",
+   "desc_en": "Five-night residency closing Max Gazzè's tour in Rome, mixing new album songs and hits.",
+   "id": "r147",
+   "key": "2026-12-30-max-gazze-l-ornamento-delle-cose-secondarie",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:00",
+   "title": "Roma Gospel Festival: Emmanuel Pi Djob, Feelin' 9 & The Soul Sisters of Gospel",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "jazz",
+   "desc": "Serata del Roma Gospel Festival, 27ª edizione: Emmanuel Pi Djob, Feelin' 9 & The Soul Sisters of Gospel dal vivo per le feste. Biglietti su TicketOne.",
+   "url": "https://turismoroma.it/de/node/179123",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Roma Gospel Festival: Emmanuel Pi Djob, Feelin' 9 & The Soul Sisters of Gospel",
+   "desc_en": "A night of the 27th Roma Gospel Festival with Emmanuel Pi Djob, Feelin' 9 & The Soul Sisters of Gospel live for the holidays. Tickets via TicketOne.",
+   "id": "r148",
+   "key": "2026-12-30-roma-gospel-festival-emmanuel-pi-djob-feelin-9-t",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:30",
+   "title": "Mamma Mia! Il musical",
+   "venue": "Teatro Sistina (via Sistina 129)",
+   "cat": "teatro",
+   "desc": "Il musical sulle canzoni degli ABBA diretto da Massimo Romeo Piparo, con Luca Ward, Paolo Conticini e Sabrina Marciano. Biglietti 39-79 euro.",
+   "url": "https://iltaccodibacco.it/lazio/eventi/340370.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Mamma Mia! The musical",
+   "desc_en": "The ABBA musical directed by Massimo Romeo Piparo, with Luca Ward, Paolo Conticini and Sabrina Marciano. Tickets 39-79 euros. In Italian.",
+   "id": "r149",
+   "key": "2026-12-30-mamma-mia-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.9042,
+    12.4858
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "21:00",
+   "title": "Malinconico. Moderatamente felice, con Massimiliano Gallo",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "cat": "teatro",
+   "desc": "Massimiliano Gallo riporta in scena l'avvocato Vincenzo Malinconico nato dai romanzi di Diego De Silva.",
+   "url": "https://www.mentelocale.it/roma/137726-malinconico-moderatamente-felice.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Malinconico. Moderately happy, with Massimiliano Gallo",
+   "desc_en": "Massimiliano Gallo brings back lawyer Vincenzo Malinconico from Diego De Silva's novels. In Italian.",
+   "id": "r150",
+   "key": "2026-12-30-malinconico-moderatamente-felice-con-massimilian",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8998,
+    12.4823
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "Assassinio sull'Orient Express",
+   "venue": "Teatro Brancaccio (via Merulana 244)",
+   "cat": "teatro",
+   "desc": "Il giallo di Agatha Christie con Hercule Poirot portato in scena al Brancaccio per le feste.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Murder on the Orient Express",
+   "desc_en": "Agatha Christie's Hercule Poirot mystery staged at the Brancaccio for the holidays. In Italian.",
+   "id": "r151",
+   "key": "2026-12-30-assassinio-sull-orient-express",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8949,
+    12.5009
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "Dracula: a comedy of terrors",
+   "venue": "Teatro Piccolo Eliseo (via Nazionale 182)",
+   "cat": "teatro",
+   "desc": "Il vampiro di Stoker in versione commedia al Piccolo Eliseo per le feste; orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Dracula: a comedy of terrors",
+   "desc_en": "Stoker's vampire as a comedy at the Piccolo Eliseo for the holidays; times to be confirmed. In Italian.",
+   "id": "r152",
+   "key": "2026-12-30-dracula-a-comedy-of-terrors",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.8997,
+    12.4919
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "I migliori danni",
+   "venue": "Teatro Parioli (via Giosuè Borsi 20)",
+   "cat": "comedy",
+   "desc": "Spettacolo comico dichiaratamente inutile tra canzoncine, ripicche e sfide: si ride delle assurdità del presente.",
+   "url": "https://www.mentelocale.it/roma/141033-migliori-danni.htm",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "I migliori danni",
+   "desc_en": "A self-declared pointless comedy show of little songs, feuds and dares, laughing at today's absurdities. In Italian.",
+   "id": "r153",
+   "key": "2026-12-30-i-migliori-danni",
+   "moods": [
+    "ridere"
+   ],
+   "geo": [
+    41.9262,
+    12.488
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "L'imbarazzo della scelta",
+   "venue": "Teatro Vittoria (piazza di Santa Maria Liberatrice 10)",
+   "cat": "teatro",
+   "desc": "Spettacolo per le feste al Teatro Vittoria, in scena dal 26 dicembre al 13 gennaio; orari da verificare.",
+   "url": "https://www.turismoroma.it/es/tipo-evento/teatro?page=2",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "L'imbarazzo della scelta",
+   "desc_en": "Holiday show at Teatro Vittoria, running 26 December to 13 January; times to be confirmed. In Italian.",
+   "id": "r154",
+   "key": "2026-12-30-l-imbarazzo-della-scelta",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8781,
+    12.4757
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "Niccolò Fettarappa: La sparanoia",
+   "venue": "Spazio Diamante (via Prenestina 230)",
+   "cat": "comedy",
+   "desc": "Niccolò Fettarappa in scena con il suo nuovo spettacolo comico, La sparanoia, fino al 3 gennaio.",
+   "url": "https://turismoroma.it/it/tipo-evento/teatro?page=3",
+   "free": null,
+   "tags": [
+    "standup"
+   ],
+   "verify": true,
+   "title_en": "Niccolò Fettarappa: La sparanoia",
+   "desc_en": "Niccolò Fettarappa performs his new comic show, La sparanoia, running until 3 January. In Italian.",
+   "id": "r155",
+   "key": "2026-12-30-niccolo-fettarappa-la-sparanoia",
+   "moods": [
+    "ridere"
+   ],
+   "geo": [
+    41.8922,
+    12.5405
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "OPS!: Novas, Ricordati",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "famiglie",
+   "desc": "Spettacolo di circo contemporaneo della rassegna OPS! all'Auditorium; orario da verificare.",
+   "url": "https://turismoroma.it/es/node/179551",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "OPS!: Novas, Ricordati",
+   "desc_en": "Contemporary circus show in the OPS! festival at the Auditorium; time to be confirmed.",
+   "id": "r156",
+   "key": "2026-12-30-ops-novas-ricordati",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "title": "Operette: le grandi melodie di Franz Lehár",
+   "venue": "Teatro Valle (via del Teatro Valle 21)",
+   "cat": "classica",
+   "desc": "Le grandi melodie delle operette di Franz Lehár per chiudere l'anno al Teatro Valle; orario da verificare.",
+   "url": "https://turismoroma.it/es/tipo-evento/m%C3%BAsica?page=9",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Operettas: Franz Lehár's great melodies",
+   "desc_en": "The great melodies of Franz Lehár's operettas to close the year at Teatro Valle; time to be confirmed.",
+   "id": "r157",
+   "key": "2026-12-30-operette-le-grandi-melodie-di-franz-lehar",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8985,
+    12.475
+   ],
+   "zona": "Centro storico"
   }
  ],
  "mostre": []

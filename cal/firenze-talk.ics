@@ -25,22 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-15-roberto-cotroneo-presenta-umberto@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T173000
-DTEND;TZID=Europe/Rome:20261215T193000
-SUMMARY:Roberto Cotroneo presenta Umberto
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
- trozzi)
-DESCRIPTION:Lo scrittore dialoga con Nicola Turi sul suo nuovo libro. https
- ://www.vieusseux.it/eventi/
-URL:https://www.vieusseux.it/eventi/
+UID:2026-12-17-parlando-di-opera-les-contes-d-hoffmann-con-marc@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261217T163000
+DTEND;TZID=Europe/Rome:20261217T183000
+SUMMARY:Parlando di opera: Les contes d'Hoffmann con Marco Mangani
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:Incontro di introduzione all'opera di Offenbach in scena al Mag
+ gio\, guidato dal musicologo Marco Mangani. Ingresso libero fino a esaurim
+ ento posti. https://www.maggiofiorentino.com/en/events/les-contes-dhoffman
+ n
+URL:https://www.maggiofiorentino.com/en/events/les-contes-dhoffmann
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-raccontare-il-racconto-sandro-lombardi-legge-dar@acculturiam
  oci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T173000
 DTEND;TZID=Europe/Rome:20261217T193000
 SUMMARY:Raccontare il racconto: Sandro Lombardi legge Dario Fo
@@ -48,6 +50,21 @@ LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri
 DESCRIPTION:Ultimo appuntamento di dicembre con le Voci del Novecento itali
  ano. https://www.vieusseux.it/luogo/giardino-delle-rose/
 URL:https://www.vieusseux.it/luogo/giardino-delle-rose/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-canti-di-natale-fantastici-presentazione-con-giu@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261222T170000
+DTEND;TZID=Europe/Rome:20261222T190000
+SUMMARY:Canti di Natale fantastici: presentazione con Giulia Pratelli
+LOCATION:Biblioteca Mario Luzi (via Ugo Schiff 8)
+DESCRIPTION:Presentazione del libro di Giulia Pratelli nell'ambito del Nata
+ le al Quartiere 2. https://www.radiocittafujiko.it/eventi-a-firenze-dal-21
+ -al-27-dicembre-2026/
+URL:https://www.radiocittafujiko.it/eventi-a-firenze-dal-21-al-27-dicembre-
+ 2026/
 CATEGORIES:Incontri e talk
 END:VEVENT
 END:VCALENDAR

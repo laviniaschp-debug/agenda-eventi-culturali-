@@ -1,5 +1,35 @@
 [
  {
+  "match": "Teatro Manzoni, Calenzano",
+  "lat": 43.8566,
+  "lng": 11.164,
+  "zona": "Fuori Firenze"
+ },
+ {
+  "match": "Teatro di Cestello",
+  "lat": 43.7716,
+  "lng": 11.2427,
+  "zona": "Oltrarno · Santo Spirito"
+ },
+ {
+  "match": "Sala Vanni",
+  "lat": 43.768,
+  "lng": 11.2438,
+  "zona": "Oltrarno · Santo Spirito"
+ },
+ {
+  "match": "Palazzo Vecchio",
+  "lat": 43.7693,
+  "lng": 11.2558,
+  "zona": "Centro storico"
+ },
+ {
+  "match": "Teatro Verdi",
+  "lat": 43.7697,
+  "lng": 11.2601,
+  "zona": "Santa Croce · Sant'Ambrogio"
+ },
+ {
   "match": "Co-Stanza",
   "lat": 43.7818,
   "lng": 11.2402,

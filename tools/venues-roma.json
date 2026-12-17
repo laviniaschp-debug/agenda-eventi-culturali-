@@ -1,5 +1,143 @@
 [
  {
+  "match": "Villa Torlonia",
+  "lat": 41.9137,
+  "lng": 12.5108,
+  "zona": "Parioli · Villa Borghese · Nomentano"
+ },
+ {
+  "match": "Teatro Costanzi",
+  "lat": 41.9008,
+  "lng": 12.4962,
+  "zona": "Esquilino · Monti · San Lorenzo"
+ },
+ {
+  "match": "Teatro Vittoria",
+  "lat": 41.8781,
+  "lng": 12.4757,
+  "zona": "Trastevere · Testaccio · Ostiense"
+ },
+ {
+  "match": "Teatro Vascello",
+  "lat": 41.8827,
+  "lng": 12.4609,
+  "zona": "Trastevere · Testaccio · Ostiense"
+ },
+ {
+  "match": "Teatro Sistina",
+  "lat": 41.9042,
+  "lng": 12.4858,
+  "zona": "Centro storico"
+ },
+ {
+  "match": "Teatro Quirino",
+  "lat": 41.8998,
+  "lng": 12.4823,
+  "zona": "Centro storico"
+ },
+ {
+  "match": "Piccolo Eliseo",
+  "lat": 41.8997,
+  "lng": 12.4919,
+  "zona": "Esquilino · Monti · San Lorenzo"
+ },
+ {
+  "match": "Teatro Brancaccio",
+  "lat": 41.8949,
+  "lng": 12.5009,
+  "zona": "Esquilino · Monti · San Lorenzo"
+ },
+ {
+  "match": "Ambra Jovinelli",
+  "lat": 41.8946,
+  "lng": 12.5088,
+  "zona": "Esquilino · Monti · San Lorenzo"
+ },
+ {
+  "match": "Spazio Diamante",
+  "lat": 41.8922,
+  "lng": 12.5405,
+  "zona": "Esquilino · Monti · San Lorenzo"
+ },
+ {
+  "match": "Officina delle Arti Pier Paolo Pasolini",
+  "lat": 41.9372,
+  "lng": 12.4625,
+  "zona": "Prati · Aurelio · Flaminio"
+ },
+ {
+  "match": "Nuovo Teatro Ateneo",
+  "lat": 41.9027,
+  "lng": 12.5139,
+  "zona": "Esquilino · Monti · San Lorenzo"
+ },
+ {
+  "match": "Conservatorio di Santa Cecilia",
+  "lat": 41.9072,
+  "lng": 12.4786,
+  "zona": "Centro storico"
+ },
+ {
+  "match": "Santa Silvia",
+  "lat": 41.8592,
+  "lng": 12.4582,
+  "zona": "Trastevere · Testaccio · Ostiense"
+ },
+ {
+  "match": "Santa Paola Romana",
+  "lat": 41.9108,
+  "lng": 12.4508,
+  "zona": "Prati · Aurelio · Flaminio"
+ },
+ {
+  "match": "San Silvestro al Quirinale",
+  "lat": 41.8976,
+  "lng": 12.4862,
+  "zona": "Centro storico"
+ },
+ {
+  "match": "San Giovanni della Croce",
+  "lat": 41.9655,
+  "lng": 12.532,
+  "zona": "Parioli · Villa Borghese · Nomentano"
+ },
+ {
+  "match": "San Giovanni Battista de Rossi",
+  "lat": 41.8706,
+  "lng": 12.5208,
+  "zona": "EUR e sud"
+ },
+ {
+  "match": "Casa del Jazz",
+  "lat": 41.8727,
+  "lng": 12.4952,
+  "zona": "Trastevere · Testaccio · Ostiense"
+ },
+ {
+  "match": "Cartiera Latina",
+  "lat": 41.8688,
+  "lng": 12.5038,
+  "zona": "EUR e sud"
+ },
+ {
+  "match": "San Vitale",
+  "lat": 41.8996,
+  "lng": 12.4922,
+  "zona": "Esquilino · Monti · San Lorenzo"
+ },
+ {
+  "match": "Auditorium Albergotti",
+  "lat": 41.9085,
+  "lng": 12.419,
+  "zona": "Prati · Aurelio · Flaminio"
+ },
+ {
+  "match": "Alcazar Live",
+  "lat": 41.8885,
+  "lng": 12.4705,
+  "zona": "Trastevere · Testaccio · Ostiense"
+ },
+ {
   "match": "Forum Austriaco",
   "lat": 41.921,
   "lng": 12.4855,

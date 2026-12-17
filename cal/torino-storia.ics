@@ -24,44 +24,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-14-john-foot-le-brigate-rosse-una-storia-1970-1988@acculturiamo
- ci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T180000
-DTEND;TZID=Europe/Rome:20261214T200000
-SUMMARY:John Foot: Le Brigate Rosse. Una storia (1970-1988)
-LOCATION:Polo del '900 (via del Carmine 14)
-DESCRIPTION:Lo storico britannico presenta la sua storia delle BR. https://
- polodel900.it/eventi/incontro-con-john-foot/
-URL:https://polodel900.it/eventi/incontro-con-john-foot/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-14-collodi-e-pinocchio-due-vite-una-storia@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T210000
-DTEND;TZID=Europe/Rome:20261214T230000
-SUMMARY:Collodi e Pinocchio: due vite\, una storia
-LOCATION:Circolo dei lettori (via Bogino 9)
-DESCRIPTION:Serata sul burattino e sul suo autore\, con Favara\, Mancini\, 
- Silano e Greco. https://torino.circololettori.it/collodi-e-pinocchio-due-v
- ite-una-storia/
-URL:https://torino.circololettori.it/collodi-e-pinocchio-due-vite-una-stori
- a/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15-cucire-rammendare-fare-memoria@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261215T180000
-DTEND;TZID=Europe/Rome:20261215T200000
-SUMMARY:Cucire\, rammendare\, fare memoria
-LOCATION:Polo del '900 (via del Carmine 14)
-DESCRIPTION:Incontro sul lavoro tessile come gesto di memoria (alle 19:30 s
- egue un laboratorio di ricamo collettivo). https://polodel900.it/eventi/cu
- cire-rammendare-fare-memoria/
-URL:https://polodel900.it/eventi/cucire-rammendare-fare-memoria/
-CATEGORIES:Arte e storia
-END:VEVENT
 END:VCALENDAR

@@ -1,71 +1,25 @@
 {
  "range": [
-  "2026-12-14",
-  "2026-12-27"
+  "2026-12-17",
+  "2026-12-30"
  ],
- "updated": "2026-12-14T07:47:00+01:00",
+ "updated": "2026-12-17T08:57:00+01:00",
  "events": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-17",
    "time": "18:00",
-   "title": "John Foot: Le Brigate Rosse. Una storia (1970-1988)",
-   "venue": "Polo del '900 (via del Carmine 14)",
-   "cat": "storia",
-   "desc": "Lo storico britannico presenta la sua storia delle BR.",
-   "url": "https://polodel900.it/eventi/incontro-con-john-foot/",
+   "title": "Incontro con Katja Petrowskaja",
+   "venue": "Circolo dei lettori (via Bogino 9)",
+   "cat": "talk",
+   "desc": "La scrittrice ucraino-tedesca di 'Forse Esther' ospite del Circolo nell'ambito del Sotto18+ Film Festival.",
+   "url": "https://torino.circololettori.it/incontro-con-katja-petrowskaja/",
    "free": null,
-   "tags": [
-    "imperdibile"
-   ],
+   "tags": [],
    "verify": false,
+   "title_en": "Meeting with Katja Petrowskaja",
+   "desc_en": "The Ukrainian-German author of 'Maybe Esther' in conversation, as part of the Sotto18+ Film Festival.",
    "id": "t000",
-   "key": "2026-12-14-john-foot-le-brigate-rosse-una-storia-1970-1988",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.075,
-    7.6781
-   ],
-   "zona": "Quadrilatero · Porta Palazzo"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "18:00",
-   "title": "Mariapia Veladiano: Dio della polvere",
-   "venue": "Circolo dei lettori (via Bogino 9)",
-   "cat": "filosofia",
-   "desc": "La scrittrice presenta il suo nuovo libro (Guanda).",
-   "url": "https://torino.circololettori.it/dio-della-polvere/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "why": "Per chi cerca parole sul sacro che non suonino né devote né cieche.",
-   "id": "t001",
-   "key": "2026-12-14-mariapia-veladiano-dio-della-polvere",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    45.0668,
-    7.6881
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "18:30",
-   "title": "Bollettino di mezzanotte: la mappa del mondo con Limes",
-   "venue": "Circolo dei lettori (via Bogino 9)",
-   "cat": "geo",
-   "desc": "Gli analisti di Limes leggono le crisi del momento.",
-   "url": "https://torino.circololettori.it/bollettino-di-mezzanotte/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "t002",
-   "key": "2026-12-14-bollettino-di-mezzanotte-la-mappa-del-mondo-con-",
+   "key": "2026-12-17-incontro-con-katja-petrowskaja",
    "moods": [
     "pensare"
    ],
@@ -74,228 +28,6 @@
     7.6881
    ],
    "zona": "Centro"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "19:00",
-   "title": "Amiche mie: il gruppo di lettura di Senza Rossetto",
-   "venue": "Circolo dei lettori (via Bogino 9)",
-   "cat": "talk",
-   "desc": "Gruppo di lettura con Giulia Cuter e Giulia Perona.",
-   "url": "https://torino.circololettori.it/amiche-mie-il-gruppo-di-lettura-di-senza-rossetto-dicembre/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "t003",
-   "key": "2026-12-14-amiche-mie-il-gruppo-di-lettura-di-senza-rossett",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.0668,
-    7.6881
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "21:00",
-   "title": "Collodi e Pinocchio: due vite, una storia",
-   "venue": "Circolo dei lettori (via Bogino 9)",
-   "cat": "storia",
-   "desc": "Serata sul burattino e sul suo autore, con Favara, Mancini, Silano e Greco.",
-   "url": "https://torino.circololettori.it/collodi-e-pinocchio-due-vite-una-storia/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "t004",
-   "key": "2026-12-14-collodi-e-pinocchio-due-vite-una-storia",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.0668,
-    7.6881
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:00",
-   "title": "Annabella Abbondante: Non fidarti della luna nel pozzo",
-   "venue": "Circolo dei lettori (via Bogino 9)",
-   "cat": "talk",
-   "desc": "Presentazione del romanzo (Giunti) con Barbara Perna.",
-   "url": "https://torino.circololettori.it/annabella-abbondante-non-fidarti-della-luna-nel-pozzo/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "t005",
-   "key": "2026-12-15-annabella-abbondante-non-fidarti-della-luna-nel-",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.0668,
-    7.6881
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:00",
-   "title": "Cucire, rammendare, fare memoria",
-   "venue": "Polo del '900 (via del Carmine 14)",
-   "cat": "storia",
-   "desc": "Incontro sul lavoro tessile come gesto di memoria (alle 19:30 segue un laboratorio di ricamo collettivo).",
-   "url": "https://polodel900.it/eventi/cucire-rammendare-fare-memoria/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "t006",
-   "key": "2026-12-15-cucire-rammendare-fare-memoria",
-   "moods": [
-    "gente",
-    "pensare"
-   ],
-   "geo": [
-    45.075,
-    7.6781
-   ],
-   "zona": "Quadrilatero · Porta Palazzo"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "19:30",
-   "title": "I miei stupidi intenti, con Giuseppe Cederna",
-   "venue": "Teatro Carignano (piazza Carignano 6)",
-   "cat": "teatro",
-   "desc": "VicoQuartoMazzini porta in scena il romanzo Premio Campiello di Bernardo Zannoni: animali che cercano Dio e lottano per sopravvivere.",
-   "url": "https://www.mentelocale.it/torino/135994-i-miei-stupidi-intenti.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "t007",
-   "key": "2026-12-15-i-miei-stupidi-intenti-con-giuseppe-cederna",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.0685,
-    7.6855
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "19:30",
-   "title": "La buona novella",
-   "venue": "Teatro Gobetti (via Rossini 8)",
-   "cat": "teatro",
-   "desc": "Dai Vangeli apocrifi e dall'album di De André: la storia di Maria e di una maternità non scelta, tra racconto e canzone.",
-   "url": "https://www.mentelocale.it/torino/135959-la-buona-novella.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "t008",
-   "key": "2026-12-15-la-buona-novella",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.0675,
-    7.693
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:00",
-   "title": "Presence: il linguaggio XR tra cinema, media art e gaming",
-   "venue": "Polo del '900 (via del Carmine 14)",
-   "cat": "tech",
-   "desc": "Incontro sulla realtà estesa come nuovo linguaggio narrativo.",
-   "url": "https://polodel900.it/eventi/presence-la-sperimentazione-del-linguaggio-in-xr-tra-cinema-media-art-e-gaming/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "t009",
-   "key": "2026-12-16-presence-il-linguaggio-xr-tra-cinema-media-art-e",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    45.075,
-    7.6781
-   ],
-   "zona": "Quadrilatero · Porta Palazzo"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:45",
-   "title": "I miei stupidi intenti, con Giuseppe Cederna",
-   "venue": "Teatro Carignano (piazza Carignano 6)",
-   "cat": "teatro",
-   "desc": "VicoQuartoMazzini porta in scena il romanzo Premio Campiello di Bernardo Zannoni: animali che cercano Dio e lottano per sopravvivere.",
-   "url": "https://www.mentelocale.it/torino/135994-i-miei-stupidi-intenti.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "t010",
-   "key": "2026-12-16-i-miei-stupidi-intenti-con-giuseppe-cederna",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.0685,
-    7.6855
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:45",
-   "title": "La buona novella",
-   "venue": "Teatro Gobetti (via Rossini 8)",
-   "cat": "teatro",
-   "desc": "Dai Vangeli apocrifi e dall'album di De André: la storia di Maria e di una maternità non scelta, tra racconto e canzone.",
-   "url": "https://www.mentelocale.it/torino/135959-la-buona-novella.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "t011",
-   "key": "2026-12-16-la-buona-novella",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    45.0675,
-    7.693
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "21:00",
-   "title": "Cinema e psicoanalisi: i (nuovi) teatri dell'isteria",
-   "venue": "Cinema Massimo (via Verdi 18)",
-   "cat": "filosofia",
-   "desc": "Ultimo appuntamento 2026 della rassegna del Centro Torinese di Psicoanalisi e del Museo del Cinema: un film presentato da una psicoanalista e discusso con il pubblico. Titolo sul sito del Centro.",
-   "url": "https://www.spiweb.it/upcoming-events/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "t012",
-   "key": "2026-12-16-cinema-e-psicoanalisi-i-nuovi-teatri-dell-isteri",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    45.0694,
-    7.6951
-   ],
-   "zona": "Vanchiglia · Borgo Po"
   },
   {
    "date": "2026-12-17",
@@ -308,7 +40,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t013",
+   "id": "t001",
    "key": "2026-12-17-i-miei-stupidi-intenti-con-giuseppe-cederna",
    "moods": [
     "emozionarmi"
@@ -332,7 +64,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t014",
+   "id": "t002",
    "key": "2026-12-17-la-buona-novella",
    "moods": [
     "emozionarmi"
@@ -347,6 +79,30 @@
   },
   {
    "date": "2026-12-17",
+   "time": "19:30",
+   "title": "Pintology: La scienza si fa bella",
+   "venue": "Circolo dei lettori (via Bogino 9)",
+   "cat": "scienza",
+   "desc": "Divulgazione scientifica con una birra: la chimica della cosmesi e della moda raccontata da Eleonora Gavino (@chimicamentefashion).",
+   "url": "https://torino.circololettori.it/pintology-la-scienza-si-fa-bella/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "title_en": "Pintology: Science gets beautiful",
+   "desc_en": "Science over a pint: the chemistry of cosmetics and fashion explained by Eleonora Gavino (@chimicamentefashion). In Italian.",
+   "id": "t003",
+   "key": "2026-12-17-pintology-la-scienza-si-fa-bella",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    45.0668,
+    7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-17",
    "time": "20:00",
    "title": "Leo: l'unica arte è un pugno",
    "venue": "Teatro Astra (via Rosolino Pilo 6)",
@@ -356,7 +112,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t015",
+   "id": "t004",
    "key": "2026-12-17-leo-l-unica-arte-e-un-pugno",
    "moods": [
     "emozionarmi"
@@ -380,7 +136,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "t016",
+   "id": "t005",
    "key": "2026-12-17-osn-rai-ravel-e-la-symphonie-fantastique",
    "moods": [
     "emozionarmi"
@@ -394,6 +150,105 @@
    "desc_en": "Ana María Patiño-Osorio conducts Berlioz's Symphonie fantastique; Marie-Ange Nguci plays Ravel's Piano Concerto in G."
   },
   {
+   "date": "2026-12-17",
+   "time": "",
+   "title": "L'ultima lepre: presentazione del libro di Luca Giordano",
+   "venue": "Museo Regionale di Scienze Naturali (via Accademia Albertina 15)",
+   "cat": "scienza",
+   "desc": "L'autore dialoga con Emanuela Celona e Alessandra Corrà sul suo libro dedicato alla lepre e alla fauna selvatica.",
+   "url": "https://mrsntorino.it/en/events/lessons-from-nature-intersection-of-scientific-inquiry-and-emotional-wonder/",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "The Last Hare: book presentation by Luca Giordano",
+   "desc_en": "The author talks with Emanuela Celona and Alessandra Corrà about his book. In Italian.",
+   "id": "t006",
+   "key": "2026-12-17-l-ultima-lepre-presentazione-del-libro-di-luca-g",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    45.061,
+    7.6866
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "",
+   "title": "Winx Club: The Magic is Back, il musical",
+   "venue": "Teatro Alfieri (piazza Solferino 4)",
+   "cat": "famiglie",
+   "desc": "Il musical dedicato alle fatine del cartone animato Winx Club, per bambini e famiglie.",
+   "url": "https://www.guidatorino.com/eventi-torino/winx-club-musical-torino-2026/",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Winx Club: The Magic is Back, the musical",
+   "desc_en": "Stage musical based on the Winx Club cartoon fairies, for children and families. In Italian.",
+   "id": "t007",
+   "key": "2026-12-17-winx-club-the-magic-is-back-il-musical",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.0687,
+    7.6789
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "17:00",
+   "title": "Wikicampus. Talkin' 'bout My Generation: Cinema",
+   "venue": "Circolo dei lettori (via Bogino 9)",
+   "cat": "cinema",
+   "desc": "Lezione aperta sul cinema e le generazioni con la regista Irene Dionisio e la studiosa Mariapaola Pierini.",
+   "url": "https://torino.circololettori.it/wikicampus/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "title_en": "Wikicampus. Talkin' 'bout My Generation: Cinema",
+   "desc_en": "Open lecture on cinema and generations with director Irene Dionisio and film scholar Mariapaola Pierini. In Italian.",
+   "id": "t008",
+   "key": "2026-12-18-wikicampus-talkin-bout-my-generation-cinema",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0668,
+    7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "18:00",
+   "title": "A libro aperto: il Book Party del Circolo, con Alice Basso",
+   "venue": "Circolo dei lettori (via Bogino 9)",
+   "cat": "silent",
+   "desc": "Lettura condivisa in silenzio, telefono spento e ciascuno col proprio libro, con la scrittrice Alice Basso. Su prenotazione.",
+   "url": "https://torino.circololettori.it/a-libro-aperto-novembre-2026-2/",
+   "free": null,
+   "tags": [
+    "silentreading"
+   ],
+   "verify": false,
+   "title_en": "A libro aperto: the Circolo's Book Party, with Alice Basso",
+   "desc_en": "Shared silent reading, phones off and everyone with their own book, with novelist Alice Basso. Booking required.",
+   "why": "Per chi vuole ritrovare il tempo lungo della lettura, lontano dallo schermo",
+   "id": "t009",
+   "key": "2026-12-18-a-libro-aperto-il-book-party-del-circolo-con-ali",
+   "moods": [
+    "gente"
+   ],
+   "geo": [
+    45.0668,
+    7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
    "date": "2026-12-18",
    "time": "20:00",
    "title": "Lo Schiaccianoci del Balletto dell'Opera di Tbilisi",
@@ -404,7 +259,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t017",
+   "id": "t010",
    "key": "2026-12-18-lo-schiaccianoci-del-balletto-dell-opera-di-tbil",
    "moods": [
     "emozionarmi"
@@ -428,7 +283,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "t018",
+   "id": "t011",
    "key": "2026-12-18-osn-rai-ravel-e-la-symphonie-fantastique",
    "moods": [
     "emozionarmi"
@@ -443,6 +298,56 @@
   },
   {
    "date": "2026-12-18",
+   "time": "20:30",
+   "title": "Concerto di Natale del Conservatorio",
+   "venue": "Conservatorio Giuseppe Verdi (piazza Bodoni)",
+   "cat": "classica",
+   "desc": "Il tradizionale concerto natalizio del Conservatorio Giuseppe Verdi; prenotazione obbligatoria sui canali del Conservatorio.",
+   "url": "https://tg24.sky.it/cronaca/2026/12/04/natale-2026-torino-cosa-fare",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Conservatory Christmas Concert",
+   "desc_en": "The traditional Christmas concert of the Giuseppe Verdi Conservatory; booking required via the Conservatory.",
+   "id": "t012",
+   "key": "2026-12-18-concerto-di-natale-del-conservatorio",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.063,
+    7.6812
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "20:30",
+   "title": "Neri Marcorè: Gaber, mi fa male il mondo",
+   "venue": "Teatro Colosseo (via Madama Cristina 71)",
+   "cat": "teatro",
+   "desc": "Neri Marcorè rilegge il teatro-canzone di Giorgio Gaber e Sandro Luporini tra monologhi e brani dal vivo.",
+   "url": "https://www.guidatorino.com/eventi-torino/neri-marcore-torino-2026/",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Neri Marcorè: Gaber, the World Hurts Me",
+   "desc_en": "Neri Marcorè revisits Giorgio Gaber and Sandro Luporini's 'teatro-canzone' with monologues and live songs. In Italian.",
+   "id": "t013",
+   "key": "2026-12-18-neri-marcore-gaber-mi-fa-male-il-mondo",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.054,
+    7.6815
+   ],
+   "zona": "San Salvario · Valentino"
+  },
+  {
+   "date": "2026-12-18",
    "time": "20:45",
    "title": "I miei stupidi intenti, con Giuseppe Cederna",
    "venue": "Teatro Carignano (piazza Carignano 6)",
@@ -452,7 +357,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t019",
+   "id": "t014",
    "key": "2026-12-18-i-miei-stupidi-intenti-con-giuseppe-cederna",
    "moods": [
     "emozionarmi"
@@ -476,7 +381,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t020",
+   "id": "t015",
    "key": "2026-12-18-la-buona-novella",
    "moods": [
     "emozionarmi"
@@ -500,7 +405,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t021",
+   "id": "t016",
    "key": "2026-12-18-leo-l-unica-arte-e-un-pugno",
    "moods": [
     "emozionarmi"
@@ -516,6 +421,30 @@
   {
    "date": "2026-12-18",
    "time": "21:00",
+   "title": "Lo specchio di Alice",
+   "venue": "Teatro Principessa Isabella (via Verolengo 212)",
+   "cat": "famiglie",
+   "desc": "Le due Alice di Lewis Carroll tra attori dal vivo, voci narranti e fondali illustrati animati; per bambini e amanti di enigmi e logica.",
+   "url": "https://www.mentelocale.it/torino/144649-specchio-alice.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Alice's Looking-Glass",
+   "desc_en": "Lewis Carroll's two Alice books told with live actors, narrating voices and animated illustrated backdrops; for children and puzzle lovers. In Italian.",
+   "id": "t017",
+   "key": "2026-12-18-lo-specchio-di-alice",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.096,
+    7.656
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "21:00",
    "title": "Stefano Bollani: Piano solo",
    "venue": "Auditorium Giovanni Agnelli del Lingotto (via Nizza 280)",
    "cat": "jazz",
@@ -526,7 +455,7 @@
     "imperdibile"
    ],
    "verify": false,
-   "id": "t022",
+   "id": "t018",
    "key": "2026-12-18-stefano-bollani-piano-solo",
    "moods": [
     "emozionarmi"
@@ -540,6 +469,128 @@
    "desc_en": "Bollani alone at the piano, for Paideia. Tickets from €35."
   },
   {
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Winx Club: The Magic is Back, il musical",
+   "venue": "Teatro Alfieri (piazza Solferino 4)",
+   "cat": "famiglie",
+   "desc": "Il musical dedicato alle fatine del cartone animato Winx Club, per bambini e famiglie.",
+   "url": "https://www.guidatorino.com/eventi-torino/winx-club-musical-torino-2026/",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Winx Club: The Magic is Back, the musical",
+   "desc_en": "Stage musical based on the Winx Club cartoon fairies, for children and families. In Italian.",
+   "id": "t019",
+   "key": "2026-12-18-winx-club-the-magic-is-back-il-musical",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.0687,
+    7.6789
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "11:00",
+   "title": "I giornali, spiegati bene: la rassegna stampa del Post",
+   "venue": "Circolo dei lettori (via Bogino 9)",
+   "cat": "talk",
+   "desc": "Luca Sofri e Laura Fasani del Post leggono e commentano dal vivo i giornali della settimana. Su prenotazione.",
+   "url": "https://torino.circololettori.it/i-giornali-spiegati-bene-8/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "title_en": "Newspapers, explained well: Il Post's press review",
+   "desc_en": "Luca Sofri and Laura Fasani of Il Post read and discuss the week's newspapers live. Booking required. In Italian.",
+   "id": "t020",
+   "key": "2026-12-19-i-giornali-spiegati-bene-la-rassegna-stampa-del-",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    45.0668,
+    7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "11:00",
+   "title": "Metamorfosi, di e con Barbara Mazzi",
+   "venue": "Astra Cafè, Teatro Astra (via Rosolino Pilo 6)",
+   "cat": "famiglie",
+   "desc": "Spettacolo per bambini e famiglie all'Astra Cafè, ultimo weekend di repliche.",
+   "url": "https://www.mentelocale.it/torino/135681-metamorfosi",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Metamorfosi, by and with Barbara Mazzi",
+   "desc_en": "Show for children and families at the Astra Café, final weekend. In Italian.",
+   "id": "t021",
+   "key": "2026-12-19-metamorfosi-di-e-con-barbara-mazzi",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.0641,
+    7.656
+   ],
+   "zona": "Crocetta · San Paolo"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "16:00",
+   "title": "Il piccolo spazzacamino",
+   "venue": "Piccolo Regio Giacomo Puccini (piazza Castello 215)",
+   "cat": "famiglie",
+   "desc": "L'opera per ragazzi di Benjamin Britten in cui il pubblico canta con l'orchestra del Teatro Regio: un classico natalizio per famiglie.",
+   "url": "https://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-spettacolo-natalizio-di-marionette.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "The Little Sweep",
+   "desc_en": "Benjamin Britten's children's opera, in which the audience sings along with the Teatro Regio orchestra: a family Christmas classic. Sung in Italian.",
+   "id": "t022",
+   "key": "2026-12-19-il-piccolo-spazzacamino",
+   "moods": [
+    "bambini",
+    "gente"
+   ],
+   "geo": [
+    45.0727,
+    7.6865
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "16:00",
+   "title": "Pinocchio e Giannettino, due monelli a confronto",
+   "venue": "Circolo dei lettori (via Bogino 9)",
+   "cat": "famiglie",
+   "desc": "Laboratorio per bambine e bambini dai 5 ai 9 anni con Claudia Bellin sui due monelli della letteratura per l'infanzia.",
+   "url": "https://torino.circololettori.it/pinocchio-e-giannettino-due-monelli-a-confronto/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "title_en": "Pinocchio and Giannettino, two rascals compared",
+   "desc_en": "Workshop for children aged 5-9 with Claudia Bellin on two famous rascals of Italian children's literature. In Italian.",
+   "id": "t023",
+   "key": "2026-12-19-pinocchio-e-giannettino-due-monelli-a-confronto",
+   "moods": [
+    "bambini",
+    "gente"
+   ],
+   "geo": [
+    45.0668,
+    7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
    "date": "2026-12-19",
    "time": "19:00",
    "title": "Leo: l'unica arte è un pugno",
@@ -550,7 +601,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t023",
+   "id": "t024",
    "key": "2026-12-19-leo-l-unica-arte-e-un-pugno",
    "moods": [
     "emozionarmi"
@@ -565,6 +616,30 @@
   },
   {
    "date": "2026-12-19",
+   "time": "19:00",
+   "title": "Lo specchio di Alice",
+   "venue": "Teatro Principessa Isabella (via Verolengo 212)",
+   "cat": "famiglie",
+   "desc": "Le due Alice di Lewis Carroll tra attori dal vivo, voci narranti e fondali illustrati animati; per bambini e amanti di enigmi e logica.",
+   "url": "https://www.mentelocale.it/torino/144649-specchio-alice.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Alice's Looking-Glass",
+   "desc_en": "Lewis Carroll's two Alice books told with live actors, narrating voices and animated illustrated backdrops; for children and puzzle lovers. In Italian.",
+   "id": "t025",
+   "key": "2026-12-19-lo-specchio-di-alice",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.096,
+    7.656
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-19",
    "time": "19:30",
    "title": "I miei stupidi intenti, con Giuseppe Cederna",
    "venue": "Teatro Carignano (piazza Carignano 6)",
@@ -574,7 +649,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t024",
+   "id": "t026",
    "key": "2026-12-19-i-miei-stupidi-intenti-con-giuseppe-cederna",
    "moods": [
     "emozionarmi"
@@ -598,7 +673,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t025",
+   "id": "t027",
    "key": "2026-12-19-la-buona-novella",
    "moods": [
     "emozionarmi"
@@ -622,7 +697,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t026",
+   "id": "t028",
    "key": "2026-12-19-lo-schiaccianoci-del-balletto-dell-opera-di-tbil",
    "moods": [
     "emozionarmi"
@@ -636,6 +711,54 @@
    "desc_en": "Tchaikovsky's Christmas ballet brought to the Teatro Regio by the Georgian company. Also at 2:30pm."
   },
   {
+   "date": "2026-12-19",
+   "time": "20:30",
+   "title": "Neri Marcorè: Gaber, mi fa male il mondo",
+   "venue": "Teatro Colosseo (via Madama Cristina 71)",
+   "cat": "teatro",
+   "desc": "Neri Marcorè rilegge il teatro-canzone di Giorgio Gaber e Sandro Luporini tra monologhi e brani dal vivo.",
+   "url": "https://www.guidatorino.com/eventi-torino/neri-marcore-torino-2026/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Neri Marcorè: Gaber, the World Hurts Me",
+   "desc_en": "Neri Marcorè revisits Giorgio Gaber and Sandro Luporini's 'teatro-canzone' with monologues and live songs. In Italian.",
+   "id": "t029",
+   "key": "2026-12-19-neri-marcore-gaber-mi-fa-male-il-mondo",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.054,
+    7.6815
+   ],
+   "zona": "San Salvario · Valentino"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Winx Club: The Magic is Back, il musical",
+   "venue": "Teatro Alfieri (piazza Solferino 4)",
+   "cat": "famiglie",
+   "desc": "Il musical dedicato alle fatine del cartone animato Winx Club, per bambini e famiglie.",
+   "url": "https://www.guidatorino.com/eventi-torino/winx-club-musical-torino-2026/",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Winx Club: The Magic is Back, the musical",
+   "desc_en": "Stage musical based on the Winx Club cartoon fairies, for children and families. In Italian.",
+   "id": "t030",
+   "key": "2026-12-19-winx-club-the-magic-is-back-il-musical",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.0687,
+    7.6789
+   ],
+   "zona": "Centro"
+  },
+  {
    "date": "2026-12-20",
    "time": "15:00",
    "title": "Lo Schiaccianoci del Balletto dell'Opera di Tbilisi",
@@ -646,7 +769,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t027",
+   "id": "t031",
    "key": "2026-12-20-lo-schiaccianoci-del-balletto-dell-opera-di-tbil",
    "moods": [
     "emozionarmi"
@@ -661,6 +784,30 @@
   },
   {
    "date": "2026-12-20",
+   "time": "15:00",
+   "title": "Metamorfosi, di e con Barbara Mazzi",
+   "venue": "Astra Cafè, Teatro Astra (via Rosolino Pilo 6)",
+   "cat": "famiglie",
+   "desc": "Spettacolo per bambini e famiglie all'Astra Cafè, ultima replica.",
+   "url": "https://www.mentelocale.it/torino/135681-metamorfosi",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Metamorfosi, by and with Barbara Mazzi",
+   "desc_en": "Show for children and families at the Astra Café, final performance. In Italian.",
+   "id": "t032",
+   "key": "2026-12-20-metamorfosi-di-e-con-barbara-mazzi",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.0641,
+    7.656
+   ],
+   "zona": "Crocetta · San Paolo"
+  },
+  {
+   "date": "2026-12-20",
    "time": "16:00",
    "title": "I miei stupidi intenti, con Giuseppe Cederna",
    "venue": "Teatro Carignano (piazza Carignano 6)",
@@ -670,7 +817,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t028",
+   "id": "t033",
    "key": "2026-12-20-i-miei-stupidi-intenti-con-giuseppe-cederna",
    "moods": [
     "emozionarmi"
@@ -686,6 +833,31 @@
   {
    "date": "2026-12-20",
    "time": "16:00",
+   "title": "Il piccolo spazzacamino",
+   "venue": "Piccolo Regio Giacomo Puccini (piazza Castello 215)",
+   "cat": "famiglie",
+   "desc": "L'opera per ragazzi di Benjamin Britten in cui il pubblico canta con l'orchestra del Teatro Regio: un classico natalizio per famiglie.",
+   "url": "https://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-spettacolo-natalizio-di-marionette.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "The Little Sweep",
+   "desc_en": "Benjamin Britten's children's opera, in which the audience sings along with the Teatro Regio orchestra: a family Christmas classic. Sung in Italian.",
+   "id": "t034",
+   "key": "2026-12-20-il-piccolo-spazzacamino",
+   "moods": [
+    "bambini",
+    "gente"
+   ],
+   "geo": [
+    45.0727,
+    7.6865
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:00",
    "title": "La buona novella",
    "venue": "Teatro Gobetti (via Rossini 8)",
    "cat": "teatro",
@@ -694,7 +866,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t029",
+   "id": "t035",
    "key": "2026-12-20-la-buona-novella",
    "moods": [
     "emozionarmi"
@@ -709,6 +881,30 @@
   },
   {
    "date": "2026-12-20",
+   "time": "16:00",
+   "title": "Lo specchio di Alice",
+   "venue": "Teatro Principessa Isabella (via Verolengo 212)",
+   "cat": "famiglie",
+   "desc": "Le due Alice di Lewis Carroll tra attori dal vivo, voci narranti e fondali illustrati animati; per bambini e amanti di enigmi e logica.",
+   "url": "https://www.mentelocale.it/torino/144649-specchio-alice.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Alice's Looking-Glass",
+   "desc_en": "Lewis Carroll's two Alice books told with live actors, narrating voices and animated illustrated backdrops; for children and puzzle lovers. In Italian.",
+   "id": "t036",
+   "key": "2026-12-20-lo-specchio-di-alice",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.096,
+    7.656
+   ],
+   "zona": "Fuori centro"
+  },
+  {
+   "date": "2026-12-20",
    "time": "17:00",
    "title": "Leo: l'unica arte è un pugno",
    "venue": "Teatro Astra (via Rosolino Pilo 6)",
@@ -718,7 +914,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t030",
+   "id": "t037",
    "key": "2026-12-20-leo-l-unica-arte-e-un-pugno",
    "moods": [
     "emozionarmi"
@@ -732,6 +928,129 @@
    "desc_en": "Italian premiere about the life of Leone Jacovacci, the first Black boxer to become Italian and European champion, between racism and dignity. In Italian."
   },
   {
+   "date": "2026-12-20",
+   "time": "21:00",
+   "title": "Babbo Natale, il musical",
+   "venue": "Teatro Grande Valdocco (via Maria Ausiliatrice 32)",
+   "cat": "famiglie",
+   "desc": "Musical natalizio per tutta la famiglia con canzoni e coreografie.",
+   "url": "https://www.guidatorino.com/eventi-torino/babbo-natale-musical-torino-2026/",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Santa Claus, the musical",
+   "desc_en": "Christmas musical for the whole family with songs and choreography. In Italian.",
+   "id": "t038",
+   "key": "2026-12-20-babbo-natale-il-musical",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.0805,
+    7.6745
+   ],
+   "zona": "Quadrilatero · Porta Palazzo"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Let's Christmas, con il tenore Andrea Del Principe",
+   "venue": "Teatro San Giuseppe (via Andrea Doria 18)",
+   "cat": "jazz",
+   "desc": "Spettacolo natalizio tra lirica e pop con il tenore Andrea Del Principe.",
+   "url": "https://tg24.sky.it/cronaca/2026/12/04/natale-2026-torino-cosa-fare",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Let's Christmas, with tenor Andrea Del Principe",
+   "desc_en": "Christmas show mixing opera and pop with tenor Andrea Del Principe.",
+   "id": "t039",
+   "key": "2026-12-20-let-s-christmas-con-il-tenore-andrea-del-princip",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0641,
+    7.6829
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Winx Club: The Magic is Back, il musical",
+   "venue": "Teatro Alfieri (piazza Solferino 4)",
+   "cat": "famiglie",
+   "desc": "Il musical dedicato alle fatine del cartone animato Winx Club, per bambini e famiglie.",
+   "url": "https://www.guidatorino.com/eventi-torino/winx-club-musical-torino-2026/",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Winx Club: The Magic is Back, the musical",
+   "desc_en": "Stage musical based on the Winx Club cartoon fairies, for children and families. In Italian.",
+   "id": "t040",
+   "key": "2026-12-20-winx-club-the-magic-is-back-il-musical",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.0687,
+    7.6789
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:00",
+   "title": "Wikicampus. Talkin' 'bout My Generation: Media",
+   "venue": "Circolo dei lettori (via Bogino 9)",
+   "cat": "talk",
+   "desc": "Lezione aperta su media e generazioni con il sociologo Cristopher Cepernich e il giornalista Paolo Piacenza.",
+   "url": "https://torino.circololettori.it/wikicampus-2/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "title_en": "Wikicampus. Talkin' 'bout My Generation: Media",
+   "desc_en": "Open lecture on media and generations with sociologist Cristopher Cepernich and journalist Paolo Piacenza. In Italian.",
+   "id": "t041",
+   "key": "2026-12-21-wikicampus-talkin-bout-my-generation-media",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    45.0668,
+    7.6881
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "19:30",
+   "title": "Rosencrantz e Guildenstern sono morti",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "La commedia di Tom Stoppard sui due comprimari di Amleto, con Francesco Pannofino, Francesco Acquaroli e Paolo Sassanelli; regia di Alberto Rizzi. Stagione Teatro Stabile.",
+   "url": "https://www.mentelocale.it/torino/130430-rosencrantz-guildenstern-sono-morti-spettacolo-francesco-pannofino-francesco-acquaroli.htm",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Rosencrantz and Guildenstern Are Dead",
+   "desc_en": "Tom Stoppard's comedy about Hamlet's two minor courtiers, with Francesco Pannofino, Francesco Acquaroli and Paolo Sassanelli, directed by Alberto Rizzi. In Italian.",
+   "id": "t042",
+   "key": "2026-12-21-rosencrantz-e-guildenstern-sono-morti",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.0688,
+    7.6853
+   ],
+   "zona": "Centro"
+  },
+  {
    "date": "2026-12-21",
    "time": "20:00",
    "title": "Lo Schiaccianoci del Balletto dell'Opera di Tbilisi",
@@ -742,7 +1061,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t031",
+   "id": "t043",
    "key": "2026-12-21-lo-schiaccianoci-del-balletto-dell-opera-di-tbil",
    "moods": [
     "emozionarmi"
@@ -766,7 +1085,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t032",
+   "id": "t044",
    "key": "2026-12-21-concerto-di-chiusura-dell-anno-suzuki",
    "moods": [
     "bambini"
@@ -780,6 +1099,105 @@
    "desc_en": "The children's and youth orchestras of the Suzuki method in concert."
   },
   {
+   "date": "2026-12-21",
+   "time": "20:30",
+   "title": "Michele Bravi: Commedia Musicale Tour",
+   "venue": "Teatro Colosseo (via Madama Cristina 71)",
+   "cat": "jazz",
+   "desc": "Il cantautore porta in teatro il suo tour tra canzoni e racconto.",
+   "url": "https://www.guidatorino.com/eventi-torino/michele-bravi-torino-2026/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Michele Bravi: Commedia Musicale Tour",
+   "desc_en": "The Italian singer-songwriter brings his theatre tour of songs and storytelling. In Italian.",
+   "id": "t045",
+   "key": "2026-12-21-michele-bravi-commedia-musicale-tour",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.054,
+    7.6815
+   ],
+   "zona": "San Salvario · Valentino"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "21:00",
+   "title": "Collective Christmas 2026",
+   "venue": "Conservatorio Giuseppe Verdi (piazza Bodoni)",
+   "cat": "jazz",
+   "desc": "Saggio-concerto di auguri del Centro Civico di Formazione Musicale: coro e orchestre tra pop, jazz, gospel, classica e omaggio a Morricone.",
+   "url": "https://www.mentelocale.it/torino/150269-collective-christmas-2026.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Collective Christmas 2026",
+   "desc_en": "Season's greetings showcase by the Centro Civico di Formazione Musicale: choir and orchestras playing pop, jazz, gospel, classical and a Morricone tribute.",
+   "id": "t046",
+   "key": "2026-12-21-collective-christmas-2026",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.063,
+    7.6812
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "16:00",
+   "title": "Il piccolo spazzacamino",
+   "venue": "Piccolo Regio Giacomo Puccini (piazza Castello 215)",
+   "cat": "famiglie",
+   "desc": "L'opera per ragazzi di Benjamin Britten in cui il pubblico canta con l'orchestra del Teatro Regio: un classico natalizio per famiglie.",
+   "url": "https://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-spettacolo-natalizio-di-marionette.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "The Little Sweep",
+   "desc_en": "Benjamin Britten's children's opera, in which the audience sings along with the Teatro Regio orchestra: a family Christmas classic. Sung in Italian.",
+   "id": "t047",
+   "key": "2026-12-22-il-piccolo-spazzacamino",
+   "moods": [
+    "bambini",
+    "gente"
+   ],
+   "geo": [
+    45.0727,
+    7.6865
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:30",
+   "title": "Rosencrantz e Guildenstern sono morti",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "La commedia di Tom Stoppard sui due comprimari di Amleto, con Francesco Pannofino, Francesco Acquaroli e Paolo Sassanelli; regia di Alberto Rizzi. Stagione Teatro Stabile.",
+   "url": "https://www.mentelocale.it/torino/130430-rosencrantz-guildenstern-sono-morti-spettacolo-francesco-pannofino-francesco-acquaroli.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Rosencrantz and Guildenstern Are Dead",
+   "desc_en": "Tom Stoppard's comedy about Hamlet's two minor courtiers, with Francesco Pannofino, Francesco Acquaroli and Paolo Sassanelli, directed by Alberto Rizzi. In Italian.",
+   "id": "t048",
+   "key": "2026-12-22-rosencrantz-e-guildenstern-sono-morti",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.0688,
+    7.6853
+   ],
+   "zona": "Centro"
+  },
+  {
    "date": "2026-12-22",
    "time": "20:00",
    "title": "Lo Schiaccianoci del Balletto dell'Opera di Tbilisi",
@@ -790,7 +1208,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t033",
+   "id": "t049",
    "key": "2026-12-22-lo-schiaccianoci-del-balletto-dell-opera-di-tbil",
    "moods": [
     "emozionarmi"
@@ -816,7 +1234,7 @@
     "imperdibile"
    ],
    "verify": false,
-   "id": "t034",
+   "id": "t050",
    "key": "2026-12-22-concerto-di-natale-fabio-luisi-dirige-la-nona-di",
    "moods": [
     "emozionarmi"
@@ -830,6 +1248,57 @@
    "desc_en": "The conductor emeritus returns to the RAI National Symphony Orchestra's podium with the Teatro Regio Chorus for the Ninth Symphony, in the bicentenary of Beethoven's death."
   },
   {
+   "date": "2026-12-22",
+   "time": "20:30",
+   "title": "Pacifico: Diario sentimentale di una donna libera. Omaggio a Ornella Vanoni",
+   "venue": "Teatro Colosseo (via Madama Cristina 71)",
+   "cat": "jazz",
+   "desc": "Il cantautore Pacifico ripercorre parole e canzoni di Ornella Vanoni in un concerto-racconto.",
+   "url": "https://www.guidatorino.com/eventi-torino/pacifico-torino-2026-omaggio-vanoni/",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Pacifico: tribute to Ornella Vanoni",
+   "desc_en": "Songwriter Pacifico retraces Ornella Vanoni's words and songs in a concert with storytelling. In Italian.",
+   "id": "t051",
+   "key": "2026-12-22-pacifico-diario-sentimentale-di-una-donna-libera",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.054,
+    7.6815
+   ],
+   "zona": "San Salvario · Valentino"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:00",
+   "title": "Il piccolo spazzacamino",
+   "venue": "Piccolo Regio Giacomo Puccini (piazza Castello 215)",
+   "cat": "famiglie",
+   "desc": "L'opera per ragazzi di Benjamin Britten in cui il pubblico canta con l'orchestra del Teatro Regio: un classico natalizio per famiglie.",
+   "url": "https://www.mentelocale.it/torino/eventi/schiaccianoci-e-re-dei-topi-spettacolo-natalizio-di-marionette.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "The Little Sweep",
+   "desc_en": "Benjamin Britten's children's opera, in which the audience sings along with the Teatro Regio orchestra: a family Christmas classic. Sung in Italian.",
+   "id": "t052",
+   "key": "2026-12-23-il-piccolo-spazzacamino",
+   "moods": [
+    "bambini",
+    "gente"
+   ],
+   "geo": [
+    45.0727,
+    7.6865
+   ],
+   "zona": "Centro"
+  },
+  {
    "date": "2026-12-23",
    "time": "20:00",
    "title": "Lo Schiaccianoci del Balletto dell'Opera di Tbilisi",
@@ -840,7 +1309,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t035",
+   "id": "t053",
    "key": "2026-12-23-lo-schiaccianoci-del-balletto-dell-opera-di-tbil",
    "moods": [
     "emozionarmi"
@@ -854,6 +1323,181 @@
    "desc_en": "Tchaikovsky's Christmas ballet brought to the Teatro Regio by the Georgian company."
   },
   {
+   "date": "2026-12-23",
+   "time": "20:30",
+   "title": "Rosencrantz e Guildenstern sono morti",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "La commedia di Tom Stoppard sui due comprimari di Amleto, con Francesco Pannofino, Francesco Acquaroli e Paolo Sassanelli; regia di Alberto Rizzi. Stagione Teatro Stabile.",
+   "url": "https://www.mentelocale.it/torino/130430-rosencrantz-guildenstern-sono-morti-spettacolo-francesco-pannofino-francesco-acquaroli.htm",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Rosencrantz and Guildenstern Are Dead",
+   "desc_en": "Tom Stoppard's comedy about Hamlet's two minor courtiers, with Francesco Pannofino, Francesco Acquaroli and Paolo Sassanelli, directed by Alberto Rizzi. In Italian.",
+   "id": "t054",
+   "key": "2026-12-23-rosencrantz-e-guildenstern-sono-morti",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    45.0688,
+    7.6853
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "17:00",
+   "title": "Arturo Brachetti: Solo, The Legend of Quick-Change",
+   "venue": "Teatro Alfieri (piazza Solferino 4)",
+   "cat": "teatro",
+   "desc": "Il trasformista torinese torna a casa con il suo show di cambi d'abito fulminei, ombre e illusioni. Biglietti da 35 € + prevendita.",
+   "url": "https://www.guidatorino.com/eventi-torino/arturo-brachetti-torino-2026-2027/amp/",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Arturo Brachetti: Solo, The Legend of Quick-Change",
+   "desc_en": "Turin-born quick-change artist Arturo Brachetti brings home his show of lightning costume changes, shadows and illusions. Tickets from €35. Mostly visual.",
+   "id": "t055",
+   "key": "2026-12-26-arturo-brachetti-solo-the-legend-of-quick-change",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6789
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "19:00",
+   "title": "Heroes, Compagnia Blucinque",
+   "venue": "Teatro Astra (via Rosolino Pilo 6)",
+   "cat": "teatro",
+   "desc": "Danza, circo contemporaneo e musica dal vivo (violoncello ed elettronica) nella creazione di Caterina Mochi Sismondi su identità e trasformazioni.",
+   "url": "https://www.mentelocale.it/torino/137975-heroes",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Heroes, Compagnia Blucinque",
+   "desc_en": "Dance, contemporary circus and live music (cello and electronics) in Caterina Mochi Sismondi's piece on identity and transformation. Largely non-verbal.",
+   "id": "t056",
+   "key": "2026-12-26-heroes-compagnia-blucinque",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0641,
+    7.656
+   ],
+   "zona": "Crocetta · San Paolo"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "19:30",
+   "title": "Il medico dei pazzi",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "La farsa napoletana di Eduardo Scarpetta nell'adattamento e regia di Leo Muscato, con Gianfelice Imparato e una compagnia di undici attori.",
+   "url": "https://www.mentelocale.it/torino/135993-il-medico-dei-pazzi",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Il medico dei pazzi (The Madmen's Doctor)",
+   "desc_en": "Eduardo Scarpetta's Neapolitan farce, adapted and directed by Leo Muscato, starring Gianfelice Imparato. In Italian.",
+   "id": "t057",
+   "key": "2026-12-26-il-medico-dei-pazzi",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0688,
+    7.6853
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "19:30",
+   "title": "Nel blu, di e con Mario Perrotta",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Mario Perrotta racconta e canta Domenico Modugno, tra teatro di narrazione e canzoni riarrangiate dal vivo. Stagione Teatro Stabile.",
+   "url": "https://www.mentelocale.it/torino/135949-nel-blu",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Nel blu, by and with Mario Perrotta",
+   "desc_en": "Mario Perrotta tells and sings the story of Domenico Modugno, mixing storytelling theatre and live rearranged songs. In Italian.",
+   "why": "Per chi è cresciuto con 'Volare' e vuole scoprire l'uomo dietro la canzone",
+   "id": "t058",
+   "key": "2026-12-26-nel-blu-di-e-con-mario-perrotta",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0699,
+    7.693
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "21:00",
+   "title": "A qualcuno piace caldo",
+   "venue": "Teatro Gioiello (via Cristoforo Colombo 31 bis)",
+   "cat": "teatro",
+   "desc": "Versione teatrale del film di Billy Wilder con Euridice Axen, Giulio Corso e Gianluca Ferrato; regia di Geppy Gleijeses. In scena fino al 6 gennaio.",
+   "url": "https://turismotorino.org/en/visit/events/a-qualcuno-piace-caldo",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Some Like It Hot",
+   "desc_en": "Stage version of Billy Wilder's film with Euridice Axen, Giulio Corso and Gianluca Ferrato, directed by Geppy Gleijeses. Runs until 6 January. In Italian.",
+   "id": "t059",
+   "key": "2026-12-26-a-qualcuno-piace-caldo",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.058,
+    7.666
+   ],
+   "zona": "Crocetta · San Paolo"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "",
+   "title": "Sparkly Magic Show",
+   "venue": "Casa del Teatro Ragazzi e Giovani (corso Galileo Ferraris 266/C)",
+   "cat": "famiglie",
+   "desc": "Spettacolo di magia per le feste, dai 5 anni in su; repliche fino al 6 gennaio.",
+   "url": "https://turismotorino.org/en/visit/events/sparkly-magic-show-2026",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "Sparkly Magic Show",
+   "desc_en": "Holiday magic show for ages 5 and up; performances until 6 January.",
+   "id": "t060",
+   "key": "2026-12-26-sparkly-magic-show",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    45.039,
+    7.66
+   ],
+   "zona": "Fuori centro"
+  },
+  {
    "date": "2026-12-27",
    "time": "15:00",
    "title": "Lo Schiaccianoci del Balletto dell'Opera di Tbilisi",
@@ -864,7 +1508,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "t036",
+   "id": "t061",
    "key": "2026-12-27-lo-schiaccianoci-del-balletto-dell-opera-di-tbil",
    "moods": [
     "emozionarmi"
@@ -876,6 +1520,345 @@
    "zona": "Centro",
    "title_en": "The Nutcracker by the Tbilisi Opera Ballet",
    "desc_en": "Tchaikovsky's Christmas ballet brought to the Teatro Regio by the Georgian company."
+  },
+  {
+   "date": "2026-12-27",
+   "time": "15:30",
+   "title": "Arturo Brachetti: Solo, The Legend of Quick-Change",
+   "venue": "Teatro Alfieri (piazza Solferino 4)",
+   "cat": "teatro",
+   "desc": "Il trasformista torinese torna a casa con il suo show di cambi d'abito fulminei, ombre e illusioni. Biglietti da 35 € + prevendita.",
+   "url": "https://www.guidatorino.com/eventi-torino/arturo-brachetti-torino-2026-2027/amp/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Arturo Brachetti: Solo, The Legend of Quick-Change",
+   "desc_en": "Turin-born quick-change artist Arturo Brachetti brings home his show of lightning costume changes, shadows and illusions. Tickets from €35. Mostly visual.",
+   "id": "t062",
+   "key": "2026-12-27-arturo-brachetti-solo-the-legend-of-quick-change",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6789
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "16:00",
+   "title": "Il medico dei pazzi",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "La farsa napoletana di Eduardo Scarpetta nell'adattamento e regia di Leo Muscato, con Gianfelice Imparato e una compagnia di undici attori.",
+   "url": "https://www.mentelocale.it/torino/135993-il-medico-dei-pazzi",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Il medico dei pazzi (The Madmen's Doctor)",
+   "desc_en": "Eduardo Scarpetta's Neapolitan farce, adapted and directed by Leo Muscato, starring Gianfelice Imparato. In Italian.",
+   "id": "t063",
+   "key": "2026-12-27-il-medico-dei-pazzi",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0688,
+    7.6853
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "16:00",
+   "title": "Nel blu, di e con Mario Perrotta",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Mario Perrotta racconta e canta Domenico Modugno, tra teatro di narrazione e canzoni riarrangiate dal vivo. Stagione Teatro Stabile.",
+   "url": "https://www.mentelocale.it/torino/135949-nel-blu",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Nel blu, by and with Mario Perrotta",
+   "desc_en": "Mario Perrotta tells and sings the story of Domenico Modugno, mixing storytelling theatre and live rearranged songs. In Italian.",
+   "id": "t064",
+   "key": "2026-12-27-nel-blu-di-e-con-mario-perrotta",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0699,
+    7.693
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "17:00",
+   "title": "Heroes, Compagnia Blucinque",
+   "venue": "Teatro Astra (via Rosolino Pilo 6)",
+   "cat": "teatro",
+   "desc": "Danza, circo contemporaneo e musica dal vivo (violoncello ed elettronica) nella creazione di Caterina Mochi Sismondi su identità e trasformazioni.",
+   "url": "https://www.mentelocale.it/torino/137975-heroes",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Heroes, Compagnia Blucinque",
+   "desc_en": "Dance, contemporary circus and live music (cello and electronics) in Caterina Mochi Sismondi's piece on identity and transformation. Largely non-verbal.",
+   "id": "t065",
+   "key": "2026-12-27-heroes-compagnia-blucinque",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0641,
+    7.656
+   ],
+   "zona": "Crocetta · San Paolo"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "18:00",
+   "title": "Alla scoperta di Morricone, Ensemble Symphony Orchestra",
+   "venue": "Teatro Colosseo (via Madama Cristina 71)",
+   "cat": "classica",
+   "desc": "Le colonne sonore di Ennio Morricone eseguite dall'Ensemble Symphony Orchestra diretta da Giacomo Loprieno.",
+   "url": "https://www.guidatorino.com/eventi-torino/alla-scoperta-morricone-torino-2026/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Discovering Morricone, Ensemble Symphony Orchestra",
+   "desc_en": "Ennio Morricone's film scores performed by the Ensemble Symphony Orchestra conducted by Giacomo Loprieno.",
+   "id": "t066",
+   "key": "2026-12-27-alla-scoperta-di-morricone-ensemble-symphony-orc",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.054,
+    7.6815
+   ],
+   "zona": "San Salvario · Valentino"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "19:30",
+   "title": "Nel blu, di e con Mario Perrotta",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Mario Perrotta racconta e canta Domenico Modugno, tra teatro di narrazione e canzoni riarrangiate dal vivo. Stagione Teatro Stabile.",
+   "url": "https://www.mentelocale.it/torino/135949-nel-blu",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Nel blu, by and with Mario Perrotta",
+   "desc_en": "Mario Perrotta tells and sings the story of Domenico Modugno, mixing storytelling theatre and live rearranged songs. In Italian.",
+   "id": "t067",
+   "key": "2026-12-28-nel-blu-di-e-con-mario-perrotta",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0699,
+    7.693
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "19:30",
+   "title": "Il medico dei pazzi",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "La farsa napoletana di Eduardo Scarpetta nell'adattamento e regia di Leo Muscato, con Gianfelice Imparato e una compagnia di undici attori.",
+   "url": "https://www.mentelocale.it/torino/135993-il-medico-dei-pazzi",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Il medico dei pazzi (The Madmen's Doctor)",
+   "desc_en": "Eduardo Scarpetta's Neapolitan farce, adapted and directed by Leo Muscato, starring Gianfelice Imparato. In Italian.",
+   "id": "t068",
+   "key": "2026-12-29-il-medico-dei-pazzi",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0688,
+    7.6853
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "19:30",
+   "title": "Nel blu, di e con Mario Perrotta",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Mario Perrotta racconta e canta Domenico Modugno, tra teatro di narrazione e canzoni riarrangiate dal vivo. Stagione Teatro Stabile.",
+   "url": "https://www.mentelocale.it/torino/135949-nel-blu",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Nel blu, by and with Mario Perrotta",
+   "desc_en": "Mario Perrotta tells and sings the story of Domenico Modugno, mixing storytelling theatre and live rearranged songs. In Italian.",
+   "id": "t069",
+   "key": "2026-12-29-nel-blu-di-e-con-mario-perrotta",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0699,
+    7.693
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:00",
+   "title": "Heroes, Compagnia Blucinque",
+   "venue": "Teatro Astra (via Rosolino Pilo 6)",
+   "cat": "teatro",
+   "desc": "Danza, circo contemporaneo e musica dal vivo (violoncello ed elettronica) nella creazione di Caterina Mochi Sismondi su identità e trasformazioni.",
+   "url": "https://www.mentelocale.it/torino/137975-heroes",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Heroes, Compagnia Blucinque",
+   "desc_en": "Dance, contemporary circus and live music (cello and electronics) in Caterina Mochi Sismondi's piece on identity and transformation. Largely non-verbal.",
+   "id": "t070",
+   "key": "2026-12-29-heroes-compagnia-blucinque",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0641,
+    7.656
+   ],
+   "zona": "Crocetta · San Paolo"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:45",
+   "title": "Arturo Brachetti: Solo, The Legend of Quick-Change",
+   "venue": "Teatro Alfieri (piazza Solferino 4)",
+   "cat": "teatro",
+   "desc": "Il trasformista torinese torna a casa con il suo show di cambi d'abito fulminei, ombre e illusioni. Biglietti da 35 € + prevendita.",
+   "url": "https://www.guidatorino.com/eventi-torino/arturo-brachetti-torino-2026-2027/amp/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Arturo Brachetti: Solo, The Legend of Quick-Change",
+   "desc_en": "Turin-born quick-change artist Arturo Brachetti brings home his show of lightning costume changes, shadows and illusions. Tickets from €35. Mostly visual.",
+   "id": "t071",
+   "key": "2026-12-29-arturo-brachetti-solo-the-legend-of-quick-change",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6789
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "19:00",
+   "title": "Heroes, Compagnia Blucinque",
+   "venue": "Teatro Astra (via Rosolino Pilo 6)",
+   "cat": "teatro",
+   "desc": "Danza, circo contemporaneo e musica dal vivo (violoncello ed elettronica) nella creazione di Caterina Mochi Sismondi su identità e trasformazioni.",
+   "url": "https://www.mentelocale.it/torino/137975-heroes",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Heroes, Compagnia Blucinque",
+   "desc_en": "Dance, contemporary circus and live music (cello and electronics) in Caterina Mochi Sismondi's piece on identity and transformation. Largely non-verbal.",
+   "id": "t072",
+   "key": "2026-12-30-heroes-compagnia-blucinque",
+   "moods": [
+    "dentro",
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0641,
+    7.656
+   ],
+   "zona": "Crocetta · San Paolo"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:30",
+   "title": "Il medico dei pazzi",
+   "venue": "Teatro Carignano (piazza Carignano 6)",
+   "cat": "teatro",
+   "desc": "La farsa napoletana di Eduardo Scarpetta nell'adattamento e regia di Leo Muscato, con Gianfelice Imparato e una compagnia di undici attori.",
+   "url": "https://www.mentelocale.it/torino/135993-il-medico-dei-pazzi",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Il medico dei pazzi (The Madmen's Doctor)",
+   "desc_en": "Eduardo Scarpetta's Neapolitan farce, adapted and directed by Leo Muscato, starring Gianfelice Imparato. In Italian.",
+   "id": "t073",
+   "key": "2026-12-30-il-medico-dei-pazzi",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0688,
+    7.6853
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:45",
+   "title": "Arturo Brachetti: Solo, The Legend of Quick-Change",
+   "venue": "Teatro Alfieri (piazza Solferino 4)",
+   "cat": "teatro",
+   "desc": "Il trasformista torinese torna a casa con il suo show di cambi d'abito fulminei, ombre e illusioni. Biglietti da 35 € + prevendita.",
+   "url": "https://www.guidatorino.com/eventi-torino/arturo-brachetti-torino-2026-2027/amp/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Arturo Brachetti: Solo, The Legend of Quick-Change",
+   "desc_en": "Turin-born quick-change artist Arturo Brachetti brings home his show of lightning costume changes, shadows and illusions. Tickets from €35. Mostly visual.",
+   "id": "t074",
+   "key": "2026-12-30-arturo-brachetti-solo-the-legend-of-quick-change",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0687,
+    7.6789
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:45",
+   "title": "Nel blu, di e con Mario Perrotta",
+   "venue": "Teatro Gobetti (via Rossini 8)",
+   "cat": "teatro",
+   "desc": "Mario Perrotta racconta e canta Domenico Modugno, tra teatro di narrazione e canzoni riarrangiate dal vivo. Stagione Teatro Stabile.",
+   "url": "https://www.mentelocale.it/torino/135949-nel-blu",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Nel blu, by and with Mario Perrotta",
+   "desc_en": "Mario Perrotta tells and sings the story of Domenico Modugno, mixing storytelling theatre and live rearranged songs. In Italian.",
+   "id": "t075",
+   "key": "2026-12-30-nel-blu-di-e-con-mario-perrotta",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.0699,
+    7.693
+   ],
+   "zona": "Centro"
   }
  ]
 }

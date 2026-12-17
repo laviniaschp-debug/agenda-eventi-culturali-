@@ -1,211 +1,29 @@
 {
  "city": "firenze",
- "updated": "2026-12-14T07:47:00+01:00",
+ "updated": "2026-12-17T08:57:00+01:00",
  "range": [
-  "2026-12-14",
-  "2026-12-27"
+  "2026-12-17",
+  "2026-12-30"
  ],
  "mostre": [],
  "events": [
   {
-   "date": "2026-12-14",
-   "time": "17:30",
-   "title": "Giuliano Poletti: Il ministro con la falce",
-   "venue": "Gabinetto Vieusseux, Palazzo Strozzi, Sala Ferri (piazza degli Strozzi)",
-   "cat": "storia",
-   "desc": "Presentazione del libro di Poletti e Guicciardini sulla storia della cooperazione, con Riccardo Nencini e Giovanni Cipriani.",
-   "url": "https://www.vieusseux.it/eventi/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "f000",
-   "key": "2026-12-14-giuliano-poletti-il-ministro-con-la-falce",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    43.7713,
-    11.2518
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "21:00",
-   "title": "Jonathan Canini: Te lo giuro sul tuo ex",
-   "venue": "Teatro Puccini (via delle Cascine 41)",
-   "desc": "Il nuovo spettacolo comico di Jonathan Canini. Da 17 euro.",
-   "url": "https://www.ticketone.it/city/firenze-220/teatro-58/stand-up-comedy-3037/",
-   "free": false,
-   "verify": false,
-   "cat": "comedy",
-   "tags": [
-    "standup"
-   ],
-   "id": "f001",
-   "key": "2026-12-14-jonathan-canini-te-lo-giuro-sul-tuo-ex",
-   "moods": [
-    "ridere"
-   ],
-   "geo": [
-    43.7849,
-    11.2291
-   ],
-   "zona": "Cascine · Rifredi · Novoli"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "17:30",
-   "title": "Roberto Cotroneo presenta Umberto",
-   "venue": "Gabinetto Vieusseux, Palazzo Strozzi, Sala Ferri (piazza degli Strozzi)",
-   "cat": "talk",
-   "desc": "Lo scrittore dialoga con Nicola Turi sul suo nuovo libro.",
-   "url": "https://www.vieusseux.it/eventi/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "f002",
-   "key": "2026-12-15-roberto-cotroneo-presenta-umberto",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    43.7713,
-    11.2518
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:30",
-   "title": "Piero Pelù: Profumo d'inferno, i diari di Kurt Cobain",
-   "venue": "Teatro della Pergola (via della Pergola 18)",
-   "cat": "teatro",
-   "desc": "Debutto teatrale di Pelù: i diari di Cobain detti in prima persona, tra musica e parola.",
-   "url": "https://www.mentelocale.it/firenze/137766-profumo-inferno.htm",
-   "free": null,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Per chi ha avuto vent'anni con i Nirvana e si chiede ancora che cosa resti di quella rabbia.",
-   "id": "f003",
-   "key": "2026-12-15-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    43.7727,
-    11.261
-   ],
-   "zona": "Santa Croce · Sant'Ambrogio"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "21:00",
-   "title": "Jonathan Canini: Te lo giuro sul tuo ex",
-   "venue": "Teatro Puccini (via delle Cascine 41)",
-   "desc": "Il nuovo spettacolo comico di Jonathan Canini. Da 17 euro.",
-   "url": "https://www.ticketone.it/city/firenze-220/teatro-58/stand-up-comedy-3037/",
-   "free": false,
-   "verify": false,
-   "cat": "comedy",
-   "tags": [
-    "standup"
-   ],
-   "id": "f004",
-   "key": "2026-12-15-jonathan-canini-te-lo-giuro-sul-tuo-ex",
-   "moods": [
-    "ridere"
-   ],
-   "geo": [
-    43.7849,
-    11.2291
-   ],
-   "zona": "Cascine · Rifredi · Novoli"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "10:00",
-   "title": "Death Cafe al Conventino",
-   "venue": "Il Conventino Caffè Letterario (via Giano della Bella 20)",
-   "cat": "salute",
-   "desc": "Un caffè per parlare di morte e di lutto, ascoltare e condividere esperienze, guidato da Lucy De Fazio. Ogni terzo mercoledì del mese, prenotazione su WhatsApp al 329 6049911.",
-   "url": "https://ma.to/event/death-cafe-al-conventino-16-dec-2026",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "f005",
-   "key": "2026-12-16-death-cafe-al-conventino",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    43.7626,
-    11.244
-   ],
-   "zona": "Oltrarno · Santo Spirito"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:30",
-   "title": "Conversazioni musicali: I racconti di Hoffmann di Offenbach",
-   "venue": "Biblioteca Mario Luzi (via Ugo Schiff 8)",
-   "cat": "classica",
-   "desc": "Guida all'opera in scena al Maggio dal 20 dicembre, con gli Amici del Teatro del Maggio. Gratuito, prenotazione consigliata.",
-   "url": "https://quartieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-biblioteche-del-quartiere-2",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "geo": [
-    43.7862,
-    11.2893
-   ],
-   "zona": "Campo di Marte · Coverciano",
-   "id": "f006",
-   "key": "2026-12-16-conversazioni-musicali-i-racconti-di-hoffmann-di",
-   "moods": [
-    "emozionarmi"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "time": "17:30",
-   "title": "Grazia Deledda a cento anni dal Nobel",
-   "venue": "Gabinetto Vieusseux, Palazzo Strozzi, Sala Ferri (piazza degli Strozzi)",
-   "cat": "storia",
-   "desc": "Daniela Brogi e Dino Manca rileggono la scrittrice sarda, Nobel nel 1926. Ingresso libero.",
-   "url": "https://www.vieusseux.it/eventi/",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "id": "f007",
-   "key": "2026-12-16-grazia-deledda-a-cento-anni-dal-nobel",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    43.7713,
-    11.2518
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:00",
-   "title": "Ricostruire il passato: visita speciale alla mostra Broken",
+   "date": "2026-12-17",
+   "time": "16:00",
+   "title": "Una parte per il tutto: performance di danza nella mostra Broken",
    "venue": "Palazzo Strozzi (piazza degli Strozzi)",
-   "cat": "storia",
-   "desc": "Ultima visita speciale alla mostra sul frammento nella scultura. Gratis per i residenti della Città Metropolitana, prenotazione obbligatoria.",
-   "url": "https://www.palazzostrozzi.org/evento/ricostruire-il-passato/",
-   "free": true,
+   "cat": "teatro",
+   "desc": "Performance di danza che attraversa le sale della mostra Broken. Il potere del frammento, tra sculture spezzate e frammenti.",
+   "url": "https://ma.to/venue/palazzostrozzi",
+   "free": null,
    "tags": [],
    "verify": false,
-   "id": "f008",
-   "key": "2026-12-16-ricostruire-il-passato-visita-speciale-alla-most",
+   "title_en": "A part for the whole: dance in the Broken exhibition",
+   "desc_en": "A dance performance moving through the rooms of the Broken exhibition, among fragmented sculptures.",
+   "id": "f000",
+   "key": "2026-12-17-una-parte-per-il-tutto-performance-di-danza-nell",
    "moods": [
-    "pensare"
+    "emozionarmi"
    ],
    "geo": [
     43.7713,
@@ -214,72 +32,26 @@
    "zona": "Centro storico"
   },
   {
-   "date": "2026-12-16",
-   "time": "19:00",
-   "title": "Piero Pelù: Profumo d'inferno, i diari di Kurt Cobain",
-   "venue": "Teatro della Pergola (via della Pergola 18)",
-   "cat": "teatro",
-   "desc": "Seconda serata del debutto teatrale di Pelù sui diari di Cobain.",
-   "url": "https://www.mentelocale.it/firenze/137766-profumo-inferno.htm",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "f009",
-   "key": "2026-12-16-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    43.7727,
-    11.261
-   ],
-   "zona": "Santa Croce · Sant'Ambrogio"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:30",
-   "title": "Canto gregoriano a Santa Croce: Christus natus est nobis",
-   "venue": "Basilica di Santa Croce (piazza Santa Croce 16)",
-   "cat": "classica",
-   "desc": "Il Coro Viri Galilaei diretto da Enzo Ventroni canta vespri e brani natalizi gregoriani. Ingresso libero fino a esaurimento posti, poco meno di un'ora.",
-   "url": "https://www.destinationflorence.com/it/eventi/canto-gregoriano-nella-basilica-di-santa-croce-coro-viri-galilaei",
+   "date": "2026-12-17",
+   "time": "16:30",
+   "title": "Parlando di opera: Les contes d'Hoffmann con Marco Mangani",
+   "venue": "Teatro del Maggio (piazzale Vittorio Gui 1)",
+   "cat": "talk",
+   "desc": "Incontro di introduzione all'opera di Offenbach in scena al Maggio, guidato dal musicologo Marco Mangani. Ingresso libero fino a esaurimento posti.",
+   "url": "https://www.maggiofiorentino.com/en/events/les-contes-dhoffmann",
    "free": true,
-   "tags": [
-    "chiese"
-   ],
-   "verify": false,
-   "id": "f010",
-   "key": "2026-12-16-canto-gregoriano-a-santa-croce-christus-natus-es",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    43.7686,
-    11.2627
-   ],
-   "zona": "Santa Croce · Sant'Ambrogio"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "21:00",
-   "title": "Padre Guidalberto Bormolini: Il fuoco delle passioni",
-   "venue": "Teatro Puccini (via delle Cascine 41)",
-   "cat": "filosofia",
-   "desc": "Il monaco e tanatologo porta in teatro una riflessione su desideri e passioni.",
-   "url": "https://www.teatropuccini.it/",
-   "free": null,
    "tags": [],
    "verify": false,
-   "why": "Per chi sente che le proprie passioni lo trascinano e cerca un modo per abitarle invece di subirle.",
-   "id": "f011",
-   "key": "2026-12-16-padre-guidalberto-bormolini-il-fuoco-delle-passi",
+   "title_en": "Talking opera: Les contes d'Hoffmann with Marco Mangani",
+   "desc_en": "Introductory talk on Offenbach's opera now on stage at the Maggio, led by musicologist Marco Mangani. Free until seats run out. In Italian.",
+   "id": "f001",
+   "key": "2026-12-17-parlando-di-opera-les-contes-d-hoffmann-con-marc",
    "moods": [
-    "dentro",
     "pensare"
    ],
    "geo": [
-    43.7849,
-    11.2291
+    43.7796,
+    11.241
    ],
    "zona": "Cascine · Rifredi · Novoli"
   },
@@ -299,7 +71,7 @@
     11.2893
    ],
    "zona": "Campo di Marte · Coverciano",
-   "id": "f012",
+   "id": "f002",
    "key": "2026-12-17-i-tempieri-di-firenze-i-templari-in-citta",
    "moods": [
     "pensare"
@@ -318,7 +90,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f013",
+   "id": "f003",
    "key": "2026-12-17-raccontare-il-racconto-sandro-lombardi-legge-dar",
    "moods": [
     "pensare"
@@ -342,7 +114,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f014",
+   "id": "f004",
    "key": "2026-12-17-lodo-guenzi-in-morte-accidentale-di-un-anarchico",
    "moods": [
     "emozionarmi"
@@ -357,6 +129,78 @@
   },
   {
    "date": "2026-12-18",
+   "time": "17:00",
+   "title": "I leoni in palazzo e in città",
+   "venue": "Palazzo Vecchio, Sala dei Gigli (piazza della Signoria)",
+   "cat": "storia",
+   "desc": "Conferenza dei curatori Carlo Francini e Valentina Zucchi sul significato civico del leone per Firenze, legata alla mostra I leoni di Firenze. Gratuita, prenotazione 055 0541450.",
+   "url": "https://ma.to/event/i-leoni-in-palazzo-e-in-citta-18-dec-2026",
+   "free": true,
+   "tags": [],
+   "verify": false,
+   "title_en": "Lions in the palace and in the city",
+   "desc_en": "Curators Carlo Francini and Valentina Zucchi talk about the civic meaning of the lion for Florence, linked to the exhibition. Free, booking required. In Italian.",
+   "id": "f005",
+   "key": "2026-12-18-i-leoni-in-palazzo-e-in-citta",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    43.7693,
+    11.2558
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "19:30",
+   "title": "Candlelight: I classici del Natale",
+   "venue": "Sala Vanni (piazza del Carmine 14)",
+   "cat": "classica",
+   "desc": "Brani natalizi e classici (Schiaccianoci, Clair de lune, Ave Maria di Schubert) per archi a lume di candela; repliche alle 21:30, da 27 €.",
+   "url": "https://www.mentelocale.it/firenze/143255-candlelight-classici-natale-concerto-natalizio-luce-delle-candele",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Candlelight: Christmas classics",
+   "desc_en": "Christmas songs and classical favourites (Nutcracker, Clair de lune, Schubert's Ave Maria) by candlelight; also at 21:30, from €27.",
+   "id": "f006",
+   "key": "2026-12-18-candlelight-i-classici-del-natale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.768,
+    11.2438
+   ],
+   "zona": "Oltrarno · Santo Spirito"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "20:45",
+   "title": "Amélie, il musical",
+   "venue": "Teatro Verdi (via Ghibellina 99)",
+   "cat": "teatro",
+   "desc": "Musical tratto dal film di Jeunet, con Giulia Ottonello nel ruolo di Amélie e 14 interpreti; regia e coreografie di Eugenio Contenti. Biglietti 20-55 €.",
+   "url": "https://www.teatroverdifirenze.it/programma/amelie-il-musical/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Amélie, the musical",
+   "desc_en": "Stage musical based on the Jeunet film, starring Giulia Ottonello as Amélie with a cast of 14. Tickets €20-55. In Italian.",
+   "id": "f007",
+   "key": "2026-12-18-amelie-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7697,
+    11.2601
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-18",
    "time": "21:00",
    "title": "Federica Camba e Gianluca Fubelli: Io marte tu mercole R-Evolution",
    "venue": "Teatro Puccini (via delle Cascine 41)",
@@ -366,7 +210,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f015",
+   "id": "f008",
    "key": "2026-12-18-federica-camba-e-gianluca-fubelli-io-marte-tu-me",
    "moods": [
     "ridere"
@@ -390,7 +234,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f016",
+   "id": "f009",
    "key": "2026-12-18-ape-regina-una-giornata-per-molly-bloom",
    "moods": [
     "emozionarmi",
@@ -406,6 +250,54 @@
   },
   {
    "date": "2026-12-19",
+   "time": "15:00",
+   "title": "Sculture senza tempo: talk degli studenti su Mark Manders",
+   "venue": "Palazzo Strozzi (piazza degli Strozzi)",
+   "cat": "storia",
+   "desc": "Studenti dell'Accademia di Belle Arti e dell'Università di Firenze raccontano la Tilted Head di Mark Manders nel cortile, dalle 15 alle 18. Gratuito, senza prenotazione.",
+   "url": "https://ma.to/venue/palazzostrozzi",
+   "free": true,
+   "tags": [],
+   "verify": false,
+   "title_en": "Timeless sculptures: student talks on Mark Manders",
+   "desc_en": "Students from the Fine Arts Academy and University of Florence talk about Mark Manders' Tilted Head in the courtyard, 15:00-18:00. Free, no booking. In Italian.",
+   "id": "f010",
+   "key": "2026-12-19-sculture-senza-tempo-talk-degli-studenti-su-mark",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    43.7713,
+    11.2518
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "17:00",
+   "title": "Il canto di Natale - I Pinguini Theater",
+   "venue": "Teatro La Lucciola, Sesto Fiorentino (piazza IV Novembre 55)",
+   "cat": "famiglie",
+   "desc": "Pietro Venè racconta Scrooge con pupazzi e figure di legno e stoffa: versione per famiglie del Canto di Natale, dai 1 anno. Biglietti 8-12 €.",
+   "url": "https://iltaccodibacco.it/toscana/eventi/332522.html",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "A Christmas Carol - I Pinguini Theater",
+   "desc_en": "Pietro Venè tells Scrooge's story with puppets and wood and fabric figures, a family version for ages 1+. Tickets €8-12. In Italian.",
+   "id": "f011",
+   "key": "2026-12-19-il-canto-di-natale-i-pinguini-theater",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    43.8318,
+    11.199
+   ],
+   "zona": "Fuori Firenze"
+  },
+  {
+   "date": "2026-12-19",
    "time": "18:00",
    "title": "Daniele Gatti dirige Elias di Mendelssohn",
    "venue": "Teatro del Maggio, Auditorium (piazzale Vittorio Gui 1)",
@@ -417,7 +309,7 @@
     "imperdibile"
    ],
    "verify": false,
-   "id": "f017",
+   "id": "f012",
    "key": "2026-12-19-daniele-gatti-dirige-elias-di-mendelssohn",
    "moods": [
     "emozionarmi"
@@ -432,6 +324,30 @@
   },
   {
    "date": "2026-12-19",
+   "time": "18:00",
+   "title": "Don Chisciotte con le marionette",
+   "venue": "Teatro della Pergola (via della Pergola 18)",
+   "cat": "famiglie",
+   "desc": "Le marionette della Compagnia Carlo Colla & Figli in un Don Chisciotte da un manoscritto inedito dell'archivio di famiglia; dai 6 anni. 20 €, under 14 13 €.",
+   "url": "https://www.teatrodellatoscana.it/it/evento/spettacolo/donchisciotte",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f013",
+   "key": "2026-12-19-don-chisciotte-con-le-marionette",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio",
+   "title_en": "Don Quixote with marionettes",
+   "desc_en": "A marionette show from an archive script never staged before: Sancho is Gerolamo, Milan's traditional mask. Time to be confirmed. In Italian."
+  },
+  {
+   "date": "2026-12-19",
    "time": "20:30",
    "title": "Paolo Borzacchiello: Usa il cervello",
    "venue": "Teatro Puccini (via delle Cascine 41)",
@@ -441,7 +357,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f018",
+   "id": "f014",
    "key": "2026-12-19-paolo-borzacchiello-usa-il-cervello",
    "moods": [
     "pensare"
@@ -456,27 +372,27 @@
   },
   {
    "date": "2026-12-19",
-   "time": "",
-   "title": "Don Chisciotte con le marionette",
-   "venue": "Teatro della Pergola (via della Pergola 18)",
-   "cat": "famiglie",
-   "desc": "Spettacolo di marionette da un copione d'archivio mai messo in scena: Sancio è Gerolamo, la maschera milanese. Orario da verificare.",
-   "url": "https://www.mentelocale.it/firenze/130838-don-chisciotte.htm",
-   "free": null,
+   "time": "20:45",
+   "title": "Amélie, il musical",
+   "venue": "Teatro Verdi (via Ghibellina 99)",
+   "cat": "teatro",
+   "desc": "Musical tratto dal film di Jeunet, con Giulia Ottonello nel ruolo di Amélie e 14 interpreti; regia e coreografie di Eugenio Contenti. Biglietti 20-55 €.",
+   "url": "https://www.teatroverdifirenze.it/programma/amelie-il-musical/",
+   "free": false,
    "tags": [],
-   "verify": true,
-   "id": "f019",
-   "key": "2026-12-19-don-chisciotte-con-le-marionette",
+   "verify": false,
+   "title_en": "Amélie, the musical",
+   "desc_en": "Stage musical based on the Jeunet film, starring Giulia Ottonello as Amélie with a cast of 14. Tickets €20-55. In Italian.",
+   "id": "f015",
+   "key": "2026-12-19-amelie-il-musical",
    "moods": [
-    "bambini"
+    "emozionarmi"
    ],
    "geo": [
-    43.7727,
-    11.261
+    43.7697,
+    11.2601
    ],
-   "zona": "Santa Croce · Sant'Ambrogio",
-   "title_en": "Don Quixote with marionettes",
-   "desc_en": "A marionette show from an archive script never staged before: Sancho is Gerolamo, Milan's traditional mask. Time to be confirmed. In Italian."
+   "zona": "Santa Croce · Sant'Ambrogio"
   },
   {
    "date": "2026-12-20",
@@ -489,7 +405,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f020",
+   "id": "f016",
    "key": "2026-12-20-concerto-astrolabio",
    "moods": [
     "emozionarmi"
@@ -504,6 +420,54 @@
   },
   {
    "date": "2026-12-20",
+   "time": "16:30",
+   "title": "Don Chisciotte con le marionette",
+   "venue": "Teatro della Pergola (via della Pergola 18)",
+   "cat": "famiglie",
+   "desc": "Le marionette della Compagnia Carlo Colla & Figli in un Don Chisciotte da un manoscritto inedito dell'archivio di famiglia; dai 6 anni. 20 €, under 14 13 €.",
+   "url": "https://www.teatrodellatoscana.it/it/evento/spettacolo/donchisciotte",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "f017",
+   "key": "2026-12-20-don-chisciotte-con-le-marionette",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio",
+   "title_en": "Don Quixote with marionettes",
+   "desc_en": "Second performance of the marionette show. Time to be confirmed. In Italian."
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:45",
+   "title": "Amélie, il musical",
+   "venue": "Teatro Verdi (via Ghibellina 99)",
+   "cat": "teatro",
+   "desc": "Musical tratto dal film di Jeunet, con Giulia Ottonello nel ruolo di Amélie e 14 interpreti; regia e coreografie di Eugenio Contenti. Biglietti 20-55 €.",
+   "url": "https://www.teatroverdifirenze.it/programma/amelie-il-musical/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Amélie, the musical",
+   "desc_en": "Stage musical based on the Jeunet film, starring Giulia Ottonello as Amélie with a cast of 14. Tickets €20-55. In Italian.",
+   "id": "f018",
+   "key": "2026-12-20-amelie-il-musical",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7697,
+    11.2601
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-20",
    "time": "17:00",
    "title": "Les contes d'Hoffmann di Offenbach",
    "venue": "Teatro del Maggio (piazzale Vittorio Gui 1)",
@@ -513,7 +477,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f021",
+   "id": "f019",
    "key": "2026-12-20-les-contes-d-hoffmann-di-offenbach",
    "moods": [
     "emozionarmi"
@@ -528,27 +492,173 @@
   },
   {
    "date": "2026-12-20",
+   "time": "21:00",
+   "title": "Christmas Rock con Stef Burns, Fede Poggipollini e Giuseppe Scarpato",
+   "venue": "Teatro Puccini (via delle Cascine 41)",
+   "cat": "jazz",
+   "desc": "Serata rock natalizia con tre chitarristi storici della scena italiana, da Vasco a Ligabue a Bennato.",
+   "url": "https://www.teatropuccini.it/christmas-rock-2026/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Christmas Rock with Stef Burns, Fede Poggipollini and Giuseppe Scarpato",
+   "desc_en": "Christmas rock night with three guitarists known from the bands of Italy's biggest rock stars.",
+   "id": "f020",
+   "key": "2026-12-20-christmas-rock-con-stef-burns-fede-poggipollini-",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7849,
+    11.2291
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-20",
    "time": "",
-   "title": "Don Chisciotte con le marionette",
-   "venue": "Teatro della Pergola (via della Pergola 18)",
+   "title": "Il Cielo di Babbo Natale",
+   "venue": "Fondazione Scienza e Tecnica, Planetario (via Giusti 29)",
    "cat": "famiglie",
-   "desc": "Seconda recita dello spettacolo di marionette. Orario da verificare.",
-   "url": "https://www.mentelocale.it/firenze/130838-don-chisciotte.htm",
-   "free": null,
+   "desc": "Spettacolo al planetario per bambini: dove si trova la casa di Babbo Natale? Il segreto è scritto tra le stelle. Biglietti online.",
+   "url": "https://www.mentelocale.it/firenze/136446-cielo-babbo-natale.htm",
+   "free": false,
    "tags": [],
    "verify": true,
-   "id": "f022",
-   "key": "2026-12-20-don-chisciotte-con-le-marionette",
+   "title_en": "Santa's Sky",
+   "desc_en": "Planetarium show for children: how do you find Santa's house? The secret is written in the stars. In Italian.",
+   "id": "f021",
+   "key": "2026-12-20-il-cielo-di-babbo-natale",
    "moods": [
     "bambini"
    ],
    "geo": [
-    43.7727,
-    11.261
+    43.7772,
+    11.264
    ],
-   "zona": "Santa Croce · Sant'Ambrogio",
-   "title_en": "Don Quixote with marionettes",
-   "desc_en": "Second performance of the marionette show. Time to be confirmed. In Italian."
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "",
+   "title": "Musei in musica: Concerto diffuso a Palazzo Vecchio",
+   "venue": "Palazzo Vecchio (piazza della Signoria)",
+   "cat": "classica",
+   "desc": "Appuntamento finale di Musei in musica: musicisti disposti nelle sale del museo, tra musica e storia. Prenotazione 055 0541450.",
+   "url": "https://ma.to/event/concerto-diffuso-palazzo-vecchio-20-dec-2026",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "title_en": "Museums in music: spread-out concert at Palazzo Vecchio",
+   "desc_en": "Closing event of the Musei in musica season, with musicians placed throughout the museum rooms. Booking required.",
+   "id": "f022",
+   "key": "2026-12-20-musei-in-musica-concerto-diffuso-a-palazzo-vecch",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7693,
+    11.2558
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "20:45",
+   "title": "Vinicio Capossela: E morte non avrà dominio",
+   "venue": "Teatro Verdi (via Ghibellina 99)",
+   "cat": "jazz",
+   "desc": "Capossela porta a Firenze il nuovo tour teatrale tra canzone d'autore, rock e world. Biglietti 27-60 €.",
+   "url": "https://www.teatroverdifirenze.it/programma/vinicio-capossela-4/",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Vinicio Capossela: E morte non avrà dominio",
+   "desc_en": "Capossela brings his new theatre tour of songwriting, rock and world music to Florence. Tickets €27-60.",
+   "id": "f023",
+   "key": "2026-12-21-vinicio-capossela-e-morte-non-avra-dominio",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7697,
+    11.2601
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "21:15",
+   "title": "Professori dell'Orchestra del Maggio: da Jobim a Cole Porter",
+   "venue": "Teatro Manzoni, Calenzano (via Mascagni 18)",
+   "cat": "jazz",
+   "desc": "Quintetto di musicisti del Maggio tra bossa nova e standard jazz (Jobim, Cole Porter, Bruno Martino). Ingresso libero con prenotazione via email.",
+   "url": "https://www.maggiofiorentino.com/en/events/professori-dellorchestra-del-maggio-calenzano-dicembre",
+   "free": true,
+   "tags": [],
+   "verify": false,
+   "title_en": "Maggio Orchestra players: from Jobim to Cole Porter",
+   "desc_en": "A quintet of Maggio musicians plays bossa nova and jazz standards (Jobim, Cole Porter, Bruno Martino). Free, email booking required.",
+   "id": "f024",
+   "key": "2026-12-21-professori-dell-orchestra-del-maggio-da-jobim-a-",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.8566,
+    11.164
+   ],
+   "zona": "Fuori Firenze"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "17:00",
+   "title": "Canti di Natale fantastici: presentazione con Giulia Pratelli",
+   "venue": "Biblioteca Mario Luzi (via Ugo Schiff 8)",
+   "cat": "talk",
+   "desc": "Presentazione del libro di Giulia Pratelli nell'ambito del Natale al Quartiere 2.",
+   "url": "https://www.radiocittafujiko.it/eventi-a-firenze-dal-21-al-27-dicembre-2026/",
+   "free": true,
+   "tags": [],
+   "verify": true,
+   "title_en": "Fantastic Christmas carols: book talk with Giulia Pratelli",
+   "desc_en": "Book presentation by Giulia Pratelli, part of the Quartiere 2 Christmas programme. In Italian.",
+   "id": "f025",
+   "key": "2026-12-22-canti-di-natale-fantastici-presentazione-con-giu",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    43.7862,
+    11.2893
+   ],
+   "zona": "Campo di Marte · Coverciano"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "15:45",
+   "title": "Il Natale del Grinch",
+   "venue": "Teatro di Cestello (piazza di Cestello 4)",
+   "cat": "famiglie",
+   "desc": "Spettacolo natalizio per bambini e famiglie ispirato al Grinch. Biglietti su TicketOne.",
+   "url": "https://www.ticketone.it/event/il-natale-del-grinch-teatro-di-cestello-22159341/",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "The Grinch's Christmas",
+   "desc_en": "Christmas show for children and families inspired by the Grinch. In Italian.",
+   "id": "f026",
+   "key": "2026-12-23-il-natale-del-grinch",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    43.7716,
+    11.2427
+   ],
+   "zona": "Oltrarno · Santo Spirito"
   },
   {
    "date": "2026-12-23",
@@ -561,7 +671,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f023",
+   "id": "f027",
    "key": "2026-12-23-gianandrea-noseda-lo-schiaccianoci-in-forma-di-c",
    "moods": [
     "emozionarmi"
@@ -575,6 +685,84 @@
    "desc_en": "The complete music of Tchaikovsky's ballet for the Maggio's pre-Christmas concert."
   },
   {
+   "date": "2026-12-23",
+   "time": "",
+   "title": "Il Telescopio Spaziale James Webb",
+   "venue": "Fondazione Scienza e Tecnica, Planetario (via Giusti 29)",
+   "cat": "scienza",
+   "desc": "Spettacolo al planetario dedicato alle immagini e alle scoperte del telescopio spaziale James Webb.",
+   "url": "https://www.mentelocale.it/firenze/136447-telescopio-spaziale-james-webb.htm",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "The James Webb Space Telescope",
+   "desc_en": "Planetarium show on the images and discoveries of the James Webb Space Telescope. In Italian.",
+   "id": "f028",
+   "key": "2026-12-23-il-telescopio-spaziale-james-webb",
+   "moods": [
+    "gente",
+    "pensare"
+   ],
+   "geo": [
+    43.7772,
+    11.264
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "17:00",
+   "title": "ORT: Concerto di Natale diretto da Diego Ceretta",
+   "venue": "Teatro Verdi (via Ghibellina 99)",
+   "cat": "classica",
+   "desc": "L'Orchestra della Toscana con Diego Ceretta: corali di Bach orchestrati da Respighi, Variazioni su Haydn di Brahms, Sinfonia Primavera di Schumann. 5-22 €.",
+   "url": "https://www.orchestradellatoscana.it/en/eventi/christmas-concert-florence-24dicembre2026-eng/",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "ORT Christmas concert conducted by Diego Ceretta",
+   "desc_en": "Orchestra della Toscana with Diego Ceretta: Bach chorales orchestrated by Respighi, Brahms' Haydn Variations, Schumann's Spring Symphony. €5-22.",
+   "why": "Per chi vuole una vigilia con la musica prima della cena",
+   "id": "f029",
+   "key": "2026-12-24-ort-concerto-di-natale-diretto-da-diego-ceretta",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7697,
+    11.2601
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "16:45",
+   "title": "Paolo Ruffini: Din Don Down - Alla ricerca di (D)io",
+   "venue": "Teatro Verdi (via Ghibellina 99)",
+   "cat": "teatro",
+   "desc": "Paolo Ruffini con la Compagnia Mayor Von Frinzius, attori con disabilità, in un rito comico e poetico sull'idea di Dio. Repliche 16:45 e 20:45; 27-44 €.",
+   "url": "https://www.teatroverdifirenze.it/programma/din-don-down-alla-ricerca-di-dio-2/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Paolo Ruffini: Din Don Down",
+   "desc_en": "Paolo Ruffini and the Mayor Von Frinzius company, with actors with disabilities, in a comic and poetic ritual about the idea of God. Shows 16:45 and 20:45; €27-44. In Italian.",
+   "id": "f030",
+   "key": "2026-12-26-paolo-ruffini-din-don-down-alla-ricerca-di-d-io",
+   "moods": [
+    "dentro",
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    43.7697,
+    11.2601
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
    "date": "2026-12-26",
    "time": "16:45",
    "title": "Pimpa, il musical a pois",
@@ -585,7 +773,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f024",
+   "id": "f031",
    "key": "2026-12-26-pimpa-il-musical-a-pois",
    "moods": [
     "bambini"
@@ -609,7 +797,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f025",
+   "id": "f032",
    "key": "2026-12-27-les-contes-d-hoffmann-di-offenbach",
    "moods": [
     "emozionarmi"
@@ -625,6 +813,32 @@
   {
    "date": "2026-12-27",
    "time": "16:45",
+   "title": "Paolo Ruffini: Din Don Down - Alla ricerca di (D)io",
+   "venue": "Teatro Verdi (via Ghibellina 99)",
+   "cat": "teatro",
+   "desc": "Paolo Ruffini con la Compagnia Mayor Von Frinzius, attori con disabilità, in un rito comico e poetico sull'idea di Dio. Repliche 16:45 e 20:45; 27-44 €.",
+   "url": "https://www.teatroverdifirenze.it/programma/din-don-down-alla-ricerca-di-dio-2/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Paolo Ruffini: Din Don Down",
+   "desc_en": "Paolo Ruffini and the Mayor Von Frinzius company, with actors with disabilities, in a comic and poetic ritual about the idea of God. Shows 16:45 and 20:45; €27-44. In Italian.",
+   "id": "f033",
+   "key": "2026-12-27-paolo-ruffini-din-don-down-alla-ricerca-di-d-io",
+   "moods": [
+    "dentro",
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    43.7697,
+    11.2601
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "16:45",
    "title": "Pimpa, il musical a pois",
    "venue": "Teatro Puccini (via delle Cascine 41)",
    "cat": "famiglie",
@@ -633,7 +847,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "f026",
+   "id": "f034",
    "key": "2026-12-27-pimpa-il-musical-a-pois",
    "moods": [
     "bambini"
@@ -645,6 +859,205 @@
    "zona": "Cascine · Rifredi · Novoli",
    "title_en": "Pimpa, the polka-dot musical",
    "desc_en": "Second performance of the Pimpa musical. In Italian."
+  },
+  {
+   "date": "2026-12-28",
+   "time": "20:45",
+   "title": "Lo Schiaccianoci - Roma City Ballet Company",
+   "venue": "Teatro Verdi (via Ghibellina 99)",
+   "cat": "teatro",
+   "desc": "Il balletto di Čajkovskij nella versione di Luciano Cannito da Petipa, con 32 danzatori ed étoile ospiti. Biglietti 23-37 €.",
+   "url": "https://www.teatroverdifirenze.it/programma/lo-schiaccianoci-4/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "The Nutcracker - Roma City Ballet Company",
+   "desc_en": "Tchaikovsky's ballet in Luciano Cannito's version after Petipa, with 32 dancers and guest étoiles. Tickets €23-37.",
+   "id": "f035",
+   "key": "2026-12-28-lo-schiaccianoci-roma-city-ballet-company",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7697,
+    11.2601
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:30",
+   "title": "Ritorno a casa Gori con Alessandro Benvenuti",
+   "venue": "Teatro della Pergola (via della Pergola 18)",
+   "cat": "teatro",
+   "desc": "Alessandro Benvenuti, da solo in scena, dà voce a tutta la famiglia Gori nel testo scritto con Ugo Chiti; musiche di Patrizio Fariselli. Biglietti 19-37 €.",
+   "url": "https://www.teatrodellatoscana.it/it/evento/spettacolo/ritorno-a-casa-gori",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Ritorno a casa Gori with Alessandro Benvenuti",
+   "desc_en": "Alessandro Benvenuti, alone on stage, plays the whole Gori family in the classic Tuscan comedy co-written with Ugo Chiti. Tickets €19-37. In Italian.",
+   "id": "f036",
+   "key": "2026-12-29-ritorno-a-casa-gori-con-alessandro-benvenuti",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:45",
+   "title": "Benvenuti in casa Esposito",
+   "venue": "Teatro Verdi (via Ghibellina 99)",
+   "cat": "teatro",
+   "desc": "Commedia diretta da Alessandro Siani dal romanzo di Pino Imperatore: Giovanni Esposito è un aspirante boss goffo perseguitato dal fantasma del padre.",
+   "url": "https://www.teatroverdifirenze.it/programma/benvenuti-in-casa-esposito/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Benvenuti in casa Esposito",
+   "desc_en": "Comedy directed by Alessandro Siani from Pino Imperatore's novel: Giovanni Esposito plays a clumsy would-be boss haunted by his father's ghost. In Italian.",
+   "id": "f037",
+   "key": "2026-12-29-benvenuti-in-casa-esposito",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    43.7697,
+    11.2601
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "title": "Il Piccolo Principe al planetario",
+   "venue": "Fondazione Scienza e Tecnica, Planetario (via Giusti 29)",
+   "cat": "famiglie",
+   "desc": "Spettacolo al planetario ispirato al Piccolo Principe di Saint-Exupéry, tra stelle e pianeti.",
+   "url": "https://www.mentelocale.it/firenze/136448-piccolo-principe.htm",
+   "free": false,
+   "tags": [],
+   "verify": true,
+   "title_en": "The Little Prince at the planetarium",
+   "desc_en": "Planetarium show inspired by Saint-Exupéry's The Little Prince. In Italian.",
+   "id": "f038",
+   "key": "2026-12-29-il-piccolo-principe-al-planetario",
+   "moods": [
+    "bambini"
+   ],
+   "geo": [
+    43.7772,
+    11.264
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "19:00",
+   "title": "Ritorno a casa Gori con Alessandro Benvenuti",
+   "venue": "Teatro della Pergola (via della Pergola 18)",
+   "cat": "teatro",
+   "desc": "Alessandro Benvenuti, da solo in scena, dà voce a tutta la famiglia Gori nel testo scritto con Ugo Chiti; musiche di Patrizio Fariselli. Biglietti 19-37 €.",
+   "url": "https://www.teatrodellatoscana.it/it/evento/spettacolo/ritorno-a-casa-gori",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Ritorno a casa Gori with Alessandro Benvenuti",
+   "desc_en": "Alessandro Benvenuti, alone on stage, plays the whole Gori family in the classic Tuscan comedy co-written with Ugo Chiti. Tickets €19-37. In Italian.",
+   "id": "f039",
+   "key": "2026-12-30-ritorno-a-casa-gori-con-alessandro-benvenuti",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7727,
+    11.261
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:00",
+   "title": "Les contes d'Hoffmann di Offenbach",
+   "venue": "Teatro del Maggio (piazzale Vittorio Gui 1)",
+   "cat": "classica",
+   "desc": "Kent Nagano dirige l'opera di Offenbach nella regia di Laurent Pelly, con Jessica Pratt, Saimir Pirgu e Alex Esposito; in diretta su Rai Radio 3. Da 15 €.",
+   "url": "https://www.maggiofiorentino.com/en/events/les-contes-dhoffmann",
+   "free": false,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "title_en": "Offenbach's Les contes d'Hoffmann",
+   "desc_en": "Kent Nagano conducts Offenbach's opera staged by Laurent Pelly, with Jessica Pratt, Saimir Pirgu and Alex Esposito; live on Rai Radio 3. From €15.",
+   "id": "f040",
+   "key": "2026-12-30-les-contes-d-hoffmann-di-offenbach",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    43.7796,
+    11.241
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:45",
+   "title": "Benvenuti in casa Esposito",
+   "venue": "Teatro Verdi (via Ghibellina 99)",
+   "cat": "teatro",
+   "desc": "Commedia diretta da Alessandro Siani dal romanzo di Pino Imperatore: Giovanni Esposito è un aspirante boss goffo perseguitato dal fantasma del padre.",
+   "url": "https://www.teatroverdifirenze.it/programma/benvenuti-in-casa-esposito/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Benvenuti in casa Esposito",
+   "desc_en": "Comedy directed by Alessandro Siani from Pino Imperatore's novel: Giovanni Esposito plays a clumsy would-be boss haunted by his father's ghost. In Italian.",
+   "id": "f041",
+   "key": "2026-12-30-benvenuti-in-casa-esposito",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    43.7697,
+    11.2601
+   ],
+   "zona": "Santa Croce · Sant'Ambrogio"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "21:00",
+   "title": "Banda Osiris: Finale e Gran Finale",
+   "venue": "Teatro Puccini (via delle Cascine 41)",
+   "cat": "teatro",
+   "desc": "La Banda Osiris tra musica e comicità nel suo spettacolo di fine anno.",
+   "url": "https://www.teatropuccini.it/banda-osiris-finale-e-gran-finale/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Banda Osiris: Finale e Gran Finale",
+   "desc_en": "The Banda Osiris mixes music and comedy in its year-end show. In Italian.",
+   "id": "f042",
+   "key": "2026-12-30-banda-osiris-finale-e-gran-finale",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    43.7849,
+    11.2291
+   ],
+   "zona": "Cascine · Rifredi · Novoli"
   }
  ]
 }

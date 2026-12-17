@@ -25,50 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-14-teatro-al-di-qua-e-al-di-la-dell-oceano@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T170000
-DTEND;TZID=Europe/Rome:20261214T190000
-SUMMARY:Teatro al di qua e al di là dell'Oceano
-LOCATION:Centro Studi Americani (via Michelangelo Caetani 32)
-DESCRIPTION:Presentazione del volume a cura di Francesco Cotticelli sugli s
- cambi teatrali tra Italia e Americhe. https://centrostudiamericani.org/eve
- nt/presentazione-teatro-al-di-qua-e-al-di-la-delloceano-a-cura-di-francesc
- o-cotticelli/
-URL:https://centrostudiamericani.org/event/presentazione-teatro-al-di-qua-e
- -al-di-la-delloceano-a-cura-di-francesco-cotticelli/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-bright-lights-bookclub-due-o-tre-cose-che-so-di-@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T173000
-DTEND;TZID=Europe/Rome:20261216T193000
-SUMMARY:Bright Lights Bookclub: Due o tre cose che so di sicuro di Dorothy 
- Allison
-LOCATION:Centro Studi Americani (via Michelangelo Caetani 32)
-DESCRIPTION:Ultimo incontro del gruppo di lettura sulla letteratura america
- na. https://centrostudiamericani.org/event/bright-lights-bookclub-6/
-URL:https://centrostudiamericani.org/event/bright-lights-bookclub-6/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-mario-natangelo-e-marco-travaglio-lo-sai-come-fa@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T210000
-DTEND;TZID=Europe/Rome:20261216T230000
-SUMMARY:Mario Natangelo e Marco Travaglio: Lo sai come fa il cuore
-LOCATION:Nuovo Cinema Aquila (via L'Aquila 66)
-DESCRIPTION:Il vignettista presenta il suo libro in dialogo con Marco Trava
- glio. https://culture.roma.it/appuntamento/lo-sai-come-fa-il-cuore/
-URL:https://culture.roma.it/appuntamento/lo-sai-come-fa-il-cuore/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-spritzalibro-i-giovedi-della-letteratura@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Spritzalibro: i giovedì della letteratura
@@ -81,7 +39,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-chiara-gamberale-firma-liberi-tutti@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261219T103000
 DTEND;TZID=Europe/Rome:20261219T123000
 SUMMARY:Chiara Gamberale firma Liberi tutti
@@ -93,7 +51,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-restituire-interrogare-rilanciare@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261222T180000
 DTEND;TZID=Europe/Rome:20261222T200000
 SUMMARY:Restituire\, interrogare\, rilanciare

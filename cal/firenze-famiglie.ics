@@ -25,33 +25,76 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-19-il-canto-di-natale-i-pinguini-theater@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T170000
+DTEND;TZID=Europe/Rome:20261219T190000
+SUMMARY:Il canto di Natale - I Pinguini Theater
+LOCATION:Teatro La Lucciola\, Sesto Fiorentino (piazza IV Novembre 55)
+DESCRIPTION:Pietro Venè racconta Scrooge con pupazzi e figure di legno e s
+ toffa: versione per famiglie del Canto di Natale\, dai 1 anno. Biglietti 8
+ -12 €. https://iltaccodibacco.it/toscana/eventi/332522.html
+URL:https://iltaccodibacco.it/toscana/eventi/332522.html
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-don-chisciotte-con-le-marionette@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T180000
+DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Don Chisciotte con le marionette
 LOCATION:Teatro della Pergola (via della Pergola 18)
-DESCRIPTION:Spettacolo di marionette da un copione d'archivio mai messo in 
- scena: Sancio è Gerolamo\, la maschera milanese. Orario da verificare. ht
- tps://www.mentelocale.it/firenze/130838-don-chisciotte.htm
-URL:https://www.mentelocale.it/firenze/130838-don-chisciotte.htm
+DESCRIPTION:Le marionette della Compagnia Carlo Colla & Figli in un Don Chi
+ sciotte da un manoscritto inedito dell'archivio di famiglia\; dai 6 anni. 
+ 20 €\, under 14 13 €. https://www.teatrodellatoscana.it/it/evento/spet
+ tacolo/donchisciotte
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/donchisciotte
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-don-chisciotte-con-le-marionette@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T163000
+DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Don Chisciotte con le marionette
 LOCATION:Teatro della Pergola (via della Pergola 18)
-DESCRIPTION:Seconda recita dello spettacolo di marionette. Orario da verifi
- care. https://www.mentelocale.it/firenze/130838-don-chisciotte.htm
-URL:https://www.mentelocale.it/firenze/130838-don-chisciotte.htm
+DESCRIPTION:Le marionette della Compagnia Carlo Colla & Figli in un Don Chi
+ sciotte da un manoscritto inedito dell'archivio di famiglia\; dai 6 anni. 
+ 20 €\, under 14 13 €. https://www.teatrodellatoscana.it/it/evento/spet
+ tacolo/donchisciotte
+URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/donchisciotte
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-cielo-di-babbo-natale@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Il Cielo di Babbo Natale
+LOCATION:Fondazione Scienza e Tecnica\, Planetario (via Giusti 29)
+DESCRIPTION:Spettacolo al planetario per bambini: dove si trova la casa di 
+ Babbo Natale? Il segreto è scritto tra le stelle. Biglietti online. https
+ ://www.mentelocale.it/firenze/136446-cielo-babbo-natale.htm
+URL:https://www.mentelocale.it/firenze/136446-cielo-babbo-natale.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-il-natale-del-grinch@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261223T154500
+DTEND;TZID=Europe/Rome:20261223T174500
+SUMMARY:Il Natale del Grinch
+LOCATION:Teatro di Cestello (piazza di Cestello 4)
+DESCRIPTION:Spettacolo natalizio per bambini e famiglie ispirato al Grinch.
+  Biglietti su TicketOne. https://www.ticketone.it/event/il-natale-del-grin
+ ch-teatro-di-cestello-22159341/
+URL:https://www.ticketone.it/event/il-natale-del-grinch-teatro-di-cestello-
+ 22159341/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-pimpa-il-musical-a-pois@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261226T164500
 DTEND;TZID=Europe/Rome:20261226T184500
 SUMMARY:Pimpa\, il musical a pois
@@ -63,7 +106,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-pimpa-il-musical-a-pois@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261227T164500
 DTEND;TZID=Europe/Rome:20261227T184500
 SUMMARY:Pimpa\, il musical a pois
@@ -71,6 +114,19 @@ LOCATION:Teatro Puccini (via delle Cascine 41)
 DESCRIPTION:Seconda recita del musical della Pimpa. https://www.teatropucci
  ni.it/
 URL:https://www.teatropuccini.it/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-il-piccolo-principe-al-planetario@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Il Piccolo Principe al planetario
+LOCATION:Fondazione Scienza e Tecnica\, Planetario (via Giusti 29)
+DESCRIPTION:Spettacolo al planetario ispirato al Piccolo Principe di Saint-
+ Exupéry\, tra stelle e pianeti. https://www.mentelocale.it/firenze/136448
+ -piccolo-principe.htm
+URL:https://www.mentelocale.it/firenze/136448-piccolo-principe.htm
 CATEGORIES:Famiglie
 END:VEVENT
 END:VCALENDAR

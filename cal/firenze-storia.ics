@@ -25,49 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-14-giuliano-poletti-il-ministro-con-la-falce@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261214T173000
-DTEND;TZID=Europe/Rome:20261214T193000
-SUMMARY:Giuliano Poletti: Il ministro con la falce
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
- trozzi)
-DESCRIPTION:Presentazione del libro di Poletti e Guicciardini sulla storia 
- della cooperazione\, con Riccardo Nencini e Giovanni Cipriani. https://www
- .vieusseux.it/eventi/
-URL:https://www.vieusseux.it/eventi/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-grazia-deledda-a-cento-anni-dal-nobel@acculturiamoci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T173000
-DTEND;TZID=Europe/Rome:20261216T193000
-SUMMARY:Grazia Deledda a cento anni dal Nobel
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
- trozzi)
-DESCRIPTION:Daniela Brogi e Dino Manca rileggono la scrittrice sarda\, Nobe
- l nel 1926. Ingresso libero. https://www.vieusseux.it/eventi/
-URL:https://www.vieusseux.it/eventi/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-ricostruire-il-passato-visita-speciale-alla-most@acculturiam
- oci.it
-DTSTAMP:20261216T232422Z
-DTSTART;TZID=Europe/Rome:20261216T180000
-DTEND;TZID=Europe/Rome:20261216T200000
-SUMMARY:Ricostruire il passato: visita speciale alla mostra Broken
-LOCATION:Palazzo Strozzi (piazza degli Strozzi)
-DESCRIPTION:Ultima visita speciale alla mostra sul frammento nella scultura
- . Gratis per i residenti della Città Metropolitana\, prenotazione obbliga
- toria. https://www.palazzostrozzi.org/evento/ricostruire-il-passato/
-URL:https://www.palazzostrozzi.org/evento/ricostruire-il-passato/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-i-tempieri-di-firenze-i-templari-in-citta@acculturiamoci.it
-DTSTAMP:20261216T232422Z
+DTSTAMP:20261217T075721Z
 DTSTART;TZID=Europe/Rome:20261217T170000
 DTEND;TZID=Europe/Rome:20261217T190000
 SUMMARY:I Tempieri di Firenze: i Templari in città
@@ -77,6 +36,34 @@ DESCRIPTION:Mario Pagni e Chiara Sacchetti presentano il libro. Ingresso li
  blioteche-del-quartiere-2
 URL:https://quartieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-bibli
  oteche-del-quartiere-2
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-i-leoni-in-palazzo-e-in-citta@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261218T170000
+DTEND;TZID=Europe/Rome:20261218T190000
+SUMMARY:I leoni in palazzo e in città
+LOCATION:Palazzo Vecchio\, Sala dei Gigli (piazza della Signoria)
+DESCRIPTION:Conferenza dei curatori Carlo Francini e Valentina Zucchi sul s
+ ignificato civico del leone per Firenze\, legata alla mostra I leoni di Fi
+ renze. Gratuita\, prenotazione 055 0541450. https://ma.to/event/i-leoni-in
+ -palazzo-e-in-citta-18-dec-2026
+URL:https://ma.to/event/i-leoni-in-palazzo-e-in-citta-18-dec-2026
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-sculture-senza-tempo-talk-degli-studenti-su-mark@acculturiam
+ oci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261219T150000
+DTEND;TZID=Europe/Rome:20261219T170000
+SUMMARY:Sculture senza tempo: talk degli studenti su Mark Manders
+LOCATION:Palazzo Strozzi (piazza degli Strozzi)
+DESCRIPTION:Studenti dell'Accademia di Belle Arti e dell'Università di Fir
+ enze raccontano la Tilted Head di Mark Manders nel cortile\, dalle 15 alle
+  18. Gratuito\, senza prenotazione. https://ma.to/venue/palazzostrozzi
+URL:https://ma.to/venue/palazzostrozzi
 CATEGORIES:Arte e storia
 END:VEVENT
 END:VCALENDAR

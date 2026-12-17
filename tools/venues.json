@@ -1,5 +1,83 @@
 [
  {
+  "match": "Casa Cardinale Ildefonso Schuster",
+  "lat": 45.4598,
+  "lng": 9.1938,
+  "zona": "Centro"
+ },
+ {
+  "match": "Santa Maria della Passione",
+  "lat": 45.4665,
+  "lng": 9.2025,
+  "zona": "Porta Venezia · Città Studi"
+ },
+ {
+  "match": "Eymard",
+  "lat": 45.4517,
+  "lng": 9.1253,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "21 Navigli",
+  "lat": 45.4526,
+  "lng": 9.1752,
+  "zona": "Navigli · Tortona · S. Ambrogio"
+ },
+ {
+  "match": "Ambrosianeum",
+  "lat": 45.4623,
+  "lng": 9.1932,
+  "zona": "Centro"
+ },
+ {
+  "match": "Tempio Civico di San Sebastiano",
+  "lat": 45.4618,
+  "lng": 9.1859,
+  "zona": "Centro"
+ },
+ {
+  "match": "Duomo di Milano",
+  "lat": 45.4641,
+  "lng": 9.1919,
+  "zona": "Centro"
+ },
+ {
+  "match": "piazza Tre Torri",
+  "lat": 45.4775,
+  "lng": 9.1555,
+  "zona": "Sempione · CityLife"
+ },
+ {
+  "match": "Teatro Arcimboldi",
+  "lat": 45.5113,
+  "lng": 9.2117,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Studio Melato",
+  "lat": 45.4725,
+  "lng": 9.183,
+  "zona": "Brera · Garibaldi · Isola"
+ },
+ {
+  "match": "Teatro Martinitt",
+  "lat": 45.4838,
+  "lng": 9.2445,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Teatro Guanella",
+  "lat": 45.4985,
+  "lng": 9.1575,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Teatro Munari",
+  "lat": 45.4968,
+  "lng": 9.1617,
+  "zona": "Fuori centro"
+ },
+ {
   "match": "Cascina Torrette",
   "lat": 45.4842,
   "lng": 9.1108,

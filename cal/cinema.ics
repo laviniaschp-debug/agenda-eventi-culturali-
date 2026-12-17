@@ -24,4 +24,33 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-20-colazione-al-cinema-fjord@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261220T103000
+DTEND;TZID=Europe/Rome:20261220T123000
+SUMMARY:Colazione al cinema: Fjord
+LOCATION:Anteo Palazzo del Cinema (via Milazzo 9)
+DESCRIPTION:Proiezione domenicale del mattino con colazione nella rassegna 
+ Colazione al cinema di Anteo\, in programma Fjord. https://www.spaziocinem
+ a.info/milano/eventi-e-rassegne/colazione-al-cinema/at_download/programma
+URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/colazione-al-cin
+ ema/at_download/programma
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-al-cinema-con-te-una-storia@acculturiamoci.it
+DTSTAMP:20261217T075721Z
+DTSTART;TZID=Europe/Rome:20261222T150000
+DTEND;TZID=Europe/Rome:20261222T170000
+SUMMARY:Al cinema con te: Una storia
+LOCATION:Cinema CityLife (piazza Tre Torri)
+DESCRIPTION:Proiezione pomeridiana della rassegna Al cinema con te di Anteo
+ \, pensata per chi ha tempo il martedì: Una storia di A. Foglietta\, poi 
+ tè e biscotti. 4\,50 €. https://www.spaziocinema.info/milano/eventi-e-r
+ assegne/al-cinema-con-te-a-citylife-anteo/at_download/programma
+URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/al-cinema-con-te
+ -a-citylife-anteo/at_download/programma
+CATEGORIES:Cinema
+END:VEVENT
 END:VCALENDAR
