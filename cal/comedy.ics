@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -69,7 +69,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -82,7 +82,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261226T210000
 DTEND;TZID=Europe/Rome:20261226T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -95,7 +95,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:Due cuori in chat\, di Ray Cooney

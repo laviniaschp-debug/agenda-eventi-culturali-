@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-la-musica-dei-cieli-carolina-deslandes-in-acusti@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:La Musica dei Cieli: Carolina Deslandes in acustico
@@ -42,7 +42,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-sa-roc-con-malasartoria-milano@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Sa-Roc con Malasartoria Milano
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -67,7 +67,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -80,7 +80,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-soul-circus-christmas-party@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T220000
 DTEND;TZID=Europe/Rome:20261219T000000
 SUMMARY:Soul Circus Christmas Party
@@ -93,7 +93,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -106,7 +106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-giovanni-lindo-ferretti-percuotendo-in-cadenza@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T143000
 DTEND;TZID=Europe/Rome:20261219T163000
 SUMMARY:Giovanni Lindo Ferretti: Percuotendo\, in cadenza
@@ -120,7 +120,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-the-jazz-room-omaggio-a-marvin-gaye@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:The Jazz Room: omaggio a Marvin Gaye
@@ -135,7 +135,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -147,7 +147,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-milano-oldies-club-con-tiny-t@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T220000
 DTEND;TZID=Europe/Rome:20261220T000000
 SUMMARY:Milano Oldies Club con Tiny T
@@ -160,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-roberto-gatto-4tet-feat-pietro-tonolo-around-mil@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Roberto Gatto 4tet feat. Pietro Tonolo: Around Miles & Trane
@@ -186,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-la-notte-del-gospel-vincent-bohanan-the-victorio@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:La notte del Gospel: Vincent Bohanan & The Victorious Army
@@ -200,7 +200,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-concerto-di-natale-gospel-con-gli-old-spirit-gos@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T204500
 DTEND;TZID=Europe/Rome:20261221T224500
 SUMMARY:Concerto di Natale gospel con gli Old Spirit Gospel Singers
@@ -213,7 +213,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-chicago-blues-night@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Chicago Blues Night
@@ -226,7 +226,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-una-razza-in-estinzione-tributo-a-giorgio-gaber@acculturiamo
  ci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261222T210000
 DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:Una razza in estinzione: tributo a Giorgio Gaber
@@ -238,7 +238,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-black-ball-boogie@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Black Ball Boogie
@@ -250,7 +250,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261226T230000
 DTEND;TZID=Europe/Rome:20261227T010000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -264,7 +264,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261227T223000
 DTEND;TZID=Europe/Rome:20261228T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -277,7 +277,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261228T223000
 DTEND;TZID=Europe/Rome:20261229T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -291,7 +291,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261229T223000
 DTEND;TZID=Europe/Rome:20261230T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -305,7 +305,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261230T223000
 DTEND;TZID=Europe/Rome:20261231T003000
 SUMMARY:Harlem Gospel Choir: Christmas show

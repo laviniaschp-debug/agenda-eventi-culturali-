@@ -25,9 +25,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-17-fjord-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T143000
+DTEND;TZID=Europe/Rome:20261217T163000
+SUMMARY:Fjord al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Cristian Mungiu in italiano\, nel cinema di quartiere c
+ on bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-le-opere-e-i-giorni-voci-e-dialoghi-fra-culture-@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T153000
 DTEND;TZID=Europe/Rome:20261217T173000
 SUMMARY:Le opere e i giorni: voci e dialoghi fra culture\, per la Giornata 
@@ -41,7 +53,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-concerti-del-conservatorio-a-casa-verdi@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T163000
 DTEND;TZID=Europe/Rome:20261217T183000
 SUMMARY:I concerti del Conservatorio a Casa Verdi
@@ -53,9 +65,21 @@ URL:https://www.consmi.it/en/events/settimana/2026-12-14/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T170000
+DTEND;TZID=Europe/Rome:20261217T190000
+SUMMARY:Il Rumore delle Cose Nuove al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Paolo Genovese in italiano\, nel cinema di quartiere co
+ n bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-anti-illuminismo-nella-storia-e-nei-tempi-presen@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T180000
 DTEND;TZID=Europe/Rome:20261217T200000
 SUMMARY:Anti-illuminismo: nella storia e nei tempi presenti
@@ -67,8 +91,35 @@ URL:https://www.casadellacultura.it/casa-della-cultura-calendario.php
 CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-i-swear-e-piu-forte-di-me-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T183000
+DTEND;TZID=Europe/Rome:20261217T203000
+SUMMARY:I Swear – È più forte di me al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Kirk Jones\, film recenti selezionati dalla Fondazione.
+  Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticket
+ ing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T190000
+DTEND;TZID=Europe/Rome:20261217T210000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -83,7 +134,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -97,7 +148,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-in-duomo-con-labarocca-e-la-s@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Concerto di Natale in Duomo con laBarocca e la Schola Cantorum
@@ -112,7 +163,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -126,7 +177,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-la-musica-dei-cieli-carolina-deslandes-in-acusti@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:La Musica dei Cieli: Carolina Deslandes in acustico
@@ -141,7 +192,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-lo-schiaccianoci-di-nureyev-la-prima@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Lo schiaccianoci di Nureyev: la prima
@@ -153,7 +204,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Salām/Shalom. Due padri
@@ -169,7 +220,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T201500
 DTEND;TZID=Europe/Rome:20261217T221500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -185,7 +236,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Bullet Catch
@@ -199,7 +250,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-che-cosa-si-vede-al-buio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Che cosa si vede al buio?
@@ -212,7 +263,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -227,7 +278,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -239,9 +290,37 @@ URL:https://www.mentelocale.it/milano/132940-uno-nessuno-e-centomila.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-camp-miasma-adolescenza-sesso-e-morte-al-cinema-@acculturiam
+ oci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T204500
+DTEND;TZID=Europe/Rome:20261217T224500
+SUMMARY:Camp Miasma: Adolescenza\, sesso e morte al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
+ t
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T210000
+DTEND;TZID=Europe/Rome:20261217T230000
+SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in versione originale sottotitolata\, nel cinema di 
+ quartiere con bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -255,7 +334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -270,7 +349,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-sa-roc-con-malasartoria-milano@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Sa-Roc con Malasartoria Milano
@@ -282,7 +361,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:A che serve il petrolio?\, lettura scenica
@@ -298,7 +377,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -312,7 +391,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Di madre in figlia\, con Concita De Gregorio
@@ -325,7 +404,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:La Medium\, di e con Marta Cuscunà
@@ -339,7 +418,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -350,9 +429,48 @@ URL:https://www.bluenotemilano.com/programma/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T143000
+DTEND;TZID=Europe/Rome:20261218T163000
+SUMMARY:Il Rumore delle Cose Nuove al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Paolo Genovese in italiano\, nel cinema di quartiere co
+ n bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-primetime-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T160000
+DTEND;TZID=Europe/Rome:20261218T180000
+SUMMARY:Primetime al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T163000
+DTEND;TZID=Europe/Rome:20261218T183000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-capitalismo-e-democrazia-ridurre-le-disuguaglian@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T173000
 DTEND;TZID=Europe/Rome:20261218T193000
 SUMMARY:Capitalismo e democrazia: ridurre le disuguaglianze
@@ -364,8 +482,35 @@ URL:https://www.casadellacultura.it/casa-della-cultura-calendario.php
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-lady-bird-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T183000
+DTEND;TZID=Europe/Rome:20261218T203000
+SUMMARY:Lady Bird al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Greta Gerwig\, rassegna Moderni. Biglietti da 4 a 8\,50
+  euro. https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome
+ .aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
+ t
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T190000
+DTEND;TZID=Europe/Rome:20261218T210000
+SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in versione originale sottotitolata\, nel cinema di 
+ quartiere con bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Bullet Catch
@@ -380,7 +525,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T191500
 DTEND;TZID=Europe/Rome:20261218T211500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -396,7 +541,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T193000
 DTEND;TZID=Europe/Rome:20261218T213000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -411,7 +556,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T194500
 DTEND;TZID=Europe/Rome:20261218T214500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -427,7 +572,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -440,7 +585,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -453,7 +598,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-lo-schiaccianoci-di-nureyev@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Lo schiaccianoci di Nureyev
@@ -466,7 +611,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
@@ -482,7 +627,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-moni-ovadia-legge-la-laudato-si@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Moni Ovadia legge la Laudato si'
@@ -497,7 +642,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Salām/Shalom. Due padri
@@ -512,7 +657,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T201500
 DTEND;TZID=Europe/Rome:20261218T221500
 SUMMARY:Chi come me
@@ -526,7 +671,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-che-cosa-si-vede-al-buio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Che cosa si vede al buio?
@@ -539,7 +684,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -553,8 +698,22 @@ URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-the-lighthouse-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T203000
+DTEND;TZID=Europe/Rome:20261218T223000
+SUMMARY:The Lighthouse al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Robert Eggers\, rassegna Replay\, film da rivedere in s
+ ala. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ti
+ cketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -567,7 +726,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -581,7 +740,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -593,8 +752,21 @@ URL:https://www.mentelocale.it/milano/131099-04-forbici-e-follia.htm
 CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-fjord-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T213000
+DTEND;TZID=Europe/Rome:20261218T233000
+SUMMARY:Fjord al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Cristian Mungiu in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-soul-circus-christmas-party@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T220000
 DTEND;TZID=Europe/Rome:20261219T000000
 SUMMARY:Soul Circus Christmas Party
@@ -606,7 +778,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:A che serve il petrolio?\, lettura scenica
@@ -622,7 +794,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -636,7 +808,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Di madre in figlia\, con Concita De Gregorio
@@ -649,7 +821,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:La Medium\, di e con Marta Cuscunà
@@ -663,7 +835,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -675,7 +847,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -687,9 +859,22 @@ URL:https://invitoateatro.elfo.org/list/events
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
+ t
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T143000
+DTEND;TZID=Europe/Rome:20261219T163000
+SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in versione originale sottotitolata\, nel cinema di 
+ quartiere con bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-giovanni-lindo-ferretti-percuotendo-in-cadenza@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T143000
 DTEND;TZID=Europe/Rome:20261219T163000
 SUMMARY:Giovanni Lindo Ferretti: Percuotendo\, in cadenza
@@ -702,8 +887,22 @@ URL:https://www.mentelocale.it/milano/146789-giovanni-lindo-ferretti-concer
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-il-corsetto-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T153000
+DTEND;TZID=Europe/Rome:20261219T173000
+SUMMARY:Il Corsetto al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Louis Clichy\, film recenti selezionati dalla Fondazion
+ e. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/tick
+ eting/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T154500
 DTEND;TZID=Europe/Rome:20261219T174500
 SUMMARY:Chi come me
@@ -718,7 +917,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Cappuccetto Rosso. Nella pancia del Lupo (da 5 anni)
@@ -734,7 +933,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-spirituale-d-avvento-in-san-satiro-ulti@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Concerto spirituale d'Avvento in San Satiro (ultimo della rassegna)
@@ -749,7 +948,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-gran-gala-lyric-pop-natalizio-la-lirica-in-perif@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Gran Galà Lyric-Pop natalizio (La Lirica in Periferia)
@@ -763,7 +962,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-baule-di-natale-3-7-anni@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Il baule di Natale (3-7 anni)
@@ -776,8 +975,34 @@ URL:https://www.mentelocale.it/milano/132354-il-baule-di-natale
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T170000
+DTEND;TZID=Europe/Rome:20261219T190000
+SUMMARY:Il Rumore delle Cose Nuove al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Paolo Genovese in italiano\, nel cinema di quartiere co
+ n bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-club-kid-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T173000
+DTEND;TZID=Europe/Rome:20261219T193000
+SUMMARY:Club Kid al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Jordan Firstman\, film recenti selezionati dalla Fondaz
+ ione. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/t
+ icketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T183000
 DTEND;TZID=Europe/Rome:20261219T203000
 SUMMARY:Salām/Shalom. Due padri
@@ -792,7 +1017,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:Bullet Catch
@@ -805,8 +1030,21 @@ URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-fjord-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T190000
+DTEND;TZID=Europe/Rome:20261219T210000
+SUMMARY:Fjord al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Cristian Mungiu in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-the-jazz-room-omaggio-a-marvin-gaye@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:The Jazz Room: omaggio a Marvin Gaye
@@ -822,7 +1060,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T191500
 DTEND;TZID=Europe/Rome:20261219T211500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -839,7 +1077,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T194500
 DTEND;TZID=Europe/Rome:20261219T214500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -855,7 +1093,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -868,7 +1106,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -881,7 +1119,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-otello-di-giuseppe-verdi@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Otello di Giuseppe Verdi
@@ -892,8 +1130,23 @@ URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-rose-anteprima-con-markus-schleinzer-al-cinema-g@acculturiam
+ oci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T200000
+DTEND;TZID=Europe/Rome:20261219T220000
+SUMMARY:Rose\, anteprima con Markus Schleinzer al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Anteprima del film Rose seguita da un incontro con il regista a
+ ustriaco Markus Schleinzer. https://ticketing.fondazioneprada.org/ticketin
+ g/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -907,7 +1160,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -922,7 +1175,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -935,7 +1188,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -948,7 +1201,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -960,8 +1213,21 @@ URL:https://www.mentelocale.it/milano/131099-04-forbici-e-follia.htm
 CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T213000
+DTEND;TZID=Europe/Rome:20261219T233000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-milano-oldies-club-con-tiny-t@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T220000
 DTEND;TZID=Europe/Rome:20261220T000000
 SUMMARY:Milano Oldies Club con Tiny T
@@ -973,7 +1239,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:A che serve il petrolio?\, lettura scenica
@@ -989,7 +1255,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -1003,7 +1269,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Di madre in figlia\, con Concita De Gregorio
@@ -1017,7 +1283,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:La Medium\, di e con Marta Cuscunà
@@ -1031,7 +1297,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -1043,7 +1309,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -1056,7 +1322,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-colazione-al-cinema-fjord@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T103000
 DTEND;TZID=Europe/Rome:20261220T123000
 SUMMARY:Colazione al cinema: Fjord
@@ -1070,7 +1336,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-music-time-piano-time@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Music Time: Piano Time
@@ -1084,7 +1350,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-signor-nielsen-e-lo-spirito-del-natale@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T113000
 DTEND;TZID=Europe/Rome:20261220T133000
 SUMMARY:Il signor Nielsen e lo spirito del Natale
@@ -1098,8 +1364,21 @@ URL:https://www.mentelocale.it/milano/125809-bm-08-il-signor-nielsen-e-lo-s
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-wild-horse-nine-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T143000
+DTEND;TZID=Europe/Rome:20261220T163000
+SUMMARY:Wild Horse Nine al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Martin McDonagh in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-mimi-teo-e-la-camera-dei-regali@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T150000
 DTEND;TZID=Europe/Rome:20261220T170000
 SUMMARY:Mimì & Teo e... La camera dei regali
@@ -1112,7 +1391,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T154500
 DTEND;TZID=Europe/Rome:20261220T174500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -1129,7 +1408,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -1142,7 +1421,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -1157,7 +1436,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-lo-schiaccianoci-balletto-per-famiglie@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Lo schiaccianoci\, balletto per famiglie
@@ -1173,7 +1452,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
@@ -1188,8 +1467,23 @@ URL:https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-microcosmos-il-popolo-dell-erba-al-cinema-godard@acculturiam
+ oci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Microcosmos – Il popolo dell'erba al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Claude Nuridsany e Marie Pérennou\, rassegna Moderni. 
+ Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketi
+ ng/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Salām/Shalom. Due padri
@@ -1204,7 +1498,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-un-natale-da-favola@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Un Natale da favola
@@ -1218,7 +1512,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Uno\, nessuno e centomila
@@ -1232,7 +1526,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T161500
 DTEND;TZID=Europe/Rome:20261220T181500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -1247,7 +1541,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Bullet Catch
@@ -1261,7 +1555,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -1276,7 +1570,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Cappuccetto Rosso. Nella pancia del Lupo (da 5 anni)
@@ -1291,7 +1585,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-baule-di-natale-3-7-anni@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Il baule di Natale (3-7 anni)
@@ -1305,7 +1599,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Chi come me
@@ -1318,8 +1612,20 @@ URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-dio-ride-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T170000
+DTEND;TZID=Europe/Rome:20261220T190000
+SUMMARY:Dio Ride al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in italiano\, nel cinema di quartiere con bar di via
+  Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Don Chisciotte senza Mancia
@@ -1333,7 +1639,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-reading-party-di-natale-lettura-silenziosa-e-boo@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Reading Party di Natale: lettura silenziosa e BookCrossing
@@ -1350,7 +1656,7 @@ CATEGORIES:Silent reading
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-candlelight-le-colonne-sonore-del-natale@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T173000
 DTEND;TZID=Europe/Rome:20261220T193000
 SUMMARY:Candlelight: le colonne sonore del Natale
@@ -1362,9 +1668,23 @@ URL:https://moveo.telepass.com/concerti-candlelight-milano-dicembre-2026/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-odissea-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T174500
+DTEND;TZID=Europe/Rome:20261220T194500
+SUMMARY:Odissea al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -1376,8 +1696,21 @@ URL:https://www.mentelocale.it/milano/131099-04-forbici-e-follia.htm
 CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T190000
+DTEND;TZID=Europe/Rome:20261220T210000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-del-conservatorio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale del Conservatorio
@@ -1390,7 +1723,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-diretto-da-myung-whun-chung@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale diretto da Myung-Whun Chung
@@ -1402,8 +1735,36 @@ URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
+ t
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T210000
+DTEND;TZID=Europe/Rome:20261220T230000
+SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in versione originale sottotitolata\, nel cinema di 
+ quartiere con bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-lost-in-translation-l-amore-tradotto-al-cinema-g@acculturiam
+ oci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T210000
+DTEND;TZID=Europe/Rome:20261220T230000
+SUMMARY:Lost in Translation – L'amore tradotto al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Sofia Coppola\, rassegna Replay\, film da rivedere in s
+ ala. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ti
+ cketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:A che serve il petrolio?\, lettura scenica
@@ -1419,7 +1780,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -1433,7 +1794,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Di madre in figlia\, con Concita De Gregorio
@@ -1447,7 +1808,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:La Medium\, di e con Marta Cuscunà
@@ -1461,7 +1822,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-roberto-gatto-4tet-feat-pietro-tonolo-around-mil@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Roberto Gatto 4tet feat. Pietro Tonolo: Around Miles & Trane
@@ -1473,7 +1834,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -1485,9 +1846,33 @@ URL:https://invitoateatro.elfo.org/list/events
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-21-dio-ride-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261221T143000
+DTEND;TZID=Europe/Rome:20261221T163000
+SUMMARY:Dio Ride al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in italiano\, nel cinema di quartiere con bar di via
+  Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261221T163000
+DTEND;TZID=Europe/Rome:20261221T183000
+SUMMARY:Il Rumore delle Cose Nuove al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Paolo Genovese in italiano\, nel cinema di quartiere co
+ n bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-aventino-storia-di-un-opposizione-al-regime@acculturiamoci.i
  t
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T180000
 DTEND;TZID=Europe/Rome:20261221T200000
 SUMMARY:Aventino: storia di un'opposizione al regime
@@ -1499,8 +1884,21 @@ URL:https://www.casadellacultura.it/casa-della-cultura-calendario.php
 CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-21-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261221T183000
+DTEND;TZID=Europe/Rome:20261221T203000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-canto-di-natale-con-arianna-scommegna@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T200000
 DTEND;TZID=Europe/Rome:20261221T220000
 SUMMARY:Canto di Natale\, con Arianna Scommegna
@@ -1513,7 +1911,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-la-notte-del-gospel-vincent-bohanan-the-victorio@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:La notte del Gospel: Vincent Bohanan & The Victorious Army
@@ -1527,7 +1925,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-radio-classica-concerto-di-natale-con-il-trio-du@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:Radio Classica: concerto di Natale con il Trio Duettango
@@ -1541,7 +1939,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-the-medium-opera-da-camera-di-gian-carlo-menotti@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:The Medium\, opera da camera di Gian Carlo Menotti
@@ -1555,7 +1953,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-concerto-di-natale-gospel-con-gli-old-spirit-gos@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T204500
 DTEND;TZID=Europe/Rome:20261221T224500
 SUMMARY:Concerto di Natale gospel con gli Old Spirit Gospel Singers
@@ -1569,7 +1967,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-serate-musicali-concerto-di-natale-dell-ensemble@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T204500
 DTEND;TZID=Europe/Rome:20261221T224500
 SUMMARY:Serate Musicali: concerto di Natale dell'Ensemble Felice De Giardin
@@ -1583,7 +1981,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-chicago-blues-night@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Chicago Blues Night
@@ -1594,8 +1992,20 @@ URL:https://www.bluenotemilano.com/programma/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-lei-che-brilla-nella-battaglia-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261222T143000
+DTEND;TZID=Europe/Rome:20261222T163000
+SUMMARY:Lei che Brilla nella Battaglia al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Joséphine Japy in italiano\, nel cinema di quartiere c
+ on bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-al-cinema-con-te-una-storia@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261222T150000
 DTEND;TZID=Europe/Rome:20261222T170000
 SUMMARY:Al cinema con te: Una storia
@@ -1609,9 +2019,34 @@ URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/al-cinema-con-te
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-fjord-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261222T163000
+DTEND;TZID=Europe/Rome:20261222T183000
+SUMMARY:Fjord al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Cristian Mungiu in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261222T170000
+DTEND;TZID=Europe/Rome:20261222T190000
+SUMMARY:Il Rumore delle Cose Nuove al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Paolo Genovese in italiano\, nel cinema di quartiere co
+ n bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-le-voci-della-pietra-servillo-nelle-chiese-di-lo@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261222T193000
 DTEND;TZID=Europe/Rome:20261222T213000
 SUMMARY:Le voci della pietra. Servillo nelle chiese di Lombardia
@@ -1624,7 +2059,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-otello-di-giuseppe-verdi@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261222T200000
 DTEND;TZID=Europe/Rome:20261222T220000
 SUMMARY:Otello di Giuseppe Verdi
@@ -1636,7 +2071,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-la-storia-di-natale-con-maria-paiato@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:La storia di Natale\, con Maria Paiato
@@ -1650,7 +2085,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-milano-arte-musica-sacrae-cantiones-a-roma-con-c@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Milano Arte Musica: Sacrae Cantiones a Roma con Concerto Romano
@@ -1664,9 +2099,22 @@ URL:https://www.mentelocale.it/milano/146893-concerto-natale-sacrae-cantion
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261222T210000
+DTEND;TZID=Europe/Rome:20261222T230000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-una-razza-in-estinzione-tributo-a-giorgio-gaber@acculturiamo
  ci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261222T210000
 DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:Una razza in estinzione: tributo a Giorgio Gaber
@@ -1678,7 +2126,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-black-ball-boogie@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Black Ball Boogie
@@ -1691,7 +2139,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-risate-senza-tempo-stanlio-e-olio-cineconcerto@acculturiamoc
  i.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261223T100000
 DTEND;TZID=Europe/Rome:20261223T120000
 SUMMARY:Risate senza tempo: Stanlio e Olio\, cineconcerto
@@ -1704,8 +2152,34 @@ URL:https://www.mentelocale.it/milano/136702-risate-senza-tempo-stanlio-oli
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
+ t
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261223T143000
+DTEND;TZID=Europe/Rome:20261223T163000
+SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in italiano\, nel cinema di quartiere con bar di via
+  Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-lei-che-brilla-nella-battaglia-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261223T170000
+DTEND;TZID=Europe/Rome:20261223T190000
+SUMMARY:Lei che Brilla nella Battaglia al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Joséphine Japy in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-i-concerti-del-conservatorio-al-planetario@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261223T173000
 DTEND;TZID=Europe/Rome:20261223T193000
 SUMMARY:I concerti del Conservatorio al Planetario
@@ -1716,8 +2190,21 @@ URL:https://www.consmi.it/en/events/settimana/2026-12-21/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261223T190000
+DTEND;TZID=Europe/Rome:20261223T210000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-lo-schiaccianoci-di-nureyev@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261223T200000
 DTEND;TZID=Europe/Rome:20261223T220000
 SUMMARY:Lo schiaccianoci di Nureyev
@@ -1729,7 +2216,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261223T210000
 DTEND;TZID=Europe/Rome:20261223T230000
 SUMMARY:A Christmas Carol\, il musical
@@ -1740,8 +2227,21 @@ URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-fjord-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261223T210000
+DTEND;TZID=Europe/Rome:20261223T230000
+SUMMARY:Fjord al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Cristian Mungiu in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Peter Pan\, il musical
@@ -1755,7 +2255,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261224T170000
 DTEND;TZID=Europe/Rome:20261224T190000
 SUMMARY:A Christmas Carol\, il musical
@@ -1766,8 +2266,22 @@ URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-tempi-moderni-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261226T160000
+DTEND;TZID=Europe/Rome:20261226T180000
+SUMMARY:Tempi moderni al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Charlie Chaplin\, rassegna Classici. Biglietti da 4 a 8
+ \,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIPublic/Cinema
+ Home.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261226T170000
 DTEND;TZID=Europe/Rome:20261226T190000
 SUMMARY:A Christmas Carol\, il musical
@@ -1779,9 +2293,37 @@ URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-la-gradiva-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261226T174500
+DTEND;TZID=Europe/Rome:20261226T194500
+SUMMARY:La Gradiva al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-drive-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261226T203000
+DTEND;TZID=Europe/Rome:20261226T223000
+SUMMARY:Drive al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Nicolas Winding Refn\, rassegna Replay\, film da rivede
+ re in sala. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada
+ .org/ticketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-a-christmas-carol-il-musical-replica-serale@acculturiamoci.i
  t
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261226T210000
 DTEND;TZID=Europe/Rome:20261226T230000
 SUMMARY:A Christmas Carol\, il musical (replica serale)
@@ -1794,7 +2336,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261226T210000
 DTEND;TZID=Europe/Rome:20261226T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -1807,7 +2349,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261226T230000
 DTEND;TZID=Europe/Rome:20261227T010000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -1821,7 +2363,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261227T150000
 DTEND;TZID=Europe/Rome:20261227T170000
 SUMMARY:A Christmas Carol\, il musical
@@ -1833,8 +2375,23 @@ URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-il-corsetto-versione-italiana-al-cinema-godard@acculturiamoc
+ i.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261227T160000
+DTEND;TZID=Europe/Rome:20261227T180000
+SUMMARY:Il Corsetto (versione italiana) al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Louis Clichy\, film recenti selezionati dalla Fondazion
+ e. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/tick
+ eting/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-qualcuno-ha-visto-babbo-natale@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Qualcuno ha visto Babbo Natale?
@@ -1849,7 +2406,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-a-christmas-carol-il-musical-replica-serale@acculturiamoci.i
  t
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:A Christmas Carol\, il musical (replica serale)
@@ -1863,7 +2420,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -1875,8 +2432,21 @@ URL:https://www.mentelocale.it/milano/131098-05-due-cuori-in-chat.htm
 CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-i-diavoli-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261227T180000
+DTEND;TZID=Europe/Rome:20261227T200000
+SUMMARY:I Diavoli al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Classici. Biglietti da 4 a 8\,50 euro. ht
+ tps://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-candlelight-queen-vs-abba@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261227T200000
 DTEND;TZID=Europe/Rome:20261227T220000
 SUMMARY:Candlelight: Queen vs ABBA
@@ -1889,8 +2459,22 @@ URL:https://moveo.telepass.com/concerti-candlelight-milano-dicembre-2026/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-se-mi-lasci-ti-cancello-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261227T203000
+DTEND;TZID=Europe/Rome:20261227T223000
+SUMMARY:Se mi lasci ti cancello al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Michel Gondry\, rassegna Replay\, film da rivedere in s
+ ala. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ti
+ cketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261227T223000
 DTEND;TZID=Europe/Rome:20261228T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -1904,7 +2488,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
@@ -1917,8 +2501,51 @@ URL:https://www.piccoloteatro.org/en/node/198984
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-minotaur-nel-labirinto-del-potere-al-cinema-goda@acculturiam
+ oci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261228T160000
+DTEND;TZID=Europe/Rome:20261228T180000
+SUMMARY:Minotaur – Nel labirinto del potere al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-a-new-dawn-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261228T184500
+DTEND;TZID=Europe/Rome:20261228T204500
+SUMMARY:A New Dawn al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-digger-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261228T203000
+DTEND;TZID=Europe/Rome:20261228T223000
+SUMMARY:Digger al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-28-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261228T223000
 DTEND;TZID=Europe/Rome:20261229T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -1933,7 +2560,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T220000
 SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil
@@ -1950,7 +2577,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-tape-di-stephen-belber@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261229T203000
 DTEND;TZID=Europe/Rome:20261229T223000
 SUMMARY:Tape\, di Stephen Belber
@@ -1966,7 +2593,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261229T210000
 DTEND;TZID=Europe/Rome:20261229T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -1981,7 +2608,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261229T223000
 DTEND;TZID=Europe/Rome:20261230T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -1996,7 +2623,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
@@ -2010,7 +2637,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:La noce d'Alfonse\, Cirque Alfonse
@@ -2023,7 +2650,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -2035,8 +2662,35 @@ URL:https://invitoateatro.elfo.org/list/events
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-l-estranea-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261230T160000
+DTEND;TZID=Europe/Rome:20261230T180000
+SUMMARY:L'estranea al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-josephine-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261230T181500
+DTEND;TZID=Europe/Rome:20261230T201500
+SUMMARY:Josephine al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Classici. Biglietti da 4 a 8\,50 euro. ht
+ tps://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-30-tape-di-stephen-belber@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261230T193000
 DTEND;TZID=Europe/Rome:20261230T213000
 SUMMARY:Tape\, di Stephen Belber
@@ -2053,7 +2707,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261230T200000
 DTEND;TZID=Europe/Rome:20261230T220000
 SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil
@@ -2069,8 +2723,23 @@ URL:https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-the-debut-la-grande-occasione-al-cinema-godard@acculturiamoc
+ i.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261230T203000
+DTEND;TZID=Europe/Rome:20261230T223000
+SUMMARY:The Debut – La grande occasione al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Jesse Eisenberg\, film recenti selezionati dalla Fondaz
+ ione. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/t
+ icketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-30-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261230T210000
 DTEND;TZID=Europe/Rome:20261230T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -2085,7 +2754,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261230T223000
 DTEND;TZID=Europe/Rome:20261231T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -2100,7 +2769,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
@@ -2114,7 +2783,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:La noce d'Alfonse\, Cirque Alfonse
@@ -2127,7 +2796,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Un marito ideale\, di Oscar Wilde

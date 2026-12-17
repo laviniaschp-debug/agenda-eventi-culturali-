@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-pintology-la-scienza-si-fa-bella@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:Pintology: La scienza si fa bella
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-l-ultima-lepre-presentazione-del-libro-di-luca-g@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:L'ultima lepre: presentazione del libro di Luca Giordano

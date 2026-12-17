@@ -25,8 +25,274 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-17-fjord-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T143000
+DTEND;TZID=Europe/Rome:20261217T163000
+SUMMARY:Fjord al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Cristian Mungiu in italiano\, nel cinema di quartiere c
+ on bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T170000
+DTEND;TZID=Europe/Rome:20261217T190000
+SUMMARY:Il Rumore delle Cose Nuove al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Paolo Genovese in italiano\, nel cinema di quartiere co
+ n bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-i-swear-e-piu-forte-di-me-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T183000
+DTEND;TZID=Europe/Rome:20261217T203000
+SUMMARY:I Swear – È più forte di me al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Kirk Jones\, film recenti selezionati dalla Fondazione.
+  Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticket
+ ing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T190000
+DTEND;TZID=Europe/Rome:20261217T210000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-camp-miasma-adolescenza-sesso-e-morte-al-cinema-@acculturiam
+ oci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T204500
+DTEND;TZID=Europe/Rome:20261217T224500
+SUMMARY:Camp Miasma: Adolescenza\, sesso e morte al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
+ t
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261217T210000
+DTEND;TZID=Europe/Rome:20261217T230000
+SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in versione originale sottotitolata\, nel cinema di 
+ quartiere con bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T143000
+DTEND;TZID=Europe/Rome:20261218T163000
+SUMMARY:Il Rumore delle Cose Nuove al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Paolo Genovese in italiano\, nel cinema di quartiere co
+ n bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-primetime-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T160000
+DTEND;TZID=Europe/Rome:20261218T180000
+SUMMARY:Primetime al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T163000
+DTEND;TZID=Europe/Rome:20261218T183000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-lady-bird-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T183000
+DTEND;TZID=Europe/Rome:20261218T203000
+SUMMARY:Lady Bird al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Greta Gerwig\, rassegna Moderni. Biglietti da 4 a 8\,50
+  euro. https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome
+ .aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
+ t
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T190000
+DTEND;TZID=Europe/Rome:20261218T210000
+SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in versione originale sottotitolata\, nel cinema di 
+ quartiere con bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-the-lighthouse-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T203000
+DTEND;TZID=Europe/Rome:20261218T223000
+SUMMARY:The Lighthouse al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Robert Eggers\, rassegna Replay\, film da rivedere in s
+ ala. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ti
+ cketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-fjord-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261218T213000
+DTEND;TZID=Europe/Rome:20261218T233000
+SUMMARY:Fjord al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Cristian Mungiu in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
+ t
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T143000
+DTEND;TZID=Europe/Rome:20261219T163000
+SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in versione originale sottotitolata\, nel cinema di 
+ quartiere con bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-il-corsetto-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T153000
+DTEND;TZID=Europe/Rome:20261219T173000
+SUMMARY:Il Corsetto al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Louis Clichy\, film recenti selezionati dalla Fondazion
+ e. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/tick
+ eting/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T170000
+DTEND;TZID=Europe/Rome:20261219T190000
+SUMMARY:Il Rumore delle Cose Nuove al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Paolo Genovese in italiano\, nel cinema di quartiere co
+ n bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-club-kid-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T173000
+DTEND;TZID=Europe/Rome:20261219T193000
+SUMMARY:Club Kid al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Jordan Firstman\, film recenti selezionati dalla Fondaz
+ ione. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/t
+ icketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-fjord-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T190000
+DTEND;TZID=Europe/Rome:20261219T210000
+SUMMARY:Fjord al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Cristian Mungiu in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-rose-anteprima-con-markus-schleinzer-al-cinema-g@acculturiam
+ oci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T200000
+DTEND;TZID=Europe/Rome:20261219T220000
+SUMMARY:Rose\, anteprima con Markus Schleinzer al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Anteprima del film Rose seguita da un incontro con il regista a
+ ustriaco Markus Schleinzer. https://ticketing.fondazioneprada.org/ticketin
+ g/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261219T213000
+DTEND;TZID=Europe/Rome:20261219T233000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-colazione-al-cinema-fjord@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261220T103000
 DTEND;TZID=Europe/Rome:20261220T123000
 SUMMARY:Colazione al cinema: Fjord
@@ -39,8 +305,152 @@ URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/colazione-al-cin
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-wild-horse-nine-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T143000
+DTEND;TZID=Europe/Rome:20261220T163000
+SUMMARY:Wild Horse Nine al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Martin McDonagh in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-microcosmos-il-popolo-dell-erba-al-cinema-godard@acculturiam
+ oci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Microcosmos – Il popolo dell'erba al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Claude Nuridsany e Marie Pérennou\, rassegna Moderni. 
+ Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketi
+ ng/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-dio-ride-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T170000
+DTEND;TZID=Europe/Rome:20261220T190000
+SUMMARY:Dio Ride al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in italiano\, nel cinema di quartiere con bar di via
+  Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-odissea-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T174500
+DTEND;TZID=Europe/Rome:20261220T194500
+SUMMARY:Odissea al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T190000
+DTEND;TZID=Europe/Rome:20261220T210000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
+ t
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T210000
+DTEND;TZID=Europe/Rome:20261220T230000
+SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in versione originale sottotitolata\, nel cinema di 
+ quartiere con bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-lost-in-translation-l-amore-tradotto-al-cinema-g@acculturiam
+ oci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261220T210000
+DTEND;TZID=Europe/Rome:20261220T230000
+SUMMARY:Lost in Translation – L'amore tradotto al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Sofia Coppola\, rassegna Replay\, film da rivedere in s
+ ala. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ti
+ cketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-dio-ride-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261221T143000
+DTEND;TZID=Europe/Rome:20261221T163000
+SUMMARY:Dio Ride al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in italiano\, nel cinema di quartiere con bar di via
+  Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261221T163000
+DTEND;TZID=Europe/Rome:20261221T183000
+SUMMARY:Il Rumore delle Cose Nuove al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Paolo Genovese in italiano\, nel cinema di quartiere co
+ n bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261221T183000
+DTEND;TZID=Europe/Rome:20261221T203000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-lei-che-brilla-nella-battaglia-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261222T143000
+DTEND;TZID=Europe/Rome:20261222T163000
+SUMMARY:Lei che Brilla nella Battaglia al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Joséphine Japy in italiano\, nel cinema di quartiere c
+ on bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-al-cinema-con-te-una-storia@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261222T150000
 DTEND;TZID=Europe/Rome:20261222T170000
 SUMMARY:Al cinema con te: Una storia
@@ -51,6 +461,265 @@ DESCRIPTION:Proiezione pomeridiana della rassegna Al cinema con te di Anteo
  assegne/al-cinema-con-te-a-citylife-anteo/at_download/programma
 URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/al-cinema-con-te
  -a-citylife-anteo/at_download/programma
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-fjord-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261222T163000
+DTEND;TZID=Europe/Rome:20261222T183000
+SUMMARY:Fjord al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Cristian Mungiu in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261222T170000
+DTEND;TZID=Europe/Rome:20261222T190000
+SUMMARY:Il Rumore delle Cose Nuove al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Paolo Genovese in italiano\, nel cinema di quartiere co
+ n bar di via Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261222T210000
+DTEND;TZID=Europe/Rome:20261222T230000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
+ t
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261223T143000
+DTEND;TZID=Europe/Rome:20261223T163000
+SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Proiezione in italiano\, nel cinema di quartiere con bar di via
+  Seneca. https://www.ilcinemino.it/programmazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-lei-che-brilla-nella-battaglia-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261223T170000
+DTEND;TZID=Europe/Rome:20261223T190000
+SUMMARY:Lei che Brilla nella Battaglia al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Joséphine Japy in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261223T190000
+DTEND;TZID=Europe/Rome:20261223T210000
+SUMMARY:I Swear - È più forte di me al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Kirk Jones in versione originale sottotitolata\, nel ci
+ nema di quartiere con bar di via Seneca. https://www.ilcinemino.it/program
+ mazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-fjord-al-cinemino@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261223T210000
+DTEND;TZID=Europe/Rome:20261223T230000
+SUMMARY:Fjord al Cinemino
+LOCATION:Il Cinemino (via Seneca 6)
+DESCRIPTION:Film di Cristian Mungiu in versione originale sottotitolata\, n
+ el cinema di quartiere con bar di via Seneca. https://www.ilcinemino.it/pr
+ ogrammazione/
+URL:https://www.ilcinemino.it/programmazione/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-tempi-moderni-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261226T160000
+DTEND;TZID=Europe/Rome:20261226T180000
+SUMMARY:Tempi moderni al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Charlie Chaplin\, rassegna Classici. Biglietti da 4 a 8
+ \,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIPublic/Cinema
+ Home.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-la-gradiva-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261226T174500
+DTEND;TZID=Europe/Rome:20261226T194500
+SUMMARY:La Gradiva al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-drive-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261226T203000
+DTEND;TZID=Europe/Rome:20261226T223000
+SUMMARY:Drive al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Nicolas Winding Refn\, rassegna Replay\, film da rivede
+ re in sala. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada
+ .org/ticketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-il-corsetto-versione-italiana-al-cinema-godard@acculturiamoc
+ i.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261227T160000
+DTEND;TZID=Europe/Rome:20261227T180000
+SUMMARY:Il Corsetto (versione italiana) al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Louis Clichy\, film recenti selezionati dalla Fondazion
+ e. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/tick
+ eting/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-i-diavoli-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261227T180000
+DTEND;TZID=Europe/Rome:20261227T200000
+SUMMARY:I Diavoli al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Classici. Biglietti da 4 a 8\,50 euro. ht
+ tps://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-se-mi-lasci-ti-cancello-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261227T203000
+DTEND;TZID=Europe/Rome:20261227T223000
+SUMMARY:Se mi lasci ti cancello al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Michel Gondry\, rassegna Replay\, film da rivedere in s
+ ala. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ti
+ cketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-minotaur-nel-labirinto-del-potere-al-cinema-goda@acculturiam
+ oci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261228T160000
+DTEND;TZID=Europe/Rome:20261228T180000
+SUMMARY:Minotaur – Nel labirinto del potere al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-a-new-dawn-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261228T184500
+DTEND;TZID=Europe/Rome:20261228T204500
+SUMMARY:A New Dawn al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-digger-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261228T203000
+DTEND;TZID=Europe/Rome:20261228T223000
+SUMMARY:Digger al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-l-estranea-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261230T160000
+DTEND;TZID=Europe/Rome:20261230T180000
+SUMMARY:L'estranea al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Replay\, film da rivedere in sala. Biglie
+ tti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/ticketing/UIP
+ ublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-josephine-al-cinema-godard@acculturiamoci.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261230T181500
+DTEND;TZID=Europe/Rome:20261230T201500
+SUMMARY:Josephine al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Proiezione\, rassegna Classici. Biglietti da 4 a 8\,50 euro. ht
+ tps://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-the-debut-la-grande-occasione-al-cinema-godard@acculturiamoc
+ i.it
+DTSTAMP:20261217T094723Z
+DTSTART;TZID=Europe/Rome:20261230T203000
+DTEND;TZID=Europe/Rome:20261230T223000
+SUMMARY:The Debut – La grande occasione al Cinema Godard
+LOCATION:Cinema Godard\, Fondazione Prada (largo Isarco 2)
+DESCRIPTION:Film di Jesse Eisenberg\, film recenti selezionati dalla Fondaz
+ ione. Biglietti da 4 a 8\,50 euro. https://ticketing.fondazioneprada.org/t
+ icketing/UIPublic/CinemaHome.aspx
+URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
+ x
 CATEGORIES:Cinema
 END:VEVENT
 END:VCALENDAR

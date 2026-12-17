@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-18-neri-marcore-gaber-mi-fa-male-il-mondo@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Neri Marcorè: Gaber\, mi fa male il mondo
@@ -39,7 +39,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-stefano-bollani-piano-solo@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Stefano Bollani: Piano solo
@@ -53,7 +53,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-rosencrantz-e-guildenstern-sono-morti@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T193000
 DTEND;TZID=Europe/Rome:20261221T213000
 SUMMARY:Rosencrantz e Guildenstern sono morti
@@ -70,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-concerto-di-natale-fabio-luisi-dirige-la-nona-di@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Concerto di Natale: Fabio Luisi dirige la Nona di Beethoven
@@ -86,7 +86,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-pacifico-diario-sentimentale-di-una-donna-libera@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Pacifico: Diario sentimentale di una donna libera. Omaggio a Ornell
@@ -102,7 +102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-arturo-brachetti-solo-the-legend-of-quick-change@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261226T170000
 DTEND;TZID=Europe/Rome:20261226T190000
 SUMMARY:Arturo Brachetti: Solo\, The Legend of Quick-Change
@@ -117,7 +117,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-nel-blu-di-e-con-mario-perrotta@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261226T193000
 DTEND;TZID=Europe/Rome:20261226T213000
 SUMMARY:Nel blu\, di e con Mario Perrotta

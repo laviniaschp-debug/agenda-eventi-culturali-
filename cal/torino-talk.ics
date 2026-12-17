@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-incontro-con-katja-petrowskaja@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261217T180000
 DTEND;TZID=Europe/Rome:20261217T200000
 SUMMARY:Incontro con Katja Petrowskaja
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-i-giornali-spiegati-bene-la-rassegna-stampa-del-@acculturiam
  oci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261219T110000
 DTEND;TZID=Europe/Rome:20261219T130000
 SUMMARY:I giornali\, spiegati bene: la rassegna stampa del Post
@@ -53,7 +53,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-wikicampus-talkin-bout-my-generation-media@acculturiamoci.it
-DTSTAMP:20261217T075721Z
+DTSTAMP:20261217T094723Z
 DTSTART;TZID=Europe/Rome:20261221T170000
 DTEND;TZID=Europe/Rome:20261221T190000
 SUMMARY:Wikicampus. Talkin' 'bout My Generation: Media

@@ -1,5 +1,11 @@
 [
  {
+  "match": "Cinemino",
+  "lat": 45.4553,
+  "lng": 9.2122,
+  "zona": "Porta Romana · Vittoria"
+ },
+ {
   "match": "Casa Cardinale Ildefonso Schuster",
   "lat": 45.4598,
   "lng": 9.1938,
