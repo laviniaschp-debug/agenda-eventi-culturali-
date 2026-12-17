@@ -25,76 +25,19 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-24-un-americano-a-teheran@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261124T170000
-DTEND;TZID=Europe/Rome:20261124T190000
-SUMMARY:Un americano a Teheran
-LOCATION:Centro Studi Americani (via Michelangelo Caetani 32)
-DESCRIPTION:Presentazione del libro di Stefano Cacciaguerra Ranghieri con l
- 'ambasciatore Maurizio Serra e lo storico Gerardo Nicolosi. https://centro
- studiamericani.org/event/un-americano-a-tehran/
-URL:https://centrostudiamericani.org/event/un-americano-a-tehran/
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-il-campidoglio-si-illumina-con-il-1522@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T173000
-DTEND;TZID=Europe/Rome:20261125T193000
-SUMMARY:Il Campidoglio si illumina con il 1522
-LOCATION:Campidoglio\, piazza del Campidoglio
-DESCRIPTION:Passarci stasera e fotografarlo: un modo semplice per far girar
- e il numero. Per la Giornata contro la violenza sulle donne\, dalle 17:30 
- alle 23 la facciata del Campidoglio mostra il 1522\, il numero antiviolenz
- a gratuito e attivo 24 ore su 24. https://www.ilfaroonline.it/2026/11/23/2
- 5-novembre-a-roma-cosa-fare-e-dove-andare-tutti-gli-eventi-contro-la-viole
- nza-sulle-donne/659839
-URL:https://www.ilfaroonline.it/2026/11/23/25-novembre-a-roma-cosa-fare-e-d
- ove-andare-tutti-gli-eventi-contro-la-violenza-sulle-donne/659839
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-maurizio-massari-i-dieci-anni-che-hanno-sconvolt@acculturiam
+UID:2026-12-15-checks-and-balances-l-equilibrio-dei-poteri-nell@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T183000
-DTEND;TZID=Europe/Rome:20261125T203000
-SUMMARY:Maurizio Massari: I dieci anni che hanno sconvolto il mondo
-LOCATION:Feltrinelli Largo di Torre Argentina
-DESCRIPTION:Presentazione del libro dell'ambasciatore\, in dialogo con Pier
-  Ferdinando Casini. https://www.lafeltrinelli.it/punto-vendita/roma/ms-rom
- a-argentina/555
-URL:https://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-argentina/555
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-luiz-valerio-p-trindade-social-media-odio-online@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261126T183000
-DTEND;TZID=Europe/Rome:20261126T203000
-SUMMARY:Luiz Valério P. Trindade: social media\, odio online ed eredità c
- oloniale
-LOCATION:Libreria Tra le Righe (viale Gorizia 29)
-DESCRIPTION:Incontro su discorsi d'odio in rete e passato coloniale\, per L
- ibridine. https://www.romatoday.it/eventi/libridine-festival-diffuso-libre
- rie-21-29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-automotive-tra-competitivita-e-autodistruzione@acculturiamoc
- i.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261201T170000
-DTEND;TZID=Europe/Rome:20261201T190000
-SUMMARY:Automotive: tra competitività e autodistruzione
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T173000
+DTEND;TZID=Europe/Rome:20261215T193000
+SUMMARY:Checks and Balances: l'equilibrio dei poteri nella democrazia ameri
+ cana
 LOCATION:Centro Studi Americani (via Michelangelo Caetani 32)
-DESCRIPTION:Incontro sul futuro dell'industria dell'auto\, con ASviS. https
- ://centrostudiamericani.org/event/automotive-competitivita/
-URL:https://centrostudiamericani.org/event/automotive-competitivita/
+DESCRIPTION:Incontro sui contrappesi istituzionali negli Stati Uniti\, tema
+  caldo del presente. https://centrostudiamericani.org/event/checks-and-bal
+ ances-equilibrio-dei-poteri-nella-democrazia-americana/
+URL:https://centrostudiamericani.org/event/checks-and-balances-equilibrio-d
+ ei-poteri-nella-democrazia-americana/
 CATEGORIES:Geopolitica
 END:VEVENT
 END:VCALENDAR

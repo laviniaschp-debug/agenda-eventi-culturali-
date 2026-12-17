@@ -25,428 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-25-organum-multiplum-heinali-saienko-e-lindwall-a-s@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T193000
-DTEND;TZID=Europe/Rome:20261125T213000
-SUMMARY:Organum Multiplum: Heinali\, Saienko e Lindwall a Santa Cecilia
-LOCATION:Basilica di Santa Cecilia in Trastevere (piazza di Santa Cecilia 2
- 2)
-DESCRIPTION:Organo antico e musica contemporanea nella rassegna di Villa Lo
- ntana. Gratis con prenotazione. https://www.turismoroma.it/it/node/178678
-URL:https://www.turismoroma.it/it/node/178678
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-sol-gabetta-e-bertrand-chamayou@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T200000
-DTEND;TZID=Europe/Rome:20261125T220000
-SUMMARY:Sol Gabetta e Bertrand Chamayou
-LOCATION:Auditorium Parco della Musica · Sala Sinopoli
-DESCRIPTION:Violoncello e pianoforte per la stagione da camera di Santa Cec
- ilia. https://www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-eugenio-in-via-di-gioia@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Eugenio in Via Di Gioia
-LOCATION:Atlantico (viale dell'Oceano Atlantico 271)
-DESCRIPTION:Concerto della band torinese. https://www.romapop.it/cosa-fare-
- a-roma-questa-settimana-gli-eventi-dal-23-al-29-novembre-2026/
-URL:https://www.romapop.it/cosa-fare-a-roma-questa-settimana-gli-eventi-dal
- -23-al-29-novembre-2026/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-daniel-harding-dirige-brahms-e-strauss@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261126T193000
-DTEND;TZID=Europe/Rome:20261126T213000
-SUMMARY:Daniel Harding dirige Brahms e Strauss
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Stagione sinfonica di Santa Cecilia: Don Juan\, gli Ultimi quat
- tro Lieder e Brahms. https://www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-sotto-le-stelle-del-jazz-the-scoop-jazz-band@acculturiamoci.
- it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T190000
-DTEND;TZID=Europe/Rome:20261127T210000
-SUMMARY:Sotto le stelle del jazz: The Scoop Jazz Band
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:La musica incontra l'arte: concerto jazz al museo. https://www.
- maxxi.art/events/the-scoop-jazz-band/
-URL:https://www.maxxi.art/events/the-scoop-jazz-band/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-daniel-harding-dirige-brahms-e-strauss@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T200000
-DTEND;TZID=Europe/Rome:20261127T220000
-SUMMARY:Daniel Harding dirige Brahms e Strauss
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Stagione sinfonica di Santa Cecilia: Don Juan\, gli Ultimi quat
- tro Lieder e Brahms. https://www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-ditonellapiaga@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Ditonellapiaga
-LOCATION:Atlantico (viale dell'Oceano Atlantico 271)
-DESCRIPTION:Concerto della cantautrice romana. https://www.romapop.it/cosa-
- fare-a-roma-questa-settimana-gli-eventi-dal-23-al-29-novembre-2026/
-URL:https://www.romapop.it/cosa-fare-a-roma-questa-settimana-gli-eventi-dal
- -23-al-29-novembre-2026/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-masterclass-i-segreti-della-tosca@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Masterclass: i segreti della Tosca
-LOCATION:Campidoglio\, Sala della Promoteca
-DESCRIPTION:Una masterclass per scoprire l'opera di Puccini da dentro. http
- s://www.romatoday.it/eventi/
-URL:https://www.romatoday.it/eventi/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-daniel-harding-dirige-brahms-e-strauss@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T180000
-DTEND;TZID=Europe/Rome:20261128T200000
-SUMMARY:Daniel Harding dirige Brahms e Strauss
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Stagione sinfonica di Santa Cecilia: Don Juan\, gli Ultimi quat
- tro Lieder e Brahms. https://www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-buenos-aires-tango-musica-y-danza-en-concierto@acculturiamoc
- i.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T200000
-DTEND;TZID=Europe/Rome:20261128T220000
-SUMMARY:Buenos Aires Tango: música y danza en concierto
-LOCATION:Auditorium Parco della Musica · Sala Sinopoli
-DESCRIPTION:Musica e ballo del tango argentino dal vivo. https://www.audito
- rium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-the-shape-of-sound-liquid-conversation@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:The Shape of Sound: Liquid Conversation
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Installazione sonora del Festival di Nuova Consonanza\, fino al
-  20 dicembre. https://www.mattatoioroma.it/evento/the-shape-of-sound-liqui
- d-conversation
-URL:https://www.mattatoioroma.it/evento/the-shape-of-sound-liquid-conversat
- ion
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-lezione-concerto-erik-bertsch-suona-saariaho-ben@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T173000
-DTEND;TZID=Europe/Rome:20261129T193000
-SUMMARY:Lezione concerto: Erik Bertsch suona Saariaho\, Benjamin e Kurtág
-LOCATION:Accademia Filarmonica Romana (via Flaminia 118)
-DESCRIPTION:Lezione concerto del pianista Erik Bertsch sulla musica d'oggi\
- , nella stagione della Filarmonica Romana. https://www.classicalive.it/it/
- rassegne/accademia-filarmonica-romana/2026-2027
-URL:https://www.classicalive.it/it/rassegne/accademia-filarmonica-romana/20
- 26-2027
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-anohni-wilderness@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T200000
-DTEND;TZID=Europe/Rome:20261129T220000
-SUMMARY:ANOHNI: Wilderness
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Una delle voci più emozionanti della musica di oggi\, in una s
- ala da brividi. La cantautrice dal vivo con il suo nuovo progetto. https:/
- /www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-dente-e-guido-catalano@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261130T200000
-DTEND;TZID=Europe/Rome:20261130T220000
-SUMMARY:Dente e Guido Catalano
-LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna (viale de Co
- ubertin 30)
-DESCRIPTION:Il cantautore e il poeta torinese insieme sul palco tra canzoni
-  e versi d'amore ironici. https://www.auditorium.com/it/event/dente-guido-
- catalano/
-URL:https://www.auditorium.com/it/event/dente-guido-catalano/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-love-cello-duet-chopin-e-beethoven-a-piazza-navo@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261201T174500
-DTEND;TZID=Europe/Rome:20261201T194500
-SUMMARY:Love Cello Duet: Chopin e Beethoven a piazza Navona
-LOCATION:Sant'Agnese in Agone\, Sacrestia del Borromini (piazza Navona)
-DESCRIPTION:Violoncello e pianoforte con Marco Algenti e Lisa Francese nell
- a sacrestia barocca del Borromini. Un'ora\, da circa 23 euro. https://www.
- classictic.com/it/city/roma-t14/concierti-a-roma-a-dicembre/
-URL:https://www.classictic.com/it/city/roma-t14/concierti-a-roma-a-dicembre
- /
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-miles-davis-100-l-arte-del-cambiamento@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261201T203000
-DTEND;TZID=Europe/Rome:20261201T223000
-SUMMARY:Miles Davis 100: l'arte del cambiamento
-LOCATION:Aula Magna della Sapienza (piazzale Aldo Moro 5)
-DESCRIPTION:Concerto straordinario della IUC per il centenario di Miles Dav
- is\, l'uomo che ha cambiato il jazz almeno tre volte. Dalle 16 mostra foto
- grafica dedicata. https://turismoroma.it/it/eventi/miles-davis-100-larte-d
- el-cambiamento
-URL:https://turismoroma.it/it/eventi/miles-davis-100-larte-del-cambiamento
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-steve-reich-al-pantheon-organum-multiplum@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261201T210000
-DTEND;TZID=Europe/Rome:20261201T230000
-SUMMARY:Steve Reich al Pantheon (Organum Multiplum)
-LOCATION:Pantheon · Basilica di Santa Maria ad Martyres (piazza della Roto
- nda)
-DESCRIPTION:Il capitolo finale di Organum Multiplum porta la musica di Stev
- e Reich sotto la cupola del Pantheon. Gratis con prenotazione: i posti fin
- iscono in fretta. https://www.turismoroma.it/de/node/179515
-URL:https://www.turismoroma.it/de/node/179515
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-capriccio-italiano-festival-pianoforte-nella-sac@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T174500
-DTEND;TZID=Europe/Rome:20261203T194500
-SUMMARY:Capriccio Italiano Festival: pianoforte nella Sacrestia del Borromi
- ni
-LOCATION:Sant'Agnese in Agone\, Sacrestia del Borromini (piazza Navona)
-DESCRIPTION:Beethoven\, Schubert\, Liszt e Chopin in un recital per pianofo
- rte di un'ora\, a due passi da piazza Navona. https://www.eventbrite.it/e/
- piano-concert-in-borrominis-sacristy-piazza-navona-rome-tickets-2004435703
- 146
-URL:https://www.eventbrite.it/e/piano-concert-in-borrominis-sacristy-piazza
- -navona-rome-tickets-2004435703146
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-nuova-consonanza-philippe-manoury@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T200000
-DTEND;TZID=Europe/Rome:20261205T220000
-SUMMARY:Nuova Consonanza: Philippe Manoury
-LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna (viale de Co
- ubertin 30)
-DESCRIPTION:Il Festival di Nuova Consonanza dedica una serata al compositor
- e francese\, tra i protagonisti della musica elettroacustica. https://www.
- auditorium.com/it/event/festival-di-nuova-consonanza-philippe-manoury/
-URL:https://www.auditorium.com/it/event/festival-di-nuova-consonanza-philip
- pe-manoury/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-joss-stone-merry-christmas-love@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T203000
-DTEND;TZID=Europe/Rome:20261205T223000
-SUMMARY:Joss Stone: Merry Christmas\, Love
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coub
- ertin 30)
-DESCRIPTION:La voce soul britannica con orchestra sinfonica dal vivo in un 
- programma natalizio. https://www.auditorium.com/it/event/joss-stone-merry-
- christmas-love-with-live-symphony-orchestra/
-URL:https://www.auditorium.com/it/event/joss-stone-merry-christmas-love-wit
- h-live-symphony-orchestra/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-patti-smith-words-and-music-where-francis-walked@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261206T200000
-DTEND;TZID=Europe/Rome:20261206T220000
-SUMMARY:Patti Smith: Words and Music Where Francis Walked
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coub
- ertin 30)
-DESCRIPTION:Per chi cerca ancora qualcosa di sacro nelle parole di una rock
- er. Parole e musica di Patti Smith sulle tracce di san Francesco: reading 
- e canzoni. https://www.auditorium.com/it/event/patti-smith-words-and-music
- -where-francis-walked/
-URL:https://www.auditorium.com/it/event/patti-smith-words-and-music-where-f
- rancis-walked/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-jordi-savall-magnificat-e-gloria-di-vivaldi@acculturiamoci.i
+UID:2026-12-16-salvatore-di-gesualdo-la-fisarmonica-nobile@acculturiamoci.i
  t
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T200000
-DTEND;TZID=Europe/Rome:20261209T220000
-SUMMARY:Jordi Savall: Magnificat e Gloria di Vivaldi
-LOCATION:Auditorium Parco della Musica · Sala Sinopoli (viale de Coubertin
-  30)
-DESCRIPTION:La Capella Reial de Catalunya e Les Musiciennes du Concert des 
- Nations diretti da Savall\, stagione da camera di Santa Cecilia. https://s
- antacecilia.it/wp-content/uploads/2026/03/Camera_26_27.pdf
-URL:https://santacecilia.it/wp-content/uploads/2026/03/Camera_26_27.pdf
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-jordi-savall-vivaldi@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T200000
-DTEND;TZID=Europe/Rome:20261209T220000
-SUMMARY:Jordi Savall: Vivaldi
-LOCATION:Auditorium Parco della Musica · Sala Sinopoli
-DESCRIPTION:Il maestro catalano della musica antica dirige una serata dedic
- ata a Vivaldi\, per l'Accademia di Santa Cecilia. https://www.wantedinrome
- .com/whatson/rome-accademia-nazionale-di-santa-cecilia-concerts.html
-URL:https://www.wantedinrome.com/whatson/rome-accademia-nazionale-di-santa-
- cecilia-concerts.html
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-oratorio-di-natale-di-bach-con-enrico-onofri@acculturiamoci.
- it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T193000
-DTEND;TZID=Europe/Rome:20261210T213000
-SUMMARY:Oratorio di Natale di Bach con Enrico Onofri
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coub
- ertin 30)
-DESCRIPTION:Orchestra e Coro di Santa Cecilia nelle prime tre cantate dell'
- Oratorio di Natale. Repliche l'11 e il 12 dicembre. https://santacecilia.i
- t/wp-content/uploads/2026/06/Sinfonica_26_27.pdf
-URL:https://santacecilia.it/wp-content/uploads/2026/06/Sinfonica_26_27.pdf
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-trio-concept-dumky-di-dvorak-e-trio-di-cajkovski@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T210000
-DTEND;TZID=Europe/Rome:20261210T230000
-SUMMARY:Trio Concept: Dumky di Dvořák e Trio di Čajkovskij
-LOCATION:Teatro Argentina (largo di Torre Argentina 52)
-DESCRIPTION:Giovane trio con pianoforte per la stagione dell'Accademia Fila
- rmonica Romana: due capolavori romantici tra malinconia e slancio. https:/
- /filarmonicaromana.org/Stagione26-27.pdf
-URL:https://filarmonicaromana.org/Stagione26-27.pdf
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-trio-concept-dvorak-e-cajkovskij@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T210000
-DTEND;TZID=Europe/Rome:20261210T230000
-SUMMARY:Trio Concept: Dvořák e Čajkovskij
-LOCATION:Teatro Argentina (largo di Torre Argentina 52)
-DESCRIPTION:Il giovane trio con pianoforte\, nominato Rising Star dalle gra
- ndi sale europee\, suona il trio "Dumky" di Dvořák e il Trio op. 50 di 
- Čajkovskij. Stagione della Filarmonica Romana. https://www.trioconcept.it
- /show/accademia-filarmonica-romana/
-URL:https://www.trioconcept.it/show/accademia-filarmonica-romana/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-oratorio-di-natale-di-bach-con-enrico-onofri@acculturiamoci.
- it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261211T200000
-DTEND;TZID=Europe/Rome:20261211T220000
-SUMMARY:Oratorio di Natale di Bach con Enrico Onofri
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Orchestra e Coro dell'Accademia di Santa Cecilia diretti da Enr
- ico Onofri nell'Oratorio di Natale di Bach. https://santacecilia.it/stagio
- ne/
-URL:https://santacecilia.it/stagione/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-from-vivaldi-to-traditionals-king-s-school-a-san@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:From Vivaldi to Traditionals: King's School a San Paolo entro le Mu
- ra
-LOCATION:Chiesa di San Paolo entro le Mura (via Nazionale 16/A)
-DESCRIPTION:Concerto gratuito di un coro e orchestra scolastica australiana
-  nella chiesa anglicana con i mosaici di Burne-Jones. https://www.romatoda
- y.it/eventi/tipo/concerti/
-URL:https://www.romatoday.it/eventi/tipo/concerti/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-oratorio-di-natale-di-bach-con-enrico-onofri@acculturiamoci.
- it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T180000
-DTEND;TZID=Europe/Rome:20261212T200000
-SUMMARY:Oratorio di Natale di Bach con Enrico Onofri
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Ultima replica dell'Oratorio di Natale di Bach con Orchestra e 
- Coro di Santa Cecilia diretti da Enrico Onofri. https://santacecilia.it/st
- agione/
-URL:https://santacecilia.it/stagione/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-42-concerto-di-natale-in-cattedrale-con-marco-fr@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T203000
-DTEND;TZID=Europe/Rome:20261213T223000
-SUMMARY:42° Concerto di Natale in Cattedrale con Marco Frisina
-LOCATION:Basilica di San Giovanni in Laterano (piazza di San Giovanni in La
- terano 4)
-DESCRIPTION:Coro della Diocesi di Roma e Nova Opera Orchestra diretti da Mo
- ns. Marco Frisina. Ingresso libero e gratuito\, porte dalle 19: arriva pre
- sto per i controlli. https://www.concertodinataleincattedrale.it/
-URL:https://www.concertodinataleincattedrale.it/
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T180000
+DTEND;TZID=Europe/Rome:20261216T200000
+SUMMARY:Salvatore di Gesualdo. La fisarmonica nobile
+LOCATION:Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
+DESCRIPTION:Presentazione del volume di Patrizia Angeloni su un protagonist
+ a della fisarmonica da concerto. https://culture.roma.it/appuntamento/salv
+ atore-di-gesualdo-la-fisarmonica-nobile/
+URL:https://culture.roma.it/appuntamento/salvatore-di-gesualdo-la-fisarmoni
+ ca-nobile/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-verdi-wagner-e-musorgskij-nella-sacrestia-del-bo@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T174500
 DTEND;TZID=Europe/Rome:20261217T194500
 SUMMARY:Verdi\, Wagner e Musorgskij nella Sacrestia del Borromini
@@ -462,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -475,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-mozart-mendelssohn-e-handel-a@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Concerto di Natale: Mozart\, Mendelssohn e Händel a San Paolo entr
@@ -488,9 +84,36 @@ URL:https://www.turismoroma.it/it/eventi/concerto-di-natale-roma
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-una-messa-per-il-natale-coro-femminile-eos-al-go@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T203000
+DTEND;TZID=Europe/Rome:20261217T223000
+SUMMARY:Una Messa per il Natale: Coro Femminile EOS al Gonfalone
+LOCATION:Oratorio del Gonfalone (via del Gonfalone 32/a)
+DESCRIPTION:Purcell\, Britten\, Chilcott e canti tradizionali\, diretti da 
+ Fabrizio Barchi. Posto unico 30 €. https://www.oratoriogonfalone.eu/
+URL:https://www.oratoriogonfalone.eu/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-enciclopedia-della-musica-contemporanea@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T180000
+DTEND;TZID=Europe/Rome:20261218T200000
+SUMMARY:Enciclopedia della Musica Contemporanea
+LOCATION:Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
+DESCRIPTION:Con Sandro Cappelletto\, Stefano Oliva e Susanna Pasticci: una 
+ mappa della musica d'oggi. https://culture.roma.it/appuntamento/encicloped
+ ia-della-musica-contemporanea/
+URL:https://culture.roma.it/appuntamento/enciclopedia-della-musica-contempo
+ ranea/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-natale-austriaco-rafael-fingerlos-sascha-el-moui@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Natale austriaco: Rafael Fingerlos\, Sascha El Mouissi e Fabian Ste
@@ -503,9 +126,21 @@ URL:https://www.austriacult.roma.it/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-christmas-in-jazz-lino-patruno-jazz-show@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T193000
+DTEND;TZID=Europe/Rome:20261218T213000
+SUMMARY:Christmas in Jazz: Lino Patruno Jazz Show
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Il banjo di Lino Patruno e il jazz tradizionale per le feste. h
+ ttps://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -518,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -529,18 +164,95 @@ URL:https://santacecilia.it/stagione/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-christmas-in-jazz-michael-supnick-dixieland@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T193000
+DTEND;TZID=Europe/Rome:20261219T213000
+SUMMARY:Christmas in Jazz: Michael Supnick Dixieland
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Dixieland di New Orleans con il trombonista Michael Supnick. ht
+ tps://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-gonfalone-si-racconta-concerto-e-visita-guida@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T110000
+DTEND;TZID=Europe/Rome:20261220T130000
+SUMMARY:Il Gonfalone si racconta: concerto e visita guidata
+LOCATION:Oratorio del Gonfalone (via del Gonfalone 32/a)
+DESCRIPTION:Cavalli\, Stradella e Vivaldi per clavicembalo e controtenore\,
+  con visita agli affreschi. 20 €\, prenotazione obbligatoria. https://ww
+ w.oratoriogonfalone.eu/
+URL:https://www.oratoriogonfalone.eu/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-i-pastori-di-betlemme-di-kapsberger@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261220T173000
-DTEND;TZID=Europe/Rome:20261220T193000
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T170000
+DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:I Pastori di Betlemme di Kapsberger
-LOCATION:Accademia Filarmonica Romana
-DESCRIPTION:Un "dialogo in musica" natalizio del liutista Kapsberger\, prot
- agonista del primo Barocco romano. Sede e biglietti sul sito della Filarmo
- nica. https://www.controluce.it/la-stagione-2026-27-dellaccademia-filarmon
- ica-romana/
-URL:https://www.controluce.it/la-stagione-2026-27-dellaccademia-filarmonica
- -romana/
+LOCATION:Teatro Valle (via del Teatro Valle 21)
+DESCRIPTION:Concerto di Natale della Filarmonica Romana: l'oratorio di Kaps
+ berger con l'ensemble I Bassifondi diretto da Simone Vallerotonda. https:/
+ /filarmonicaromana.org/Stagione26-27.pdf
+URL:https://filarmonicaromana.org/Stagione26-27.pdf
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-christmas-in-jazz-buddy-s-place-big-band-feat-pa@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T180000
+DTEND;TZID=Europe/Rome:20261220T200000
+SUMMARY:Christmas in Jazz: Buddy's Place Big Band feat. Patrizia Conte
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Big band e voce per lo swing natalizio (anche alle 20). https:/
+ /www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-christmas-in-jazz-silvia-manco-xmas-special-quar@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261225T180000
+DTEND;TZID=Europe/Rome:20261225T200000
+SUMMARY:Christmas in Jazz: Silvia Manco Xmas Special Quartet
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Il pomeriggio di Natale in jazz\, con pianoforte e voce di Silv
+ ia Manco. https://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-christmas-in-jazz-vera-dragone-e-i-five-freshmen@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T180000
+DTEND;TZID=Europe/Rome:20261226T200000
+SUMMARY:Christmas in Jazz: Vera Dragone e i Five Freshmen
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Echi degli anni Venti e Trenta con Vera Dragone e Massimo Piron
+ e. https://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-giovanni-allevi-christmas-concert@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T180000
+DTEND;TZID=Europe/Rome:20261226T200000
+SUMMARY:Giovanni Allevi: Christmas Concert
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro 
+ de Coubertin 30)
+DESCRIPTION:Il pianista e compositore nel suo concerto di Santo Stefano. ht
+ tps://turismoroma.it/it/node/180087
+URL:https://turismoroma.it/it/node/180087
 CATEGORIES:Classica e chiese
 END:VEVENT
 END:VCALENDAR

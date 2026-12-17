@@ -25,47 +25,16 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-30-dal-predominio-usa-al-ruolo-della-cina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261130T173000
-DTEND;TZID=Europe/Rome:20261130T193000
-SUMMARY:Dal predominio USA al ruolo della Cina
-LOCATION:Polo del '900 (via del Carmine 14)
-DESCRIPTION:Incontro sul nuovo ordine mondiale con Salvatore Minolfi\, Mimm
- o Porcaro\, Raffaele Sciortino e Boris Bellone\, nello Spazio Incontri di 
- Palazzo San Daniele. https://polodel900.it/eventi/dal-predominio-usa-al-ru
- olo-della-cina/
-URL:https://polodel900.it/eventi/dal-predominio-usa-al-ruolo-della-cina/
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-anna-mastromarino-la-costituzione-a-pezzi@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Anna Mastromarino: La Costituzione a pezzi
-LOCATION:Sala Molinari\, Biblioteca Natalia Ginzburg (via Lombroso 16)
-DESCRIPTION:Come cambiare la nostra Carta restando antifascisti (Bollati Bo
- ringhieri). https://bct.comune.torino.it/eventi-attivita/la-costituzione-a
- -pezzi-come-cambiare-la-nostra-carta-restando-antifascisti
-URL:https://bct.comune.torino.it/eventi-attivita/la-costituzione-a-pezzi-co
- me-cambiare-la-nostra-carta-restando-antifascisti
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-festival-del-classico-l-iran-poliedrico-conviven@acculturiam
+UID:2026-12-14-bollettino-di-mezzanotte-la-mappa-del-mondo-con-@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T103000
-DTEND;TZID=Europe/Rome:20261212T123000
-SUMMARY:Festival del Classico: L'Iran poliedrico: convivenze di ieri e di o
- ggi
-LOCATION:il Circolo dei lettori (via Bogino 9)
-DESCRIPTION:Con Chiara Barbati (Università di Pisa) e Farian Sabahi. https
- ://www.mentelocale.it/torino/148409-iran-poliedrico-racconti-convivenze-ie
- ri-oggi.htm
-URL:https://www.mentelocale.it/torino/148409-iran-poliedrico-racconti-convi
- venze-ieri-oggi.htm
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261214T183000
+DTEND;TZID=Europe/Rome:20261214T203000
+SUMMARY:Bollettino di mezzanotte: la mappa del mondo con Limes
+LOCATION:Circolo dei lettori (via Bogino 9)
+DESCRIPTION:Gli analisti di Limes leggono le crisi del momento. https://tor
+ ino.circololettori.it/bollettino-di-mezzanotte/
+URL:https://torino.circololettori.it/bollettino-di-mezzanotte/
 CATEGORIES:Geopolitica
 END:VEVENT
 END:VCALENDAR

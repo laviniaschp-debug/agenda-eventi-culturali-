@@ -25,1098 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-25-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T190000
-DTEND;TZID=Europe/Rome:20261125T210000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-la-liberta-di-essere-teatro-e-arte-contro-la-vio@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T200000
-DTEND;TZID=Europe/Rome:20261125T220000
-SUMMARY:La libertà di essere: teatro e arte contro la violenza sulle donne
-LOCATION:Teatro 13 (via Nicolodi 2)
-DESCRIPTION:Una sera per ricordarsi che essere libere è il punto di parten
- za\, non un premio. Recital a cura di Pietro Bartolini con gli allievi del
- l'Accademia Teatrale di Firenze e mostra di pittura diretta da Tiziana Aco
- manni. Gratis con prenotazione obbligatoria. https://www.comune.firenze.it
- /novita/area-stampa/comunicati-stampa/la-liberta-di-essere-teatro-e-arte-l
- eliminazione-della
-URL:https://www.comune.firenze.it/novita/area-stampa/comunicati-stampa/la-l
- iberta-di-essere-teatro-e-arte-leliminazione-della
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-ivan-e-i-cani-con-federica-rosellini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T210000
-DTEND;TZID=Europe/Rome:20261125T230000
-SUMMARY:Ivan e i cani\, con Federica Rosellini
-LOCATION:Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Monologo su un bambino che sopravvive per strada nella Mosca de
- gli anni Novanta\, accolto da un branco di cani. https://www.ticketone.it/
- eventseries/abbonamenti-teatro-puccini-3416466/
-URL:https://www.ticketone.it/eventseries/abbonamenti-teatro-puccini-3416466
- /
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-che-fai-tu-luna-in-ciel-leopardi-e-il-cielo@acculturiamoci.i
- t
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Che fai tu\, Luna\, in ciel? Leopardi e il cielo
-LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
-DESCRIPTION:Serata al museo tra poesia e astronomia. https://www.mentelocal
- e.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261126T190000
-DTEND;TZID=Europe/Rome:20261126T210000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-la-musica-del-mio-picchio-presentazione-con-lett@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T170000
-DTEND;TZID=Europe/Rome:20261127T190000
-SUMMARY:La musica del mio picchio: presentazione con letture
-LOCATION:Biblioteca Dino Pieraccioni (via Nicolodi 2)
-DESCRIPTION:Il libro di Yulia Sidneva con Stefano Garzonio e altri ospiti\,
-  letture del Teatro Tredici. Dialoghi urbani\, ingresso libero. https://cu
- ltura.comune.fi.it/system/files/2026-09/web-a5-programma_Dialoghi-urbani_2
- 026_programma.pdf
-URL:https://cultura.comune.fi.it/system/files/2026-09/web-a5-programma_Dial
- oghi-urbani_2026_programma.pdf
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-micromega-i-nuovi-padroni-del-mondo-oligarchie-d@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T173000
-DTEND;TZID=Europe/Rome:20261127T193000
-SUMMARY:MicroMega: I nuovi padroni del mondo. Oligarchie digitali e democra
- zie sotto scacco
-LOCATION:Biblioteca delle Oblate\, Sala Sibilla Aleramo (via dell'Oriuolo 2
- 4)
-DESCRIPTION:Leggere per non dimenticare: con Cinzia Sciuto\, Luca De Biase 
- e Roberto Seghetti\; letture di Massimo Tarducci. https://www.leggereperno
- ndimenticare.com/
-URL:https://www.leggerepernondimenticare.com/
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-limes-la-tempesta-americana-e-la-fine-dei-tabu@acculturiamoc
- i.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T180000
-DTEND;TZID=Europe/Rome:20261127T200000
-SUMMARY:Limes: la tempesta americana e la fine dei tabù
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Giuseppe De Ruvo e Agnese Rossi\, modera Fabrizio Maronta. Gior
- ni di Storia Festival\, con la rivista Limes. Ingresso gratuito\, prenotaz
- ione su bibliosesto.it. https://www.tempoliberotoscana.it/event/giorni-di-
- storia-festival-di-incontri-conferenze-spettacoli-e-letture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-le-cose-che-portiamo-con-noi-storie-e-letture@acculturiamoci
- .it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T183000
-DTEND;TZID=Europe/Rome:20261127T203000
-SUMMARY:Le cose che portiamo con noi: storie e letture
-LOCATION:Cib'aria (via San Giovanni 42)
-DESCRIPTION:Serata di racconti e oggetti che custodiscono storie. Dialoghi 
- urbani\, prenotazione su Instagram @cibaria_firenze. https://cultura.comun
- e.fi.it/system/files/2026-09/web-a5-programma_Dialoghi-urbani_2026_program
- ma.pdf
-URL:https://cultura.comune.fi.it/system/files/2026-09/web-a5-programma_Dial
- oghi-urbani_2026_programma.pdf
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-da-notre-dame-a-santa-croce-vincent-dubois-all-o@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T210000
-DTEND;TZID=Europe/Rome:20261127T230000
-SUMMARY:Da Notre-Dame a Santa Croce: Vincent Dubois all'organo
-LOCATION:Basilica di Santa Croce (piazza Santa Croce 16)
-DESCRIPTION:L'organista di Notre-Dame\, nella più grande basilica francesc
- ana d'Europa. L'organista titolare di Notre-Dame di Parigi suona nella bas
- ilica francescana per gli 800 anni dalla morte di San Francesco. Toscana O
- rgan Festival. https://www.ansa.it/toscana/notizie/2026/11/23/da-notre-dam
- e-a-santa-croce-concerto-maestro-dubois-per-san-francesco_9e0970e3-1c34-46
- 6d-a99f-545e4344311c.html
-URL:https://www.ansa.it/toscana/notizie/2026/11/23/da-notre-dame-a-santa-cr
- oce-concerto-maestro-dubois-per-san-francesco_9e0970e3-1c34-466d-a99f-545e
- 4344311c.html
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-vent-anni-di-fondazione-palazzo-strozzi@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Vent'anni di Fondazione Palazzo Strozzi
-LOCATION:Palazzo Strozzi (piazza degli Strozzi)
-DESCRIPTION:Un grande evento pubblico per festeggiare i vent'anni della Fon
- dazione. Programma e orari sul sito di Palazzo Strozzi. https://www.palazz
- ostrozzi.org/
-URL:https://www.palazzostrozzi.org/
+UID:2026-12-14-giuliano-poletti-il-ministro-con-la-falce@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261214T173000
+DTEND;TZID=Europe/Rome:20261214T193000
+SUMMARY:Giuliano Poletti: Il ministro con la falce
+LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
+ trozzi)
+DESCRIPTION:Presentazione del libro di Poletti e Guicciardini sulla storia 
+ della cooperazione\, con Riccardo Nencini e Giovanni Cipriani. https://www
+ .vieusseux.it/eventi/
+URL:https://www.vieusseux.it/eventi/
 CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-limes-il-mondo-ingolfato@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T103000
-DTEND;TZID=Europe/Rome:20261128T123000
-SUMMARY:Limes: il mondo ingolfato
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Daniele Santoro e Lorenzo Trombetta sul Golfo e il Medio Orient
- e. Giorni di Storia Festival\, con la rivista Limes. Ingresso gratuito\, p
- renotazione su bibliosesto.it. https://www.tempoliberotoscana.it/event/gio
- rni-di-storia-festival-di-incontri-conferenze-spettacoli-e-letture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-lukas-sternath-pianoforte@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T160000
-DTEND;TZID=Europe/Rome:20261128T180000
-SUMMARY:Lukas Sternath\, pianoforte
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Recital del giovane pianista viennese\, ex Piccolo Cantore di V
- ienna e New Generation Artist della BBC. Stagione Amici della Musica. http
- s://mentelocale.it/firenze/135517-lukas-sternath-pianoforte.htm
-URL:https://mentelocale.it/firenze/135517-lukas-sternath-pianoforte.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-limes-ucraina-anno-zero@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T163000
-DTEND;TZID=Europe/Rome:20261128T183000
-SUMMARY:Limes: Ucraina anno zero
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Mirko Mussetti e la cartografa Laura Canali. Giorni di Storia F
- estival\, con la rivista Limes. Ingresso gratuito\, prenotazione su biblio
- sesto.it. https://www.tempoliberotoscana.it/event/giorni-di-storia-festiva
- l-di-incontri-conferenze-spettacoli-e-letture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-limes-l-italia-nell-arco-delle-crisi-con-alessan@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T180000
-DTEND;TZID=Europe/Rome:20261128T200000
-SUMMARY:Limes: l'Italia nell'arco delle crisi\, con Alessandro Aresu
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Fabrizio Maronta e Alessandro Aresu. Giorni di Storia Festival\
- , con la rivista Limes. Ingresso gratuito\, prenotazione su bibliosesto.it
- . https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-inc
- ontri-conferenze-spettacoli-e-letture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-l-analfabeta-federica-fracassi-e-agota-kristof@acculturiamoc
- i.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T203000
-DTEND;TZID=Europe/Rome:20261128T223000
-SUMMARY:L'analfabeta: Federica Fracassi è Agota Kristof
-LOCATION:Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)
-DESCRIPTION:Fanny & Alexander portano in scena il racconto autobiografico d
- i Kristof: la fuga\, l'esilio\, una lingua da imparare da capo. https://ww
- w.mentelocale.it/firenze/130759-nuovo-rifredi-10-spettacoli-turno-a-2026-2
- 027.htm
-URL:https://www.mentelocale.it/firenze/130759-nuovo-rifredi-10-spettacoli-t
- urno-a-2026-2027.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T203000
-DTEND;TZID=Europe/Rome:20261128T223000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-caccia-l-drago-di-daniele-timpano@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T213000
-DTEND;TZID=Europe/Rome:20261128T233000
-SUMMARY:Caccia 'l Drago\, di Daniele Timpano
-LOCATION:Ridotto del Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Fiaba in musica ispirata a Tolkien\, tra voce\, pianoforte\, el
- ettronica e sax: ironica e per adulti. https://www.ticketone.it/en/eventse
- ries/caccia-l-drago-4165302/
-URL:https://www.ticketone.it/en/eventseries/caccia-l-drago-4165302/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-christophe-rousset-al-teatro-del-maggio@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Christophe Rousset al Teatro del Maggio
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il clavicembalista e direttore francese\, tra i grandi nomi del
- la musica barocca. https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-reading-party-si-legge-insieme-senza-telefono@acculturiamoci
- .it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T170000
-DTEND;TZID=Europe/Rome:20261129T190000
-SUMMARY:Reading Party: si legge insieme\, senza telefono
-LOCATION:The Social Hub Firenze Belfiore\, Penthouse Rooftop (viale Belfior
- e 55)
-DESCRIPTION:Porti il tuo libro\, leggi in silenzio\, poi conosci chi stava 
- leggendo accanto a te. Libri Sottolineati: un pomeriggio per leggere in si
- lenzio e poi parlarne con sconosciuti\, sulla terrazza panoramica. 10 €\
- , su prenotazione. https://www.firenzetoday.it/eventi/reading-party-the-so
- cial-hub-29-novembre-2026.html
-URL:https://www.firenzetoday.it/eventi/reading-party-the-social-hub-29-nove
- mbre-2026.html
-CATEGORIES:Silent reading
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-caccia-l-drago-di-daniele-timpano@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T184500
-DTEND;TZID=Europe/Rome:20261129T204500
-SUMMARY:Caccia 'l Drago\, di Daniele Timpano
-LOCATION:Ridotto del Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Fiaba in musica ispirata a Tolkien\, tra voce\, pianoforte\, el
- ettronica e sax: ironica e per adulti. https://www.ticketone.it/en/eventse
- ries/caccia-l-drago-4165302/
-URL:https://www.ticketone.it/en/eventseries/caccia-l-drago-4165302/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-figlie-del-secolo-cento-anni-negli-sguardi-delle@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T210000
-DTEND;TZID=Europe/Rome:20261129T230000
-SUMMARY:Figlie del secolo\, cento anni negli sguardi delle donne
-LOCATION:Teatro della Limonaia (via Gramsci 426\, Sesto Fiorentino)
-DESCRIPTION:Spettacolo corale di Quinte Instabili. Giorni di Storia\, grati
- s con prenotazione su bibliosesto.it. https://www.tempoliberotoscana.it/ev
- ent/giorni-di-storia-festival-di-incontri-conferenze-spettacoli-e-letture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-the-dark-side-of-the-light-l-inquinamento-lumino@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:The Dark Side of the... Light: l'inquinamento luminoso
-LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
-DESCRIPTION:Incontro su come la luce artificiale ci sta rubando il cielo st
- ellato. https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-pinocchio-a-200-anni-dalla-nascita-di-carlo-coll@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261130T173000
-DTEND;TZID=Europe/Rome:20261130T193000
-SUMMARY:Pinocchio\, a 200 anni dalla nascita di Carlo Collodi
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri
-DESCRIPTION:Incontro al Vieusseux sul burattino e sul suo autore nel bicent
- enario. https://www.vieusseux.it/evento/pinocchio-a-200-anni-dalla-nascita
- -di-carlo-collodi/
-URL:https://www.vieusseux.it/evento/pinocchio-a-200-anni-dalla-nascita-di-c
- arlo-collodi/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-alluvione-di-firenze-60-anni-dopo-foto-e-video-i@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Alluvione di Firenze\, 60 anni dopo: foto e video inediti
-LOCATION:Caffè Letterario Le Murate (piazza delle Murate)
-DESCRIPTION:Proiezione di foto e video mai visti sull'alluvione del 4 novem
- bre 1966\, a cura di Cristina Galletti. Orario sul sito delle Murate. http
- s://www.lemurate.it/eventi/
-URL:https://www.lemurate.it/eventi/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-premio-carlo-betocchi-citta-di-firenze-la-cerimo@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261201T170000
-DTEND;TZID=Europe/Rome:20261201T190000
-SUMMARY:Premio Carlo Betocchi – Città di Firenze: la cerimonia
-LOCATION:Palazzo Bastogi\, Sala delle Feste (via Cavour 18)
-DESCRIPTION:XXV edizione del premio di poesia del Gabinetto Vieusseux. http
- s://www.vieusseux.it/luogo/giardino-delle-rose/
-URL:https://www.vieusseux.it/luogo/giardino-delle-rose/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-paolo-ciampi-liberta-delle-panchine@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261201T183000
-DTEND;TZID=Europe/Rome:20261201T203000
-SUMMARY:Paolo Ciampi: Libertà delle panchine
-LOCATION:Libreria Claudiana (via dei Serragli 51)
-DESCRIPTION:Le panchine come spazio di libertà e di vita urbana. Dialoghi 
- urbani\, ingresso libero (meglio prenotare). https://cultura.comune.fi.it/
- system/files/2026-09/web-a5-programma_Dialoghi-urbani_2026_programma.pdf
-URL:https://cultura.comune.fi.it/system/files/2026-09/web-a5-programma_Dial
- oghi-urbani_2026_programma.pdf
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-anna-prohaska-e-isabelle-faust@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Anna Prohaska e Isabelle Faust
-LOCATION:Teatro Niccolini (via Ricasoli 3)
-DESCRIPTION:Soprano e violino insieme: un duo raro della stagione Amici del
- la Musica. https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-contempoartensemble-okawango-conversazione-e-con@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T173000
-DTEND;TZID=Europe/Rome:20261202T193000
-SUMMARY:ContempoartEnsemble: Okawango\, conversazione e concerto
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri
-DESCRIPTION:XXIII Festival del ContempoartEnsemble: gli artisti raccontano 
- e suonano. https://www.vieusseux.it/luogo/giardino-delle-rose/
-URL:https://www.vieusseux.it/luogo/giardino-delle-rose/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-ricordando-ernesto-ragionieri-cento-anni-dopo@acculturiamoci
- .it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T173000
-DTEND;TZID=Europe/Rome:20261202T193000
-SUMMARY:Ricordando Ernesto Ragionieri\, cento anni dopo
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Simonetta Soldani e Marco Palla sullo storico sestese. Giorni d
- i Storia\, gratis con prenotazione. https://www.tempoliberotoscana.it/even
- t/giorni-di-storia-festival-di-incontri-conferenze-spettacoli-e-letture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-ricostruire-il-passato-visita-speciale-alla-most@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T180000
-DTEND;TZID=Europe/Rome:20261202T200000
-SUMMARY:Ricostruire il passato: visita speciale alla mostra Broken
-LOCATION:Palazzo Strozzi (piazza degli Strozzi)
-DESCRIPTION:Visita alla mostra sul frammento nella scultura\, per immaginar
- e e riscrivere i passati possibili degli oggetti. Gratis per i residenti d
- ella Città Metropolitana\, prenotazione obbligatoria. https://www.palazzo
- strozzi.org/evento/ricostruire-il-passato/
-URL:https://www.palazzostrozzi.org/evento/ricostruire-il-passato/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T190000
-DTEND;TZID=Europe/Rome:20261202T210000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-maurizio-nichetti-occhi-aperti-serata-tra-amici@acculturiamo
- ci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T210000
-DTEND;TZID=Europe/Rome:20261202T230000
-SUMMARY:Maurizio Nichetti: Occhi aperti! Serata tra amici
-LOCATION:Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Il regista di Ladri di saponette racconta il suo cinema tra ane
- ddoti e spezzoni. https://www.teatropuccini.it/maurizio-nichetti-occhi-ape
- rti/
-URL:https://www.teatropuccini.it/maurizio-nichetti-occhi-aperti/
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-il-cielo-del-mese@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Il cielo del mese
-LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
-DESCRIPTION:Guida al cielo di dicembre: pianeti\, stelle e costellazioni da
-  riconoscere a occhio nudo. https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-oltre-il-manicomio-dentro-la-persona-dialogo-su-@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T170000
-DTEND;TZID=Europe/Rome:20261203T190000
-SUMMARY:Oltre il manicomio\, dentro la persona: dialogo su San Salvi
-LOCATION:Biblioteca Mario Luzi (via Ugo Schiff 8)
-DESCRIPTION:Rosaria Magni presenta San Salvi. Una nuova esperienza\, con Ve
- ronica Boldi. Ingresso libero. https://quartieri.comune.fi.it/dalle-redazi
- oni/dicembre-2026-alle-biblioteche-del-quartiere-2
-URL:https://quartieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-bibli
- oteche-del-quartiere-2
-CATEGORIES:Psiche e salute
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-raccontare-il-racconto-francesco-colella-legge-t@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T173000
-DTEND;TZID=Europe/Rome:20261203T193000
-SUMMARY:Raccontare il racconto: Francesco Colella legge Tomasi di Lampedusa
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri
-DESCRIPTION:Voci del Novecento italiano\, ciclo a cura di Federico Tiezzi e
-  Sandro Lombardi. https://www.vieusseux.it/luogo/giardino-delle-rose/
-URL:https://www.vieusseux.it/luogo/giardino-delle-rose/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-giochi-e-legami-sociali-serata-di-giochi-da-tavo@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T190000
-DTEND;TZID=Europe/Rome:20261203T210000
-SUMMARY:Giochi e legami sociali: serata di giochi da tavolo
-LOCATION:Spazio Co-Stanza (via Ponte alle Mosse 32/38r)
-DESCRIPTION:Dialoghi urbani: si gioca insieme con duepunti APS. Prenotazion
- e: duepuntiassociazione@gmail.com https://cultura.comune.fi.it/system/file
- s/2026-09/web-a5-programma_Dialoghi-urbani_2026_programma.pdf
-URL:https://cultura.comune.fi.it/system/files/2026-09/web-a5-programma_Dial
- oghi-urbani_2026_programma.pdf
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T190000
-DTEND;TZID=Europe/Rome:20261203T210000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-specchio-riflesso-conferenza-spettacolo-di-luca-@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T190000
-DTEND;TZID=Europe/Rome:20261203T210000
-SUMMARY:Specchio riflesso: conferenza-spettacolo di Luca Scarlini
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Storie e Storia di Sesto Fiorentino tra Ragionieri e gli archiv
- i del Comune. Gratis con prenotazione. https://www.tempoliberotoscana.it/e
- vent/giorni-di-storia-festival-di-incontri-conferenze-spettacoli-e-letture
- /
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-open-mic-stand-up-comedy-night@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261204T210000
-DTEND;TZID=Europe/Rome:20261204T230000
-SUMMARY:Open Mic: Stand Up Comedy Night
-LOCATION:Binomio Firenze
-DESCRIPTION:Comici professionisti e nuovi talenti provano materiale inedito
- \, presenta Marcello Pastore. Gratis con biglietto\, porte alle 20:30. htt
- ps://www.eventbrite.it/e/open-mic-stand-up-comedy-night-firenze-tickets-20
- 02497154896
-URL:https://www.eventbrite.it/e/open-mic-stand-up-comedy-night-firenze-tick
- ets-2002497154896
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-accabadora-dal-romanzo-di-michela-murgia@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261204T210000
-DTEND;TZID=Europe/Rome:20261204T230000
-SUMMARY:Accabadora\, dal romanzo di Michela Murgia
-LOCATION:Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Per chi si chiede chi ci terrà la mano alla fine. La storia de
- lla donna che in Sardegna accompagnava i morenti\, dal romanzo di Michela 
- Murgia. https://www.teatropuccini.it/accabadora-dicembre-2026/
-URL:https://www.teatropuccini.it/accabadora-dicembre-2026/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-tu-mi-sognavi-io-non-dormivo-achmatova-e-modigli@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Tu mi sognavi\, io non dormivo: Achmatova e Modigliani
-LOCATION:Teatro Cantiere Florida (via Pisana 111R)
-DESCRIPTION:La storia d'amore segreta tra la poetessa russa e il pittore li
- vornese nella Parigi bohémien del 1910. https://www.mentelocale.it/firenz
- e/124121-tu-mi-sognavi-io-non-dormivo-la-storia-d-amore-segreta-tra-anna-a
- chmatova-e-amedeo-modigliani.htm
-URL:https://www.mentelocale.it/firenze/124121-tu-mi-sognavi-io-non-dormivo-
- la-storia-d-amore-segreta-tra-anna-achmatova-e-amedeo-modigliani.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-woke-cancel-culture-e-decolonizzazione@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T110000
-DTEND;TZID=Europe/Rome:20261205T130000
-SUMMARY:Woke\, cancel culture e decolonizzazione
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Conferenza di Pietro Restaneo (CNR) sul vocabolario dei nuovi c
- onflitti culturali. Gratis con prenotazione. https://www.tempoliberotoscan
- a.it/event/giorni-di-storia-festival-di-incontri-conferenze-spettacoli-e-l
- etture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-reading-alla-living-il-romanzo-lo-sceglie-il-pub@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T190000
-DTEND;TZID=Europe/Rome:20261205T210000
-SUMMARY:Reading alla Living: il romanzo lo sceglie il pubblico
-LOCATION:Santo Spirito Living Room (piazza Santo Spirito 25)
-DESCRIPTION:Compagnia I Nuovi legge un romanzo scelto dagli spettatori. Dia
- loghi urbani\, prenotazione su inuoviteatro.it. https://cultura.comune.fi.
- it/system/files/2026-09/web-a5-programma_Dialoghi-urbani_2026_programma.pd
- f
-URL:https://cultura.comune.fi.it/system/files/2026-09/web-a5-programma_Dial
- oghi-urbani_2026_programma.pdf
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T203000
-DTEND;TZID=Europe/Rome:20261205T223000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-arsenii-moon-pianoforte@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Arsenii Moon\, pianoforte
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Recital del giovane pianista nella stagione Amici della Musica.
-  https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-concerto-di-natale-al-teatro-del-maggio@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261206T180000
-DTEND;TZID=Europe/Rome:20261206T200000
-SUMMARY:Concerto di Natale al Teatro del Maggio
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il tradizionale concerto natalizio nella Sala Grande. https://w
- ww.maggiofiorentino.com/en/calendario/2026/12
-URL:https://www.maggiofiorentino.com/en/calendario/2026/12
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-emanuele-arciuli-pianoforte@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Emanuele Arciuli\, pianoforte
-LOCATION:Teatro Niccolini (via Ricasoli 3)
-DESCRIPTION:Il pianista pugliese tra musica e libertà\, per gli Amici dell
- a Musica. https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261208T203000
-DTEND;TZID=Europe/Rome:20261208T223000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T190000
-DTEND;TZID=Europe/Rome:20261209T210000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-daniele-gatti-dirige-mendelssohn-sinfonie-n-1-e-@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T200000
-DTEND;TZID=Europe/Rome:20261209T220000
-SUMMARY:Daniele Gatti dirige Mendelssohn: Sinfonie n. 1 e n. 4 «Italiana»
-LOCATION:Teatro del Maggio\, Auditorium (piazza Vittorio Gui 1)
-DESCRIPTION:Il direttore principale del Maggio apre il ciclo delle sinfonie
-  di Mendelssohn. https://www.maggiofiorentino.com/events/mendelssohn-sinfo
- nie-n-1-e-n-4
-URL:https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-1-e-n-4
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-silvio-ci-manchi-patrick-facciolo-sulle-tecniche@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T210000
-DTEND;TZID=Europe/Rome:20261209T230000
-SUMMARY:Silvio\, ci manchi? Patrick Facciolo sulle tecniche di comunicazion
- e
-LOCATION:Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Il formatore Patrick Facciolo analizza le tecniche comunicative
-  che hanno cambiato la politica e la vita quotidiana. https://www.teatropu
- ccini.it/patrick-facciolo/
-URL:https://www.teatropuccini.it/patrick-facciolo/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-ottavia-piccolo-matteotti-anatomia-di-un-fascism@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Ottavia Piccolo: Matteotti. Anatomia di un fascismo
-LOCATION:Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)
-DESCRIPTION:Il testo di Stefano Massini sul giorno del rapimento di Matteot
- ti\, con i Solisti dell'Orchestra Multietnica di Arezzo. Regia di Sandra M
- angini. https://www.mentelocale.it/firenze/137671-matteotti-anatomia-fasci
- smo.htm
-URL:https://www.mentelocale.it/firenze/137671-matteotti-anatomia-fascismo.h
- tm
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-plutone-da-nono-pianeta-a-pianeta-nano@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Plutone: da nono pianeta a pianeta nano
-LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
-DESCRIPTION:Serata di divulgazione astronomica sulla storia di Plutone e su
- lla sua discussa retrocessione. Biglietti su Happyticket. https://www.ment
- elocale.it/firenze/136440-plutone-nono-nano.htm
-URL:https://www.mentelocale.it/firenze/136440-plutone-nono-nano.htm
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-l-amore-e-le-sue-forme-racconti-letti-ad-alta-vo@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T173000
-DTEND;TZID=Europe/Rome:20261210T193000
-SUMMARY:L'amore e le sue forme: racconti letti ad alta voce
-LOCATION:Biblioteca Mario Luzi (via Ugo Schiff 8)
-DESCRIPTION:Un anno di racconti\, con il Collettivo Darsi Voce. Ingresso li
- bero. https://quartieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-bi
- blioteche-del-quartiere-2
-URL:https://quartieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-bibli
- oteche-del-quartiere-2
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-raccontare-il-racconto-federico-tiezzi-legge-sil@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T173000
-DTEND;TZID=Europe/Rome:20261210T193000
-SUMMARY:Raccontare il racconto: Federico Tiezzi legge Silvio D'Arzo
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri
-DESCRIPTION:Voci del Novecento italiano al Gabinetto Vieusseux. https://www
- .vieusseux.it/luogo/giardino-delle-rose/
-URL:https://www.vieusseux.it/luogo/giardino-delle-rose/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T190000
-DTEND;TZID=Europe/Rome:20261210T210000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-roberto-bolle-and-friends@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T200000
-DTEND;TZID=Europe/Rome:20261210T220000
-SUMMARY:Roberto Bolle and Friends
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
- , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
- nts/roberto-bolle-and-friends-2026
-URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-ottavia-piccolo-donna-non-rieducabile-anna-polit@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Ottavia Piccolo: Donna non rieducabile (Anna Politkovskaja)
-LOCATION:Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)
-DESCRIPTION:Testi e articoli della giornalista russa uccisa nel 2006\, nell
- 'adattamento di Stefano Massini\, con l'arpa dal vivo di Floraleda Sacchi.
-  https://www.mentelocale.it/firenze/137665-donna-non-rieducabile.htm
-URL:https://www.mentelocale.it/firenze/137665-donna-non-rieducabile.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-letture-migranti-jallow-s-story@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261211T173000
-DTEND;TZID=Europe/Rome:20261211T193000
-SUMMARY:Letture migranti: Jallow's story
-LOCATION:Biblioteca Mario Luzi (via Ugo Schiff 8)
-DESCRIPTION:Ludovico Fededegni legge una storia dai diari migranti DiMMi\, 
- con Riccardo Massai. Ingresso libero. https://quartieri.comune.fi.it/dalle
- -redazioni/dicembre-2026-alle-biblioteche-del-quartiere-2
-URL:https://quartieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-bibli
- oteche-del-quartiere-2
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-roberto-bolle-and-friends@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261211T200000
-DTEND;TZID=Europe/Rome:20261211T220000
-SUMMARY:Roberto Bolle and Friends
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
- , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
- nts/roberto-bolle-and-friends-2026
-URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261211T203000
-DTEND;TZID=Europe/Rome:20261211T223000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-roberto-bolle-and-friends@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T153000
-DTEND;TZID=Europe/Rome:20261212T173000
-SUMMARY:Roberto Bolle and Friends
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
- , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
- nts/roberto-bolle-and-friends-2026
-URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-jean-efflam-bavouzet-pianoforte@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T160000
-DTEND;TZID=Europe/Rome:20261212T180000
-SUMMARY:Jean-Efflam Bavouzet\, pianoforte
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Il pianista francese\, interprete di riferimento di Debussy e R
- avel\, per gli Amici della Musica. https://amicimusicafirenze.it/events/je
- an-efflam-bavouzet-pianoforte/
-URL:https://amicimusicafirenze.it/events/jean-efflam-bavouzet-pianoforte/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-roberto-bolle-and-friends-2@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T200000
-DTEND;TZID=Europe/Rome:20261212T220000
-SUMMARY:Roberto Bolle and Friends
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
- , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
- nts/roberto-bolle-and-friends-2026
-URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T203000
-DTEND;TZID=Europe/Rome:20261212T223000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T163000
-DTEND;TZID=Europe/Rome:20261213T183000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-daniele-gatti-dirige-mendelssohn-sinfonie-n-3-sc@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T170000
-DTEND;TZID=Europe/Rome:20261213T190000
-SUMMARY:Daniele Gatti dirige Mendelssohn: Sinfonie n. 3 «Scozzese» e n. 5
-  «Riforma»
-LOCATION:Teatro del Maggio\, Auditorium (piazza Vittorio Gui 1)
-DESCRIPTION:Secondo appuntamento del ciclo Mendelssohn con l'Orchestra del 
- Maggio. https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-3-e
- -n-5
-URL:https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-3-e-n-5
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-santiago-canon-valencia-e-naoko-sonoda@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T190000
-DTEND;TZID=Europe/Rome:20261213T210000
-SUMMARY:Santiago Cañón-Valencia e Naoko Sonoda
-LOCATION:Teatro Niccolini (via Ricasoli 3)
-DESCRIPTION:Il violoncellista colombiano\, premiato al Čajkovskij\, in duo
-  con la pianista Naoko Sonoda. https://amicimusicafirenze.it/events/santia
- go-canon-valencia-violoncello-naoko-sonoda-pianoforte/
-URL:https://amicimusicafirenze.it/events/santiago-canon-valencia-violoncell
- o-naoko-sonoda-pianoforte/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-come-nascono-le-stelle@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Come nascono le stelle
-LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
-DESCRIPTION:Viaggio immaginario nelle nubi dove si formano le stelle\, al p
- lanetario della Fondazione. Biglietti su Happyticket. https://www.menteloc
- ale.it/firenze/136445-come-nascono-stelle.htm
-URL:https://www.mentelocale.it/firenze/136445-come-nascono-stelle.htm
-CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-jonathan-canini-te-lo-giuro-sul-tuo-ex@acculturiamoci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261214T210000
 DTEND;TZID=Europe/Rome:20261214T230000
 SUMMARY:Jonathan Canini: Te lo giuro sul tuo ex
@@ -1128,8 +52,36 @@ URL:https://www.ticketone.it/city/firenze-220/teatro-58/stand-up-comedy-303
 CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-15-roberto-cotroneo-presenta-umberto@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T173000
+DTEND;TZID=Europe/Rome:20261215T193000
+SUMMARY:Roberto Cotroneo presenta Umberto
+LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
+ trozzi)
+DESCRIPTION:Lo scrittore dialoga con Nicola Turi sul suo nuovo libro. https
+ ://www.vieusseux.it/eventi/
+URL:https://www.vieusseux.it/eventi/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T203000
+DTEND;TZID=Europe/Rome:20261215T223000
+SUMMARY:Piero Pelù: Profumo d'inferno\, i diari di Kurt Cobain
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Per chi ha avuto vent'anni con i Nirvana e si chiede ancora che
+  cosa resti di quella rabbia. Debutto teatrale di Pelù: i diari di Cobain
+  detti in prima persona\, tra musica e parola. https://www.mentelocale.it/
+ firenze/137766-profumo-inferno.htm
+URL:https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-15-jonathan-canini-te-lo-giuro-sul-tuo-ex@acculturiamoci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261215T210000
 DTEND;TZID=Europe/Rome:20261215T230000
 SUMMARY:Jonathan Canini: Te lo giuro sul tuo ex
@@ -1142,7 +94,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-death-cafe-al-conventino@acculturiamoci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T100000
 DTEND;TZID=Europe/Rome:20261216T120000
 SUMMARY:Death Cafe al Conventino
@@ -1157,7 +109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-conversazioni-musicali-i-racconti-di-hoffmann-di@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T163000
 DTEND;TZID=Europe/Rome:20261216T183000
 SUMMARY:Conversazioni musicali: I racconti di Hoffmann di Offenbach
@@ -1171,9 +123,22 @@ URL:https://quartieri.comune.fi.it/dalle-redazioni/dicembre-2026-alle-bibli
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-16-grazia-deledda-a-cento-anni-dal-nobel@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T173000
+DTEND;TZID=Europe/Rome:20261216T193000
+SUMMARY:Grazia Deledda a cento anni dal Nobel
+LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
+ trozzi)
+DESCRIPTION:Daniela Brogi e Dino Manca rileggono la scrittrice sarda\, Nobe
+ l nel 1926. Ingresso libero. https://www.vieusseux.it/eventi/
+URL:https://www.vieusseux.it/eventi/
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-16-ricostruire-il-passato-visita-speciale-alla-most@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T180000
 DTEND;TZID=Europe/Rome:20261216T200000
 SUMMARY:Ricostruire il passato: visita speciale alla mostra Broken
@@ -1185,9 +150,22 @@ URL:https://www.palazzostrozzi.org/evento/ricostruire-il-passato/
 CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-16-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T190000
+DTEND;TZID=Europe/Rome:20261216T210000
+SUMMARY:Piero Pelù: Profumo d'inferno\, i diari di Kurt Cobain
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Seconda serata del debutto teatrale di Pelù sui diari di Cobai
+ n. https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
+URL:https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-16-canto-gregoriano-a-santa-croce-christus-natus-es@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T203000
 DTEND;TZID=Europe/Rome:20261216T223000
 SUMMARY:Canto gregoriano a Santa Croce: Christus natus est nobis
@@ -1201,8 +179,22 @@ URL:https://www.destinationflorence.com/it/eventi/canto-gregoriano-nella-ba
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-16-padre-guidalberto-bormolini-il-fuoco-delle-passi@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T210000
+DTEND;TZID=Europe/Rome:20261216T230000
+SUMMARY:Padre Guidalberto Bormolini: Il fuoco delle passioni
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Per chi sente che le proprie passioni lo trascinano e cerca un 
+ modo per abitarle invece di subirle. Il monaco e tanatologo porta in teatr
+ o una riflessione su desideri e passioni. https://www.teatropuccini.it/
+URL:https://www.teatropuccini.it/
+CATEGORIES:Filosofia
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-i-tempieri-di-firenze-i-templari-in-citta@acculturiamoci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T170000
 DTEND;TZID=Europe/Rome:20261217T190000
 SUMMARY:I Tempieri di Firenze: i Templari in città
@@ -1217,7 +209,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-raccontare-il-racconto-sandro-lombardi-legge-dar@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T173000
 DTEND;TZID=Europe/Rome:20261217T193000
 SUMMARY:Raccontare il racconto: Sandro Lombardi legge Dario Fo
@@ -1226,5 +218,165 @@ DESCRIPTION:Ultimo appuntamento di dicembre con le Voci del Novecento itali
  ano. https://www.vieusseux.it/luogo/giardino-delle-rose/
 URL:https://www.vieusseux.it/luogo/giardino-delle-rose/
 CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-lodo-guenzi-in-morte-accidentale-di-un-anarchico@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T210000
+DTEND;TZID=Europe/Rome:20261217T230000
+SUMMARY:Lodo Guenzi in Morte accidentale di un anarchico
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Il classico di Dario Fo con Lodo Guenzi. https://www.teatropucc
+ ini.it/
+URL:https://www.teatropuccini.it/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-federica-camba-e-gianluca-fubelli-io-marte-tu-me@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T210000
+DTEND;TZID=Europe/Rome:20261218T230000
+SUMMARY:Federica Camba e Gianluca Fubelli: Io marte tu mercole R-Evolution
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Commedia sulle differenze tra uomini e donne. https://www.teatr
+ opuccini.it/
+URL:https://www.teatropuccini.it/
+CATEGORIES:Stand-up comedy
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-ape-regina-una-giornata-per-molly-bloom@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T213000
+DTEND;TZID=Europe/Rome:20261218T233000
+SUMMARY:Ape Regina\, una giornata per Molly Bloom
+LOCATION:Teatro Puccini\, Laboratorio (via delle Cascine 41)
+DESCRIPTION:Giorgia Cerruti e il monologo di Molly Bloom dall'Ulisse di Joy
+ ce. https://www.teatropuccini.it/
+URL:https://www.teatropuccini.it/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-daniele-gatti-dirige-elias-di-mendelssohn@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T180000
+DTEND;TZID=Europe/Rome:20261219T200000
+SUMMARY:Daniele Gatti dirige Elias di Mendelssohn
+LOCATION:Teatro del Maggio\, Auditorium (piazzale Vittorio Gui 1)
+DESCRIPTION:Il grande oratorio di Mendelssohn sul profeta Elia\, diretto da
+  Daniele Gatti. https://www.maggiofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-paolo-borzacchiello-usa-il-cervello@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T203000
+DTEND;TZID=Europe/Rome:20261219T223000
+SUMMARY:Paolo Borzacchiello: Usa il cervello
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Spettacolo divulgativo su linguaggio\, cervello e comportamento
+ . https://www.teatropuccini.it/
+URL:https://www.teatropuccini.it/
+CATEGORIES:Scienza
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-don-chisciotte-con-le-marionette@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Don Chisciotte con le marionette
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Spettacolo di marionette da un copione d'archivio mai messo in 
+ scena: Sancio è Gerolamo\, la maschera milanese. Orario da verificare. ht
+ tps://www.mentelocale.it/firenze/130838-don-chisciotte.htm
+URL:https://www.mentelocale.it/firenze/130838-don-chisciotte.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-concerto-astrolabio@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T113000
+DTEND;TZID=Europe/Rome:20261220T133000
+SUMMARY:Concerto Astrolabio
+LOCATION:Teatro del Maggio\, Auditorium (piazzale Vittorio Gui 1)
+DESCRIPTION:Concerto della domenica mattina in Auditorium. https://www.magg
+ iofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T170000
+DTEND;TZID=Europe/Rome:20261220T190000
+SUMMARY:Les contes d'Hoffmann di Offenbach
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:L'opera fantastica di Offenbach con Kent Nagano sul podio e la 
+ regia di Laurent Pelly. https://www.maggiofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-don-chisciotte-con-le-marionette@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Don Chisciotte con le marionette
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Seconda recita dello spettacolo di marionette. Orario da verifi
+ care. https://www.mentelocale.it/firenze/130838-don-chisciotte.htm
+URL:https://www.mentelocale.it/firenze/130838-don-chisciotte.htm
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-gianandrea-noseda-lo-schiaccianoci-in-forma-di-c@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261223T200000
+DTEND;TZID=Europe/Rome:20261223T220000
+SUMMARY:Gianandrea Noseda: Lo schiaccianoci in forma di concerto
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:Tutta la musica del balletto di Čajkovskij per il concerto pre
+ natalizio del Maggio. https://www.maggiofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-pimpa-il-musical-a-pois@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T164500
+DTEND;TZID=Europe/Rome:20261226T184500
+SUMMARY:Pimpa\, il musical a pois
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:La cagnolina di Altan in un musical per i più piccoli. https:/
+ /www.teatropuccini.it/
+URL:https://www.teatropuccini.it/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261227T153000
+DTEND;TZID=Europe/Rome:20261227T173000
+SUMMARY:Les contes d'Hoffmann di Offenbach
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:Replica pomeridiana dell'opera diretta da Kent Nagano. https://
+ www.maggiofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-pimpa-il-musical-a-pois@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261227T164500
+DTEND;TZID=Europe/Rome:20261227T184500
+SUMMARY:Pimpa\, il musical a pois
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Seconda recita del musical della Pimpa. https://www.teatropucci
+ ni.it/
+URL:https://www.teatropuccini.it/
+CATEGORIES:Famiglie
 END:VEVENT
 END:VCALENDAR

@@ -25,40 +25,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-gli-archetti-del-polo-2-5-anni@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T163000
-DTEND;TZID=Europe/Rome:20261128T183000
-SUMMARY:Gli archetti del Polo (2-5 anni)
-LOCATION:Polo del '900 (via del Carmine 14)
-DESCRIPTION:Laboratorio musicale con gli strumenti ad arco per bambini dai 
- 2 ai 5 anni. A pagamento. https://www.torinobimbi.it/indirizzi-utili/polo-
- del-900.html
-URL:https://www.torinobimbi.it/indirizzi-utili/polo-del-900.html
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-pierino-e-il-lupo@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261204T180000
-DTEND;TZID=Europe/Rome:20261204T200000
-SUMMARY:Pierino e il lupo
-LOCATION:Teatro Regio (piazza Castello 215)
-DESCRIPTION:La fiaba musicale di Prokof'ev per bambini e famiglie al Regio.
-  https://www.teatroregio.torino.it/famiglia-2026-2027/pierino-e-il-lupo
-URL:https://www.teatroregio.torino.it/famiglia-2026-2027/pierino-e-il-lupo
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-pierino-e-il-lupo@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T153000
-DTEND;TZID=Europe/Rome:20261205T173000
-SUMMARY:Pierino e il lupo
-LOCATION:Teatro Regio (piazza Castello 215)
-DESCRIPTION:La fiaba musicale di Prokof'ev per bambini e famiglie al Regio.
-  https://www.teatroregio.torino.it/famiglia-2026-2027/pierino-e-il-lupo
-URL:https://www.teatroregio.torino.it/famiglia-2026-2027/pierino-e-il-lupo
+UID:2026-12-21-concerto-di-chiusura-dell-anno-suzuki@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261221T203000
+DTEND;TZID=Europe/Rome:20261221T223000
+SUMMARY:Concerto di chiusura dell'Anno Suzuki
+LOCATION:Auditorium Giovanni Agnelli del Lingotto (via Nizza 280)
+DESCRIPTION:Le orchestre di bambini e ragazzi del metodo Suzuki in concerto
+ . https://www.lingottomusica.it/
+URL:https://www.lingottomusica.it/
 CATEGORIES:Famiglie
 END:VEVENT
 END:VCALENDAR

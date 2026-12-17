@@ -25,458 +25,56 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-25-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T190000
-DTEND;TZID=Europe/Rome:20261125T210000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-la-liberta-di-essere-teatro-e-arte-contro-la-vio@acculturiam
+UID:2026-12-15-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T200000
-DTEND;TZID=Europe/Rome:20261125T220000
-SUMMARY:La libertà di essere: teatro e arte contro la violenza sulle donne
-LOCATION:Teatro 13 (via Nicolodi 2)
-DESCRIPTION:Una sera per ricordarsi che essere libere è il punto di parten
- za\, non un premio. Recital a cura di Pietro Bartolini con gli allievi del
- l'Accademia Teatrale di Firenze e mostra di pittura diretta da Tiziana Aco
- manni. Gratis con prenotazione obbligatoria. https://www.comune.firenze.it
- /novita/area-stampa/comunicati-stampa/la-liberta-di-essere-teatro-e-arte-l
- eliminazione-della
-URL:https://www.comune.firenze.it/novita/area-stampa/comunicati-stampa/la-l
- iberta-di-essere-teatro-e-arte-leliminazione-della
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T203000
+DTEND;TZID=Europe/Rome:20261215T223000
+SUMMARY:Piero Pelù: Profumo d'inferno\, i diari di Kurt Cobain
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Per chi ha avuto vent'anni con i Nirvana e si chiede ancora che
+  cosa resti di quella rabbia. Debutto teatrale di Pelù: i diari di Cobain
+  detti in prima persona\, tra musica e parola. https://www.mentelocale.it/
+ firenze/137766-profumo-inferno.htm
+URL:https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-25-ivan-e-i-cani-con-federica-rosellini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T210000
-DTEND;TZID=Europe/Rome:20261125T230000
-SUMMARY:Ivan e i cani\, con Federica Rosellini
+UID:2026-12-16-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T190000
+DTEND;TZID=Europe/Rome:20261216T210000
+SUMMARY:Piero Pelù: Profumo d'inferno\, i diari di Kurt Cobain
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Seconda serata del debutto teatrale di Pelù sui diari di Cobai
+ n. https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
+URL:https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-lodo-guenzi-in-morte-accidentale-di-un-anarchico@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T210000
+DTEND;TZID=Europe/Rome:20261217T230000
+SUMMARY:Lodo Guenzi in Morte accidentale di un anarchico
 LOCATION:Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Monologo su un bambino che sopravvive per strada nella Mosca de
- gli anni Novanta\, accolto da un branco di cani. https://www.ticketone.it/
- eventseries/abbonamenti-teatro-puccini-3416466/
-URL:https://www.ticketone.it/eventseries/abbonamenti-teatro-puccini-3416466
- /
+DESCRIPTION:Il classico di Dario Fo con Lodo Guenzi. https://www.teatropucc
+ ini.it/
+URL:https://www.teatropuccini.it/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-26-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261126T190000
-DTEND;TZID=Europe/Rome:20261126T210000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-l-analfabeta-federica-fracassi-e-agota-kristof@acculturiamoc
- i.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T203000
-DTEND;TZID=Europe/Rome:20261128T223000
-SUMMARY:L'analfabeta: Federica Fracassi è Agota Kristof
-LOCATION:Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)
-DESCRIPTION:Fanny & Alexander portano in scena il racconto autobiografico d
- i Kristof: la fuga\, l'esilio\, una lingua da imparare da capo. https://ww
- w.mentelocale.it/firenze/130759-nuovo-rifredi-10-spettacoli-turno-a-2026-2
- 027.htm
-URL:https://www.mentelocale.it/firenze/130759-nuovo-rifredi-10-spettacoli-t
- urno-a-2026-2027.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T203000
-DTEND;TZID=Europe/Rome:20261128T223000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-caccia-l-drago-di-daniele-timpano@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T213000
-DTEND;TZID=Europe/Rome:20261128T233000
-SUMMARY:Caccia 'l Drago\, di Daniele Timpano
-LOCATION:Ridotto del Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Fiaba in musica ispirata a Tolkien\, tra voce\, pianoforte\, el
- ettronica e sax: ironica e per adulti. https://www.ticketone.it/en/eventse
- ries/caccia-l-drago-4165302/
-URL:https://www.ticketone.it/en/eventseries/caccia-l-drago-4165302/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-caccia-l-drago-di-daniele-timpano@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T184500
-DTEND;TZID=Europe/Rome:20261129T204500
-SUMMARY:Caccia 'l Drago\, di Daniele Timpano
-LOCATION:Ridotto del Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Fiaba in musica ispirata a Tolkien\, tra voce\, pianoforte\, el
- ettronica e sax: ironica e per adulti. https://www.ticketone.it/en/eventse
- ries/caccia-l-drago-4165302/
-URL:https://www.ticketone.it/en/eventseries/caccia-l-drago-4165302/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-figlie-del-secolo-cento-anni-negli-sguardi-delle@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T210000
-DTEND;TZID=Europe/Rome:20261129T230000
-SUMMARY:Figlie del secolo\, cento anni negli sguardi delle donne
-LOCATION:Teatro della Limonaia (via Gramsci 426\, Sesto Fiorentino)
-DESCRIPTION:Spettacolo corale di Quinte Instabili. Giorni di Storia\, grati
- s con prenotazione su bibliosesto.it. https://www.tempoliberotoscana.it/ev
- ent/giorni-di-storia-festival-di-incontri-conferenze-spettacoli-e-letture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T190000
-DTEND;TZID=Europe/Rome:20261202T210000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T190000
-DTEND;TZID=Europe/Rome:20261203T210000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-accabadora-dal-romanzo-di-michela-murgia@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261204T210000
-DTEND;TZID=Europe/Rome:20261204T230000
-SUMMARY:Accabadora\, dal romanzo di Michela Murgia
-LOCATION:Teatro Puccini (via delle Cascine 41)
-DESCRIPTION:Per chi si chiede chi ci terrà la mano alla fine. La storia de
- lla donna che in Sardegna accompagnava i morenti\, dal romanzo di Michela 
- Murgia. https://www.teatropuccini.it/accabadora-dicembre-2026/
-URL:https://www.teatropuccini.it/accabadora-dicembre-2026/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-tu-mi-sognavi-io-non-dormivo-achmatova-e-modigli@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Tu mi sognavi\, io non dormivo: Achmatova e Modigliani
-LOCATION:Teatro Cantiere Florida (via Pisana 111R)
-DESCRIPTION:La storia d'amore segreta tra la poetessa russa e il pittore li
- vornese nella Parigi bohémien del 1910. https://www.mentelocale.it/firenz
- e/124121-tu-mi-sognavi-io-non-dormivo-la-storia-d-amore-segreta-tra-anna-a
- chmatova-e-amedeo-modigliani.htm
-URL:https://www.mentelocale.it/firenze/124121-tu-mi-sognavi-io-non-dormivo-
- la-storia-d-amore-segreta-tra-anna-achmatova-e-amedeo-modigliani.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-reading-alla-living-il-romanzo-lo-sceglie-il-pub@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T190000
-DTEND;TZID=Europe/Rome:20261205T210000
-SUMMARY:Reading alla Living: il romanzo lo sceglie il pubblico
-LOCATION:Santo Spirito Living Room (piazza Santo Spirito 25)
-DESCRIPTION:Compagnia I Nuovi legge un romanzo scelto dagli spettatori. Dia
- loghi urbani\, prenotazione su inuoviteatro.it. https://cultura.comune.fi.
- it/system/files/2026-09/web-a5-programma_Dialoghi-urbani_2026_programma.pd
- f
-URL:https://cultura.comune.fi.it/system/files/2026-09/web-a5-programma_Dial
- oghi-urbani_2026_programma.pdf
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T203000
-DTEND;TZID=Europe/Rome:20261205T223000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261208T203000
-DTEND;TZID=Europe/Rome:20261208T223000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T190000
-DTEND;TZID=Europe/Rome:20261209T210000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T190000
-DTEND;TZID=Europe/Rome:20261210T210000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-roberto-bolle-and-friends@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T200000
-DTEND;TZID=Europe/Rome:20261210T220000
-SUMMARY:Roberto Bolle and Friends
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
- , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
- nts/roberto-bolle-and-friends-2026
-URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-ottavia-piccolo-donna-non-rieducabile-anna-polit@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Ottavia Piccolo: Donna non rieducabile (Anna Politkovskaja)
-LOCATION:Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)
-DESCRIPTION:Testi e articoli della giornalista russa uccisa nel 2006\, nell
- 'adattamento di Stefano Massini\, con l'arpa dal vivo di Floraleda Sacchi.
-  https://www.mentelocale.it/firenze/137665-donna-non-rieducabile.htm
-URL:https://www.mentelocale.it/firenze/137665-donna-non-rieducabile.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-roberto-bolle-and-friends@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261211T200000
-DTEND;TZID=Europe/Rome:20261211T220000
-SUMMARY:Roberto Bolle and Friends
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
- , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
- nts/roberto-bolle-and-friends-2026
-URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261211T203000
-DTEND;TZID=Europe/Rome:20261211T223000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-roberto-bolle-and-friends@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T153000
-DTEND;TZID=Europe/Rome:20261212T173000
-SUMMARY:Roberto Bolle and Friends
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
- , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
- nts/roberto-bolle-and-friends-2026
-URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-roberto-bolle-and-friends-2@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T200000
-DTEND;TZID=Europe/Rome:20261212T220000
-SUMMARY:Roberto Bolle and Friends
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il gala di Roberto Bolle con stelle internazionali della danza\
- , nella Sala Grande. Circa 75 minuti. https://www.maggiofiorentino.com/eve
- nts/roberto-bolle-and-friends-2026
-URL:https://www.maggiofiorentino.com/events/roberto-bolle-and-friends-2026
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T203000
-DTEND;TZID=Europe/Rome:20261212T223000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T163000
-DTEND;TZID=Europe/Rome:20261213T183000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
+UID:2026-12-18-ape-regina-una-giornata-per-molly-bloom@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T213000
+DTEND;TZID=Europe/Rome:20261218T233000
+SUMMARY:Ape Regina\, una giornata per Molly Bloom
+LOCATION:Teatro Puccini\, Laboratorio (via delle Cascine 41)
+DESCRIPTION:Giorgia Cerruti e il monologo di Molly Bloom dall'Ulisse di Joy
+ ce. https://www.teatropuccini.it/
+URL:https://www.teatropuccini.it/
 CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR

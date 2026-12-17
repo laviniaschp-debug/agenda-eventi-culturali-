@@ -25,170 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-da-notre-dame-a-santa-croce-vincent-dubois-all-o@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T210000
-DTEND;TZID=Europe/Rome:20261127T230000
-SUMMARY:Da Notre-Dame a Santa Croce: Vincent Dubois all'organo
-LOCATION:Basilica di Santa Croce (piazza Santa Croce 16)
-DESCRIPTION:L'organista di Notre-Dame\, nella più grande basilica francesc
- ana d'Europa. L'organista titolare di Notre-Dame di Parigi suona nella bas
- ilica francescana per gli 800 anni dalla morte di San Francesco. Toscana O
- rgan Festival. https://www.ansa.it/toscana/notizie/2026/11/23/da-notre-dam
- e-a-santa-croce-concerto-maestro-dubois-per-san-francesco_9e0970e3-1c34-46
- 6d-a99f-545e4344311c.html
-URL:https://www.ansa.it/toscana/notizie/2026/11/23/da-notre-dame-a-santa-cr
- oce-concerto-maestro-dubois-per-san-francesco_9e0970e3-1c34-466d-a99f-545e
- 4344311c.html
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-lukas-sternath-pianoforte@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T160000
-DTEND;TZID=Europe/Rome:20261128T180000
-SUMMARY:Lukas Sternath\, pianoforte
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Recital del giovane pianista viennese\, ex Piccolo Cantore di V
- ienna e New Generation Artist della BBC. Stagione Amici della Musica. http
- s://mentelocale.it/firenze/135517-lukas-sternath-pianoforte.htm
-URL:https://mentelocale.it/firenze/135517-lukas-sternath-pianoforte.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-christophe-rousset-al-teatro-del-maggio@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Christophe Rousset al Teatro del Maggio
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il clavicembalista e direttore francese\, tra i grandi nomi del
- la musica barocca. https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-anna-prohaska-e-isabelle-faust@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Anna Prohaska e Isabelle Faust
-LOCATION:Teatro Niccolini (via Ricasoli 3)
-DESCRIPTION:Soprano e violino insieme: un duo raro della stagione Amici del
- la Musica. https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-contempoartensemble-okawango-conversazione-e-con@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T173000
-DTEND;TZID=Europe/Rome:20261202T193000
-SUMMARY:ContempoartEnsemble: Okawango\, conversazione e concerto
-LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri
-DESCRIPTION:XXIII Festival del ContempoartEnsemble: gli artisti raccontano 
- e suonano. https://www.vieusseux.it/luogo/giardino-delle-rose/
-URL:https://www.vieusseux.it/luogo/giardino-delle-rose/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-arsenii-moon-pianoforte@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Arsenii Moon\, pianoforte
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Recital del giovane pianista nella stagione Amici della Musica.
-  https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-concerto-di-natale-al-teatro-del-maggio@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261206T180000
-DTEND;TZID=Europe/Rome:20261206T200000
-SUMMARY:Concerto di Natale al Teatro del Maggio
-LOCATION:Teatro del Maggio (piazza Vittorio Gui 1)
-DESCRIPTION:Il tradizionale concerto natalizio nella Sala Grande. https://w
- ww.maggiofiorentino.com/en/calendario/2026/12
-URL:https://www.maggiofiorentino.com/en/calendario/2026/12
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-emanuele-arciuli-pianoforte@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Emanuele Arciuli\, pianoforte
-LOCATION:Teatro Niccolini (via Ricasoli 3)
-DESCRIPTION:Il pianista pugliese tra musica e libertà\, per gli Amici dell
- a Musica. https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-daniele-gatti-dirige-mendelssohn-sinfonie-n-1-e-@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T200000
-DTEND;TZID=Europe/Rome:20261209T220000
-SUMMARY:Daniele Gatti dirige Mendelssohn: Sinfonie n. 1 e n. 4 «Italiana»
-LOCATION:Teatro del Maggio\, Auditorium (piazza Vittorio Gui 1)
-DESCRIPTION:Il direttore principale del Maggio apre il ciclo delle sinfonie
-  di Mendelssohn. https://www.maggiofiorentino.com/events/mendelssohn-sinfo
- nie-n-1-e-n-4
-URL:https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-1-e-n-4
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-jean-efflam-bavouzet-pianoforte@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T160000
-DTEND;TZID=Europe/Rome:20261212T180000
-SUMMARY:Jean-Efflam Bavouzet\, pianoforte
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Il pianista francese\, interprete di riferimento di Debussy e R
- avel\, per gli Amici della Musica. https://amicimusicafirenze.it/events/je
- an-efflam-bavouzet-pianoforte/
-URL:https://amicimusicafirenze.it/events/jean-efflam-bavouzet-pianoforte/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-daniele-gatti-dirige-mendelssohn-sinfonie-n-3-sc@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T170000
-DTEND;TZID=Europe/Rome:20261213T190000
-SUMMARY:Daniele Gatti dirige Mendelssohn: Sinfonie n. 3 «Scozzese» e n. 5
-  «Riforma»
-LOCATION:Teatro del Maggio\, Auditorium (piazza Vittorio Gui 1)
-DESCRIPTION:Secondo appuntamento del ciclo Mendelssohn con l'Orchestra del 
- Maggio. https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-3-e
- -n-5
-URL:https://www.maggiofiorentino.com/events/mendelssohn-sinfonie-n-3-e-n-5
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-santiago-canon-valencia-e-naoko-sonoda@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T190000
-DTEND;TZID=Europe/Rome:20261213T210000
-SUMMARY:Santiago Cañón-Valencia e Naoko Sonoda
-LOCATION:Teatro Niccolini (via Ricasoli 3)
-DESCRIPTION:Il violoncellista colombiano\, premiato al Čajkovskij\, in duo
-  con la pianista Naoko Sonoda. https://amicimusicafirenze.it/events/santia
- go-canon-valencia-violoncello-naoko-sonoda-pianoforte/
-URL:https://amicimusicafirenze.it/events/santiago-canon-valencia-violoncell
- o-naoko-sonoda-pianoforte/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-16-conversazioni-musicali-i-racconti-di-hoffmann-di@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T163000
 DTEND;TZID=Europe/Rome:20261216T183000
 SUMMARY:Conversazioni musicali: I racconti di Hoffmann di Offenbach
@@ -204,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-canto-gregoriano-a-santa-croce-christus-natus-es@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T203000
 DTEND;TZID=Europe/Rome:20261216T223000
 SUMMARY:Canto gregoriano a Santa Croce: Christus natus est nobis
@@ -215,6 +54,67 @@ DESCRIPTION:Il Coro Viri Galilaei diretto da Enzo Ventroni canta vespri e b
  iano-nella-basilica-di-santa-croce-coro-viri-galilaei
 URL:https://www.destinationflorence.com/it/eventi/canto-gregoriano-nella-ba
  silica-di-santa-croce-coro-viri-galilaei
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-daniele-gatti-dirige-elias-di-mendelssohn@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T180000
+DTEND;TZID=Europe/Rome:20261219T200000
+SUMMARY:Daniele Gatti dirige Elias di Mendelssohn
+LOCATION:Teatro del Maggio\, Auditorium (piazzale Vittorio Gui 1)
+DESCRIPTION:Il grande oratorio di Mendelssohn sul profeta Elia\, diretto da
+  Daniele Gatti. https://www.maggiofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-concerto-astrolabio@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T113000
+DTEND;TZID=Europe/Rome:20261220T133000
+SUMMARY:Concerto Astrolabio
+LOCATION:Teatro del Maggio\, Auditorium (piazzale Vittorio Gui 1)
+DESCRIPTION:Concerto della domenica mattina in Auditorium. https://www.magg
+ iofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T170000
+DTEND;TZID=Europe/Rome:20261220T190000
+SUMMARY:Les contes d'Hoffmann di Offenbach
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:L'opera fantastica di Offenbach con Kent Nagano sul podio e la 
+ regia di Laurent Pelly. https://www.maggiofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-gianandrea-noseda-lo-schiaccianoci-in-forma-di-c@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261223T200000
+DTEND;TZID=Europe/Rome:20261223T220000
+SUMMARY:Gianandrea Noseda: Lo schiaccianoci in forma di concerto
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:Tutta la musica del balletto di Čajkovskij per il concerto pre
+ natalizio del Maggio. https://www.maggiofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261227T153000
+DTEND;TZID=Europe/Rome:20261227T173000
+SUMMARY:Les contes d'Hoffmann di Offenbach
+LOCATION:Teatro del Maggio (piazzale Vittorio Gui 1)
+DESCRIPTION:Replica pomeridiana dell'opera diretta da Kent Nagano. https://
+ www.maggiofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
 CATEGORIES:Classica e chiese
 END:VEVENT
 END:VCALENDAR

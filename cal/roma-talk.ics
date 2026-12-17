@@ -25,284 +25,50 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-24-ri-generare-con-creativita-forum-nazionale-sulla@acculturiam
+UID:2026-12-14-teatro-al-di-qua-e-al-di-la-dell-oceano@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261214T170000
+DTEND;TZID=Europe/Rome:20261214T190000
+SUMMARY:Teatro al di qua e al di là dell'Oceano
+LOCATION:Centro Studi Americani (via Michelangelo Caetani 32)
+DESCRIPTION:Presentazione del volume a cura di Francesco Cotticelli sugli s
+ cambi teatrali tra Italia e Americhe. https://centrostudiamericani.org/eve
+ nt/presentazione-teatro-al-di-qua-e-al-di-la-delloceano-a-cura-di-francesc
+ o-cotticelli/
+URL:https://centrostudiamericani.org/event/presentazione-teatro-al-di-qua-e
+ -al-di-la-delloceano-a-cura-di-francesco-cotticelli/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-bright-lights-bookclub-due-o-tre-cose-che-so-di-@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Ri-generare con creatività: Forum nazionale sulla rigenerazione ur
- bana
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Cinque giorni di incontri tra architetti\, artisti\, curatori e
-  amministratori su come la cultura trasforma le città. Ingresso gratuito.
-  https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-for
- um-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cult
- ura-arte-e-trasformazione-delle-citta/
-URL:https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-f
- orum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cu
- ltura-arte-e-trasformazione-delle-citta/
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T173000
+DTEND;TZID=Europe/Rome:20261216T193000
+SUMMARY:Bright Lights Bookclub: Due o tre cose che so di sicuro di Dorothy 
+ Allison
+LOCATION:Centro Studi Americani (via Michelangelo Caetani 32)
+DESCRIPTION:Ultimo incontro del gruppo di lettura sulla letteratura america
+ na. https://centrostudiamericani.org/event/bright-lights-bookclub-6/
+URL:https://centrostudiamericani.org/event/bright-lights-bookclub-6/
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-25-monica-cristina-storini-leggere-deledda@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T173000
-DTEND;TZID=Europe/Rome:20261125T193000
-SUMMARY:Monica Cristina Storini: Leggere Deledda
-LOCATION:Mondadori Bookstore (piazza Vittorio Emanuele 108)
-DESCRIPTION:Incontro sulla scrittrice premio Nobel\, per Libridine. https:/
- /www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembr
- e-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-andrea-scarpa-mettetevi-comodi-il-libro-intervis@acculturiam
+UID:2026-12-16-mario-natangelo-e-marco-travaglio-lo-sai-come-fa@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T180000
-DTEND;TZID=Europe/Rome:20261125T200000
-SUMMARY:Andrea Scarpa: Mettetevi comodi (il libro-intervista a Renzo Arbore
- )
-LOCATION:Feltrinelli Piazza Pio XI
-DESCRIPTION:Presentazione del libro-intervista a Renzo Arbore\, per Libridi
- ne. https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21
- -29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-nicola-lagioia-santa-barbara@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T180000
-DTEND;TZID=Europe/Rome:20261125T200000
-SUMMARY:Nicola Lagioia: Santa Barbara
-LOCATION:Mondadori Bookstore EUR (viale Europa 88)
-DESCRIPTION:Lagioia racconta il suo nuovo romanzo corale: una serata da let
- tori veri. Il nuovo romanzo corale di Nicola Lagioia\, presentato dall'aut
- ore. Per Libridine\, ingresso libero. https://www.romatoday.it/eventi/libr
- idine-festival-diffuso-librerie-21-29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-ri-generare-con-creativita-forum-nazionale-sulla@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Ri-generare con creatività: Forum nazionale sulla rigenerazione ur
- bana
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Cinque giorni di incontri tra architetti\, artisti\, curatori e
-  amministratori su come la cultura trasforma le città. Ingresso gratuito.
-  https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-for
- um-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cult
- ura-arte-e-trasformazione-delle-citta/
-URL:https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-f
- orum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cu
- ltura-arte-e-trasformazione-delle-citta/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-cesare-pavese-poesie-del-disamore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261126T180000
-DTEND;TZID=Europe/Rome:20261126T200000
-SUMMARY:Cesare Pavese: Poesie del disamore
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Pavese e il disamore: per chi sa cos'è un amore che finisce. I
- ncontro sul volume di poesie di Pavese con Nicola Argenti\, Gisella Blanco
-  e Dario Pontuale. https://www.palazzoesposizioniroma.it/evento/presentazi
- one-del-libro-poesie-del-disamore-di-cesare-pavese
-URL:https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-po
- esie-del-disamore-di-cesare-pavese
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-giovanna-cuce-la-storia-di-rita-atria@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261126T180000
-DTEND;TZID=Europe/Rome:20261126T200000
-SUMMARY:Giovanna Cucè: la storia di Rita Atria
-LOCATION:Pellicanolibri (via Gattico 1)
-DESCRIPTION:Incontro sulla giovane testimone di giustizia contro la mafia\,
-  per Libridine. https://www.romatoday.it/eventi/libridine-festival-diffuso
- -librerie-21-29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-ri-generare-con-creativita-forum-nazionale-sulla@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Ri-generare con creatività: Forum nazionale sulla rigenerazione ur
- bana
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Cinque giorni di incontri tra architetti\, artisti\, curatori e
-  amministratori su come la cultura trasforma le città. Ingresso gratuito.
-  https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-for
- um-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cult
- ura-arte-e-trasformazione-delle-citta/
-URL:https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-f
- orum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cu
- ltura-arte-e-trasformazione-delle-citta/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-ri-generare-con-creativita-forum-nazionale-sulla@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Ri-generare con creatività: Forum nazionale sulla rigenerazione ur
- bana
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Cinque giorni di incontri tra architetti\, artisti\, curatori e
-  amministratori su come la cultura trasforma le città. Ingresso gratuito.
-  https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-for
- um-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cult
- ura-arte-e-trasformazione-delle-citta/
-URL:https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-f
- orum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cu
- ltura-arte-e-trasformazione-delle-citta/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-csaba-dalla-zorza-io-sono-adele@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T170000
-DTEND;TZID=Europe/Rome:20261129T190000
-SUMMARY:Csaba dalla Zorza: Io sono Adele
-LOCATION:Mondadori Bookstore EUR (viale Europa 88)
-DESCRIPTION:Presentazione del libro\, per Libridine. https://www.romatoday.
- it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-odio-un-blues-di-vittorio-pavoncello@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T170000
-DTEND;TZID=Europe/Rome:20261202T190000
-SUMMARY:Odio. Un blues di Vittorio Pavoncello
-LOCATION:Biblioteca Casa della Memoria e della Storia (via San Francesco di
-  Sales 5)
-DESCRIPTION:Presentazione del libro alla Casa della Memoria. https://www.bi
- bliotechediroma.it/opac/.do
-URL:https://www.bibliotechediroma.it/opac/.do
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-piu-libri-piu-liberi-fiera-della-piccola-e-media@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261204T100000
-DTEND;TZID=Europe/Rome:20261204T120000
-SUMMARY:Più libri più liberi: fiera della piccola e media editoria
-LOCATION:La Nuvola (viale Asia 40)
-DESCRIPTION:La festa dei libri indipendenti: centinaia di editori e incontr
- i in un solo posto. Cinque giorni di libri e incontri con centinaia di edi
- tori indipendenti. Aperta dalle 10 alle 20. https://plpl.it/
-URL:https://plpl.it/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-piu-libri-piu-liberi-fiera-della-piccola-e-media@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T100000
-DTEND;TZID=Europe/Rome:20261205T120000
-SUMMARY:Più libri più liberi: fiera della piccola e media editoria
-LOCATION:La Nuvola (viale Asia 40)
-DESCRIPTION:Cinque giorni di libri e incontri con centinaia di editori indi
- pendenti. Aperta dalle 10 alle 20. https://plpl.it/
-URL:https://plpl.it/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-piu-libri-piu-liberi-fiera-della-piccola-e-media@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261206T100000
-DTEND;TZID=Europe/Rome:20261206T120000
-SUMMARY:Più libri più liberi: fiera della piccola e media editoria
-LOCATION:La Nuvola (viale Asia 40)
-DESCRIPTION:Cinque giorni di libri e incontri con centinaia di editori indi
- pendenti. Aperta dalle 10 alle 20. https://plpl.it/
-URL:https://plpl.it/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-geografie-di-lettura-giancarlo-de-cataldo-con-le@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261206T173000
-DTEND;TZID=Europe/Rome:20261206T193000
-SUMMARY:Geografie di lettura: Giancarlo De Cataldo con le letture di Massim
- o Popolizio
-LOCATION:La Nuvola (viale Asia 40)\, Più libri più liberi
-DESCRIPTION:Scoprire quali libri hanno formato uno scrittore è il modo pi
- ù rapido per trovare il tuo prossimo libro. Ultimo incontro del ciclo per
-  i 30 anni delle Biblioteche di Roma: lo scrittore apre la sua biblioteca 
- personale. Gratuito\, anche in streaming. https://www.informagiovaniroma.i
- t/geografie-di-lettura-le-biblioteche-degli-autori/
-URL:https://www.informagiovaniroma.it/geografie-di-lettura-le-biblioteche-d
- egli-autori/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-07-piu-libri-piu-liberi-fiera-della-piccola-e-media@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261207T100000
-DTEND;TZID=Europe/Rome:20261207T120000
-SUMMARY:Più libri più liberi: fiera della piccola e media editoria
-LOCATION:La Nuvola (viale Asia 40)
-DESCRIPTION:Cinque giorni di libri e incontri con centinaia di editori indi
- pendenti. Aperta dalle 10 alle 20. https://plpl.it/
-URL:https://plpl.it/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-07-carlo-salvemini-e-marco-damilano-cambiare-sguard@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261207T160000
-DTEND;TZID=Europe/Rome:20261207T180000
-SUMMARY:Carlo Salvemini e Marco Damilano: Cambiare sguardo. L'Italia che no
- n vediamo
-LOCATION:La Nuvola (viale Asia 40)\, Più libri più liberi
-DESCRIPTION:L'ex sindaco di Lecce presenta il suo libro in dialogo con Marc
- o Damilano\, in Sala Marte. Ingresso con biglietto della fiera. https://ww
- w.plpl.it/news/event/cambiare-sguardo-litalia-che-non-vediamo/
-URL:https://www.plpl.it/news/event/cambiare-sguardo-litalia-che-non-vediamo
- /
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-piu-libri-piu-liberi-fiera-della-piccola-e-media@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261208T100000
-DTEND;TZID=Europe/Rome:20261208T120000
-SUMMARY:Più libri più liberi: fiera della piccola e media editoria
-LOCATION:La Nuvola (viale Asia 40)
-DESCRIPTION:Cinque giorni di libri e incontri con centinaia di editori indi
- pendenti. Aperta dalle 10 alle 20. https://plpl.it/
-URL:https://plpl.it/
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T210000
+DTEND;TZID=Europe/Rome:20261216T230000
+SUMMARY:Mario Natangelo e Marco Travaglio: Lo sai come fa il cuore
+LOCATION:Nuovo Cinema Aquila (via L'Aquila 66)
+DESCRIPTION:Il vignettista presenta il suo libro in dialogo con Marco Trava
+ glio. https://culture.roma.it/appuntamento/lo-sai-come-fa-il-cuore/
+URL:https://culture.roma.it/appuntamento/lo-sai-come-fa-il-cuore/
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-spritzalibro-i-giovedi-della-letteratura@acculturiamoci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Spritzalibro: i giovedì della letteratura
@@ -311,6 +77,31 @@ DESCRIPTION:Letture di autori contemporanei\, confronto aperto e spritz fin
  ale nel foyer\, a cura di Cristina Cau e Lavinia Polzella. https://turismo
  roma.it/fr/node/179842
 URL:https://turismoroma.it/fr/node/179842
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-chiara-gamberale-firma-liberi-tutti@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T103000
+DTEND;TZID=Europe/Rome:20261219T123000
+SUMMARY:Chiara Gamberale firma Liberi tutti
+LOCATION:Feltrinelli Largo Argentina (largo di Torre Argentina 5)
+DESCRIPTION:Firmacopie natalizio con la scrittrice e il suo nuovo libro. ht
+ tps://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-argentina/555
+URL:https://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-argentina/555
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-restituire-interrogare-rilanciare@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261222T180000
+DTEND;TZID=Europe/Rome:20261222T200000
+SUMMARY:Restituire\, interrogare\, rilanciare
+LOCATION:MICRO 104 (via delle Palme 104)
+DESCRIPTION:Incontro pubblico di restituzione e confronto nello spazio cult
+ urale di Centocelle. https://culture.roma.it/appuntamento/restituire-inter
+ rogare-rilanciare/
+URL:https://culture.roma.it/appuntamento/restituire-interrogare-rilanciare/
 CATEGORIES:Incontri e talk
 END:VEVENT
 END:VCALENDAR

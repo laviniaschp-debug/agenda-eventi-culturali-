@@ -1,24 +1,24 @@
 {
  "city": "roma",
- "updated": "2026-11-30T07:55:00+01:00",
+ "updated": "2026-12-14T07:47:00+01:00",
  "range": [
-  "2026-11-24",
-  "2026-12-20"
+  "2026-12-14",
+  "2026-12-27"
  ],
  "events": [
   {
-   "date": "2026-11-24",
+   "date": "2026-12-14",
    "time": "17:00",
-   "title": "Un americano a Teheran",
+   "title": "Teatro al di qua e al di là dell'Oceano",
    "venue": "Centro Studi Americani (via Michelangelo Caetani 32)",
-   "cat": "geo",
-   "desc": "Presentazione del libro di Stefano Cacciaguerra Ranghieri con l'ambasciatore Maurizio Serra e lo storico Gerardo Nicolosi.",
-   "url": "https://centrostudiamericani.org/event/un-americano-a-tehran/",
+   "cat": "talk",
+   "desc": "Presentazione del volume a cura di Francesco Cotticelli sugli scambi teatrali tra Italia e Americhe.",
+   "url": "https://centrostudiamericani.org/event/presentazione-teatro-al-di-qua-e-al-di-la-delloceano-a-cura-di-francesco-cotticelli/",
    "free": null,
    "tags": [],
    "verify": false,
    "id": "r000",
-   "key": "2026-11-24-un-americano-a-teheran",
+   "key": "2026-12-14-teatro-al-di-qua-e-al-di-la-dell-oceano",
    "moods": [
     "pensare"
    ],
@@ -29,19 +29,45 @@
    "zona": "Centro storico"
   },
   {
-   "date": "2026-11-24",
-   "time": "18:30",
-   "title": "Presentazione del volume \"Francesca Tulli\"",
-   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
-   "cat": "storia",
-   "desc": "Incontro sull'artista con Daniela Lancioni, Giulia Del Papa, Francesca Pietracci, Massimo Scaringella e Jonathan Turner.",
-   "url": "https://www.palazzoesposizioniroma.it/",
+   "date": "2026-12-15",
+   "time": "17:30",
+   "title": "Checks and Balances: l'equilibrio dei poteri nella democrazia americana",
+   "venue": "Centro Studi Americani (via Michelangelo Caetani 32)",
+   "cat": "geo",
+   "desc": "Incontro sui contrappesi istituzionali negli Stati Uniti, tema caldo del presente.",
+   "url": "https://centrostudiamericani.org/event/checks-and-balances-equilibrio-dei-poteri-nella-democrazia-americana/",
    "free": null,
    "tags": [],
    "verify": false,
    "id": "r001",
-   "key": "2026-11-24-presentazione-del-volume-francesca-tulli",
+   "key": "2026-12-15-checks-and-balances-l-equilibrio-dei-poteri-nell",
    "moods": [
+    "pensare"
+   ],
+   "geo": [
+    41.8945,
+    12.4778
+   ],
+   "zona": "Centro storico"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "18:30",
+   "title": "Antonio Spadaro presenta Il romanzo di Gesù",
+   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
+   "cat": "filosofia",
+   "desc": "Il gesuita e scrittore racconta la figura di Gesù come una storia da leggere da capo.",
+   "url": "https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-il-romanzo-di-gesu-di-antonio-spadaro",
+   "free": null,
+   "tags": [
+    "imperdibile"
+   ],
+   "verify": false,
+   "why": "Per chi, a ridosso del Natale, vuole tornare a chiedersi chi fosse davvero quell'uomo, credente o no.",
+   "id": "r002",
+   "key": "2026-12-15-antonio-spadaro-presenta-il-romanzo-di-gesu",
+   "moods": [
+    "dentro",
     "pensare"
    ],
    "geo": [
@@ -51,18 +77,18 @@
    "zona": "Esquilino · Monti · San Lorenzo"
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-15",
    "time": "20:00",
-   "title": "Sudori freddi: L'uomo che sapeva troppo (1934)",
+   "title": "Hitchcock a Palazzo: Il ladro",
    "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
    "cat": "cinema",
-   "desc": "Rassegna dedicata al thriller: il primo Hitchcock inglese.",
-   "url": "https://www.palazzoesposizioniroma.it/evento/luomo-che-sapeva-troppo-1934",
+   "desc": "Proiezione nel ciclo dedicato ad Alfred Hitchcock.",
+   "url": "https://www.palazzoesposizioniroma.it/evento/il-ladro",
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "r002",
-   "key": "2026-11-24-sudori-freddi-l-uomo-che-sapeva-troppo-1934",
+   "id": "r003",
+   "key": "2026-12-15-hitchcock-a-palazzo-il-ladro",
    "moods": [
     "emozionarmi"
    ],
@@ -73,3633 +99,112 @@
    "zona": "Esquilino · Monti · San Lorenzo"
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-15",
    "time": "",
-   "title": "Otello",
-   "venue": "Teatro Argentina",
+   "title": "Strappo alla regola",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
    "cat": "teatro",
-   "desc": "Shakespeare ambientato in un Sud coloniale, nel cartellone del Teatro di Roma. Ultime repliche, fino al 29 novembre.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/",
-   "free": false,
+   "desc": "In scena al Quirino. Orario da verificare.",
+   "url": "https://www.teatroquirino.it/",
+   "free": null,
    "tags": [],
    "verify": true,
-   "id": "r003",
-   "key": "2026-11-24-otello",
+   "id": "r004",
+   "key": "2026-12-15-strappo-alla-regola",
    "moods": [
     "emozionarmi"
    ],
    "geo": [
-    41.8955,
-    12.4762
+    41.8995,
+    12.482
    ],
    "zona": "Centro storico"
   },
   {
-   "date": "2026-11-24",
-   "time": "",
-   "title": "Ri-generare con creatività: Forum nazionale sulla rigenerazione urbana",
-   "venue": "Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)",
+   "date": "2026-12-16",
+   "time": "17:30",
+   "title": "Bright Lights Bookclub: Due o tre cose che so di sicuro di Dorothy Allison",
+   "venue": "Centro Studi Americani (via Michelangelo Caetani 32)",
    "cat": "talk",
-   "desc": "Cinque giorni di incontri tra architetti, artisti, curatori e amministratori su come la cultura trasforma le città. Ingresso gratuito.",
-   "url": "https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-forum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cultura-arte-e-trasformazione-delle-citta/",
-   "free": true,
+   "desc": "Ultimo incontro del gruppo di lettura sulla letteratura americana.",
+   "url": "https://centrostudiamericani.org/event/bright-lights-bookclub-6/",
+   "free": null,
    "tags": [],
-   "verify": true,
-   "id": "r004",
-   "key": "2026-11-24-ri-generare-con-creativita-forum-nazionale-sulla",
+   "verify": false,
+   "id": "r005",
+   "key": "2026-12-16-bright-lights-bookclub-due-o-tre-cose-che-so-di-",
    "moods": [
     "pensare"
    ],
    "geo": [
-    41.876,
-    12.475
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-24",
-   "time": "",
-   "title": "Voci dal silenzio",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Serata al Teatro Valle, casa della nuova drammaturgia.",
-   "url": "https://www.teatrodiroma.net/calendario/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r005",
-   "key": "2026-11-24-voci-dal-silenzio",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
+    41.8945,
+    12.4778
    ],
    "zona": "Centro storico"
   },
   {
-   "date": "2026-11-25",
-   "time": "16:30",
-   "title": "Sartre e Rossanda: una ingombrante intransigenza",
-   "venue": "Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4) · Padiglione 9a",
-   "cat": "filosofia",
-   "desc": "Presentazione del libro con Luciana Castellina, Paola Cattani, Filippo La Porta e la curatrice Sandra Tedoni.",
-   "url": "https://www.mattatoioroma.it/evento/presentazione-del-libro-sartre-e-rossanda-una-ingombrante-intransigenza",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "title": "Salvatore di Gesualdo. La fisarmonica nobile",
+   "venue": "Mattatoio di Testaccio (piazza Orazio Giustiniani 4)",
+   "cat": "classica",
+   "desc": "Presentazione del volume di Patrizia Angeloni su un protagonista della fisarmonica da concerto.",
+   "url": "https://culture.roma.it/appuntamento/salvatore-di-gesualdo-la-fisarmonica-nobile/",
    "free": null,
    "tags": [],
    "verify": false,
    "id": "r006",
-   "key": "2026-11-25-sartre-e-rossanda-una-ingombrante-intransigenza",
+   "key": "2026-12-16-salvatore-di-gesualdo-la-fisarmonica-nobile",
    "moods": [
-    "dentro",
-    "pensare"
+    "emozionarmi"
    ],
    "geo": [
     41.876,
     12.475
    ],
-   "zona": "Trastevere · Testaccio · Ostiense",
-   "why": "Cosa vuol dire restare fedeli alle proprie idee? Sartre e Rossanda, con Luciana Castellina."
+   "zona": "Trastevere · Testaccio · Ostiense"
   },
   {
-   "date": "2026-11-25",
-   "time": "17:30",
-   "title": "Il Campidoglio si illumina con il 1522",
-   "venue": "Campidoglio, piazza del Campidoglio",
-   "cat": "geo",
-   "desc": "Per la Giornata contro la violenza sulle donne, dalle 17:30 alle 23 la facciata del Campidoglio mostra il 1522, il numero antiviolenza gratuito e attivo 24 ore su 24.",
-   "url": "https://www.ilfaroonline.it/2026/11/23/25-novembre-a-roma-cosa-fare-e-dove-andare-tutti-gli-eventi-contro-la-violenza-sulle-donne/659839",
-   "free": true,
-   "tags": [
-    "25novembre"
-   ],
+   "date": "2026-12-16",
+   "time": "20:00",
+   "title": "Hitchcock a Palazzo: La donna che visse due volte",
+   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
+   "cat": "cinema",
+   "desc": "Vertigo sul grande schermo, nel ciclo dedicato a Hitchcock.",
+   "url": "https://www.palazzoesposizioniroma.it/evento/la-donna-che-visse-due-volte-sudori-freddi",
+   "free": null,
+   "tags": [],
    "verify": false,
-   "why": "Passarci stasera e fotografarlo: un modo semplice per far girare il numero.",
    "id": "r007",
-   "key": "2026-11-25-il-campidoglio-si-illumina-con-il-1522",
+   "key": "2026-12-16-hitchcock-a-palazzo-la-donna-che-visse-due-volte",
    "moods": [
-    "pensare"
+    "emozionarmi"
    ],
    "geo": [
-    41.8933,
-    12.4828
+    41.8995,
+    12.49
    ],
-   "zona": "Centro storico"
+   "zona": "Esquilino · Monti · San Lorenzo"
   },
   {
-   "date": "2026-11-25",
-   "time": "17:30",
-   "title": "Monica Cristina Storini: Leggere Deledda",
-   "venue": "Mondadori Bookstore (piazza Vittorio Emanuele 108)",
+   "date": "2026-12-16",
+   "time": "21:00",
+   "title": "Mario Natangelo e Marco Travaglio: Lo sai come fa il cuore",
+   "venue": "Nuovo Cinema Aquila (via L'Aquila 66)",
    "cat": "talk",
-   "desc": "Incontro sulla scrittrice premio Nobel, per Libridine.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
+   "desc": "Il vignettista presenta il suo libro in dialogo con Marco Travaglio.",
+   "url": "https://culture.roma.it/appuntamento/lo-sai-come-fa-il-cuore/",
+   "free": null,
    "tags": [],
    "verify": false,
    "id": "r008",
-   "key": "2026-11-25-monica-cristina-storini-leggere-deledda",
+   "key": "2026-12-16-mario-natangelo-e-marco-travaglio-lo-sai-come-fa",
    "moods": [
     "pensare"
    ],
    "geo": [
-    41.8946,
-    12.5045
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "18:00",
-   "title": "Andrea Scarpa: Mettetevi comodi (il libro-intervista a Renzo Arbore)",
-   "venue": "Feltrinelli Piazza Pio XI",
-   "cat": "talk",
-   "desc": "Presentazione del libro-intervista a Renzo Arbore, per Libridine.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "id": "r009",
-   "key": "2026-11-25-andrea-scarpa-mettetevi-comodi-il-libro-intervis",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.9,
-    12.444
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "18:00",
-   "title": "Mamma mia! Guida senza patente per un amore sfrenato",
-   "venue": "Libreria Eli (viale Somalia 50/a)",
-   "cat": "salute",
-   "desc": "Laura Cervellione presenta il suo libro sulla maternità vissuta senza manuali, tra amore, dubbi e ironia.",
-   "url": "https://libreriaeli.it/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r010",
-   "key": "2026-11-25-mamma-mia-guida-senza-patente-per-un-amore-sfren",
-   "moods": [
-    "dentro",
-    "pensare",
-    "ridere"
-   ],
-   "geo": [
-    41.9246,
-    12.5179
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano",
-   "why": "La maternità senza manuali, tra amore, dubbi e ironia."
-  },
-  {
-   "date": "2026-11-25",
-   "time": "18:00",
-   "title": "Nicola Lagioia: Santa Barbara",
-   "venue": "Mondadori Bookstore EUR (viale Europa 88)",
-   "cat": "talk",
-   "desc": "Il nuovo romanzo corale di Nicola Lagioia, presentato dall'autore. Per Libridine, ingresso libero.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Lagioia racconta il suo nuovo romanzo corale: una serata da lettori veri.",
-   "id": "r011",
-   "key": "2026-11-25-nicola-lagioia-santa-barbara",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.832,
-    12.472
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "18:00",
-   "title": "Sibyl von der Schulenburg: Lo sguardo di Napoleone",
-   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
-   "cat": "storia",
-   "desc": "Presentazione del libro in dialogo con Elena Del Drago, con la restauratrice Simona Floris.",
-   "url": "https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-lo-sguardo-di-napoleone-di-sibyl-von-der-schulenburg",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r012",
-   "key": "2026-11-25-sibyl-von-der-schulenburg-lo-sguardo-di-napoleon",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8995,
-    12.49
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "18:30",
-   "title": "Maurizio Massari: I dieci anni che hanno sconvolto il mondo",
-   "venue": "Feltrinelli Largo di Torre Argentina",
-   "cat": "geo",
-   "desc": "Presentazione del libro dell'ambasciatore, in dialogo con Pier Ferdinando Casini.",
-   "url": "https://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-argentina/555",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r013",
-   "key": "2026-11-25-maurizio-massari-i-dieci-anni-che-hanno-sconvolt",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8955,
-    12.4767
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "18:30",
-   "title": "Saperi in fermento: aperitivo di biodiversità",
-   "venue": "Museo di Anatomia Comparata, Sapienza (via Borelli 50)",
-   "cat": "scienza",
-   "desc": "Serata-aperitivo su esseri umani e natura con il direttore del museo Carlo Rondinini. Prenotazione a ridosso dell'evento.",
-   "url": "https://www.oggiroma.it/eventi/spettacoli/saperi-in-fermento-aperitivi-di-biodiversita/95080/",
-   "free": true,
-   "tags": [],
-   "verify": true,
-   "id": "r014",
-   "key": "2026-11-25-saperi-in-fermento-aperitivo-di-biodiversita",
-   "moods": [
-    "gente",
-    "pensare"
-   ],
-   "geo": [
-    41.905,
-    12.516
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "19:00",
-   "title": "Vito Mancuso: Filosofia e scienza per essere umani migliori",
-   "venue": "Aula Odeion, Museo dell'Arte Classica, Sapienza (piazzale Aldo Moro 5)",
-   "cat": "filosofia",
-   "desc": "Per la Giornata mondiale della filosofia: Vito Mancuso con Manuela Di Paola (Nuova Acropoli). Ingresso libero.",
-   "url": "https://www.nuovaacropoli.it/roma-vito-mancuso-in-filosofia-e-scienza-per-essere-umani-migliori",
-   "free": true,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Filosofia e scienza insieme, tra i calchi delle statue antiche: come diventare persone migliori.",
-   "id": "r015",
-   "key": "2026-11-25-vito-mancuso-filosofia-e-scienza-per-essere-uman",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.9034,
-    12.5124
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "19:30",
-   "title": "Organum Multiplum: Heinali, Saienko e Lindwall a Santa Cecilia",
-   "venue": "Basilica di Santa Cecilia in Trastevere (piazza di Santa Cecilia 22)",
-   "cat": "classica",
-   "desc": "Organo antico e musica contemporanea nella rassegna di Villa Lontana. Gratis con prenotazione.",
-   "url": "https://www.turismoroma.it/it/node/178678",
-   "free": true,
-   "tags": [
-    "chiese"
-   ],
-   "verify": false,
-   "id": "r016",
-   "key": "2026-11-25-organum-multiplum-heinali-saienko-e-lindwall-a-s",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8871,
-    12.4766
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "20:00",
-   "title": "Lezioni di ascolto: valvole contro transistor",
-   "venue": "Auditorium Parco della Musica · Studio 3",
-   "cat": "tech",
-   "desc": "Come funziona l'audio che ascoltiamo: lezione divulgativa di Giancarlo Valletta e Giulio Salvioni.",
-   "url": "https://www.auditorium.com/it/rassegne/lezioni-di-ascolto-2026-2027/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r017",
-   "key": "2026-11-25-lezioni-di-ascolto-valvole-contro-transistor",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "20:00",
-   "title": "Sol Gabetta e Bertrand Chamayou",
-   "venue": "Auditorium Parco della Musica · Sala Sinopoli",
-   "cat": "classica",
-   "desc": "Violoncello e pianoforte per la stagione da camera di Santa Cecilia.",
-   "url": "https://www.auditorium.com/it/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r018",
-   "key": "2026-11-25-sol-gabetta-e-bertrand-chamayou",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "20:00",
-   "title": "Sudori freddi: Il club dei 39",
-   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
-   "cat": "cinema",
-   "desc": "Hitchcock e la caccia all'uomo attraverso la Scozia, nella rassegna sul thriller.",
-   "url": "https://www.palazzoesposizioniroma.it/evento/il-club-dei-39",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r019",
-   "key": "2026-11-25-sudori-freddi-il-club-dei-39",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8995,
-    12.49
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "21:30",
-   "title": "Stand-up comedy al B-Folk",
-   "venue": "B-Folk (via dei Faggi 129/A)",
-   "desc": "Ogni mercoledì il B-Folk apre il palco alla stand-up. 5 euro con tessera.",
-   "url": "https://pleasestandup.it/serate/stand-up-comedy-roma-25-novembre-2026/",
-   "free": false,
-   "verify": false,
-   "cat": "comedy",
-   "tags": [
-    "standup"
-   ],
-   "id": "r020",
-   "key": "2026-11-25-stand-up-comedy-al-b-folk",
-   "moods": [
-    "ridere"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "time": "",
-   "title": "Eugenio in Via Di Gioia",
-   "venue": "Atlantico (viale dell'Oceano Atlantico 271)",
-   "cat": "jazz",
-   "desc": "Concerto della band torinese.",
-   "url": "https://www.romapop.it/cosa-fare-a-roma-questa-settimana-gli-eventi-dal-23-al-29-novembre-2026/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r021",
-   "key": "2026-11-25-eugenio-in-via-di-gioia",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.827,
-    12.48
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "",
-   "title": "I am the Wind",
-   "venue": "Teatro India",
-   "cat": "teatro",
-   "desc": "Spettacolo della stagione del Teatro di Roma al Teatro India.",
-   "url": "https://www.teatrodiroma.net/calendario/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r022",
-   "key": "2026-11-25-i-am-the-wind",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.869,
-    12.471
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "",
-   "title": "Otello",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "Shakespeare ambientato in un Sud coloniale, nel cartellone del Teatro di Roma. Ultime repliche, fino al 29 novembre.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r023",
-   "key": "2026-11-25-otello",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "",
-   "title": "Ri-generare con creatività: Forum nazionale sulla rigenerazione urbana",
-   "venue": "Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)",
-   "cat": "talk",
-   "desc": "Cinque giorni di incontri tra architetti, artisti, curatori e amministratori su come la cultura trasforma le città. Ingresso gratuito.",
-   "url": "https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-forum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cultura-arte-e-trasformazione-delle-citta/",
-   "free": true,
-   "tags": [],
-   "verify": true,
-   "id": "r024",
-   "key": "2026-11-25-ri-generare-con-creativita-forum-nazionale-sulla",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.876,
-    12.475
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "",
-   "title": "Venerdì 13",
-   "venue": "Teatro Parioli Costanzo",
-   "cat": "teatro",
-   "desc": "Commedia in atto unico tra equivoci e colpi di scena, regia di Roberto Ciufoli.",
-   "url": "https://www.ilparioli.it/events/venerdi-13/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r025",
-   "key": "2026-11-25-venerdi-13",
-   "moods": [
-    "emozionarmi",
-    "ridere"
-   ],
-   "geo": [
-    41.9262,
-    12.488
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "17:30",
-   "title": "Stefano Mancuso: La città vivente",
-   "venue": "MAXXI (via Guido Reni 4a)",
-   "cat": "scienza",
-   "desc": "Lectio magistralis: imparare dalla natura per ripensare il futuro delle città.",
-   "url": "https://www.maxxi.art/events/categories/eventi/",
-   "free": null,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Il botanico più amato d'Italia spiega cosa le piante possono insegnare alle città.",
-   "id": "r026",
-   "key": "2026-11-26-stefano-mancuso-la-citta-vivente",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.9283,
-    12.4668
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "18:00",
-   "title": "Cesare Pavese: Poesie del disamore",
-   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
-   "cat": "talk",
-   "desc": "Incontro sul volume di poesie di Pavese con Nicola Argenti, Gisella Blanco e Dario Pontuale.",
-   "url": "https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-poesie-del-disamore-di-cesare-pavese",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r027",
-   "key": "2026-11-26-cesare-pavese-poesie-del-disamore",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.8995,
-    12.49
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo",
-   "why": "Pavese e il disamore: per chi sa cos'è un amore che finisce."
-  },
-  {
-   "date": "2026-11-26",
-   "time": "18:00",
-   "title": "Giovanna Cucè: la storia di Rita Atria",
-   "venue": "Pellicanolibri (via Gattico 1)",
-   "cat": "talk",
-   "desc": "Incontro sulla giovane testimone di giustizia contro la mafia, per Libridine.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "id": "r028",
-   "key": "2026-11-26-giovanna-cuce-la-storia-di-rita-atria",
-   "moods": [
-    "pensare"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "time": "18:30",
-   "title": "Luiz Valério P. Trindade: social media, odio online ed eredità coloniale",
-   "venue": "Libreria Tra le Righe (viale Gorizia 29)",
-   "cat": "geo",
-   "desc": "Incontro su discorsi d'odio in rete e passato coloniale, per Libridine.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "id": "r029",
-   "key": "2026-11-26-luiz-valerio-p-trindade-social-media-odio-online",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.92,
-    12.511
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "19:30",
-   "title": "Daniel Harding dirige Brahms e Strauss",
-   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia",
-   "cat": "classica",
-   "desc": "Stagione sinfonica di Santa Cecilia: Don Juan, gli Ultimi quattro Lieder e Brahms.",
-   "url": "https://www.auditorium.com/it/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r030",
-   "key": "2026-11-26-daniel-harding-dirige-brahms-e-strauss",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "20:00",
-   "title": "Che dolore terribile è l'amore",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Daria Deflorian adatta Non dico addio di Han Kang: due amiche e la memoria della strage di Jeju del 1948. Con Deflorian, Mandruzzato e Piseddu, 80 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/",
-   "free": false,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": true,
-   "why": "Il romanzo del premio Nobel Han Kang portato in scena da Daria Deflorian.",
-   "id": "r031",
-   "key": "2026-11-26-che-dolore-terribile-e-l-amore",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "20:00",
-   "title": "Sudori freddi: La signora scompare",
-   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
-   "cat": "cinema",
-   "desc": "Una passeggera svanisce su un treno: il giallo di Hitchcock del 1938.",
-   "url": "https://www.palazzoesposizioniroma.it/evento/la-signora-scompare",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r032",
-   "key": "2026-11-26-sudori-freddi-la-signora-scompare",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8995,
-    12.49
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "title": "I am the Wind",
-   "venue": "Teatro India",
-   "cat": "teatro",
-   "desc": "Spettacolo della stagione del Teatro di Roma al Teatro India.",
-   "url": "https://www.teatrodiroma.net/calendario/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r033",
-   "key": "2026-11-26-i-am-the-wind",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.869,
-    12.471
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "title": "Otello",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "Shakespeare ambientato in un Sud coloniale, nel cartellone del Teatro di Roma. Ultime repliche, fino al 29 novembre.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r034",
-   "key": "2026-11-26-otello",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "title": "Qui non c'è nessuna donna: il film su Ingeborg Bachmann",
-   "venue": "Cinema delle Provincie (viale delle Provincie 41)",
-   "cat": "cinema",
-   "desc": "Documentario sulla grande poetessa austriaca, che a Roma visse a lungo e morì nel 1973.",
-   "url": "https://www.adelphi.it/agenda/list",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r035",
-   "key": "2026-11-26-qui-non-c-e-nessuna-donna-il-film-su-ingeborg-ba",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.9118,
-    12.5212
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "title": "Ri-generare con creatività: Forum nazionale sulla rigenerazione urbana",
-   "venue": "Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)",
-   "cat": "talk",
-   "desc": "Cinque giorni di incontri tra architetti, artisti, curatori e amministratori su come la cultura trasforma le città. Ingresso gratuito.",
-   "url": "https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-forum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cultura-arte-e-trasformazione-delle-citta/",
-   "free": true,
-   "tags": [],
-   "verify": true,
-   "id": "r036",
-   "key": "2026-11-26-ri-generare-con-creativita-forum-nazionale-sulla",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.876,
-    12.475
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "title": "Venerdì 13",
-   "venue": "Teatro Parioli Costanzo",
-   "cat": "teatro",
-   "desc": "Commedia in atto unico tra equivoci e colpi di scena, regia di Roberto Ciufoli.",
-   "url": "https://www.ilparioli.it/events/venerdi-13/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r037",
-   "key": "2026-11-26-venerdi-13",
-   "moods": [
-    "emozionarmi",
-    "ridere"
-   ],
-   "geo": [
-    41.9262,
-    12.488
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "16:00",
-   "title": "Monica Calcagni: Il mio viaggio al fianco delle donne",
-   "venue": "Spazio Sette (via dei Barbieri 7)",
-   "cat": "salute",
-   "desc": "Una ginecologa racconta il suo lavoro con le donne, per Libridine.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "id": "r038",
-   "key": "2026-11-27-monica-calcagni-il-mio-viaggio-al-fianco-delle-d",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.8946,
-    12.476
-   ],
-   "zona": "Centro storico",
-   "why": "Una ginecologa racconta il suo lavoro al fianco delle donne."
-  },
-  {
-   "date": "2026-11-27",
-   "time": "18:00",
-   "title": "Marinetti, l'uomo che inventò il futuro (talk + film)",
-   "venue": "MAXXI (via Guido Reni 4a)",
-   "cat": "storia",
-   "desc": "Talk e proiezione sulle intuizioni del Futurismo che parlano ancora al presente.",
-   "url": "https://www.maxxi.art/events/categories/eventi/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r039",
-   "key": "2026-11-27-marinetti-l-uomo-che-invento-il-futuro-talk-film",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.9283,
-    12.4668
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "19:00",
-   "title": "Marco Vannini: Quale uomo, quale Dio",
-   "venue": "Libreria Rotondi (via Merulana 82)",
-   "cat": "filosofia",
-   "desc": "Il filosofo della mistica presenta il suo libro, per Libridine.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "id": "r040",
-   "key": "2026-11-27-marco-vannini-quale-uomo-quale-dio",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.893,
-    12.502
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo",
-   "why": "Quale uomo, quale Dio: le grandi domande con un filosofo della mistica."
-  },
-  {
-   "date": "2026-11-27",
-   "time": "19:00",
-   "title": "Sotto le stelle del jazz: The Scoop Jazz Band",
-   "venue": "MAXXI (via Guido Reni 4a)",
-   "cat": "jazz",
-   "desc": "La musica incontra l'arte: concerto jazz al museo.",
-   "url": "https://www.maxxi.art/events/the-scoop-jazz-band/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r041",
-   "key": "2026-11-27-sotto-le-stelle-del-jazz-the-scoop-jazz-band",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.9283,
-    12.4668
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "20:00",
-   "title": "Che dolore terribile è l'amore",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Daria Deflorian adatta Non dico addio di Han Kang: due amiche e la memoria della strage di Jeju del 1948. Con Deflorian, Mandruzzato e Piseddu, 80 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r042",
-   "key": "2026-11-27-che-dolore-terribile-e-l-amore",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico",
-   "why": "Amicizia e memoria di una strage: Han Kang a teatro, con Daria Deflorian."
-  },
-  {
-   "date": "2026-11-27",
-   "time": "20:00",
-   "title": "Daniel Harding dirige Brahms e Strauss",
-   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia",
-   "cat": "classica",
-   "desc": "Stagione sinfonica di Santa Cecilia: Don Juan, gli Ultimi quattro Lieder e Brahms.",
-   "url": "https://www.auditorium.com/it/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r043",
-   "key": "2026-11-27-daniel-harding-dirige-brahms-e-strauss",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "20:00",
-   "title": "Sudori freddi: Rebecca, la prima moglie",
-   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
-   "cat": "cinema",
-   "desc": "Il primo film americano di Hitchcock, dal romanzo di Daphne du Maurier.",
-   "url": "https://www.palazzoesposizioniroma.it/evento/rebecca-la-prima-moglie",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r044",
-   "key": "2026-11-27-sudori-freddi-rebecca-la-prima-moglie",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8995,
-    12.49
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Ditonellapiaga",
-   "venue": "Atlantico (viale dell'Oceano Atlantico 271)",
-   "cat": "jazz",
-   "desc": "Concerto della cantautrice romana.",
-   "url": "https://www.romapop.it/cosa-fare-a-roma-questa-settimana-gli-eventi-dal-23-al-29-novembre-2026/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r045",
-   "key": "2026-11-27-ditonellapiaga",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.827,
-    12.48
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Esperide · Fantasie barocche: Sant'Ivo alla Sapienza e Sant'Agnese in Agone",
-   "venue": "Sant'Ivo alla Sapienza (corso del Rinascimento 40)",
-   "cat": "storia",
-   "desc": "Visita guidata ai capolavori di Borromini con l'associazione Esperide. Prenotazione: info@esperide.it.",
-   "url": "https://esperide.it/attivita/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r046",
-   "key": "2026-11-27-esperide-fantasie-barocche-sant-ivo-alla-sapienz",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8986,
-    12.4745
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Festival di Filosofia al Femminile",
-   "venue": "Casa del Municipio IV \"Ipazia di Alessandria\" (viale Rousseau 90)",
-   "cat": "filosofia",
-   "desc": "Ultima giornata del festival della Società Filosofica Romana con Roma Tre e Sapienza per la Giornata mondiale della filosofia: il pensiero delle donne.",
-   "url": "https://www.turismoroma.it/fr/node/179745",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r047",
-   "key": "2026-11-27-festival-di-filosofia-al-femminile",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.9389,
-    12.5547
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano",
-   "why": "Il pensiero delle donne, nell'ultima giornata del festival."
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "I am the Wind",
-   "venue": "Teatro India",
-   "cat": "teatro",
-   "desc": "Spettacolo della stagione del Teatro di Roma al Teatro India.",
-   "url": "https://www.teatrodiroma.net/calendario/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r048",
-   "key": "2026-11-27-i-am-the-wind",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.869,
-    12.471
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Masterclass: i segreti della Tosca",
-   "venue": "Campidoglio, Sala della Promoteca",
-   "cat": "classica",
-   "desc": "Una masterclass per scoprire l'opera di Puccini da dentro.",
-   "url": "https://www.romatoday.it/eventi/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r049",
-   "key": "2026-11-27-masterclass-i-segreti-della-tosca",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8933,
-    12.4828
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Otello",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "Shakespeare ambientato in un Sud coloniale, nel cartellone del Teatro di Roma. Ultime repliche, fino al 29 novembre.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r050",
-   "key": "2026-11-27-otello",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Pinocchia, adolescente di legno",
-   "venue": "Teatro India",
-   "cat": "famiglie",
-   "desc": "Una rilettura al femminile di Pinocchio, per ragazzi.",
-   "url": "https://www.teatrodiroma.net/calendario/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r051",
-   "key": "2026-11-27-pinocchia-adolescente-di-legno",
-   "moods": [
-    "bambini"
-   ],
-   "geo": [
-    41.869,
-    12.471
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Ri-generare con creatività: Forum nazionale sulla rigenerazione urbana",
-   "venue": "Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)",
-   "cat": "talk",
-   "desc": "Cinque giorni di incontri tra architetti, artisti, curatori e amministratori su come la cultura trasforma le città. Ingresso gratuito.",
-   "url": "https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-forum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cultura-arte-e-trasformazione-delle-citta/",
-   "free": true,
-   "tags": [],
-   "verify": true,
-   "id": "r052",
-   "key": "2026-11-27-ri-generare-con-creativita-forum-nazionale-sulla",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.876,
-    12.475
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "16:00",
-   "title": "Francesco ai Santi Apostoli: visita, racconto e concerto",
-   "venue": "Basilica dei Santi XII Apostoli (piazza dei Santi Apostoli 51)",
-   "cat": "storia",
-   "desc": "Ultimo dei quattro sabati per l'VIII centenario francescano: visita guidata, approfondimento e concerto.",
-   "url": "https://www.romatoday.it/eventi/san-francesco-incontri-basilica-santi-xii-apostoli-7-28-novembre-2026.html",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r053",
-   "key": "2026-11-28-francesco-ai-santi-apostoli-visita-racconto-e-co",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8982,
-    12.4831
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "16:30",
-   "title": "Il corpo gioca e il gioco riunisce (5-11 anni)",
-   "venue": "MAXXI (via Guido Reni 4a)",
-   "cat": "famiglie",
-   "desc": "Attività per famiglie al museo.",
-   "url": "https://www.maxxi.art/events/il-corpo-gioca-e-il-gioco-riunisce/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r054",
-   "key": "2026-11-28-il-corpo-gioca-e-il-gioco-riunisce-5-11-anni",
-   "moods": [
-    "bambini"
-   ],
-   "geo": [
-    41.9283,
-    12.4668
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "17:00",
-   "title": "Baby sound (0-2 anni e donne in gravidanza)",
-   "venue": "Auditorium Parco della Musica · Studio 1",
-   "cat": "famiglie",
-   "desc": "Incontro musicale di Santa Cecilia per i più piccoli e per chi li aspetta.",
-   "url": "https://www.auditorium.com/it/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r055",
-   "key": "2026-11-28-baby-sound-0-2-anni-e-donne-in-gravidanza",
-   "moods": [
-    "bambini"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "17:00",
-   "title": "Esperide · Gli appartamenti segreti Doria Pamphilj",
-   "venue": "Palazzo Doria Pamphilj (via del Corso 305)",
-   "cat": "storia",
-   "desc": "Visita guidata agli ambienti privati del palazzo, gruppo ristretto. 18 € soci, 22 € esterni, biglietto incluso; ritrovo 20 minuti prima. Prenotazione: info@esperide.it.",
-   "url": "https://esperide.it/attivita/gli-appartamenti-segreti-doria-pamphilj/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r056",
-   "key": "2026-11-28-esperide-gli-appartamenti-segreti-doria-pamphilj",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8977,
-    12.4815
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "18:00",
-   "title": "Daniel Harding dirige Brahms e Strauss",
-   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia",
-   "cat": "classica",
-   "desc": "Stagione sinfonica di Santa Cecilia: Don Juan, gli Ultimi quattro Lieder e Brahms.",
-   "url": "https://www.auditorium.com/it/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r057",
-   "key": "2026-11-28-daniel-harding-dirige-brahms-e-strauss",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "18:00",
-   "title": "La buena letra di Celia Rico Clavellino (Scoprir)",
-   "venue": "Casa del Cinema · Sala Cinecittà",
-   "cat": "cinema",
-   "desc": "Film spagnolo nella mostra del cinema iberoamericano Scoprir.",
-   "url": "https://www.tusciatimes.eu/la-casa-del-cinema-a-roma-ospitera-dal-26-al-28-novembre-2026-scoprir/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r058",
-   "key": "2026-11-28-la-buena-letra-di-celia-rico-clavellino-scoprir",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.9135,
-    12.484
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "18:00",
-   "title": "Si può imparare la meraviglia? Talk con Gaia Terzulli",
-   "venue": "Libreria Eli (viale Somalia 50/a)",
-   "cat": "filosofia",
-   "desc": "Un incontro sul saper ancora stupirsi, tra psicologia, crescita e sguardo sul mondo.",
-   "url": "https://libreriaeli.it/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r059",
-   "key": "2026-11-28-si-puo-imparare-la-meraviglia-talk-con-gaia-terz",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.9246,
-    12.5179
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano",
-   "why": "Hai smesso di stupirti? Un incontro su come ritrovare la meraviglia."
-  },
-  {
-   "date": "2026-11-28",
-   "time": "18:00",
-   "title": "Umberto Guidoni: Ascensore per Marte",
-   "venue": "Pellicanolibri (via Gattico 1)",
-   "cat": "scienza",
-   "desc": "L'astronauta racconta il viaggio verso Marte, per Libridine.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "id": "r060",
-   "key": "2026-11-28-umberto-guidoni-ascensore-per-marte",
-   "moods": [
-    "pensare"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "18:30",
-   "title": "Lorenzo Pinna: Cento anni in compagnia dell'atomo",
-   "venue": "Libreria Equilibri",
-   "cat": "scienza",
-   "desc": "Lo storico autore di Quark racconta un secolo di fisica atomica, per Libridine.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "id": "r061",
-   "key": "2026-11-28-lorenzo-pinna-cento-anni-in-compagnia-dell-atomo",
-   "moods": [
-    "pensare"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "time": "19:00",
-   "title": "Che dolore terribile è l'amore",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Daria Deflorian adatta Non dico addio di Han Kang: due amiche e la memoria della strage di Jeju del 1948. Con Deflorian, Mandruzzato e Piseddu, 80 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r062",
-   "key": "2026-11-28-che-dolore-terribile-e-l-amore",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico",
-   "why": "Amicizia e memoria di una strage: Han Kang a teatro, con Daria Deflorian."
-  },
-  {
-   "date": "2026-11-28",
-   "time": "19:00",
-   "title": "Massimo Staich: Con la febbre tra le ali",
-   "venue": "Spazio Rossellini (via della Vasca Navale 58)",
-   "cat": "teatro",
-   "desc": "Incontro condotto da Marina Rippa e Mariateresa Surianello, per i Premi Tuttoteatro.",
-   "url": "https://culture.roma.it/incontri/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r063",
-   "key": "2026-11-28-massimo-staich-con-la-febbre-tra-le-ali",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.854,
-    12.472
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "20:00",
-   "title": "Buenos Aires Tango: música y danza en concierto",
-   "venue": "Auditorium Parco della Musica · Sala Sinopoli",
-   "cat": "jazz",
-   "desc": "Musica e ballo del tango argentino dal vivo.",
-   "url": "https://www.auditorium.com/it/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r064",
-   "key": "2026-11-28-buenos-aires-tango-musica-y-danza-en-concierto",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "",
-   "title": "Esperide · Visita all'Abbazia delle Tre Fontane",
-   "venue": "Abbazia delle Tre Fontane (via Acque Salvie 1)",
-   "cat": "storia",
-   "desc": "Visita guidata con l'associazione Esperide. Prenotazione: info@esperide.it.",
-   "url": "https://esperide.it/attivita/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r065",
-   "key": "2026-11-28-esperide-visita-all-abbazia-delle-tre-fontane",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.834,
-    12.484
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "",
-   "title": "I am the Wind",
-   "venue": "Teatro India",
-   "cat": "teatro",
-   "desc": "Spettacolo della stagione del Teatro di Roma al Teatro India.",
-   "url": "https://www.teatrodiroma.net/calendario/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r066",
-   "key": "2026-11-28-i-am-the-wind",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.869,
-    12.471
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "",
-   "title": "Otello",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "Shakespeare ambientato in un Sud coloniale, nel cartellone del Teatro di Roma. Ultime repliche, fino al 29 novembre.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r067",
-   "key": "2026-11-28-otello",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "",
-   "title": "Pinocchia, adolescente di legno",
-   "venue": "Teatro India",
-   "cat": "famiglie",
-   "desc": "Una rilettura al femminile di Pinocchio, per ragazzi.",
-   "url": "https://www.teatrodiroma.net/calendario/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r068",
-   "key": "2026-11-28-pinocchia-adolescente-di-legno",
-   "moods": [
-    "bambini"
-   ],
-   "geo": [
-    41.869,
-    12.471
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "",
-   "title": "The Shape of Sound: Liquid Conversation",
-   "venue": "Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)",
-   "cat": "classica",
-   "desc": "Installazione sonora del Festival di Nuova Consonanza, fino al 20 dicembre.",
-   "url": "https://www.mattatoioroma.it/evento/the-shape-of-sound-liquid-conversation",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r069",
-   "key": "2026-11-28-the-shape-of-sound-liquid-conversation",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.876,
-    12.475
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "11:00",
-   "title": "Visita per ragazzi alla mostra di Richard Avedon",
-   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
-   "cat": "famiglie",
-   "desc": "Visita guidata pensata per ragazzi.",
-   "url": "https://www.palazzoesposizioniroma.it/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r070",
-   "key": "2026-11-29-visita-per-ragazzi-alla-mostra-di-richard-avedon",
-   "moods": [
-    "bambini"
-   ],
-   "geo": [
-    41.8995,
-    12.49
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "12:00",
-   "title": "Comedian per Gaza: una giornata di stand-up",
-   "venue": "C.S. Brancaleone",
-   "desc": "Sei turni di stand-up dalle 12 alle 22, con tra gli altri Daniele Fabbri, Velia Lalli, Carlotta Spallino, Beatrice Rigillo e Xhuliano Dule.",
-   "url": "https://pleasestandup.it/serate/comedian-per-gaza-roma-1200-headliner-giulio-armeni-luca-zesi-eduardo-mattiozzi-mc-leo-masti/",
-   "free": false,
-   "verify": false,
-   "cat": "comedy",
-   "tags": [
-    "standup"
-   ],
-   "id": "r071",
-   "key": "2026-11-29-comedian-per-gaza-una-giornata-di-stand-up",
-   "moods": [
-    "ridere"
-   ],
-   "geo": [
-    41.9303,
-    12.5326
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "16:30",
-   "title": "Cercasi Elfo: lettura e laboratorio",
-   "venue": "Una Montagnola di Storie (via Fonte Buono 33)",
-   "cat": "famiglie",
-   "desc": "Lettura e laboratorio con l'illustratrice Cecilia Fallongo. Su prenotazione.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "id": "r072",
-   "key": "2026-11-29-cercasi-elfo-lettura-e-laboratorio",
-   "moods": [
-    "bambini",
-    "gente"
-   ],
-   "geo": [
-    41.848,
-    12.495
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "17:00",
-   "title": "Che dolore terribile è l'amore",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Daria Deflorian adatta Non dico addio di Han Kang: due amiche e la memoria della strage di Jeju del 1948. Con Deflorian, Mandruzzato e Piseddu, 80 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r073",
-   "key": "2026-11-29-che-dolore-terribile-e-l-amore",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico",
-   "why": "Amicizia e memoria di una strage: Han Kang a teatro, con Daria Deflorian."
-  },
-  {
-   "date": "2026-11-29",
-   "time": "17:00",
-   "title": "Csaba dalla Zorza: Io sono Adele",
-   "venue": "Mondadori Bookstore EUR (viale Europa 88)",
-   "cat": "talk",
-   "desc": "Presentazione del libro, per Libridine.",
-   "url": "https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "id": "r074",
-   "key": "2026-11-29-csaba-dalla-zorza-io-sono-adele",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.832,
-    12.472
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "17:30",
-   "title": "Il desiderio, e quel che resta",
-   "venue": "Libreria Eli (viale Somalia 50/a)",
-   "cat": "filosofia",
-   "desc": "Terzo capitolo di Dissolvenze & Bagliori con Stefano Pierpaoli ed Eva Sanna: parole e immagini sul desiderio.",
-   "url": "https://libreriaeli.it/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r075",
-   "key": "2026-11-29-il-desiderio-e-quel-che-resta",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.9246,
-    12.5179
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano",
-   "why": "Cosa resta quando un desiderio si spegne? Parole e immagini per pensarci."
-  },
-  {
-   "date": "2026-11-29",
-   "time": "17:30",
-   "title": "Lezione concerto: Erik Bertsch suona Saariaho, Benjamin e Kurtág",
-   "venue": "Accademia Filarmonica Romana (via Flaminia 118)",
-   "cat": "classica",
-   "desc": "Lezione concerto del pianista Erik Bertsch sulla musica d'oggi, nella stagione della Filarmonica Romana.",
-   "url": "https://www.classicalive.it/it/rassegne/accademia-filarmonica-romana/2026-2027",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r076",
-   "key": "2026-11-29-lezione-concerto-erik-bertsch-suona-saariaho-ben",
-   "moods": [
-    "emozionarmi",
-    "gente"
-   ],
-   "geo": [
-    41.9236,
-    12.4712
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "18:00",
-   "title": "Nazarín di Luis Buñuel",
-   "venue": "Casa del Cinema · Sala Cinecittà",
-   "cat": "cinema",
-   "desc": "Il prete idealista di Buñuel, in versione originale sottotitolata.",
-   "url": "https://www.casadelcinema.it/it/event/nazarin/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r077",
-   "key": "2026-11-29-nazarin-di-luis-bunuel",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.9135,
-    12.484
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "20:00",
-   "title": "ANOHNI: Wilderness",
-   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia",
-   "cat": "jazz",
-   "desc": "La cantautrice dal vivo con il suo nuovo progetto.",
-   "url": "https://www.auditorium.com/it/",
-   "free": false,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Una delle voci più emozionanti della musica di oggi, in una sala da brividi.",
-   "id": "r078",
-   "key": "2026-11-29-anohni-wilderness",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "20:00",
-   "title": "Quell'oscuro oggetto del desiderio di Luis Buñuel",
-   "venue": "Casa del Cinema · Sala Cinecittà",
-   "cat": "cinema",
-   "desc": "L'ultimo film di Buñuel, in versione originale sottotitolata.",
-   "url": "https://www.casadelcinema.it/it/event/cet-obscur-objet-du-desir-2/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r079",
-   "key": "2026-11-29-quell-oscuro-oggetto-del-desiderio-di-luis-bunue",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.9135,
-    12.484
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "",
-   "title": "Esperide · Visita alla Casa dei Cavalieri di Rodi",
-   "venue": "Casa dei Cavalieri di Rodi (piazza del Grillo 1)",
-   "cat": "storia",
-   "desc": "Visita guidata sopra il Foro di Augusto con l'associazione Esperide. Prenotazione: info@esperide.it.",
-   "url": "https://esperide.it/attivita/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r080",
-   "key": "2026-11-29-esperide-visita-alla-casa-dei-cavalieri-di-rodi",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8947,
-    12.487
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "",
-   "title": "I am the Wind",
-   "venue": "Teatro India",
-   "cat": "teatro",
-   "desc": "Spettacolo della stagione del Teatro di Roma al Teatro India.",
-   "url": "https://www.teatrodiroma.net/calendario/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r081",
-   "key": "2026-11-29-i-am-the-wind",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.869,
-    12.471
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "",
-   "title": "Il ballo, reading con Laura Morante ed Eugenia Costantini",
-   "venue": "Teatro Palladium",
-   "cat": "teatro",
-   "desc": "Reading musicale con Antonello D'Onofrio al pianoforte.",
-   "url": "https://www.oggiroma.it/eventi/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r082",
-   "key": "2026-11-29-il-ballo-reading-con-laura-morante-ed-eugenia-co",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.864,
-    12.479
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "",
-   "title": "Lezioni di Storia · Francesca Cenerini: gli Annali di Tacito",
-   "venue": "Auditorium Parco della Musica",
-   "cat": "storia",
-   "desc": "Il potere degli uomini sulle donne, letto attraverso Tacito.",
-   "url": "https://www.auditorium.com/it/rassegne/lezioni-di-storia-2026-2027-il-potere-dei-classici/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r083",
-   "key": "2026-11-29-lezioni-di-storia-francesca-cenerini-gli-annali-",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "",
-   "title": "Otello",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "Shakespeare ambientato in un Sud coloniale, nel cartellone del Teatro di Roma. Ultime repliche, fino al 29 novembre.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r084",
-   "key": "2026-11-29-otello",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "",
-   "title": "Pinocchia, adolescente di legno",
-   "venue": "Teatro India",
-   "cat": "famiglie",
-   "desc": "Una rilettura al femminile di Pinocchio, per ragazzi.",
-   "url": "https://www.teatrodiroma.net/calendario/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r085",
-   "key": "2026-11-29-pinocchia-adolescente-di-legno",
-   "moods": [
-    "bambini"
-   ],
-   "geo": [
-    41.869,
-    12.471
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "15:30",
-   "title": "Esperide · Corso sul Rinascimento: Donatello",
-   "venue": "Galleria Cabaret Voltaire (via Panisperna 87)",
-   "cat": "storia",
-   "desc": "Seconda lezione del corso di storia dell'arte sul Quattro-Cinquecento. Lezione singola 15 €, posti limitati; prenotazione: info@esperide.it.",
-   "url": "https://esperide.it/attivita/il-rinascimento-e-i-suoi-protagonisti/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r086",
-   "key": "2026-11-30-esperide-corso-sul-rinascimento-donatello",
-   "moods": [
-    "pensare",
-    "ridere"
-   ],
-   "geo": [
-    41.897,
-    12.491
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "17:30",
-   "title": "Vis à vis: Carlo Levi e Alberto Savinio, due pittori-scrittori del Novecento",
-   "venue": "Biblioteca Casa delle Letterature (piazza dell'Orologio 3)",
-   "cat": "storia",
-   "desc": "Incontro a tema nella casa romana della letteratura contemporanea.",
-   "url": "https://www.bibliotechediroma.it/opac/library/biblioteca-casa-delle-letterature/RMBA7",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "geo": [
-    41.899,
-    12.4703
-   ],
-   "zona": "Centro storico",
-   "id": "r143",
-   "key": "2026-11-30-vis-a-vis-carlo-levi-e-alberto-savinio-due-pitto",
-   "moods": [
-    "pensare"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "time": "20:00",
-   "title": "Il fascino discreto della borghesia di Luis Buñuel",
-   "venue": "Casa del Cinema · Sala Cinecittà",
-   "cat": "cinema",
-   "desc": "La satira premio Oscar di Buñuel su una cena che non arriva mai, in v.o. sottotitolata.",
-   "url": "https://www.casadelcinema.it/it/event/le-charme-discret-de-la-bourgeoisie-2/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r087",
-   "key": "2026-11-30-il-fascino-discreto-della-borghesia-di-luis-bunu",
-   "moods": [
-    "emozionarmi",
-    "ridere"
-   ],
-   "geo": [
-    41.9135,
-    12.484
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "20:00",
-   "title": "Dente e Guido Catalano",
-   "venue": "Auditorium Parco della Musica · Teatro Studio Borgna (viale de Coubertin 30)",
-   "cat": "jazz",
-   "desc": "Il cantautore e il poeta torinese insieme sul palco tra canzoni e versi d'amore ironici.",
-   "url": "https://www.auditorium.com/it/event/dente-guido-catalano/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r150",
-   "key": "2026-11-30-dente-e-guido-catalano",
-   "moods": [
-    "emozionarmi",
-    "ridere"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "17:00",
-   "title": "Automotive: tra competitività e autodistruzione",
-   "venue": "Centro Studi Americani (via Michelangelo Caetani 32)",
-   "cat": "geo",
-   "desc": "Incontro sul futuro dell'industria dell'auto, con ASviS.",
-   "url": "https://centrostudiamericani.org/event/automotive-competitivita/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r088",
-   "key": "2026-12-01-automotive-tra-competitivita-e-autodistruzione",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8945,
-    12.4778
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "17:45",
-   "title": "Love Cello Duet: Chopin e Beethoven a piazza Navona",
-   "venue": "Sant'Agnese in Agone, Sacrestia del Borromini (piazza Navona)",
-   "cat": "classica",
-   "desc": "Violoncello e pianoforte con Marco Algenti e Lisa Francese nella sacrestia barocca del Borromini. Un'ora, da circa 23 euro.",
-   "url": "https://www.classictic.com/it/city/roma-t14/concierti-a-roma-a-dicembre/",
-   "free": false,
-   "tags": [
-    "chiese"
-   ],
-   "verify": false,
-   "id": "r089",
-   "key": "2026-12-01-love-cello-duet-chopin-e-beethoven-a-piazza-navo",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8988,
-    12.4726
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "20:30",
-   "title": "Miles Davis 100: l'arte del cambiamento",
-   "venue": "Aula Magna della Sapienza (piazzale Aldo Moro 5)",
-   "cat": "jazz",
-   "desc": "Concerto straordinario della IUC per il centenario di Miles Davis, l'uomo che ha cambiato il jazz almeno tre volte. Dalle 16 mostra fotografica dedicata.",
-   "url": "https://turismoroma.it/it/eventi/miles-davis-100-larte-del-cambiamento",
-   "free": false,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "id": "r090",
-   "key": "2026-12-01-miles-davis-100-l-arte-del-cambiamento",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.9034,
-    12.5154
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "21:00",
-   "title": "Steve Reich al Pantheon (Organum Multiplum)",
-   "venue": "Pantheon · Basilica di Santa Maria ad Martyres (piazza della Rotonda)",
-   "cat": "classica",
-   "desc": "Il capitolo finale di Organum Multiplum porta la musica di Steve Reich sotto la cupola del Pantheon. Gratis con prenotazione: i posti finiscono in fretta.",
-   "url": "https://www.turismoroma.it/de/node/179515",
-   "free": true,
-   "tags": [
-    "chiese"
-   ],
-   "verify": false,
-   "id": "r091",
-   "key": "2026-12-01-steve-reich-al-pantheon-organum-multiplum",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8986,
-    12.4769
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "",
-   "title": "Che dolore terribile è l'amore",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Daria Deflorian adatta Non dico addio di Han Kang: due amiche e la memoria della strage di Jeju del 1948. Con Deflorian, Mandruzzato e Piseddu, 80 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r092",
-   "key": "2026-12-01-che-dolore-terribile-e-l-amore",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico",
-   "why": "Amicizia e memoria di una strage: Han Kang a teatro, con Daria Deflorian."
-  },
-  {
-   "date": "2026-12-01",
-   "time": "",
-   "title": "Festival Beautiful Minds: l'innovazione che fa bene a tutti",
-   "venue": "MAXXI (via Guido Reni 4a)",
-   "cat": "scienza",
-   "desc": "Tre giorni con premi Nobel, scienziati e innovatori sull'innovazione che migliora la vita delle persone e del pianeta. Programma e orari sul sito del MAXXI.",
-   "url": "https://www.maxxi.art/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r093",
-   "key": "2026-12-01-festival-beautiful-minds-l-innovazione-che-fa-be",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.9283,
-    12.4668
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "17:00",
-   "title": "Odio. Un blues di Vittorio Pavoncello",
-   "venue": "Biblioteca Casa della Memoria e della Storia (via San Francesco di Sales 5)",
-   "cat": "talk",
-   "desc": "Presentazione del libro alla Casa della Memoria.",
-   "url": "https://www.bibliotechediroma.it/opac/.do",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "geo": [
-    41.8935,
-    12.4662
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense",
-   "id": "r144",
-   "key": "2026-12-02-odio-un-blues-di-vittorio-pavoncello",
-   "moods": [
-    "pensare"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "time": "17:00",
-   "title": "Raffaella Rumiati: invecchiare bene e la riserva cognitiva",
-   "venue": "Policlinico Umberto I, Aula A di Patologia Generale (viale Regina Elena 324)",
-   "cat": "scienza",
-   "desc": "Conferenza dell'Accademia Medica di Roma su come il cervello si protegge con gli anni.",
-   "url": "https://www.accademiamedicadiroma.it/conferenze/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r094",
-   "key": "2026-12-02-raffaella-rumiati-invecchiare-bene-e-la-riserva-",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.9071,
-    12.5127
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "18:30",
-   "title": "Luca Berretta: Nell'ombra del Nilo",
-   "venue": "Feltrinelli Largo di Torre Argentina",
-   "cat": "storia",
-   "desc": "Giambattista Belzoni, l'uomo che scese nella storia: presentazione del libro.",
-   "url": "https://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-argentina/555",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r095",
-   "key": "2026-12-02-luca-berretta-nell-ombra-del-nilo",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8955,
-    12.4767
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "20:00",
-   "title": "Che dolore terribile è l'amore",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Daria Deflorian adatta Non dico addio di Han Kang: due amiche e la memoria della strage di Jeju del 1948. Con Deflorian, Mandruzzato e Piseddu, 80 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r096",
-   "key": "2026-12-02-che-dolore-terribile-e-l-amore",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "21:30",
-   "title": "Stand-up comedy al B-Folk",
-   "venue": "B-Folk (via dei Faggi 129/A)",
-   "desc": "Ogni mercoledì il B-Folk apre il palco alla stand-up. 5 euro con tessera.",
-   "url": "https://zero.eu/en/eventi/377059-stand-up-comedy-roma-2026-12,roma/",
-   "free": false,
-   "verify": false,
-   "cat": "comedy",
-   "tags": [
-    "standup"
-   ],
-   "id": "r097",
-   "key": "2026-12-02-stand-up-comedy-al-b-folk",
-   "moods": [
-    "ridere"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "time": "",
-   "title": "Festival Beautiful Minds: l'innovazione che fa bene a tutti",
-   "venue": "MAXXI (via Guido Reni 4a)",
-   "cat": "scienza",
-   "desc": "Seconda giornata del festival con premi Nobel, scienziati e innovatori. Programma e orari sul sito del MAXXI.",
-   "url": "https://www.maxxi.art/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r098",
-   "key": "2026-12-02-festival-beautiful-minds-l-innovazione-che-fa-be",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.9283,
-    12.4668
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia di John Ford nel cartellone del Teatro di Roma (2-13 dicembre).",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r099",
-   "key": "2026-12-02-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "09:30",
-   "title": "Il lavoro informatico e l'AI: quale futuro?",
-   "venue": "Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)",
-   "cat": "tech",
-   "desc": "Incontro su come l'intelligenza artificiale cambia il lavoro digitale.",
-   "url": "https://www.mattatoioroma.it/evento/il-lavoro-informatico-e-lai-quale-futuro",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r100",
-   "key": "2026-12-03-il-lavoro-informatico-e-l-ai-quale-futuro",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.876,
-    12.475
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "17:45",
-   "title": "Capriccio Italiano Festival: pianoforte nella Sacrestia del Borromini",
-   "venue": "Sant'Agnese in Agone, Sacrestia del Borromini (piazza Navona)",
-   "cat": "classica",
-   "desc": "Beethoven, Schubert, Liszt e Chopin in un recital per pianoforte di un'ora, a due passi da piazza Navona.",
-   "url": "https://www.eventbrite.it/e/piano-concert-in-borrominis-sacristy-piazza-navona-rome-tickets-2004435703146",
-   "free": false,
-   "tags": [
-    "chiese"
-   ],
-   "verify": false,
-   "id": "r101",
-   "key": "2026-12-03-capriccio-italiano-festival-pianoforte-nella-sac",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8988,
-    12.4726
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "18:00",
-   "title": "Gramsci, Togliatti, Longo, Berlinguer: Ai giovani",
-   "venue": "Biblioteca Casa della Memoria e della Storia (via San Francesco di Sales 5)",
-   "cat": "storia",
-   "desc": "Presentazione del libro: antifascismo, pace, democrazia, socialismo nelle parole rivolte ai giovani.",
-   "url": "https://www.bibliotechediroma.it/opac/.do",
-   "free": true,
-   "tags": [],
-   "verify": false,
-   "geo": [
-    41.8935,
-    12.4662
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense",
-   "id": "r145",
-   "key": "2026-12-03-gramsci-togliatti-longo-berlinguer-ai-giovani",
-   "moods": [
-    "pensare"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "time": "19:00",
-   "title": "Che dolore terribile è l'amore",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Daria Deflorian adatta Non dico addio di Han Kang: due amiche e la memoria della strage di Jeju del 1948. Con Deflorian, Mandruzzato e Piseddu, 80 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r102",
-   "key": "2026-12-03-che-dolore-terribile-e-l-amore",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "20:00",
-   "title": "Racconti romani: Il ladro dei lumi e altri racconti",
-   "venue": "Teatro Torlonia (via Nomentana 70)",
-   "cat": "teatro",
-   "desc": "Messa in scena essenziale dai racconti di Elsa Morante (Lo scialle andaluso), regia di Danilo Capezzani.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/racconti-romani-2026/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r103",
-   "key": "2026-12-03-racconti-romani-il-ladro-dei-lumi-e-altri-raccon",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.9145,
-    12.5115
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "20:30",
-   "title": "Maurizio Lastrico: Sul Lastrico",
-   "venue": "Teatro Olimpico (piazza Gentile da Fabriano 17)",
-   "desc": "Teatro, cabaret e stand-up: la comicità di Lastrico costruita sul linguaggio e sulla vita di tutti i giorni.",
-   "url": "https://pleasestandup.it/serate/maurizio-lastrico-sul-lastrico-roma-3-dicembre-2026/",
-   "free": false,
-   "verify": false,
-   "cat": "comedy",
-   "tags": [
-    "standup"
-   ],
-   "id": "r104",
-   "key": "2026-12-03-maurizio-lastrico-sul-lastrico",
-   "moods": [
-    "ridere"
-   ],
-   "geo": [
-    41.9297,
-    12.4683
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "title": "Festival Beautiful Minds: l'innovazione che fa bene a tutti",
-   "venue": "MAXXI (via Guido Reni 4a)",
-   "cat": "scienza",
-   "desc": "Ultima giornata del festival con premi Nobel, scienziati e innovatori. Programma e orari sul sito del MAXXI.",
-   "url": "https://www.maxxi.art/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r105",
-   "key": "2026-12-03-festival-beautiful-minds-l-innovazione-che-fa-be",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.9283,
-    12.4668
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia di John Ford nel cartellone del Teatro di Roma (2-13 dicembre).",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r106",
-   "key": "2026-12-03-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "10:00",
-   "title": "Più libri più liberi: fiera della piccola e media editoria",
-   "venue": "La Nuvola (viale Asia 40)",
-   "cat": "talk",
-   "desc": "Cinque giorni di libri e incontri con centinaia di editori indipendenti. Aperta dalle 10 alle 20.",
-   "url": "https://plpl.it/",
-   "free": null,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "La festa dei libri indipendenti: centinaia di editori e incontri in un solo posto.",
-   "id": "r107",
-   "key": "2026-12-04-piu-libri-piu-liberi-fiera-della-piccola-e-media",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.831,
-    12.4719
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "11:00",
-   "title": "Sergio Garavini cent'anni dopo: cultura e politica",
-   "venue": "Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)",
-   "cat": "storia",
-   "desc": "Incontro per il centenario della nascita del sindacalista e politico.",
-   "url": "https://www.mattatoioroma.it/evento/centenario-della-nascita-di-sergio-garavini-cultura-e-politica",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r108",
-   "key": "2026-12-04-sergio-garavini-cent-anni-dopo-cultura-e-politic",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.876,
-    12.475
-   ],
-   "zona": "Trastevere · Testaccio · Ostiense"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "16:00",
-   "title": "E.D.U.A. – Enciclopedia di un attore",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "Sei monologhi itineranti su Eduardo De Filippo, testi di Fabio Pisano e regia di Claudio Di Palma. Massimo 35 spettatori, biglietti 15/10 €.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r109",
-   "key": "2026-12-04-e-d-u-a-enciclopedia-di-un-attore",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "20:00",
-   "title": "Che dolore terribile è l'amore",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Daria Deflorian adatta Non dico addio di Han Kang: due amiche e la memoria della strage di Jeju del 1948. Con Deflorian, Mandruzzato e Piseddu, 80 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r110",
-   "key": "2026-12-04-che-dolore-terribile-e-l-amore",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "20:00",
-   "title": "Racconti romani: Il ladro dei lumi e altri racconti",
-   "venue": "Teatro Torlonia (via Nomentana 70)",
-   "cat": "teatro",
-   "desc": "Messa in scena essenziale dai racconti di Elsa Morante (Lo scialle andaluso), regia di Danilo Capezzani.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/racconti-romani-2026/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r111",
-   "key": "2026-12-04-racconti-romani-il-ladro-dei-lumi-e-altri-raccon",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.9145,
-    12.5115
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia elisabettiana di John Ford in scena all'Argentina fino al 13 dicembre.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdrina/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r112",
-   "key": "2026-12-04-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "title": "Ritrovarsi: il nuovo allestimento della Collezione MAXXI",
-   "venue": "MAXXI (via Guido Reni 4a)",
-   "cat": "storia",
-   "desc": "Apre la nuova collezione del museo a cura di Luigia Lonardelli, in galleria 3: opere fragili come brani di tessuto da ricucire insieme. Fino al 5 settembre 2027.",
-   "url": "https://www.maxxi.art/events/collezione-maxxi-ritrovarsi/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r113",
-   "key": "2026-12-04-ritrovarsi-il-nuovo-allestimento-della-collezion",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.9283,
-    12.4668
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "10:00",
-   "title": "Più libri più liberi: fiera della piccola e media editoria",
-   "venue": "La Nuvola (viale Asia 40)",
-   "cat": "talk",
-   "desc": "Cinque giorni di libri e incontri con centinaia di editori indipendenti. Aperta dalle 10 alle 20.",
-   "url": "https://plpl.it/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r114",
-   "key": "2026-12-05-piu-libri-piu-liberi-fiera-della-piccola-e-media",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.831,
-    12.4719
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "16:00",
-   "title": "E.D.U.A. – Enciclopedia di un attore",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "Sei monologhi itineranti negli spazi del teatro sui temi di Eduardo De Filippo, per un massimo di 35 spettatori. Biglietti 15/10 euro.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r151",
-   "key": "2026-12-05-e-d-u-a-enciclopedia-di-un-attore",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "19:00",
-   "title": "Laurie Anderson: A Hole in the Sky",
-   "venue": "MAXXI (via Guido Reni 4a)",
-   "cat": "teatro",
-   "desc": "Performance dell'artista e musicista americana.",
-   "url": "https://www.maxxi.art/events/a-hole-in-the-sky/",
-   "free": null,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Laurie Anderson dal vivo: una leggenda dell'arte e della musica, a pochi metri.",
-   "id": "r115",
-   "key": "2026-12-05-laurie-anderson-a-hole-in-the-sky",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.9283,
-    12.4668
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "19:00",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia elisabettiana di John Ford sull'amore proibito tra due fratelli, in chiave noir anni Quaranta. Regia di Luca De Fusco, con Mersila Sokoli e Gianluca Merolli.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdrina/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r152",
-   "key": "2026-12-05-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "20:00",
-   "title": "Nuova Consonanza: Philippe Manoury",
-   "venue": "Auditorium Parco della Musica · Teatro Studio Borgna (viale de Coubertin 30)",
-   "cat": "classica",
-   "desc": "Il Festival di Nuova Consonanza dedica una serata al compositore francese, tra i protagonisti della musica elettroacustica.",
-   "url": "https://www.auditorium.com/it/event/festival-di-nuova-consonanza-philippe-manoury/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r153",
-   "key": "2026-12-05-nuova-consonanza-philippe-manoury",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "20:30",
-   "title": "Joss Stone: Merry Christmas, Love",
-   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coubertin 30)",
-   "cat": "jazz",
-   "desc": "La voce soul britannica con orchestra sinfonica dal vivo in un programma natalizio.",
-   "url": "https://www.auditorium.com/it/event/joss-stone-merry-christmas-love-with-live-symphony-orchestra/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r154",
-   "key": "2026-12-05-joss-stone-merry-christmas-love",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "10:00",
-   "title": "Più libri più liberi: fiera della piccola e media editoria",
-   "venue": "La Nuvola (viale Asia 40)",
-   "cat": "talk",
-   "desc": "Cinque giorni di libri e incontri con centinaia di editori indipendenti. Aperta dalle 10 alle 20.",
-   "url": "https://plpl.it/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r116",
-   "key": "2026-12-06-piu-libri-piu-liberi-fiera-della-piccola-e-media",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.831,
-    12.4719
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "11:00",
-   "title": "Lo stetoscopio parlante: arte e malattia",
-   "venue": "Libreria Eli (viale Somalia 50/a)",
-   "cat": "salute",
-   "desc": "Il cardiologo Francesco Fedele racconta come pittori e scrittori hanno guardato alla malattia e alla cura.",
-   "url": "https://libreriaeli.it/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r117",
-   "key": "2026-12-06-lo-stetoscopio-parlante-arte-e-malattia",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.9246,
-    12.5179
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "17:00",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia elisabettiana di John Ford sull'amore proibito tra due fratelli, in chiave noir anni Quaranta. Regia di Luca De Fusco, con Mersila Sokoli e Gianluca Merolli.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdrina/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r155",
-   "key": "2026-12-06-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "17:30",
-   "title": "Geografie di lettura: Giancarlo De Cataldo con le letture di Massimo Popolizio",
-   "venue": "La Nuvola (viale Asia 40), Più libri più liberi",
-   "cat": "talk",
-   "desc": "Ultimo incontro del ciclo per i 30 anni delle Biblioteche di Roma: lo scrittore apre la sua biblioteca personale. Gratuito, anche in streaming.",
-   "url": "https://www.informagiovaniroma.it/geografie-di-lettura-le-biblioteche-degli-autori/",
-   "free": true,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Scoprire quali libri hanno formato uno scrittore è il modo più rapido per trovare il tuo prossimo libro.",
-   "id": "r146",
-   "key": "2026-12-06-geografie-di-lettura-giancarlo-de-cataldo-con-le",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.831,
-    12.4719
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "20:00",
-   "title": "Patti Smith: Words and Music Where Francis Walked",
-   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coubertin 30)",
-   "cat": "jazz",
-   "desc": "Parole e musica di Patti Smith sulle tracce di san Francesco: reading e canzoni.",
-   "url": "https://www.auditorium.com/it/event/patti-smith-words-and-music-where-francis-walked/",
-   "free": false,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "why": "Per chi cerca ancora qualcosa di sacro nelle parole di una rocker.",
-   "id": "r156",
-   "key": "2026-12-06-patti-smith-words-and-music-where-francis-walked",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "10:00",
-   "title": "Più libri più liberi: fiera della piccola e media editoria",
-   "venue": "La Nuvola (viale Asia 40)",
-   "cat": "talk",
-   "desc": "Cinque giorni di libri e incontri con centinaia di editori indipendenti. Aperta dalle 10 alle 20.",
-   "url": "https://plpl.it/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r118",
-   "key": "2026-12-07-piu-libri-piu-liberi-fiera-della-piccola-e-media",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.831,
-    12.4719
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "16:00",
-   "title": "Carlo Salvemini e Marco Damilano: Cambiare sguardo. L'Italia che non vediamo",
-   "venue": "La Nuvola (viale Asia 40), Più libri più liberi",
-   "cat": "talk",
-   "desc": "L'ex sindaco di Lecce presenta il suo libro in dialogo con Marco Damilano, in Sala Marte. Ingresso con biglietto della fiera.",
-   "url": "https://www.plpl.it/news/event/cambiare-sguardo-litalia-che-non-vediamo/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r157",
-   "key": "2026-12-07-carlo-salvemini-e-marco-damilano-cambiare-sguard",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.831,
-    12.4719
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:30",
-   "title": "Ansia a mille: adolescenza, paure e libertà di scegliere",
-   "venue": "La Nuvola, Sala Venere (viale Asia 40)",
-   "cat": "salute",
-   "desc": "Presentazione Erickson a Più libri più liberi: come stare accanto ai ragazzi quando l'ansia prende il comando. Ingresso con biglietto della fiera.",
-   "url": "https://www.erickson.it/it/mondo-erickson/agenda",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r119",
-   "key": "2026-12-07-ansia-a-mille-adolescenza-paure-e-liberta-di-sce",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.831,
-    12.4719
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "10:00",
-   "title": "Più libri più liberi: fiera della piccola e media editoria",
-   "venue": "La Nuvola (viale Asia 40)",
-   "cat": "talk",
-   "desc": "Cinque giorni di libri e incontri con centinaia di editori indipendenti. Aperta dalle 10 alle 20.",
-   "url": "https://plpl.it/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r120",
-   "key": "2026-12-08-piu-libri-piu-liberi-fiera-della-piccola-e-media",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.831,
-    12.4719
-   ],
-   "zona": "EUR e sud"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "20:00",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia elisabettiana di John Ford sull'amore proibito tra due fratelli, in chiave noir anni Quaranta. Regia di Luca De Fusco, con Mersila Sokoli e Gianluca Merolli.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdrina/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r158",
-   "key": "2026-12-08-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "19:00",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia elisabettiana di John Ford sull'amore proibito tra due fratelli, in chiave noir anni Quaranta. Regia di Luca De Fusco, con Mersila Sokoli e Gianluca Merolli.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdrina/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r159",
-   "key": "2026-12-09-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "20:00",
-   "title": "Jordi Savall: Magnificat e Gloria di Vivaldi",
-   "venue": "Auditorium Parco della Musica · Sala Sinopoli (viale de Coubertin 30)",
-   "cat": "classica",
-   "desc": "La Capella Reial de Catalunya e Les Musiciennes du Concert des Nations diretti da Savall, stagione da camera di Santa Cecilia.",
-   "url": "https://santacecilia.it/wp-content/uploads/2026/03/Camera_26_27.pdf",
-   "free": false,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "id": "r121",
-   "key": "2026-12-09-jordi-savall-magnificat-e-gloria-di-vivaldi",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "20:00",
-   "title": "Jordi Savall: Vivaldi",
-   "venue": "Auditorium Parco della Musica · Sala Sinopoli",
-   "cat": "classica",
-   "desc": "Il maestro catalano della musica antica dirige una serata dedicata a Vivaldi, per l'Accademia di Santa Cecilia.",
-   "url": "https://www.wantedinrome.com/whatson/rome-accademia-nazionale-di-santa-cecilia-concerts.html",
-   "free": false,
-   "tags": [
-    "imperdibile"
-   ],
-   "verify": false,
-   "id": "r122",
-   "key": "2026-12-09-jordi-savall-vivaldi",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "20:00",
-   "title": "Casanova, dell'infinita fuga",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Ruggero Cappuccio racconta un Casanova anziano nel castello di Dux, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con Claudio Di Palma e la voce di Sonia Bergamasco, 75 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/casanova/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r160",
-   "key": "2026-12-09-casanova-dell-infinita-fuga",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "21:30",
-   "title": "Stand-up comedy al B-Folk",
-   "venue": "B-Folk (via dei Faggi 129/A)",
-   "desc": "Ogni mercoledì il B-Folk apre il palco alla stand-up. 5 euro con tessera.",
-   "url": "https://zero.eu/en/eventi/377060-stand-up-comedy-roma-2026-13,roma/",
-   "free": false,
-   "verify": false,
-   "cat": "comedy",
-   "tags": [
-    "standup"
-   ],
-   "id": "r123",
-   "key": "2026-12-09-stand-up-comedy-al-b-folk",
-   "moods": [
-    "ridere"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "time": "16:00",
-   "title": "Esperide · Lazio medievale: il Sacro Speco di Subiaco",
-   "venue": "Galleria Cabaret Voltaire (via Panisperna 87)",
-   "cat": "storia",
-   "desc": "Incontro di storia dell'arte del ciclo sul Lazio medievale. 15 € a incontro, prenotazione: info@esperide.it.",
-   "url": "https://esperide.it/attivita/",
-   "free": false,
-   "tags": [],
-   "verify": true,
-   "id": "r124",
-   "key": "2026-12-10-esperide-lazio-medievale-il-sacro-speco-di-subia",
-   "moods": [
-    "pensare",
-    "ridere"
-   ],
-   "geo": [
-    41.897,
-    12.491
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "17:00",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia elisabettiana di John Ford sull'amore proibito tra due fratelli, in chiave noir anni Quaranta. Regia di Luca De Fusco, con Mersila Sokoli e Gianluca Merolli.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdrina/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r161",
-   "key": "2026-12-10-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "18:00",
-   "title": "Le olimpiadi del 1944",
-   "venue": "Centro Studi Americani (via Michelangelo Caetani 32)",
-   "cat": "storia",
-   "desc": "Presentazione del libro di Mario Tedeschini Lalli.",
-   "url": "https://centrostudiamericani.org/event/presentazione-le-olimpiadi-del-1944-di-mario-tedeschini-lalli/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r125",
-   "key": "2026-12-10-le-olimpiadi-del-1944",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8945,
-    12.4778
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "19:30",
-   "title": "Oratorio di Natale di Bach con Enrico Onofri",
-   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coubertin 30)",
-   "cat": "classica",
-   "desc": "Orchestra e Coro di Santa Cecilia nelle prime tre cantate dell'Oratorio di Natale. Repliche l'11 e il 12 dicembre.",
-   "url": "https://santacecilia.it/wp-content/uploads/2026/06/Sinfonica_26_27.pdf",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r126",
-   "key": "2026-12-10-oratorio-di-natale-di-bach-con-enrico-onofri",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "20:00",
-   "title": "Casanova, dell'infinita fuga",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Ruggero Cappuccio racconta un Casanova anziano nel castello di Dux, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con Claudio Di Palma e la voce di Sonia Bergamasco, 75 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/casanova/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r162",
-   "key": "2026-12-10-casanova-dell-infinita-fuga",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "21:00",
-   "title": "Trio Concept: Dumky di Dvořák e Trio di Čajkovskij",
-   "venue": "Teatro Argentina (largo di Torre Argentina 52)",
-   "cat": "classica",
-   "desc": "Giovane trio con pianoforte per la stagione dell'Accademia Filarmonica Romana: due capolavori romantici tra malinconia e slancio.",
-   "url": "https://filarmonicaromana.org/Stagione26-27.pdf",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r127",
-   "key": "2026-12-10-trio-concept-dumky-di-dvorak-e-trio-di-cajkovski",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "21:00",
-   "title": "Trio Concept: Dvořák e Čajkovskij",
-   "venue": "Teatro Argentina (largo di Torre Argentina 52)",
-   "cat": "classica",
-   "desc": "Il giovane trio con pianoforte, nominato Rising Star dalle grandi sale europee, suona il trio \"Dumky\" di Dvořák e il Trio op. 50 di Čajkovskij. Stagione della Filarmonica Romana.",
-   "url": "https://www.trioconcept.it/show/accademia-filarmonica-romana/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r128",
-   "key": "2026-12-10-trio-concept-dvorak-e-cajkovskij",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "16:00",
-   "title": "E.D.U.A. – Enciclopedia di un attore",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "Sei monologhi itineranti negli spazi del teatro sui temi di Eduardo De Filippo, per un massimo di 35 spettatori. Biglietti 15/10 euro.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r163",
-   "key": "2026-12-11-e-d-u-a-enciclopedia-di-un-attore",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "20:00",
-   "title": "Oratorio di Natale di Bach con Enrico Onofri",
-   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia",
-   "cat": "classica",
-   "desc": "Orchestra e Coro dell'Accademia di Santa Cecilia diretti da Enrico Onofri nell'Oratorio di Natale di Bach.",
-   "url": "https://santacecilia.it/stagione/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r129",
-   "key": "2026-12-11-oratorio-di-natale-di-bach-con-enrico-onofri",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "20:00",
-   "title": "Casanova, dell'infinita fuga",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Ruggero Cappuccio racconta un Casanova anziano nel castello di Dux, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con Claudio Di Palma e la voce di Sonia Bergamasco, 75 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/casanova/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r164",
-   "key": "2026-12-11-casanova-dell-infinita-fuga",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "20:00",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia elisabettiana di John Ford sull'amore proibito tra due fratelli, in chiave noir anni Quaranta. Regia di Luca De Fusco, con Mersila Sokoli e Gianluca Merolli.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdrina/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r165",
-   "key": "2026-12-11-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "",
-   "title": "An Idiot's Guide to Wine: stand-up e degustazione",
-   "venue": "Teatro Centrale (via Celsa 6)",
-   "desc": "Stand-up comedy con degustazione di vino, in italiano, circa 70 minuti. Solo maggiorenni, da 32 euro. Orario sulla pagina dei biglietti.",
-   "url": "https://www.roma-events.it/2026/11/12/risate-e-serate-comiche-spettacoli-da-vedere-nei-prossimi-mesi/",
-   "free": false,
-   "verify": true,
-   "cat": "comedy",
-   "tags": [
-    "standup"
-   ],
-   "id": "r130",
-   "key": "2026-12-11-an-idiot-s-guide-to-wine-stand-up-e-degustazione",
-   "moods": [
-    "ridere"
-   ],
-   "geo": [
-    41.8966,
-    12.4797
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "From Vivaldi to Traditionals: King's School a San Paolo entro le Mura",
-   "venue": "Chiesa di San Paolo entro le Mura (via Nazionale 16/A)",
-   "cat": "classica",
-   "desc": "Concerto gratuito di un coro e orchestra scolastica australiana nella chiesa anglicana con i mosaici di Burne-Jones.",
-   "url": "https://www.romatoday.it/eventi/tipo/concerti/",
-   "free": true,
-   "tags": [
-    "chiese"
-   ],
-   "verify": true,
-   "id": "r131",
-   "key": "2026-12-11-from-vivaldi-to-traditionals-king-s-school-a-san",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.9011,
-    12.4939
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo",
-   "time": ""
-  },
-  {
-   "date": "2026-12-12",
-   "time": "16:00",
-   "title": "E.D.U.A. – Enciclopedia di un attore",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "Sei monologhi itineranti negli spazi del teatro sui temi di Eduardo De Filippo, per un massimo di 35 spettatori. Biglietti 15/10 euro.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r166",
-   "key": "2026-12-12-e-d-u-a-enciclopedia-di-un-attore",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "18:00",
-   "title": "Oratorio di Natale di Bach con Enrico Onofri",
-   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia",
-   "cat": "classica",
-   "desc": "Ultima replica dell'Oratorio di Natale di Bach con Orchestra e Coro di Santa Cecilia diretti da Enrico Onofri.",
-   "url": "https://santacecilia.it/stagione/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "id": "r132",
-   "key": "2026-12-12-oratorio-di-natale-di-bach-con-enrico-onofri",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "19:00",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia elisabettiana di John Ford sull'amore proibito tra due fratelli, in chiave noir anni Quaranta. Regia di Luca De Fusco, con Mersila Sokoli e Gianluca Merolli.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdrina/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r167",
-   "key": "2026-12-12-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "20:00",
-   "title": "Casanova, dell'infinita fuga",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Ruggero Cappuccio racconta un Casanova anziano nel castello di Dux, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con Claudio Di Palma e la voce di Sonia Bergamasco, 75 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/casanova/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r168",
-   "key": "2026-12-12-casanova-dell-infinita-fuga",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "",
-   "title": "Esperide · Pontormo alle Scuderie del Quirinale",
-   "venue": "Scuderie del Quirinale (via XXIV Maggio 16)",
-   "cat": "storia",
-   "desc": "Visita guidata alla mostra su Pontormo con l'associazione Esperide. Prenotazione a info@esperide.it, prezzo e orario sul sito.",
-   "url": "https://esperide.it/attivita/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r169",
-   "key": "2026-12-12-esperide-pontormo-alle-scuderie-del-quirinale",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.8988,
-    12.4866
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "10:00",
-   "title": "Essere e tempo: la vecchiaia, tra arte e psicoanalisi",
-   "venue": "MACRO (via Nizza 138)",
-   "cat": "filosofia",
-   "desc": "Proiezione di Passeggiata in Paradiso di Stefania Galegati e dialogo con lo psicoanalista Domenico Chianese su memoria, desiderio e tempo che passa.",
-   "url": "https://www.turismoroma.it/en/node/176693",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r133",
-   "key": "2026-12-13-essere-e-tempo-la-vecchiaia-tra-arte-e-psicoanal",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.9137,
-    12.5007
-   ],
-   "zona": "Parioli · Villa Borghese · Nomentano"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "11:00",
-   "title": "Lezioni di Storia · Maurizio Viroli: Il Principe di Machiavelli, il potere delle parole",
-   "venue": "Auditorium Parco della Musica (viale Pietro de Coubertin 30)",
-   "cat": "storia",
-   "desc": "Ciclo Laterza Il potere dei classici: come un libro ha cambiato la storia della politica.",
-   "url": "https://www.auditorium.com/it/rassegne/lezioni-di-storia-2026-2027-il-potere-dei-classici/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r147",
-   "key": "2026-12-13-lezioni-di-storia-maurizio-viroli-il-principe-di",
-   "moods": [
-    "pensare"
-   ],
-   "geo": [
-    41.929,
-    12.474
-   ],
-   "zona": "Prati · Aurelio · Flaminio"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "11:00",
-   "title": "Che ne sarà di noi? I trafficanti della sostenibilità, con Francesco Piccolo",
-   "venue": "Teatro Valle",
-   "cat": "filosofia",
-   "desc": "Primo incontro della rassegna di Antonio Galdo: che cosa resta della parola sostenibilità dopo tanti abusi. Letture di Giulia Trippetta.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-ne-sara-di-noi/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "why": "Per chi è stanco di sentirsi dire cosa è sostenibile e vuole capire cosa conta davvero.",
-   "id": "r170",
-   "key": "2026-12-13-che-ne-sara-di-noi-i-trafficanti-della-sostenibi",
-   "moods": [
-    "dentro",
-    "pensare"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "17:00",
-   "title": "Casanova, dell'infinita fuga",
-   "venue": "Teatro Valle",
-   "cat": "teatro",
-   "desc": "Ruggero Cappuccio racconta un Casanova anziano nel castello di Dux, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con Claudio Di Palma e la voce di Sonia Bergamasco, 75 minuti.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/casanova/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r171",
-   "key": "2026-12-13-casanova-dell-infinita-fuga",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8985,
-    12.475
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "17:00",
-   "title": "Peccato che fosse una sgualdrina",
-   "venue": "Teatro Argentina",
-   "cat": "teatro",
-   "desc": "La tragedia elisabettiana di John Ford sull'amore proibito tra due fratelli, in chiave noir anni Quaranta. Regia di Luca De Fusco, con Mersila Sokoli e Gianluca Merolli.",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdrina/",
-   "free": null,
-   "tags": [],
-   "verify": false,
-   "id": "r172",
-   "key": "2026-12-13-peccato-che-fosse-una-sgualdrina",
-   "moods": [
-    "dentro",
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8955,
-    12.4762
-   ],
-   "zona": "Centro storico"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "20:30",
-   "title": "42° Concerto di Natale in Cattedrale con Marco Frisina",
-   "venue": "Basilica di San Giovanni in Laterano (piazza di San Giovanni in Laterano 4)",
-   "cat": "classica",
-   "desc": "Coro della Diocesi di Roma e Nova Opera Orchestra diretti da Mons. Marco Frisina. Ingresso libero e gratuito, porte dalle 19: arriva presto per i controlli.",
-   "url": "https://www.concertodinataleincattedrale.it/",
-   "free": true,
-   "tags": [
-    "chiese"
-   ],
-   "verify": false,
-   "id": "r134",
-   "key": "2026-12-13-42-concerto-di-natale-in-cattedrale-con-marco-fr",
-   "moods": [
-    "emozionarmi"
-   ],
-   "geo": [
-    41.8858,
-    12.5057
-   ],
-   "zona": "Esquilino · Monti · San Lorenzo"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "",
-   "title": "Esperide · Parliamo d'arte: aperitivo su Guttuso",
-   "venue": "Galleria Cabaret Voltaire (via Panisperna 87)",
-   "cat": "storia",
-   "desc": "Incontro-aperitivo dedicato a Renato Guttuso. Prenotazione a info@esperide.it, orario e costo sul sito.",
-   "url": "https://esperide.it/attivita/",
-   "free": null,
-   "tags": [],
-   "verify": true,
-   "id": "r173",
-   "key": "2026-12-13-esperide-parliamo-d-arte-aperitivo-su-guttuso",
-   "moods": [
-    "gente",
-    "pensare",
-    "ridere"
-   ],
-   "geo": [
-    41.897,
-    12.491
+    41.8882,
+    12.526
    ],
    "zona": "Esquilino · Monti · San Lorenzo"
   },
@@ -3716,11 +221,16 @@
    "tags": [
     "standup"
    ],
-   "id": "r135",
+   "id": "r009",
    "key": "2026-12-16-stand-up-comedy-al-b-folk",
    "moods": [
     "ridere"
-   ]
+   ],
+   "geo": [
+    41.8775,
+    12.5655
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo"
   },
   {
    "date": "2026-12-17",
@@ -3735,7 +245,7 @@
     "chiese"
    ],
    "verify": false,
-   "id": "r136",
+   "id": "r010",
    "key": "2026-12-17-verdi-wagner-e-musorgskij-nella-sacrestia-del-bo",
    "moods": [
     "emozionarmi"
@@ -3750,6 +260,34 @@
   },
   {
    "date": "2026-12-17",
+   "time": "18:30",
+   "title": "Occhio per occhio: la vendetta da Omero a Tom & Jerry",
+   "venue": "Biblioteca Mameli (via del Pigneto 22)",
+   "cat": "filosofia",
+   "desc": "Lezione di Luca Ricci sulla vendetta nelle storie, seguita dalla festa di Officina Pigneto.",
+   "url": "https://culture.roma.it/appuntamento/occhio-per-occhio-la-vendetta-da-omero-a-tomjerry-e-festa-di-officina-pigneto/",
+   "free": true,
+   "tags": [],
+   "verify": false,
+   "why": "Per chi si chiede perché il desiderio di vendetta ci attragga tanto, nelle storie come nella vita.",
+   "id": "r011",
+   "key": "2026-12-17-occhio-per-occhio-la-vendetta-da-omero-a-tom-jer",
+   "moods": [
+    "dentro",
+    "gente",
+    "pensare"
+   ],
+   "geo": [
+    41.8885,
+    12.53
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo",
+   "title_en": "An eye for an eye: revenge from Homer to Tom & Jerry",
+   "desc_en": "Luca Ricci's lecture on revenge in storytelling, followed by the Officina Pigneto party. In Italian.",
+   "why_en": "For anyone who wonders why the urge for revenge pulls us in so much, in stories as in life."
+  },
+  {
+   "date": "2026-12-17",
    "time": "19:30",
    "title": "Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia",
    "venue": "Auditorium Parco della Musica · Sala Santa Cecilia",
@@ -3759,7 +297,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "r137",
+   "id": "r012",
    "key": "2026-12-17-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d",
    "moods": [
     "emozionarmi"
@@ -3774,6 +312,30 @@
   },
   {
    "date": "2026-12-17",
+   "time": "20:00",
+   "title": "Hitchcock a Palazzo: Intrigo internazionale",
+   "venue": "Palazzo delle Esposizioni (via Nazionale 194)",
+   "cat": "cinema",
+   "desc": "Cary Grant in fuga sul Monte Rushmore: ultimo titolo della settimana hitchcockiana.",
+   "url": "https://www.palazzoesposizioniroma.it/evento/intrigo-internazionale",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r013",
+   "key": "2026-12-17-hitchcock-a-palazzo-intrigo-internazionale",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8995,
+    12.49
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo",
+   "title_en": "Hitchcock at the Palazzo: North by Northwest",
+   "desc_en": "Cary Grant on the run across Mount Rushmore: the last film of Hitchcock week."
+  },
+  {
+   "date": "2026-12-17",
    "time": "20:30",
    "title": "Concerto di Natale: Mozart, Mendelssohn e Händel a San Paolo entro le Mura",
    "venue": "Chiesa di San Paolo entro le Mura (via Nazionale 16/A)",
@@ -3785,7 +347,7 @@
     "chiese"
    ],
    "verify": false,
-   "id": "r138",
+   "id": "r014",
    "key": "2026-12-17-concerto-di-natale-mozart-mendelssohn-e-handel-a",
    "moods": [
     "emozionarmi"
@@ -3797,6 +359,32 @@
    "zona": "Esquilino · Monti · San Lorenzo",
    "title_en": "Christmas concert: Mozart, Mendelssohn and Handel at St Paul's Within the Walls",
    "desc_en": "Soprano Anastasiia Demchenko and tenor Francesco Fortes in Christmas pieces and classical repertoire. Tickets from €25."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "20:30",
+   "title": "Una Messa per il Natale: Coro Femminile EOS al Gonfalone",
+   "venue": "Oratorio del Gonfalone (via del Gonfalone 32/a)",
+   "cat": "classica",
+   "desc": "Purcell, Britten, Chilcott e canti tradizionali, diretti da Fabrizio Barchi. Posto unico 30 €.",
+   "url": "https://www.oratoriogonfalone.eu/",
+   "free": null,
+   "tags": [
+    "chiese"
+   ],
+   "verify": false,
+   "id": "r015",
+   "key": "2026-12-17-una-messa-per-il-natale-coro-femminile-eos-al-go",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.897,
+    12.466
+   ],
+   "zona": "Centro storico",
+   "title_en": "A Mass for Christmas: EOS Women's Choir at the Gonfalone",
+   "desc_en": "Purcell, Britten, Chilcott and traditional carols, conducted by Fabrizio Barchi. All seats €30."
   },
   {
    "date": "2026-12-17",
@@ -3818,10 +406,58 @@
     "gente",
     "pensare"
    ],
-   "id": "r148",
+   "id": "r016",
    "key": "2026-12-17-spritzalibro-i-giovedi-della-letteratura",
    "title_en": "Spritzalibro: literature Thursdays",
    "desc_en": "Readings from contemporary authors, open discussion and a closing spritz in the foyer, hosted by Cristina Cau and Lavinia Polzella. In Italian."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "16:30",
+   "title": "Canonica e la sua musica: Impressioni di un artista a tutto tondo",
+   "venue": "Museo Pietro Canonica (viale Pietro Canonica 2, Villa Borghese)",
+   "cat": "storia",
+   "desc": "Incontro a cura di Tania De Nile sul lato musicale dello scultore.",
+   "url": "https://culture.roma.it/appuntamento/canonica-e-la-sua-musica-impressioni-di-un-artista-a-tutto-tondo/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r017",
+   "key": "2026-12-18-canonica-e-la-sua-musica-impressioni-di-un-artis",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    41.9135,
+    12.483
+   ],
+   "zona": "Parioli · Villa Borghese · Nomentano",
+   "title_en": "Canonica and his music: impressions of an all-round artist",
+   "desc_en": "A talk by Tania De Nile on the sculptor's musical side. In Italian."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "18:00",
+   "title": "Enciclopedia della Musica Contemporanea",
+   "venue": "Mattatoio di Testaccio (piazza Orazio Giustiniani 4)",
+   "cat": "classica",
+   "desc": "Con Sandro Cappelletto, Stefano Oliva e Susanna Pasticci: una mappa della musica d'oggi.",
+   "url": "https://culture.roma.it/appuntamento/enciclopedia-della-musica-contemporanea/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r018",
+   "key": "2026-12-18-enciclopedia-della-musica-contemporanea",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.876,
+    12.475
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense",
+   "title_en": "Encyclopedia of Contemporary Music",
+   "desc_en": "With Sandro Cappelletto, Stefano Oliva and Susanna Pasticci: a map of today's music. In Italian."
   },
   {
    "date": "2026-12-18",
@@ -3839,13 +475,37 @@
     12.4855
    ],
    "zona": "Parioli · Villa Borghese · Nomentano",
-   "id": "r149",
+   "id": "r019",
    "key": "2026-12-18-natale-austriaco-rafael-fingerlos-sascha-el-moui",
    "moods": [
     "emozionarmi"
    ],
    "title_en": "Austrian Christmas: Rafael Fingerlos, Sascha El Mouissi and Fabian Steindl",
    "desc_en": "Baritone, piano and zither for a Christmas concert. Free, booking required: events.rom-kf@bmeia.gv.at"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "19:30",
+   "title": "Christmas in Jazz: Lino Patruno Jazz Show",
+   "venue": "Casa del Jazz, Sala Trovajoli (viale di Porta Ardeatina 55)",
+   "cat": "jazz",
+   "desc": "Il banjo di Lino Patruno e il jazz tradizionale per le feste.",
+   "url": "https://www.casadeljazz.com/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r020",
+   "key": "2026-12-18-christmas-in-jazz-lino-patruno-jazz-show",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8715,
+    12.494
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense",
+   "title_en": "Christmas in Jazz: Lino Patruno Jazz Show",
+   "desc_en": "Lino Patruno's banjo and traditional jazz for the holidays."
   },
   {
    "date": "2026-12-18",
@@ -3858,7 +518,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "r139",
+   "id": "r021",
    "key": "2026-12-18-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d",
    "moods": [
     "emozionarmi"
@@ -3884,7 +544,7 @@
    "tags": [
     "standup"
    ],
-   "id": "r140",
+   "id": "r022",
    "key": "2026-12-18-an-idiot-s-guide-to-wine-stand-up-e-degustazione",
    "moods": [
     "ridere"
@@ -3899,6 +559,30 @@
   },
   {
    "date": "2026-12-19",
+   "time": "10:30",
+   "title": "Chiara Gamberale firma Liberi tutti",
+   "venue": "Feltrinelli Largo Argentina (largo di Torre Argentina 5)",
+   "cat": "talk",
+   "desc": "Firmacopie natalizio con la scrittrice e il suo nuovo libro.",
+   "url": "https://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-argentina/555",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r023",
+   "key": "2026-12-19-chiara-gamberale-firma-liberi-tutti",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    41.8955,
+    12.4767
+   ],
+   "zona": "Centro storico",
+   "title_en": "Chiara Gamberale signs Liberi tutti",
+   "desc_en": "A Christmas book signing with the author and her new book."
+  },
+  {
+   "date": "2026-12-19",
    "time": "18:00",
    "title": "Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia",
    "venue": "Auditorium Parco della Musica · Sala Santa Cecilia",
@@ -3908,7 +592,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "r141",
+   "id": "r024",
    "key": "2026-12-19-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d",
    "moods": [
     "emozionarmi"
@@ -3922,17 +606,91 @@
    "desc_en": "Last performance of the concert conducted by Juraj Valčuha with cellist Ettore Pagano."
   },
   {
+   "date": "2026-12-19",
+   "time": "19:30",
+   "title": "Christmas in Jazz: Michael Supnick Dixieland",
+   "venue": "Casa del Jazz, Sala Trovajoli (viale di Porta Ardeatina 55)",
+   "cat": "jazz",
+   "desc": "Dixieland di New Orleans con il trombonista Michael Supnick.",
+   "url": "https://www.casadeljazz.com/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r025",
+   "key": "2026-12-19-christmas-in-jazz-michael-supnick-dixieland",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8715,
+    12.494
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense",
+   "title_en": "Christmas in Jazz: Michael Supnick Dixieland",
+   "desc_en": "New Orleans Dixieland with trombonist Michael Supnick."
+  },
+  {
+   "date": "2026-12-19",
+   "time": "20:30",
+   "title": "Giorgio Barberio Corsetti: Questa è la fine",
+   "venue": "Nuovo Teatro Ateneo (piazzale Aldo Moro 5)",
+   "cat": "teatro",
+   "desc": "Terza parte del Progetto Bardo: uno schermo deformabile, due attori e le immagini di un diario immaginario.",
+   "url": "https://turismoroma.it/it/eventi/giorgio-barberio-corsetti-questa-%C3%A8-la-fine",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r026",
+   "key": "2026-12-19-giorgio-barberio-corsetti-questa-e-la-fine",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.902,
+    12.514
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo",
+   "title_en": "Giorgio Barberio Corsetti: This Is the End",
+   "desc_en": "Third part of the Bardo Project: a deformable screen, two actors and images from an imaginary diary. In Italian."
+  },
+  {
    "date": "2026-12-20",
-   "time": "17:30",
-   "title": "I Pastori di Betlemme di Kapsberger",
-   "venue": "Accademia Filarmonica Romana",
+   "time": "11:00",
+   "title": "Il Gonfalone si racconta: concerto e visita guidata",
+   "venue": "Oratorio del Gonfalone (via del Gonfalone 32/a)",
    "cat": "classica",
-   "desc": "Un \"dialogo in musica\" natalizio del liutista Kapsberger, protagonista del primo Barocco romano. Sede e biglietti sul sito della Filarmonica.",
-   "url": "https://www.controluce.it/la-stagione-2026-27-dellaccademia-filarmonica-romana/",
+   "desc": "Cavalli, Stradella e Vivaldi per clavicembalo e controtenore, con visita agli affreschi. 20 €, prenotazione obbligatoria.",
+   "url": "https://www.oratoriogonfalone.eu/",
+   "free": null,
+   "tags": [
+    "chiese"
+   ],
+   "verify": false,
+   "id": "r027",
+   "key": "2026-12-20-il-gonfalone-si-racconta-concerto-e-visita-guida",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.897,
+    12.466
+   ],
+   "zona": "Centro storico",
+   "title_en": "The Gonfalone tells its story: concert and guided tour",
+   "desc_en": "Cavalli, Stradella and Vivaldi for harpsichord and countertenor, with a visit to the frescoes. €20, booking required."
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:00",
+   "title": "I Pastori di Betlemme di Kapsberger",
+   "venue": "Teatro Valle (via del Teatro Valle 21)",
+   "cat": "classica",
+   "desc": "Concerto di Natale della Filarmonica Romana: l'oratorio di Kapsberger con l'ensemble I Bassifondi diretto da Simone Vallerotonda.",
+   "url": "https://filarmonicaromana.org/Stagione26-27.pdf",
    "free": false,
    "tags": [],
-   "verify": true,
-   "id": "r142",
+   "verify": false,
+   "id": "r028",
    "key": "2026-12-20-i-pastori-di-betlemme-di-kapsberger",
    "moods": [
     "emozionarmi"
@@ -3943,7 +701,444 @@
    ],
    "zona": "Prati · Aurelio · Flaminio",
    "title_en": "Kapsberger's The Shepherds of Bethlehem",
-   "desc_en": "A Christmas \"dialogue in music\" by the lutenist Kapsberger, a leading figure of early Roman Baroque. Venue and tickets on the Filarmonica website."
+   "desc_en": "Filarmonica Romana's Christmas concert: Kapsberger's oratorio with the ensemble I Bassifondi conducted by Simone Vallerotonda."
+  },
+  {
+   "date": "2026-12-20",
+   "time": "18:00",
+   "title": "Christmas in Jazz: Buddy's Place Big Band feat. Patrizia Conte",
+   "venue": "Casa del Jazz, Sala Trovajoli (viale di Porta Ardeatina 55)",
+   "cat": "jazz",
+   "desc": "Big band e voce per lo swing natalizio (anche alle 20).",
+   "url": "https://www.casadeljazz.com/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r029",
+   "key": "2026-12-20-christmas-in-jazz-buddy-s-place-big-band-feat-pa",
+   "moods": [
+    "emozionarmi",
+    "gente"
+   ],
+   "geo": [
+    41.8715,
+    12.494
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense",
+   "title_en": "Christmas in Jazz: Buddy's Place Big Band feat. Patrizia Conte",
+   "desc_en": "Big band and vocals for Christmas swing (also at 8pm)."
+  },
+  {
+   "date": "2026-12-20",
+   "time": "18:00",
+   "title": "Silvia Gallerano: La rivolta della gioia",
+   "venue": "Auditorium Parco della Musica Ennio Morricone (viale Pietro de Coubertin 30)",
+   "cat": "teatro",
+   "desc": "Il racconto evangelico riscritto in canzoni da Cristian Ceresoli: giovani che si ribellano alla guerra, con il pubblico che canta.",
+   "url": "https://turismoroma.it/it/eventi/la-rivolta-della-gioia-silvia-gallerano-e-cristian-ceresoli-2",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r030",
+   "key": "2026-12-20-silvia-gallerano-la-rivolta-della-gioia",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio",
+   "title_en": "Silvia Gallerano: The Revolt of Joy",
+   "desc_en": "The Gospel story rewritten in songs by Cristian Ceresoli: young people rebelling against war, with the audience singing along. In Italian."
+  },
+  {
+   "date": "2026-12-20",
+   "time": "20:30",
+   "title": "Giorgio Barberio Corsetti: Questa è la fine",
+   "venue": "Nuovo Teatro Ateneo (piazzale Aldo Moro 5)",
+   "cat": "teatro",
+   "desc": "Seconda e ultima sera del terzo capitolo del Progetto Bardo.",
+   "url": "https://turismoroma.it/it/eventi/giorgio-barberio-corsetti-questa-%C3%A8-la-fine",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r031",
+   "key": "2026-12-20-giorgio-barberio-corsetti-questa-e-la-fine",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.902,
+    12.514
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo",
+   "title_en": "Giorgio Barberio Corsetti: This Is the End",
+   "desc_en": "Second and last night of the third chapter of the Bardo Project. In Italian."
+  },
+  {
+   "date": "2026-12-21",
+   "time": "20:30",
+   "title": "Maccio Capatonda a teatro",
+   "venue": "Teatro Olimpico (piazza Gentile da Fabriano 17)",
+   "cat": "comedy",
+   "desc": "Il primo spettacolo teatrale di Maccio Capatonda: comicità surreale tra palco, video e finti spot.",
+   "url": "https://turismoroma.it/it/eventi/maccio-capatonda-%E2%80%93-spettacolo-teatrale",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r032",
+   "key": "2026-12-21-maccio-capatonda-a-teatro",
+   "moods": [
+    "ridere"
+   ],
+   "geo": [
+    41.9297,
+    12.4683
+   ],
+   "zona": "Prati · Aurelio · Flaminio",
+   "title_en": "Maccio Capatonda on stage",
+   "desc_en": "Maccio Capatonda's first stage show: surreal comedy across stage, video and fake adverts. In Italian."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:00",
+   "title": "Restituire, interrogare, rilanciare",
+   "venue": "MICRO 104 (via delle Palme 104)",
+   "cat": "talk",
+   "desc": "Incontro pubblico di restituzione e confronto nello spazio culturale di Centocelle.",
+   "url": "https://culture.roma.it/appuntamento/restituire-interrogare-rilanciare/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r033",
+   "key": "2026-12-22-restituire-interrogare-rilanciare",
+   "moods": [
+    "pensare"
+   ],
+   "geo": [
+    41.879,
+    12.564
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo",
+   "title_en": "Give back, question, relaunch",
+   "desc_en": "A public feedback and discussion meeting at the Centocelle cultural space. In Italian."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "20:30",
+   "title": "Maccio Capatonda a teatro",
+   "venue": "Teatro Olimpico (piazza Gentile da Fabriano 17)",
+   "cat": "comedy",
+   "desc": "Seconda serata romana di Maccio Capatonda.",
+   "url": "https://turismoroma.it/it/eventi/maccio-capatonda-%E2%80%93-spettacolo-teatrale",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r034",
+   "key": "2026-12-22-maccio-capatonda-a-teatro",
+   "moods": [
+    "ridere"
+   ],
+   "geo": [
+    41.9297,
+    12.4683
+   ],
+   "zona": "Prati · Aurelio · Flaminio",
+   "title_en": "Maccio Capatonda on stage",
+   "desc_en": "Maccio Capatonda's second night in Rome. In Italian."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "21:00",
+   "title": "Antonio Rezza e Flavia Mastrella: 7-14-21-28",
+   "venue": "Teatro Vascello (via Giacinto Carini 78)",
+   "cat": "teatro",
+   "desc": "Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideogrammi mobili, sculture e lingua spezzata.",
+   "url": "https://turismoroma.it/it/eventi/7-14-21-28",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r035",
+   "key": "2026-12-22-antonio-rezza-e-flavia-mastrella-7-14-21-28",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.884,
+    12.46
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense",
+   "title_en": "Antonio Rezza and Flavia Mastrella: 7-14-21-28",
+   "desc_en": "Rezza and Mastrella's new piece with Ivan Bellavista: moving ideograms, sculptures and broken language. In Italian."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "21:00",
+   "title": "Ruoli secondari, il nuovo spettacolo di Ferzan Ozpetek",
+   "venue": "Teatro Ambra Jovinelli (via Guglielmo Pepe 43)",
+   "cat": "teatro",
+   "desc": "Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozione e ironia.",
+   "url": "https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di-ferzan-ozpetek",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r036",
+   "key": "2026-12-22-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.895,
+    12.506
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo",
+   "title_en": "Supporting Roles, Ferzan Ozpetek's new show",
+   "desc_en": "Ferzan Ozpetek writes and directs a new show balancing emotion and irony. In Italian."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "",
+   "title": "Malinconico. Moderatamente felice, con Massimiliano Gallo",
+   "venue": "Teatro Quirino (via delle Vergini 7)",
+   "cat": "teatro",
+   "desc": "Debutto romano dello spettacolo dal personaggio dell'avvocato Malinconico. Orario da verificare.",
+   "url": "https://turismoroma.it/it/eventi/malinconico-moderatamente-felice",
+   "free": null,
+   "tags": [],
+   "verify": true,
+   "id": "r037",
+   "key": "2026-12-22-malinconico-moderatamente-felice-con-massimilian",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8995,
+    12.482
+   ],
+   "zona": "Centro storico",
+   "title_en": "Malinconico. Moderately Happy, with Massimiliano Gallo",
+   "desc_en": "Rome debut of the show based on the character of the lawyer Malinconico. Time to be confirmed. In Italian."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "21:00",
+   "title": "Antonio Rezza e Flavia Mastrella: 7-14-21-28",
+   "venue": "Teatro Vascello (via Giacinto Carini 78)",
+   "cat": "teatro",
+   "desc": "Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideogrammi mobili, sculture e lingua spezzata.",
+   "url": "https://turismoroma.it/it/eventi/7-14-21-28",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r038",
+   "key": "2026-12-23-antonio-rezza-e-flavia-mastrella-7-14-21-28",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.884,
+    12.46
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense",
+   "title_en": "Antonio Rezza and Flavia Mastrella: 7-14-21-28",
+   "desc_en": "Rezza and Mastrella's new piece with Ivan Bellavista: moving ideograms, sculptures and broken language. In Italian."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "21:00",
+   "title": "Ruoli secondari, il nuovo spettacolo di Ferzan Ozpetek",
+   "venue": "Teatro Ambra Jovinelli (via Guglielmo Pepe 43)",
+   "cat": "teatro",
+   "desc": "Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozione e ironia.",
+   "url": "https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di-ferzan-ozpetek",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r039",
+   "key": "2026-12-23-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.895,
+    12.506
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo",
+   "title_en": "Supporting Roles, Ferzan Ozpetek's new show",
+   "desc_en": "Ferzan Ozpetek writes and directs a new show balancing emotion and irony. In Italian."
+  },
+  {
+   "date": "2026-12-25",
+   "time": "18:00",
+   "title": "Christmas in Jazz: Silvia Manco Xmas Special Quartet",
+   "venue": "Casa del Jazz, Sala Trovajoli (viale di Porta Ardeatina 55)",
+   "cat": "jazz",
+   "desc": "Il pomeriggio di Natale in jazz, con pianoforte e voce di Silvia Manco.",
+   "url": "https://www.casadeljazz.com/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r040",
+   "key": "2026-12-25-christmas-in-jazz-silvia-manco-xmas-special-quar",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8715,
+    12.494
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense",
+   "title_en": "Christmas in Jazz: Silvia Manco Xmas Special Quartet",
+   "desc_en": "A jazz Christmas afternoon, with Silvia Manco on piano and vocals."
+  },
+  {
+   "date": "2026-12-26",
+   "time": "18:00",
+   "title": "Christmas in Jazz: Vera Dragone e i Five Freshmen",
+   "venue": "Casa del Jazz, Sala Trovajoli (viale di Porta Ardeatina 55)",
+   "cat": "jazz",
+   "desc": "Echi degli anni Venti e Trenta con Vera Dragone e Massimo Pirone.",
+   "url": "https://www.casadeljazz.com/",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r041",
+   "key": "2026-12-26-christmas-in-jazz-vera-dragone-e-i-five-freshmen",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.8715,
+    12.494
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense",
+   "title_en": "Christmas in Jazz: Vera Dragone and the Five Freshmen",
+   "desc_en": "Echoes of the 1920s and 1930s with Vera Dragone and Massimo Pirone."
+  },
+  {
+   "date": "2026-12-26",
+   "time": "18:00",
+   "title": "Giovanni Allevi: Christmas Concert",
+   "venue": "Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro de Coubertin 30)",
+   "cat": "classica",
+   "desc": "Il pianista e compositore nel suo concerto di Santo Stefano.",
+   "url": "https://turismoroma.it/it/node/180087",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r042",
+   "key": "2026-12-26-giovanni-allevi-christmas-concert",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.929,
+    12.474
+   ],
+   "zona": "Prati · Aurelio · Flaminio",
+   "title_en": "Giovanni Allevi: Christmas Concert",
+   "desc_en": "The pianist and composer in his Boxing Day concert."
+  },
+  {
+   "date": "2026-12-26",
+   "time": "18:00",
+   "title": "Ruoli secondari, il nuovo spettacolo di Ferzan Ozpetek",
+   "venue": "Teatro Ambra Jovinelli (via Guglielmo Pepe 43)",
+   "cat": "teatro",
+   "desc": "Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozione e ironia.",
+   "url": "https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di-ferzan-ozpetek",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r043",
+   "key": "2026-12-26-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.895,
+    12.506
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo",
+   "title_en": "Supporting Roles, Ferzan Ozpetek's new show",
+   "desc_en": "Ferzan Ozpetek writes and directs a new show balancing emotion and irony. In Italian."
+  },
+  {
+   "date": "2026-12-26",
+   "time": "19:00",
+   "title": "Antonio Rezza e Flavia Mastrella: 7-14-21-28",
+   "venue": "Teatro Vascello (via Giacinto Carini 78)",
+   "cat": "teatro",
+   "desc": "Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideogrammi mobili, sculture e lingua spezzata.",
+   "url": "https://turismoroma.it/it/eventi/7-14-21-28",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r044",
+   "key": "2026-12-26-antonio-rezza-e-flavia-mastrella-7-14-21-28",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.884,
+    12.46
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense",
+   "title_en": "Antonio Rezza and Flavia Mastrella: 7-14-21-28",
+   "desc_en": "Rezza and Mastrella's new piece with Ivan Bellavista: moving ideograms, sculptures and broken language. In Italian."
+  },
+  {
+   "date": "2026-12-27",
+   "time": "17:00",
+   "title": "Antonio Rezza e Flavia Mastrella: 7-14-21-28",
+   "venue": "Teatro Vascello (via Giacinto Carini 78)",
+   "cat": "teatro",
+   "desc": "Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideogrammi mobili, sculture e lingua spezzata.",
+   "url": "https://turismoroma.it/it/eventi/7-14-21-28",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r045",
+   "key": "2026-12-27-antonio-rezza-e-flavia-mastrella-7-14-21-28",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    41.884,
+    12.46
+   ],
+   "zona": "Trastevere · Testaccio · Ostiense",
+   "title_en": "Antonio Rezza and Flavia Mastrella: 7-14-21-28",
+   "desc_en": "Rezza and Mastrella's new piece with Ivan Bellavista: moving ideograms, sculptures and broken language. In Italian."
+  },
+  {
+   "date": "2026-12-27",
+   "time": "17:00",
+   "title": "Ruoli secondari, il nuovo spettacolo di Ferzan Ozpetek",
+   "venue": "Teatro Ambra Jovinelli (via Guglielmo Pepe 43)",
+   "cat": "teatro",
+   "desc": "Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozione e ironia.",
+   "url": "https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di-ferzan-ozpetek",
+   "free": null,
+   "tags": [],
+   "verify": false,
+   "id": "r046",
+   "key": "2026-12-27-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz",
+   "moods": [
+    "emozionarmi",
+    "ridere"
+   ],
+   "geo": [
+    41.895,
+    12.506
+   ],
+   "zona": "Esquilino · Monti · San Lorenzo",
+   "title_en": "Supporting Roles, Ferzan Ozpetek's new show",
+   "desc_en": "Ferzan Ozpetek writes and directs a new show balancing emotion and irony. In Italian."
   }
  ],
  "mostre": []

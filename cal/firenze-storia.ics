@@ -25,100 +25,36 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-vent-anni-di-fondazione-palazzo-strozzi@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Vent'anni di Fondazione Palazzo Strozzi
-LOCATION:Palazzo Strozzi (piazza degli Strozzi)
-DESCRIPTION:Un grande evento pubblico per festeggiare i vent'anni della Fon
- dazione. Programma e orari sul sito di Palazzo Strozzi. https://www.palazz
- ostrozzi.org/
-URL:https://www.palazzostrozzi.org/
+UID:2026-12-14-giuliano-poletti-il-ministro-con-la-falce@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261214T173000
+DTEND;TZID=Europe/Rome:20261214T193000
+SUMMARY:Giuliano Poletti: Il ministro con la falce
+LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
+ trozzi)
+DESCRIPTION:Presentazione del libro di Poletti e Guicciardini sulla storia 
+ della cooperazione\, con Riccardo Nencini e Giovanni Cipriani. https://www
+ .vieusseux.it/eventi/
+URL:https://www.vieusseux.it/eventi/
 CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-30-alluvione-di-firenze-60-anni-dopo-foto-e-video-i@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Alluvione di Firenze\, 60 anni dopo: foto e video inediti
-LOCATION:Caffè Letterario Le Murate (piazza delle Murate)
-DESCRIPTION:Proiezione di foto e video mai visti sull'alluvione del 4 novem
- bre 1966\, a cura di Cristina Galletti. Orario sul sito delle Murate. http
- s://www.lemurate.it/eventi/
-URL:https://www.lemurate.it/eventi/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-ricordando-ernesto-ragionieri-cento-anni-dopo@acculturiamoci
- .it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T173000
-DTEND;TZID=Europe/Rome:20261202T193000
-SUMMARY:Ricordando Ernesto Ragionieri\, cento anni dopo
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Simonetta Soldani e Marco Palla sullo storico sestese. Giorni d
- i Storia\, gratis con prenotazione. https://www.tempoliberotoscana.it/even
- t/giorni-di-storia-festival-di-incontri-conferenze-spettacoli-e-letture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-ricostruire-il-passato-visita-speciale-alla-most@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T180000
-DTEND;TZID=Europe/Rome:20261202T200000
-SUMMARY:Ricostruire il passato: visita speciale alla mostra Broken
-LOCATION:Palazzo Strozzi (piazza degli Strozzi)
-DESCRIPTION:Visita alla mostra sul frammento nella scultura\, per immaginar
- e e riscrivere i passati possibili degli oggetti. Gratis per i residenti d
- ella Città Metropolitana\, prenotazione obbligatoria. https://www.palazzo
- strozzi.org/evento/ricostruire-il-passato/
-URL:https://www.palazzostrozzi.org/evento/ricostruire-il-passato/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-specchio-riflesso-conferenza-spettacolo-di-luca-@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T190000
-DTEND;TZID=Europe/Rome:20261203T210000
-SUMMARY:Specchio riflesso: conferenza-spettacolo di Luca Scarlini
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Storie e Storia di Sesto Fiorentino tra Ragionieri e gli archiv
- i del Comune. Gratis con prenotazione. https://www.tempoliberotoscana.it/e
- vent/giorni-di-storia-festival-di-incontri-conferenze-spettacoli-e-letture
- /
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-ottavia-piccolo-matteotti-anatomia-di-un-fascism@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Ottavia Piccolo: Matteotti. Anatomia di un fascismo
-LOCATION:Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)
-DESCRIPTION:Il testo di Stefano Massini sul giorno del rapimento di Matteot
- ti\, con i Solisti dell'Orchestra Multietnica di Arezzo. Regia di Sandra M
- angini. https://www.mentelocale.it/firenze/137671-matteotti-anatomia-fasci
- smo.htm
-URL:https://www.mentelocale.it/firenze/137671-matteotti-anatomia-fascismo.h
- tm
+UID:2026-12-16-grazia-deledda-a-cento-anni-dal-nobel@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T173000
+DTEND;TZID=Europe/Rome:20261216T193000
+SUMMARY:Grazia Deledda a cento anni dal Nobel
+LOCATION:Gabinetto Vieusseux\, Palazzo Strozzi\, Sala Ferri (piazza degli S
+ trozzi)
+DESCRIPTION:Daniela Brogi e Dino Manca rileggono la scrittrice sarda\, Nobe
+ l nel 1926. Ingresso libero. https://www.vieusseux.it/eventi/
+URL:https://www.vieusseux.it/eventi/
 CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-ricostruire-il-passato-visita-speciale-alla-most@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T180000
 DTEND;TZID=Europe/Rome:20261216T200000
 SUMMARY:Ricostruire il passato: visita speciale alla mostra Broken
@@ -131,7 +67,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-tempieri-di-firenze-i-templari-in-citta@acculturiamoci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T170000
 DTEND;TZID=Europe/Rome:20261217T190000
 SUMMARY:I Tempieri di Firenze: i Templari in città

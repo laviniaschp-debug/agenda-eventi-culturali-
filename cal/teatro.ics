@@ -25,2427 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-24-teatro-dietro-l-angolo-laboratorio-con-diana-man@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T180000
-DTEND;TZID=Europe/Rome:20261124T200000
-SUMMARY:Teatro dietro l'angolo: laboratorio con Diana Manea
-LOCATION:Biblioteca Quarto Oggiaro (via Otranto 7)
-DESCRIPTION:Scuola di teatro del Piccolo in biblioteca\, primo laboratorio 
- del corso di terzo anno. Gratis con prenotazione: c.biblioquartooggiaro@co
- mune.milano.it. https://www.piccoloteatro.org/it/pages/teatro-dietro-l-ang
- olo-scuola-di-teatro-nei-municipi
-URL:https://www.piccoloteatro.org/it/pages/teatro-dietro-l-angolo-scuola-di
- -teatro-nei-municipi
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-cost-of-living@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T193000
-DTEND;TZID=Europe/Rome:20261124T213000
-SUMMARY:Cost of living
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Premio Pulitzer di Martyna Majok\, regia di Raphael Tobia Vogel
- \, con Sara Bertelà e Pietro Micci: due coppie\, disabilità e cura\, chi
-  aiuta chi. Da 28 €\, under 30 20 €. https://teatrofrancoparenti.it/sp
- ettacolo/cost-of-living/
-URL:https://teatrofrancoparenti.it/spettacolo/cost-of-living/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-io-sono-verticale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T193000
-DTEND;TZID=Europe/Rome:20261124T213000
-SUMMARY:Io sono verticale
-LOCATION:Teatro Elfo Puccini\, Sala Bausch
-DESCRIPTION:Francesca Astrei racconta la depressione da dentro e da chi sta
-  accanto. https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-una-delle-ultime-sere-di-carnovale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T193000
-DTEND;TZID=Europe/Rome:20261124T213000
-SUMMARY:Una delle ultime sere di carnovale
-LOCATION:Piccolo Teatro Strehler
-DESCRIPTION:Goldoni diretto da Valerio Binasco: il congedo del commediograf
- o da Venezia. https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-
- sere-di-carnovale
-URL:https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-sere-di-car
- novale
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-pazza-con-vanessa-gravina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T200000
-DTEND;TZID=Europe/Rome:20261124T220000
-SUMMARY:Pazza\, con Vanessa Gravina
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Dramma giudiziario di Tom Topor: una donna accusata di omicidio
-  rischia di essere dichiarata incapace. Con Vanessa Gravina e Nicola Rigna
- nese. Da 25 €. https://teatrofrancoparenti.it/spettacolo/pazza/
-URL:https://teatrofrancoparenti.it/spettacolo/pazza/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-rompiamo-il-silenzio@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T200000
-DTEND;TZID=Europe/Rome:20261124T220000
-SUMMARY:Rompiamo il silenzio
-LOCATION:Società Umanitaria
-DESCRIPTION:Spettacolo di Edmondo Capecelatro per la Giornata contro la vio
- lenza sulle donne. https://www.comune.milano.it/web/milano-citta-delle-don
- ne/eventi
-URL:https://www.comune.milano.it/web/milano-citta-delle-donne/eventi
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-i-monologhi-della-vagina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T203000
-DTEND;TZID=Europe/Rome:20261124T223000
-SUMMARY:I monologhi della vagina
-LOCATION:Teatro Carcano
-DESCRIPTION:Con Lella Costa\, Viola Marietti\, Rita Pelusio\, Beatrice Schi
- ros. Rassegna #25novembre. https://www.mentelocale.it/milano/129790-i-mono
- loghi-della-vagina.htm
-URL:https://www.mentelocale.it/milano/129790-i-monologhi-della-vagina.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-la-caccia-al-tesoro@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T203000
-DTEND;TZID=Europe/Rome:20261124T223000
-SUMMARY:La caccia al tesoro
-LOCATION:Teatro Filodrammatici
-DESCRIPTION:Commedia satirica di Bruno Fornasari: dei fratelli scoprono che
-  la badante della madre è stata adottata ed è ora erede. Intero €25\, 
- ridotti da €9. https://www.mentelocale.it/milano/129404-la-caccia-al-tes
- oro-la-commedia-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di
- -milano.htm
-URL:https://www.mentelocale.it/milano/129404-la-caccia-al-tesoro-la-commedi
- a-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di-milano.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-la-rivolta@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T203000
-DTEND;TZID=Europe/Rome:20261124T223000
-SUMMARY:La rivolta
-LOCATION:Teatro Leonardo (via Ampère 1)
-DESCRIPTION:Scritto e diretto da Corrado d'Elia. https://www.mentelocale.it
- /milano/139866-rivolta.htm
-URL:https://www.mentelocale.it/milano/139866-rivolta.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-lu-santo-jullare-francesco-di-dario-fo@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T203000
-DTEND;TZID=Europe/Rome:20261124T223000
-SUMMARY:Lu Santo Jullàre Françesco di Dario Fo
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Matthias Martelli porta in scena il San Francesco giullare di D
- ario Fo e Franca Rame\, per i 100 anni dalla nascita di Fo. Da 20 €\, un
- der 30 da 16 €. https://teatrofrancoparenti.it/spettacolo/lu-santo-julla
- re-francesco/
-URL:https://teatrofrancoparenti.it/spettacolo/lu-santo-jullare-francesco/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-iliade-la-ballata-di-tersite@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Iliade: la ballata di Tersite
-LOCATION:Teatro Filodrammatici
-DESCRIPTION:Matinée: la guerra di Troia vista dal soldato più sgraziato d
- ell'Iliade. https://teatrofilodrammatici.eu/spettacoli/iliade-la-ballata-d
- i-tersite-matinee/
-URL:https://teatrofilodrammatici.eu/spettacoli/iliade-la-ballata-di-tersite
- -matinee/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-lu-santo-jullare-francesco-di-dario-fo@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T191500
-DTEND;TZID=Europe/Rome:20261125T211500
-SUMMARY:Lu Santo Jullàre Françesco di Dario Fo
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Matthias Martelli porta in scena il San Francesco giullare di D
- ario Fo e Franca Rame\, per i 100 anni dalla nascita di Fo. Da 20 €\, un
- der 30 da 16 €. https://teatrofrancoparenti.it/spettacolo/lu-santo-julla
- re-francesco/
-URL:https://teatrofrancoparenti.it/spettacolo/lu-santo-jullare-francesco/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-io-sono-verticale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T193000
-DTEND;TZID=Europe/Rome:20261125T213000
-SUMMARY:Io sono verticale
-LOCATION:Teatro Elfo Puccini\, Sala Bausch
-DESCRIPTION:Francesca Astrei racconta la depressione da dentro e da chi sta
-  accanto. https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-la-caccia-al-tesoro@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T193000
-DTEND;TZID=Europe/Rome:20261125T213000
-SUMMARY:La caccia al tesoro
-LOCATION:Teatro Filodrammatici
-DESCRIPTION:Commedia satirica di Bruno Fornasari: dei fratelli scoprono che
-  la badante della madre è stata adottata ed è ora erede. Intero €25\, 
- ridotti da €9. https://www.mentelocale.it/milano/129404-la-caccia-al-tes
- oro-la-commedia-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di
- -milano.htm
-URL:https://www.mentelocale.it/milano/129404-la-caccia-al-tesoro-la-commedi
- a-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di-milano.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-pazza-con-vanessa-gravina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T194500
-DTEND;TZID=Europe/Rome:20261125T214500
-SUMMARY:Pazza\, con Vanessa Gravina
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Dramma giudiziario di Tom Topor: una donna accusata di omicidio
-  rischia di essere dichiarata incapace. Con Vanessa Gravina e Nicola Rigna
- nese. Da 25 €. https://teatrofrancoparenti.it/spettacolo/pazza/
-URL:https://teatrofrancoparenti.it/spettacolo/pazza/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-cost-of-living@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T203000
-DTEND;TZID=Europe/Rome:20261125T223000
-SUMMARY:Cost of living
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Premio Pulitzer di Martyna Majok\, regia di Raphael Tobia Vogel
- \, con Sara Bertelà e Pietro Micci: due coppie\, disabilità e cura\, chi
-  aiuta chi. Da 28 €\, under 30 20 €. https://teatrofrancoparenti.it/sp
- ettacolo/cost-of-living/
-URL:https://teatrofrancoparenti.it/spettacolo/cost-of-living/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-la-rivolta@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T203000
-DTEND;TZID=Europe/Rome:20261125T223000
-SUMMARY:La rivolta
-LOCATION:Teatro Leonardo (via Ampère 1)
-DESCRIPTION:Scritto e diretto da Corrado d'Elia. https://www.mentelocale.it
- /milano/139866-rivolta.htm
-URL:https://www.mentelocale.it/milano/139866-rivolta.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-una-delle-ultime-sere-di-carnovale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T203000
-DTEND;TZID=Europe/Rome:20261125T223000
-SUMMARY:Una delle ultime sere di carnovale
-LOCATION:Piccolo Teatro Strehler
-DESCRIPTION:Goldoni diretto da Valerio Binasco: il congedo del commediograf
- o da Venezia. https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-
- sere-di-carnovale
-URL:https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-sere-di-car
- novale
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-uomini-si-diventa-nella-mente-di-un-femminicida@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T203000
-DTEND;TZID=Europe/Rome:20261125T223000
-SUMMARY:Uomini si diventa. Nella mente di un femminicida
-LOCATION:Teatro Carcano
-DESCRIPTION:Reading con Alessio Boni e Omar Pedrini. Rassegna #25novembre. 
- http://www.teatrocarcano.com/rassegne/25novembre-2627.htm
-URL:http://www.teatrocarcano.com/rassegne/25novembre-2627.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-bobby@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Bobby
-LOCATION:Teatro Oscar
-DESCRIPTION:Regia di Giacomo Poretti. https://mentelocale.it/milano/eventi/
-URL:https://mentelocale.it/milano/eventi/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-teatro-dietro-l-angolo-la-drammaturgia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T180000
-DTEND;TZID=Europe/Rome:20261126T200000
-SUMMARY:Teatro dietro l'angolo: la drammaturgia
-LOCATION:Biblioteca Affori (viale Affori 21)
-DESCRIPTION:Scuola di teatro nei Municipi del Piccolo: lezione di Davide Ca
- rnevali. Gratis\, prenotazione a c.biblioaffori@comune.milano.it. https://
- www.piccoloteatro.org/it/pages/teatro-dietro-l-angolo-scuola-di-teatro-nei
- -municipi
-URL:https://www.piccoloteatro.org/it/pages/teatro-dietro-l-angolo-scuola-di
- -teatro-nei-municipi
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-io-sono-verticale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T193000
-DTEND;TZID=Europe/Rome:20261126T213000
-SUMMARY:Io sono verticale
-LOCATION:Teatro Elfo Puccini\, Sala Bausch
-DESCRIPTION:Francesca Astrei racconta la depressione da dentro e da chi sta
-  accanto. https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-una-delle-ultime-sere-di-carnovale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T193000
-DTEND;TZID=Europe/Rome:20261126T213000
-SUMMARY:Una delle ultime sere di carnovale
-LOCATION:Piccolo Teatro Strehler
-DESCRIPTION:Goldoni diretto da Valerio Binasco: il congedo del commediograf
- o da Venezia. https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-
- sere-di-carnovale
-URL:https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-sere-di-car
- novale
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-cost-of-living@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T194500
-DTEND;TZID=Europe/Rome:20261126T214500
-SUMMARY:Cost of living
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Premio Pulitzer di Martyna Majok\, regia di Raphael Tobia Vogel
- \, con Sara Bertelà e Pietro Micci: due coppie\, disabilità e cura\, chi
-  aiuta chi. Da 28 €\, under 30 20 €. https://teatrofrancoparenti.it/sp
- ettacolo/cost-of-living/
-URL:https://teatrofrancoparenti.it/spettacolo/cost-of-living/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-bravissime@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T200000
-DTEND;TZID=Europe/Rome:20261126T220000
-SUMMARY:Bravissime
-LOCATION:Teatro della Cooperativa (via Hermada 8)
-DESCRIPTION:Atir porta in scena le bambine schiacciate dall'imperativo dell
- a perfezione: dove finisce la disciplina e inizia l'abuso? https://www.men
- telocale.it/milano/137381-bravissime.htm
-URL:https://www.mentelocale.it/milano/137381-bravissime.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-lu-santo-jullare-francesco-di-dario-fo@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T201500
-DTEND;TZID=Europe/Rome:20261126T221500
-SUMMARY:Lu Santo Jullàre Françesco di Dario Fo
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Matthias Martelli porta in scena il San Francesco giullare di D
- ario Fo e Franca Rame\, per i 100 anni dalla nascita di Fo. Da 20 €\, un
- der 30 da 16 €. https://teatrofrancoparenti.it/spettacolo/lu-santo-julla
- re-francesco/
-URL:https://teatrofrancoparenti.it/spettacolo/lu-santo-jullare-francesco/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-adelchi-con-roberto-trifiro@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T203000
-DTEND;TZID=Europe/Rome:20261126T223000
-SUMMARY:Adelchi con Roberto Trifirò
-LOCATION:Centro Culturale di Milano
-DESCRIPTION:La tragedia di Manzoni letta e interpretata da Roberto Trifirò
- . https://www.centroculturaledimilano.it/teatro-societabradelchi-di-alessa
- ndro-manzonibrcon-roberto-trifiro/
-URL:https://www.centroculturaledimilano.it/teatro-societabradelchi-di-aless
- andro-manzonibrcon-roberto-trifiro/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-la-caccia-al-tesoro@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T203000
-DTEND;TZID=Europe/Rome:20261126T223000
-SUMMARY:La caccia al tesoro
-LOCATION:Teatro Filodrammatici
-DESCRIPTION:Commedia satirica di Bruno Fornasari: dei fratelli scoprono che
-  la badante della madre è stata adottata ed è ora erede. Intero €25\, 
- ridotti da €9. https://www.mentelocale.it/milano/129404-la-caccia-al-tes
- oro-la-commedia-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di
- -milano.htm
-URL:https://www.mentelocale.it/milano/129404-la-caccia-al-tesoro-la-commedi
- a-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di-milano.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-la-rivolta@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T203000
-DTEND;TZID=Europe/Rome:20261126T223000
-SUMMARY:La rivolta
-LOCATION:Teatro Leonardo (via Ampère 1)
-DESCRIPTION:Scritto e diretto da Corrado d'Elia. https://www.mentelocale.it
- /milano/139866-rivolta.htm
-URL:https://www.mentelocale.it/milano/139866-rivolta.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-pazza-con-vanessa-gravina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T210000
-DTEND;TZID=Europe/Rome:20261126T230000
-SUMMARY:Pazza\, con Vanessa Gravina
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Dramma giudiziario di Tom Topor: una donna accusata di omicidio
-  rischia di essere dichiarata incapace. Con Vanessa Gravina e Nicola Rigna
- nese. Da 25 €. https://teatrofrancoparenti.it/spettacolo/pazza/
-URL:https://teatrofrancoparenti.it/spettacolo/pazza/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-il-giullare-ribelle-dario-fo-tra-linguaggio-teat@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T150000
-DTEND;TZID=Europe/Rome:20261127T170000
-SUMMARY:Il giullare ribelle. Dario Fo tra linguaggio\, teatro e Milano
-LOCATION:Fondazione Ambrosianeum (Via delle Ore\, 3)
-DESCRIPTION:Con Marco Garzonio\, Giuseppina Manin e Matthias Martelli. Book
- City · Anniversari\, Classici\, Milano racconta Milano. BookCity: ingress
- o libero fino a esaurimento posti\, per alcuni incontri serve prenotare su
-  bookcitymilano.it. https://www.bookcitymilano.it/eventi/2026/il-giullare-
- ribelle-dario-fo-tra-linguaggio-teatro-e-milano
-URL:https://www.bookcitymilano.it/eventi/2026/il-giullare-ribelle-dario-fo-
- tra-linguaggio-teatro-e-milano
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-la-scala-dei-libri-respirare-la-danza-fotografia@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T181500
-DTEND;TZID=Europe/Rome:20261127T201500
-SUMMARY:La Scala dei libri - Respirare la danza. Fotografia in movimento
-LOCATION:Teatro alla Scala - Ridotto dei Palchi (Piazza della Scala)
-DESCRIPTION:Con Silvia Lelli e Carlo Serra. BookCity · Teatro e Performanc
- e. BookCity: ingresso libero fino a esaurimento posti\, per alcuni incontr
- i serve prenotare su bookcitymilano.it. https://www.bookcitymilano.it/even
- ti/2026/la-scala-dei-libri-respirare-la-danza-fotografia-in-movimento
-URL:https://www.bookcitymilano.it/eventi/2026/la-scala-dei-libri-respirare-
- la-danza-fotografia-in-movimento
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-io-sono-verticale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T190000
-DTEND;TZID=Europe/Rome:20261127T210000
-SUMMARY:Io sono verticale
-LOCATION:Teatro Elfo Puccini\, Sala Bausch
-DESCRIPTION:Francesca Astrei racconta la depressione da dentro e da chi sta
-  accanto. https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-lu-santo-jullare-francesco-di-dario-fo@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T191500
-DTEND;TZID=Europe/Rome:20261127T211500
-SUMMARY:Lu Santo Jullàre Françesco di Dario Fo
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Matthias Martelli porta in scena il San Francesco giullare di D
- ario Fo e Franca Rame\, per i 100 anni dalla nascita di Fo. Da 20 €\, un
- der 30 da 16 €. https://teatrofrancoparenti.it/spettacolo/lu-santo-julla
- re-francesco/
-URL:https://teatrofrancoparenti.it/spettacolo/lu-santo-jullare-francesco/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-la-luna-e-il-senno@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T193000
-DTEND;TZID=Europe/Rome:20261127T213000
-SUMMARY:La Luna e il Senno
-LOCATION:Fondazione Ambrosianeum (Via delle Ore\, 3)
-DESCRIPTION:Con Compagnia Teatrale Alma Rosé. BookCity · Il senno sulla L
- una\, Teatro e Performance. BookCity: ingresso libero fino a esaurimento p
- osti\, per alcuni incontri serve prenotare su bookcitymilano.it. https://w
- ww.bookcitymilano.it/eventi/2026/la-luna-e-il-senno
-URL:https://www.bookcitymilano.it/eventi/2026/la-luna-e-il-senno
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-pazza-con-vanessa-gravina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T194500
-DTEND;TZID=Europe/Rome:20261127T214500
-SUMMARY:Pazza\, con Vanessa Gravina
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Dramma giudiziario di Tom Topor: una donna accusata di omicidio
-  rischia di essere dichiarata incapace. Con Vanessa Gravina e Nicola Rigna
- nese. Da 25 €. https://teatrofrancoparenti.it/spettacolo/pazza/
-URL:https://teatrofrancoparenti.it/spettacolo/pazza/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-bravissime@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T200000
-DTEND;TZID=Europe/Rome:20261127T220000
-SUMMARY:Bravissime
-LOCATION:Teatro della Cooperativa (via Hermada 8)
-DESCRIPTION:Atir porta in scena le bambine schiacciate dall'imperativo dell
- a perfezione: dove finisce la disciplina e inizia l'abuso? https://www.men
- telocale.it/milano/137381-bravissime.htm
-URL:https://www.mentelocale.it/milano/137381-bravissime.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-cost-of-living@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T201500
-DTEND;TZID=Europe/Rome:20261127T221500
-SUMMARY:Cost of living
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Premio Pulitzer di Martyna Majok\, regia di Raphael Tobia Vogel
- \, con Sara Bertelà e Pietro Micci: due coppie\, disabilità e cura\, chi
-  aiuta chi. Da 28 €\, under 30 20 €. https://teatrofrancoparenti.it/sp
- ettacolo/cost-of-living/
-URL:https://teatrofrancoparenti.it/spettacolo/cost-of-living/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-adelchi-con-roberto-trifiro@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T203000
-DTEND;TZID=Europe/Rome:20261127T223000
-SUMMARY:Adelchi con Roberto Trifirò
-LOCATION:Centro Culturale di Milano
-DESCRIPTION:La tragedia di Manzoni letta e interpretata da Roberto Trifirò
- . https://www.centroculturaledimilano.it/teatro-societabradelchi-di-alessa
- ndro-manzonibrcon-roberto-trifiro/
-URL:https://www.centroculturaledimilano.it/teatro-societabradelchi-di-aless
- andro-manzonibrcon-roberto-trifiro/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-di-madre-in-figlia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T203000
-DTEND;TZID=Europe/Rome:20261127T223000
-SUMMARY:Di madre in figlia
-LOCATION:Piccolo Teatro Grassi
-DESCRIPTION:Prima assoluta: tre generazioni di donne in scena. Concita De G
- regorio in scena con tre generazioni di donne\; regia di Gaia Saitta. Prim
- a assoluta. https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
-URL:https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-l-amante-di-harold-pinter@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T203000
-DTEND;TZID=Europe/Rome:20261127T223000
-SUMMARY:L'amante di Harold Pinter
-LOCATION:Teatro Fontana (via Boltraffio 21)
-DESCRIPTION:Pinter sul desiderio e la ferocia della coppia: Giorgio Marches
- i e Simonetta Solder\, coppia anche nella vita. Regia di Veronica Cruciani
- . https://www.mentelocale.it/milano/120246-l-amante.htm
-URL:https://www.mentelocale.it/milano/120246-l-amante.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-la-caccia-al-tesoro@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T203000
-DTEND;TZID=Europe/Rome:20261127T223000
-SUMMARY:La caccia al tesoro
-LOCATION:Teatro Filodrammatici
-DESCRIPTION:Commedia satirica di Bruno Fornasari: dei fratelli scoprono che
-  la badante della madre è stata adottata ed è ora erede. Intero €25\, 
- ridotti da €9. https://www.mentelocale.it/milano/129404-la-caccia-al-tes
- oro-la-commedia-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di
- -milano.htm
-URL:https://www.mentelocale.it/milano/129404-la-caccia-al-tesoro-la-commedi
- a-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di-milano.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-la-rivolta@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T203000
-DTEND;TZID=Europe/Rome:20261127T223000
-SUMMARY:La rivolta
-LOCATION:Teatro Leonardo (via Ampère 1)
-DESCRIPTION:Scritto e diretto da Corrado d'Elia. https://www.mentelocale.it
- /milano/139866-rivolta.htm
-URL:https://www.mentelocale.it/milano/139866-rivolta.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-una-delle-ultime-sere-di-carnovale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T203000
-DTEND;TZID=Europe/Rome:20261127T223000
-SUMMARY:Una delle ultime sere di carnovale
-LOCATION:Piccolo Teatro Strehler
-DESCRIPTION:Goldoni diretto da Valerio Binasco: il congedo del commediograf
- o da Venezia. https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-
- sere-di-carnovale
-URL:https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-sere-di-car
- novale
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-xx-variazioni-a-tre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T203000
-DTEND;TZID=Europe/Rome:20261127T223000
-SUMMARY:XX variazioni a tre
-LOCATION:Teatro Litta (corso Magenta 24)
-DESCRIPTION:Danza: tre interpreti in uno spazio chiuso esplorano i ruoli di
-  madre\, sorella e figlia. Coreografia e regia di Susanna Baccari. https:/
- /www.mentelocale.it/milano/132095-xx-variazioni-a-tre.htm
-URL:https://www.mentelocale.it/milano/132095-xx-variazioni-a-tre.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-hamelin-performance-di-teatro-integrato@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T204500
-DTEND;TZID=Europe/Rome:20261127T224500
-SUMMARY:Hamelin – Performance di teatro integrato
-LOCATION:Fondazione Ambrosianeum (Via delle Ore\, 3)
-DESCRIPTION:Dal fare al vedere: in scena un estratto\, della durata di 30 m
- inuti\, dello spettacolo Hamelin\, a cura di Alma Rosé in collaborazione 
- con Cascina Biblioteca e Pi. BookCity · BCM Sociale\, Teatro e Performanc
- e. BookCity: ingresso libero fino a esaurimento posti\, per alcuni incontr
- i serve prenotare su bookcitymilano.it. https://www.bookcitymilano.it/even
- ti/2026/hamelin-performance-di-teatro-integrato
-URL:https://www.bookcitymilano.it/eventi/2026/hamelin-performance-di-teatro
- -integrato
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-caballero-soy-teatro-barocco-con-burattini@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T113000
-DTEND;TZID=Europe/Rome:20261128T133000
-SUMMARY:Caballero soy! Teatro barocco con burattini
-LOCATION:Instituto Cervantes (Via Zebedia\, 2)
-DESCRIPTION:Lo spettacolo presenta tutta la ingegnosa vita e opera di Cerva
- ntes riassunta in poco più di sessanta minuti. Lo stesso Cervantes – o 
- meglio\, il suo burattino –. BookCity · Classici\, Teatro e Performance
- . BookCity: ingresso libero fino a esaurimento posti\, per alcuni incontri
-  serve prenotare su bookcitymilano.it. https://www.bookcitymilano.it/event
- i/2026/caballero-soy-teatro-barocco-con-burattini
-URL:https://www.bookcitymilano.it/eventi/2026/caballero-soy-teatro-barocco-
- con-burattini
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-abitare-altre-vite-il-corpo-la-parola-la-scena@acculturiamoc
- i.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T163000
-DTEND;TZID=Europe/Rome:20261128T183000
-SUMMARY:Abitare altre vite. Il corpo\, la parola\, la scena
-LOCATION:Piccolo Teatro Grassi - Chiostro Nina Vinchi (Via Rovello\, 2)
-DESCRIPTION:Con Vinicio Marchioni e Gianni Canova. BookCity · Teatro e Per
- formance. BookCity: ingresso libero fino a esaurimento posti\, per alcuni 
- incontri serve prenotare su bookcitymilano.it. https://www.bookcitymilano.
- it/eventi/2026/le-vite-in-atto-sette-storie-di-teatro
-URL:https://www.bookcitymilano.it/eventi/2026/le-vite-in-atto-sette-storie-
- di-teatro
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-lu-santo-jullare-francesco-di-dario-fo@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T191500
-DTEND;TZID=Europe/Rome:20261128T211500
-SUMMARY:Lu Santo Jullàre Françesco di Dario Fo
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Matthias Martelli porta in scena il San Francesco giullare di D
- ario Fo e Franca Rame\, per i 100 anni dalla nascita di Fo. Da 20 €\, un
- der 30 da 16 €. https://teatrofrancoparenti.it/spettacolo/lu-santo-julla
- re-francesco/
-URL:https://teatrofrancoparenti.it/spettacolo/lu-santo-jullare-francesco/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-cost-of-living@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T193000
-DTEND;TZID=Europe/Rome:20261128T213000
-SUMMARY:Cost of living
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Premio Pulitzer di Martyna Majok\, regia di Raphael Tobia Vogel
- \, con Sara Bertelà e Pietro Micci: due coppie\, disabilità e cura\, chi
-  aiuta chi. Da 28 €\, under 30 20 €. https://teatrofrancoparenti.it/sp
- ettacolo/cost-of-living/
-URL:https://teatrofrancoparenti.it/spettacolo/cost-of-living/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-di-madre-in-figlia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T193000
-DTEND;TZID=Europe/Rome:20261128T213000
-SUMMARY:Di madre in figlia
-LOCATION:Piccolo Teatro Grassi
-DESCRIPTION:Concita De Gregorio in scena con tre generazioni di donne\; reg
- ia di Gaia Saitta. Prima assoluta. https://www.piccoloteatro.org/it/2026-2
- 027/di-madre-in-figlia
-URL:https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-io-sono-verticale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T193000
-DTEND;TZID=Europe/Rome:20261128T213000
-SUMMARY:Io sono verticale
-LOCATION:Teatro Elfo Puccini\, Sala Bausch
-DESCRIPTION:Francesca Astrei racconta la depressione da dentro e da chi sta
-  accanto. https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-l-amante-di-harold-pinter@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T193000
-DTEND;TZID=Europe/Rome:20261128T213000
-SUMMARY:L'amante di Harold Pinter
-LOCATION:Teatro Fontana (via Boltraffio 21)
-DESCRIPTION:Pinter sul desiderio e la ferocia della coppia: Giorgio Marches
- i e Simonetta Solder\, coppia anche nella vita. Regia di Veronica Cruciani
- . https://www.mentelocale.it/milano/120246-l-amante.htm
-URL:https://www.mentelocale.it/milano/120246-l-amante.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-una-delle-ultime-sere-di-carnovale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T193000
-DTEND;TZID=Europe/Rome:20261128T213000
-SUMMARY:Una delle ultime sere di carnovale
-LOCATION:Piccolo Teatro Strehler
-DESCRIPTION:Goldoni diretto da Valerio Binasco: il congedo del commediograf
- o da Venezia. https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-
- sere-di-carnovale
-URL:https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-sere-di-car
- novale
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-pazza-con-vanessa-gravina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T194500
-DTEND;TZID=Europe/Rome:20261128T214500
-SUMMARY:Pazza\, con Vanessa Gravina
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Dramma giudiziario di Tom Topor: una donna accusata di omicidio
-  rischia di essere dichiarata incapace. Con Vanessa Gravina e Nicola Rigna
- nese. Da 25 €. https://teatrofrancoparenti.it/spettacolo/pazza/
-URL:https://teatrofrancoparenti.it/spettacolo/pazza/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-bravissime@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T200000
-DTEND;TZID=Europe/Rome:20261128T220000
-SUMMARY:Bravissime
-LOCATION:Teatro della Cooperativa (via Hermada 8)
-DESCRIPTION:Atir porta in scena le bambine schiacciate dall'imperativo dell
- a perfezione: dove finisce la disciplina e inizia l'abuso? https://www.men
- telocale.it/milano/137381-bravissime.htm
-URL:https://www.mentelocale.it/milano/137381-bravissime.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-chapeau-un-delitto-all-improvviso@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T200000
-DTEND;TZID=Europe/Rome:20261128T220000
-SUMMARY:Chapeau\, un delitto all'improvviso
-LOCATION:Teatro del Vigentino (Via Matera\, 7)
-DESCRIPTION:Con Isabella Cremonesi\, Dora Bungaro\, Elena Migliorini\, Fede
- rico Perelli\, Lorenzo Pappalardo\, Alessandro Salati\, Giona Garancini\, 
- Cinzia Pignataro\, Chiara Guere. BookCity · Noir e Thriller\, Teatro e Pe
- rformance. BookCity: ingresso libero fino a esaurimento posti\, per alcuni
-  incontri serve prenotare su bookcitymilano.it. https://www.bookcitymilano
- .it/eventi/2026/chapeau-un-delitto-allimprovviso-1
-URL:https://www.bookcitymilano.it/eventi/2026/chapeau-un-delitto-allimprovv
- iso-1
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-la-caccia-al-tesoro@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T203000
-DTEND;TZID=Europe/Rome:20261128T223000
-SUMMARY:La caccia al tesoro
-LOCATION:Teatro Filodrammatici
-DESCRIPTION:Commedia satirica di Bruno Fornasari: dei fratelli scoprono che
-  la badante della madre è stata adottata ed è ora erede. Intero €25\, 
- ridotti da €9. https://www.mentelocale.it/milano/129404-la-caccia-al-tes
- oro-la-commedia-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di
- -milano.htm
-URL:https://www.mentelocale.it/milano/129404-la-caccia-al-tesoro-la-commedi
- a-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di-milano.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-la-rivolta@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T203000
-DTEND;TZID=Europe/Rome:20261128T223000
-SUMMARY:La rivolta
-LOCATION:Teatro Leonardo (via Ampère 1)
-DESCRIPTION:Scritto e diretto da Corrado d'Elia. https://www.mentelocale.it
- /milano/139866-rivolta.htm
-URL:https://www.mentelocale.it/milano/139866-rivolta.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-stai-zitta@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T203000
-DTEND;TZID=Europe/Rome:20261128T223000
-SUMMARY:Stai zitta!
-LOCATION:Teatro Carcano
-DESCRIPTION:Dal libro di Michela Murgia\, con Antonella Questa\, Valentina 
- Melis\, Letizia Bravi. https://www.mentelocale.it/milano/129771-stai-zitta
- .htm
-URL:https://www.mentelocale.it/milano/129771-stai-zitta.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-xx-variazioni-a-tre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T203000
-DTEND;TZID=Europe/Rome:20261128T223000
-SUMMARY:XX variazioni a tre
-LOCATION:Teatro Litta (corso Magenta 24)
-DESCRIPTION:Danza: tre interpreti in uno spazio chiuso esplorano i ruoli di
-  madre\, sorella e figlia. Coreografia e regia di Susanna Baccari. https:/
- /www.mentelocale.it/milano/132095-xx-variazioni-a-tre.htm
-URL:https://www.mentelocale.it/milano/132095-xx-variazioni-a-tre.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-sull-astolfo-e-sulla-luna-lettura-teatrale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T140000
-DTEND;TZID=Europe/Rome:20261129T160000
-SUMMARY:Sull'Astolfo e sulla Luna: lettura teatrale
-LOCATION:Teatro Franco Parenti\, Biblioteca (via Pier Lombardo 14)
-DESCRIPTION:Carlo Arrigoni e Mattia Cattaneo leggono l'Orlando Furioso di C
- alvino e pagine sulla Luna di Dante\, Leopardi e Volponi. BookCity: ingres
- so libero fino a esaurimento posti. https://teatrofrancoparenti.it/?post_t
- ype=spettacolo&p=53442
-URL:https://teatrofrancoparenti.it/?post_type=spettacolo&p=53442
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-io-sono-verticale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T153000
-DTEND;TZID=Europe/Rome:20261129T173000
-SUMMARY:Io sono verticale
-LOCATION:Teatro Elfo Puccini\, Sala Bausch
-DESCRIPTION:Francesca Astrei racconta la depressione da dentro e da chi sta
-  accanto. https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/io-sono-verticale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-lu-santo-jullare-francesco-di-dario-fo@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T154500
-DTEND;TZID=Europe/Rome:20261129T174500
-SUMMARY:Lu Santo Jullàre Françesco di Dario Fo
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Matthias Martelli porta in scena il San Francesco giullare di D
- ario Fo e Franca Rame\, per i 100 anni dalla nascita di Fo. Da 20 €\, un
- der 30 da 16 €. https://teatrofrancoparenti.it/spettacolo/lu-santo-julla
- re-francesco/
-URL:https://teatrofrancoparenti.it/spettacolo/lu-santo-jullare-francesco/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-pazza-con-vanessa-gravina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T154500
-DTEND;TZID=Europe/Rome:20261129T174500
-SUMMARY:Pazza\, con Vanessa Gravina
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Dramma giudiziario di Tom Topor: una donna accusata di omicidio
-  rischia di essere dichiarata incapace. Con Vanessa Gravina e Nicola Rigna
- nese. Da 25 €. https://teatrofrancoparenti.it/spettacolo/pazza/
-URL:https://teatrofrancoparenti.it/spettacolo/pazza/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-di-madre-in-figlia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T160000
-DTEND;TZID=Europe/Rome:20261129T180000
-SUMMARY:Di madre in figlia
-LOCATION:Piccolo Teatro Grassi
-DESCRIPTION:Concita De Gregorio in scena con tre generazioni di donne\; reg
- ia di Gaia Saitta. Prima assoluta. https://www.piccoloteatro.org/it/2026-2
- 027/di-madre-in-figlia
-URL:https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-l-amante-di-harold-pinter@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T160000
-DTEND;TZID=Europe/Rome:20261129T180000
-SUMMARY:L'amante di Harold Pinter
-LOCATION:Teatro Fontana (via Boltraffio 21)
-DESCRIPTION:Pinter sul desiderio e la ferocia della coppia: Giorgio Marches
- i e Simonetta Solder\, coppia anche nella vita. Regia di Veronica Cruciani
- . https://www.mentelocale.it/milano/120246-l-amante.htm
-URL:https://www.mentelocale.it/milano/120246-l-amante.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-la-caccia-al-tesoro@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T160000
-DTEND;TZID=Europe/Rome:20261129T180000
-SUMMARY:La caccia al tesoro
-LOCATION:Teatro Filodrammatici
-DESCRIPTION:Commedia satirica di Bruno Fornasari: dei fratelli scoprono che
-  la badante della madre è stata adottata ed è ora erede. Intero €25\, 
- ridotti da €9. https://www.mentelocale.it/milano/129404-la-caccia-al-tes
- oro-la-commedia-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di
- -milano.htm
-URL:https://www.mentelocale.it/milano/129404-la-caccia-al-tesoro-la-commedi
- a-la-satirica-di-bruno-fornasari-al-teatro-filodrammatici-di-milano.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-una-delle-ultime-sere-di-carnovale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T160000
-DTEND;TZID=Europe/Rome:20261129T180000
-SUMMARY:Una delle ultime sere di carnovale
-LOCATION:Piccolo Teatro Strehler
-DESCRIPTION:Goldoni diretto da Valerio Binasco: il congedo del commediograf
- o da Venezia. https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-
- sere-di-carnovale
-URL:https://www.piccoloteatro.org/it/2026-2027/una-delle-ultime-sere-di-car
- novale
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-la-rivolta@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T163000
-DTEND;TZID=Europe/Rome:20261129T183000
-SUMMARY:La rivolta
-LOCATION:Teatro Leonardo (via Ampère 1)
-DESCRIPTION:Scritto e diretto da Corrado d'Elia. https://www.mentelocale.it
- /milano/139866-rivolta.htm
-URL:https://www.mentelocale.it/milano/139866-rivolta.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-stai-zitta@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T163000
-DTEND;TZID=Europe/Rome:20261129T183000
-SUMMARY:Stai zitta!
-LOCATION:Teatro Carcano
-DESCRIPTION:Dal libro di Michela Murgia. https://www.mentelocale.it/milano/
- 129771-stai-zitta.htm
-URL:https://www.mentelocale.it/milano/129771-stai-zitta.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-xx-variazioni-a-tre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T163000
-DTEND;TZID=Europe/Rome:20261129T183000
-SUMMARY:XX variazioni a tre
-LOCATION:Teatro Litta (corso Magenta 24)
-DESCRIPTION:Danza: tre interpreti in uno spazio chiuso esplorano i ruoli di
-  madre\, sorella e figlia. Coreografia e regia di Susanna Baccari. https:/
- /www.mentelocale.it/milano/132095-xx-variazioni-a-tre.htm
-URL:https://www.mentelocale.it/milano/132095-xx-variazioni-a-tre.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-bravissime@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T170000
-DTEND;TZID=Europe/Rome:20261129T190000
-SUMMARY:Bravissime
-LOCATION:Teatro della Cooperativa (via Hermada 8)
-DESCRIPTION:Atir porta in scena le bambine schiacciate dall'imperativo dell
- a perfezione: dove finisce la disciplina e inizia l'abuso? https://www.men
- telocale.it/milano/137381-bravissime.htm
-URL:https://www.mentelocale.it/milano/137381-bravissime.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-dallo-scaffale-al-palcoscenico-lettura-teatrale-@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T170000
-DTEND;TZID=Europe/Rome:20261129T190000
-SUMMARY:Dallo scaffale al palcoscenico. Lettura teatrale de Le Troiane di E
- uripide
-LOCATION:QuartaParete - Atelier teatrale di Anna Ginevra Ongaro
-DESCRIPTION:A cura di Ambra D'Amico e il suo gruppo di lettura. BookCity ·
-  BCM Sociale\, Biblioteche\, Classici. BookCity: ingresso libero fino a es
- aurimento posti\, per alcuni incontri serve prenotare su bookcitymilano.it
- . https://www.bookcitymilano.it/eventi/2026/dallo-scaffale-al-palcoscenico
- -lettura-teatrale-de-le-troiane-di-euripide
-URL:https://www.bookcitymilano.it/eventi/2026/dallo-scaffale-al-palcoscenic
- o-lettura-teatrale-de-le-troiane-di-euripide
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-chapeau-un-delitto-all-improvviso@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T200000
-DTEND;TZID=Europe/Rome:20261129T220000
-SUMMARY:Chapeau\, un delitto all'improvviso
-LOCATION:Teatro del Vigentino (Via Matera\, 7)
-DESCRIPTION:Con Isabella Cremonesi\, Elisa Carabelli\, Alessandra La Ferlit
- a\, Sabrina Giampaolo\, Chiara Maccagnola\, Daniela Riggio\, Alice Rizzini
- \, Barbara Scalich\, Marzia Ugg. BookCity · Noir e Thriller\, Teatro e Pe
- rformance. BookCity: ingresso libero fino a esaurimento posti\, per alcuni
-  incontri serve prenotare su bookcitymilano.it. https://www.bookcitymilano
- .it/eventi/2026/chapeau-un-delitto-allimprovviso-2
-URL:https://www.bookcitymilano.it/eventi/2026/chapeau-un-delitto-allimprovv
- iso-2
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-teatro-dietro-l-angolo-laboratorio-con-diana-man@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261130T180000
-DTEND;TZID=Europe/Rome:20261130T200000
-SUMMARY:Teatro dietro l'angolo: laboratorio con Diana Manea
-LOCATION:Biblioteca Crescenzago (viale don Luigi Orione 19)
-DESCRIPTION:Secondo laboratorio del corso di terzo anno della scuola di tea
- tro del Piccolo. Gratis con prenotazione: c.bibliocrescenzago@comune.milan
- o.it. https://www.piccoloteatro.org/it/pages/teatro-dietro-l-angolo-scuola
- -di-teatro-nei-municipi
-URL:https://www.piccoloteatro.org/it/pages/teatro-dietro-l-angolo-scuola-di
- -teatro-nei-municipi
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-curae-2026-non-ti-pago-apertura@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Curae 2026: Non ti pago (apertura)
-LOCATION:Teatro Puntozero Beccaria (via Calchi Taeggi 20)
-DESCRIPTION:Si apre il festival delle arti performative nate negli istituti
-  penali minorili: Eduardo recitato dai ragazzi dell'IPM di Catanzaro. http
- s://www.mentelocale.it/milano/147779-curae-2026-a-milano-il-festival-di-ar
- ti-performative-sviluppate-negli-istituti-penali-per-i-minorenni.htm
-URL:https://www.mentelocale.it/milano/147779-curae-2026-a-milano-il-festiva
- l-di-arti-performative-sviluppate-negli-istituti-penali-per-i-minorenni.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-teatro-dietro-l-angolo-laboratorio-con-diana-man@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T180000
-DTEND;TZID=Europe/Rome:20261201T200000
-SUMMARY:Teatro dietro l'angolo: laboratorio con Diana Manea
-LOCATION:Biblioteca Dergano (via Filippo Baldinucci 76)
-DESCRIPTION:Secondo laboratorio del corso di secondo anno della scuola di t
- eatro del Piccolo. Gratis con prenotazione: c.bibliodergano@comune.milano.
- it. https://www.piccoloteatro.org/it/pages/teatro-dietro-l-angolo-scuola-d
- i-teatro-nei-municipi
-URL:https://www.piccoloteatro.org/it/pages/teatro-dietro-l-angolo-scuola-di
- -teatro-nei-municipi
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-di-madre-in-figlia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T193000
-DTEND;TZID=Europe/Rome:20261201T213000
-SUMMARY:Di madre in figlia
-LOCATION:Piccolo Teatro Grassi
-DESCRIPTION:Concita De Gregorio in scena con tre generazioni di donne\; reg
- ia di Gaia Saitta. Prima assoluta. https://www.piccoloteatro.org/it/2026-2
- 027/di-madre-in-figlia
-URL:https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-giuseppe-il-padre-putativo-anteprima-under-30@acculturiamoci
- .it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T193000
-DTEND;TZID=Europe/Rome:20261201T213000
-SUMMARY:Giuseppe: il padre putativo (anteprima under 30)
-LOCATION:Teatro Elfo Puccini\, Sala Bausch
-DESCRIPTION:Un padre di oggi tra desiderio e responsabilità\; testo di Luc
- a Cardetta\, con Michele Di Giacomo. https://www.elfo.org/spettacoli/2026-
- 2027/giuseppe-padre-putativo-under30.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/giuseppe-padre-putativo-under
- 30.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-le-belle-notti-di-gianni-clementi@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T200000
-DTEND;TZID=Europe/Rome:20261201T220000
-SUMMARY:Le belle notti di Gianni Clementi
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Commedia corale con diciassette giovani attori\, regia di Claud
- io Boccaccini. Da 20\,50 €\, under 30 da 15 €. https://teatrofrancopar
- enti.it/spettacolo/le-belle-notti/
-URL:https://teatrofrancoparenti.it/spettacolo/le-belle-notti/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T201500
-DTEND;TZID=Europe/Rome:20261201T221500
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T203000
-DTEND;TZID=Europe/Rome:20261201T223000
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-un-marito-ideale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T203000
-DTEND;TZID=Europe/Rome:20261201T223000
-SUMMARY:Un marito ideale
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:Wilde secondo Bruni e Frongia: un politico stimato ricattato pe
- r un vecchio segreto\, tra intrighi e battute fulminanti. https://www.elfo
- .org/spettacoli/2026-2027/un-marito-ideale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-spose-del-vento@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Spose del vento
-LOCATION:Pacta Salone (via Ulisse Dini 7)
-DESCRIPTION:Elisa Baio e Giuseppe Guerrieri in scena. https://www.menteloca
- le.it/milano/139807-spose-vento.htm
-URL:https://www.mentelocale.it/milano/139807-spose-vento.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T191500
-DTEND;TZID=Europe/Rome:20261202T211500
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-le-belle-notti-di-gianni-clementi@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T194500
-DTEND;TZID=Europe/Rome:20261202T214500
-SUMMARY:Le belle notti di Gianni Clementi
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Commedia corale con diciassette giovani attori\, regia di Claud
- io Boccaccini. Da 20\,50 €\, under 30 da 15 €. https://teatrofrancopar
- enti.it/spettacolo/le-belle-notti/
-URL:https://teatrofrancoparenti.it/spettacolo/le-belle-notti/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T201500
-DTEND;TZID=Europe/Rome:20261202T221500
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T203000
-DTEND;TZID=Europe/Rome:20261202T223000
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me
- /
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-la-radio-all-improvviso-i-50-anni-di-radio-popol@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T203000
-DTEND;TZID=Europe/Rome:20261202T223000
-SUMMARY:La radio all'improvviso: i 50 anni di Radio Popolare
-LOCATION:Teatro Carcano (corso di Porta Romana 63)
-DESCRIPTION:Serata improvvisata senza copione che chiude il cinquantenario 
- di Radio Popolare: voci storiche\, giovani e pubblico sul palco. https://w
- ww.mentelocale.it/milano/148584-radio-improvviso.htm
-URL:https://www.mentelocale.it/milano/148584-radio-improvviso.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-curae-2026-portami-la-fuori@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Curae 2026: Portami là fuori
-LOCATION:Teatro Puntozero Beccaria (via Calchi Taeggi 20)
-DESCRIPTION:Teatro e musica con giovani degli IPM di Acireale\, Airola e Qu
- artucciu. https://www.mentelocale.it/milano/147779-curae-2026-a-milano-il-
- festival-di-arti-performative-sviluppate-negli-istituti-penali-per-i-minor
- enni.htm
-URL:https://www.mentelocale.it/milano/147779-curae-2026-a-milano-il-festiva
- l-di-arti-performative-sviluppate-negli-istituti-penali-per-i-minorenni.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T194500
-DTEND;TZID=Europe/Rome:20261203T214500
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me
- /
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-il-ritratto-di-dorian-gray-con-ferdinando-bruni@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T200000
-DTEND;TZID=Europe/Rome:20261203T220000
-SUMMARY:Il ritratto di Dorian Gray\, con Ferdinando Bruni
-LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
-DESCRIPTION:Ferdinando Bruni da solo in scena dà voce a tutti i personaggi
-  del romanzo di Wilde: bellezza\, giovinezza e il prezzo dell'apparire. 65
-  minuti. https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-g
- ray.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T201500
-DTEND;TZID=Europe/Rome:20261203T221500
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T203000
-DTEND;TZID=Europe/Rome:20261203T223000
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-un-marito-ideale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T203000
-DTEND;TZID=Europe/Rome:20261203T223000
-SUMMARY:Un marito ideale
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:Wilde secondo Bruni e Frongia: un politico stimato ricattato pe
- r un vecchio segreto\, tra intrighi e battute fulminanti. https://www.elfo
- .org/spettacoli/2026-2027/un-marito-ideale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-le-belle-notti-di-gianni-clementi@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T210000
-DTEND;TZID=Europe/Rome:20261203T230000
-SUMMARY:Le belle notti di Gianni Clementi
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Commedia corale con diciassette giovani attori\, regia di Claud
- io Boccaccini. Da 20\,50 €\, under 30 da 15 €. https://teatrofrancopar
- enti.it/spettacolo/le-belle-notti/
-URL:https://teatrofrancoparenti.it/spettacolo/le-belle-notti/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-nagai-l-uomo-che-porto-la-pace-a-nagasaki@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T210000
-DTEND;TZID=Europe/Rome:20261203T230000
-SUMMARY:Nagai: l'uomo che portò la pace a Nagasaki
-LOCATION:Teatro PIME (via Mosè Bianchi 94)
-DESCRIPTION:La storia di Takashi Nagai\, radiologo sopravvissuto alla bomba
-  atomica\, tra shintoismo e fede cristiana. Regia di Massimo Morelli\, con
-  il soprano Yukiko Aragaki. https://www.mentelocale.it/milano/148331-nagai
- -l-uomo-che-port-la-pace-a-nagasaki-al-teatro-pime-di-milano-la-storia-del
- -medico-sopravvissuto-alla-bomba-atomica.htm
-URL:https://www.mentelocale.it/milano/148331-nagai-l-uomo-che-port-la-pace-
- a-nagasaki-al-teatro-pime-di-milano-la-storia-del-medico-sopravvissuto-all
- a-bomba-atomica.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-giuseppe-il-padre-putativo@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Giuseppe: il padre putativo
-LOCATION:Teatro Elfo Puccini\, Sala Bausch
-DESCRIPTION:Michele Di Giacomo porta in scena il testo di Luca Cardetta su 
- san Giuseppe\, padre che non è padre. Repliche fino al 6 dicembre. https:
- //www.elfo.org
-URL:https://www.elfo.org
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T190000
-DTEND;TZID=Europe/Rome:20261204T210000
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T191500
-DTEND;TZID=Europe/Rome:20261204T211500
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-lady-day-billie-holiday@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T193000
-DTEND;TZID=Europe/Rome:20261204T213000
-SUMMARY:Lady Day (Billie Holiday)
-LOCATION:Teatro Carcano
-DESCRIPTION:Mariangela D'Abbraccio è Billie Holiday\, con pianoforte e con
- trabbasso dal vivo. Testo di Maurizio De Giovanni. https://www.mentelocale
- .it/milano/129798-chi-ha-paura-di-virginia-woolf.htm
-URL:https://www.mentelocale.it/milano/129798-chi-ha-paura-di-virginia-woolf
- .htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-le-belle-notti-di-gianni-clementi@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T194500
-DTEND;TZID=Europe/Rome:20261204T214500
-SUMMARY:Le belle notti di Gianni Clementi
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Commedia corale con diciassette giovani attori\, regia di Claud
- io Boccaccini. Da 20\,50 €\, under 30 da 15 €. https://teatrofrancopar
- enti.it/spettacolo/le-belle-notti/
-URL:https://teatrofrancoparenti.it/spettacolo/le-belle-notti/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T201500
-DTEND;TZID=Europe/Rome:20261204T221500
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me
- /
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-un-marito-ideale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T203000
-DTEND;TZID=Europe/Rome:20261204T223000
-SUMMARY:Un marito ideale
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:Wilde secondo Bruni e Frongia: un politico stimato ricattato pe
- r un vecchio segreto\, tra intrighi e battute fulminanti. https://www.elfo
- .org/spettacoli/2026-2027/un-marito-ideale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T154500
-DTEND;TZID=Europe/Rome:20261205T174500
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. Replica anche alle 19:30. https://teatrofrancoparenti
- .it/spettacolo/chi-come-me/
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T190000
-DTEND;TZID=Europe/Rome:20261205T210000
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T191500
-DTEND;TZID=Europe/Rome:20261205T211500
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-il-ritratto-di-dorian-gray-con-ferdinando-bruni@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T200000
-DTEND;TZID=Europe/Rome:20261205T220000
-SUMMARY:Il ritratto di Dorian Gray\, con Ferdinando Bruni
-LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
-DESCRIPTION:Ferdinando Bruni da solo in scena dà voce a tutti i personaggi
-  del romanzo di Wilde: bellezza\, giovinezza e il prezzo dell'apparire. 65
-  minuti. https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-g
- ray.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-lady-day-billie-holiday@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T203000
-DTEND;TZID=Europe/Rome:20261205T223000
-SUMMARY:Lady Day (Billie Holiday)
-LOCATION:Teatro Carcano
-DESCRIPTION:Mariangela D'Abbraccio è Billie Holiday\, con pianoforte e con
- trabbasso dal vivo. Testo di Maurizio De Giovanni. https://www.mentelocale
- .it/milano/129798-chi-ha-paura-di-virginia-woolf.htm
-URL:https://www.mentelocale.it/milano/129798-chi-ha-paura-di-virginia-woolf
- .htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-un-marito-ideale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T203000
-DTEND;TZID=Europe/Rome:20261205T223000
-SUMMARY:Un marito ideale
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:Wilde secondo Bruni e Frongia: un politico stimato ricattato pe
- r un vecchio segreto\, tra intrighi e battute fulminanti. https://www.elfo
- .org/spettacoli/2026-2027/un-marito-ideale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-un-marito-ideale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T150000
-DTEND;TZID=Europe/Rome:20261206T170000
-SUMMARY:Un marito ideale
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:Wilde secondo Bruni e Frongia: un politico stimato ricattato pe
- r un vecchio segreto\, tra intrighi e battute fulminanti. https://www.elfo
- .org/spettacoli/2026-2027/un-marito-ideale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T154500
-DTEND;TZID=Europe/Rome:20261206T174500
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T163000
-DTEND;TZID=Europe/Rome:20261206T183000
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-lady-day-billie-holiday@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T163000
-DTEND;TZID=Europe/Rome:20261206T183000
-SUMMARY:Lady Day (Billie Holiday)
-LOCATION:Teatro Carcano
-DESCRIPTION:Mariangela D'Abbraccio è Billie Holiday\, con pianoforte e con
- trabbasso dal vivo. Testo di Maurizio De Giovanni. https://www.mentelocale
- .it/milano/129798-chi-ha-paura-di-virginia-woolf.htm
-URL:https://www.mentelocale.it/milano/129798-chi-ha-paura-di-virginia-woolf
- .htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T170000
-DTEND;TZID=Europe/Rome:20261206T190000
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me
- /
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-il-ritratto-di-dorian-gray-con-ferdinando-bruni@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T173000
-DTEND;TZID=Europe/Rome:20261206T193000
-SUMMARY:Il ritratto di Dorian Gray\, con Ferdinando Bruni
-LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
-DESCRIPTION:Ferdinando Bruni da solo in scena dà voce a tutti i personaggi
-  del romanzo di Wilde: bellezza\, giovinezza e il prezzo dell'apparire. 65
-  minuti. https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-g
- ray.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261208T180000
-DTEND;TZID=Europe/Rome:20261208T200000
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me
- /
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261208T183000
-DTEND;TZID=Europe/Rome:20261208T203000
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261208T190000
-DTEND;TZID=Europe/Rome:20261208T210000
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-il-ritratto-di-dorian-gray-con-ferdinando-bruni@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261208T200000
-DTEND;TZID=Europe/Rome:20261208T220000
-SUMMARY:Il ritratto di Dorian Gray\, con Ferdinando Bruni
-LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
-DESCRIPTION:Ferdinando Bruni da solo in scena dà voce a tutti i personaggi
-  del romanzo di Wilde: bellezza\, giovinezza e il prezzo dell'apparire. 65
-  minuti. https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-g
- ray.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-un-marito-ideale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261208T203000
-DTEND;TZID=Europe/Rome:20261208T223000
-SUMMARY:Un marito ideale
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:Wilde secondo Bruni e Frongia: un politico stimato ricattato pe
- r un vecchio segreto\, tra intrighi e battute fulminanti. https://www.elfo
- .org/spettacoli/2026-2027/un-marito-ideale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T191500
-DTEND;TZID=Europe/Rome:20261209T211500
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-un-marito-ideale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T193000
-DTEND;TZID=Europe/Rome:20261209T213000
-SUMMARY:Un marito ideale
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:Wilde secondo Bruni e Frongia: un politico stimato ricattato pe
- r un vecchio segreto\, tra intrighi e battute fulminanti. https://www.elfo
- .org/spettacoli/2026-2027/un-marito-ideale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-tutti-gli-uomini-che-non-sono-con-paolo-calabres@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T194500
-DTEND;TZID=Europe/Rome:20261209T214500
-SUMMARY:Tutti gli uomini che non sono\, con Paolo Calabresi
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Paolo Calabresi racconta le sue imprese da impostore\, da finto
-  Nicolas Cage a San Siro in poi\, con Carolina Di Domenico. Da 25 €. htt
- ps://teatrofrancoparenti.it/spettacolo/tutti-gli-uomini-che-non-sono/
-URL:https://teatrofrancoparenti.it/spettacolo/tutti-gli-uomini-che-non-sono
- /
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-il-ritratto-di-dorian-gray-con-ferdinando-bruni@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T200000
-DTEND;TZID=Europe/Rome:20261209T220000
-SUMMARY:Il ritratto di Dorian Gray\, con Ferdinando Bruni
-LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
-DESCRIPTION:Ferdinando Bruni da solo in scena dà voce a tutti i personaggi
-  del romanzo di Wilde: bellezza\, giovinezza e il prezzo dell'apparire. 65
-  minuti. https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-g
- ray.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T201500
-DTEND;TZID=Europe/Rome:20261209T221500
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-bubaro-dei-bubari@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T203000
-DTEND;TZID=Europe/Rome:20261209T223000
-SUMMARY:Bùbaro dei Bùbari
-LOCATION:Teatro Litta (corso Magenta 24)
-DESCRIPTION:Un fratello e una sorella sopravvissuti all'incendio del campo 
- in cui sono nati si chiedono cosa voglia dire\, oggi\, essere nomadi. Con 
- Chiara Ferrara e Luca Ingravalle. https://www.mentelocale.it/milano/132103
- -b-baro-dei-b-bari.htm
-URL:https://www.mentelocale.it/milano/132103-b-baro-dei-b-bari.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T203000
-DTEND;TZID=Europe/Rome:20261209T223000
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me
- /
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-il-viale-del-tramonto@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T193000
-DTEND;TZID=Europe/Rome:20261210T213000
-SUMMARY:Il viale del tramonto
-LOCATION:Teatro Carcano
-DESCRIPTION:Iaia Forte nello spettacolo di Muta Imago ispirato al film di B
- illy Wilder. https://www.mentelocale.it/milano/130644-9z37j18mgunne5i.htm
-URL:https://www.mentelocale.it/milano/130644-9z37j18mgunne5i.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-a-che-serve-il-petrolio@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T193000
-DTEND;TZID=Europe/Rome:20261210T213000
-SUMMARY:A che serve il petrolio?
-LOCATION:Teatro Elfo Puccini - Sala Bausch (Corso Buenos Aires 33)
-DESCRIPTION:Un adolescente e un insegnante a confronto: inquinamento ambien
- tale ed emotivo\, ferite e desideri di chi deve diventare adulto. Di Luca 
- Cardetta\, finalista Premio Annoni. https://www.elfo.org/spettacoli/2026-2
- 027/a-che-serve-il-petrolio.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/a-che-serve-il-petrolio.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T194500
-DTEND;TZID=Europe/Rome:20261210T214500
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me
- /
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T201500
-DTEND;TZID=Europe/Rome:20261210T221500
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T203000
-DTEND;TZID=Europe/Rome:20261210T223000
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-bubaro-dei-bubari@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T203000
-DTEND;TZID=Europe/Rome:20261210T223000
-SUMMARY:Bùbaro dei Bùbari
-LOCATION:Teatro Litta (corso Magenta 24)
-DESCRIPTION:Un fratello e una sorella sopravvissuti all'incendio del campo 
- in cui sono nati si chiedono cosa voglia dire\, oggi\, essere nomadi. Con 
- Chiara Ferrara e Luca Ingravalle. https://www.mentelocale.it/milano/132103
- -b-baro-dei-b-bari.htm
-URL:https://www.mentelocale.it/milano/132103-b-baro-dei-b-bari.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T203000
-DTEND;TZID=Europe/Rome:20261210T223000
-SUMMARY:Uno\, nessuno e centomila
-LOCATION:Teatro Leonardo (via Ampère 1)
-DESCRIPTION:Pirandello e la crisi d'identità di Vitangelo Moscarda\, in un
- a versione pensata soprattutto per i giovani. https://www.mentelocale.it/m
- ilano/132940-uno-nessuno-e-centomila.htm
-URL:https://www.mentelocale.it/milano/132940-uno-nessuno-e-centomila.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-tutti-gli-uomini-che-non-sono-con-paolo-calabres@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T210000
-DTEND;TZID=Europe/Rome:20261210T230000
-SUMMARY:Tutti gli uomini che non sono\, con Paolo Calabresi
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Paolo Calabresi racconta le sue imprese da impostore\, da finto
-  Nicolas Cage a San Siro in poi\, con Carolina Di Domenico. Da 25 €. htt
- ps://teatrofrancoparenti.it/spettacolo/tutti-gli-uomini-che-non-sono/
-URL:https://teatrofrancoparenti.it/spettacolo/tutti-gli-uomini-che-non-sono
- /
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-i-diari-dello-stare@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:I diari dello stare
-LOCATION:PIM Off (via Selvanesco 75)
-DESCRIPTION:Con Luigi Ciotta e Pınar Bekaroğlu. https://www.mentelocale.i
- t/milano/146874-diari-dello-stare.htm
-URL:https://www.mentelocale.it/milano/146874-diari-dello-stare.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T190000
-DTEND;TZID=Europe/Rome:20261211T210000
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-a-che-serve-il-petrolio@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T190000
-DTEND;TZID=Europe/Rome:20261211T210000
-SUMMARY:A che serve il petrolio?
-LOCATION:Teatro Elfo Puccini - Sala Bausch (Corso Buenos Aires 33)
-DESCRIPTION:Un adolescente e un insegnante a confronto: inquinamento ambien
- tale ed emotivo\, ferite e desideri di chi deve diventare adulto. Di Luca 
- Cardetta\, finalista Premio Annoni. https://www.elfo.org/spettacoli/2026-2
- 027/a-che-serve-il-petrolio.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/a-che-serve-il-petrolio.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T191500
-DTEND;TZID=Europe/Rome:20261211T211500
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-il-viale-del-tramonto@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T193000
-DTEND;TZID=Europe/Rome:20261211T213000
-SUMMARY:Il viale del tramonto
-LOCATION:Teatro Carcano
-DESCRIPTION:Iaia Forte nello spettacolo di Muta Imago ispirato al film di B
- illy Wilder. https://www.mentelocale.it/milano/130644-9z37j18mgunne5i.htm
-URL:https://www.mentelocale.it/milano/130644-9z37j18mgunne5i.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-tutti-gli-uomini-che-non-sono-con-paolo-calabres@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T194500
-DTEND;TZID=Europe/Rome:20261211T214500
-SUMMARY:Tutti gli uomini che non sono\, con Paolo Calabresi
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Paolo Calabresi racconta le sue imprese da impostore\, da finto
-  Nicolas Cage a San Siro in poi\, con Carolina Di Domenico. Da 25 €. htt
- ps://teatrofrancoparenti.it/spettacolo/tutti-gli-uomini-che-non-sono/
-URL:https://teatrofrancoparenti.it/spettacolo/tutti-gli-uomini-che-non-sono
- /
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-il-ritratto-di-dorian-gray-con-ferdinando-bruni@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T200000
-DTEND;TZID=Europe/Rome:20261211T220000
-SUMMARY:Il ritratto di Dorian Gray\, con Ferdinando Bruni
-LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
-DESCRIPTION:Ferdinando Bruni da solo in scena dà voce a tutti i personaggi
-  del romanzo di Wilde: bellezza\, giovinezza e il prezzo dell'apparire. 65
-  minuti. https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-g
- ray.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-un-marito-ideale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T200000
-DTEND;TZID=Europe/Rome:20261211T220000
-SUMMARY:Un marito ideale
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:Wilde secondo Bruni e Frongia: un politico stimato ricattato pe
- r un vecchio segreto\, tra intrighi e battute fulminanti. https://www.elfo
- .org/spettacoli/2026-2027/un-marito-ideale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T201500
-DTEND;TZID=Europe/Rome:20261211T221500
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me
- /
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-bubaro-dei-bubari@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T203000
-DTEND;TZID=Europe/Rome:20261211T223000
-SUMMARY:Bùbaro dei Bùbari
-LOCATION:Teatro Litta (corso Magenta 24)
-DESCRIPTION:Un fratello e una sorella sopravvissuti all'incendio del campo 
- in cui sono nati si chiedono cosa voglia dire\, oggi\, essere nomadi. Con 
- Chiara Ferrara e Luca Ingravalle. https://www.mentelocale.it/milano/132103
- -b-baro-dei-b-bari.htm
-URL:https://www.mentelocale.it/milano/132103-b-baro-dei-b-bari.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-come-una-specie-di-vertigine-il-nano-calvino-la-@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T203000
-DTEND;TZID=Europe/Rome:20261211T223000
-SUMMARY:Come una specie di vertigine (il nano\, Calvino\, la libertà)
-LOCATION:Teatro Oscar
-DESCRIPTION:Mario Perrotta intreccia romanzi\, versi e canzoni attorno a It
- alo Calvino. https://www.mentelocale.it/milano/128393-come-una-specie-di-v
- ertigine-il-nano-calvino-la-libert.htm
-URL:https://www.mentelocale.it/milano/128393-come-una-specie-di-vertigine-i
- l-nano-calvino-la-libert.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T203000
-DTEND;TZID=Europe/Rome:20261211T223000
-SUMMARY:Uno\, nessuno e centomila
-LOCATION:Teatro Leonardo (via Ampère 1)
-DESCRIPTION:Pirandello e la crisi d'identità di Vitangelo Moscarda\, in un
- a versione pensata soprattutto per i giovani. https://www.mentelocale.it/m
- ilano/132940-uno-nessuno-e-centomila.htm
-URL:https://www.mentelocale.it/milano/132940-uno-nessuno-e-centomila.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-pedro-e-il-capitano@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Pedro e il Capitano
-LOCATION:Teatro Filodrammatici (piazza Paolo Ferrari 6)
-DESCRIPTION:Il testo di Benedetti sul rapporto tra un torturatore e la sua 
- vittima\, con Alessio Barone e Matteo Contino. https://www.mentelocale.it/
- milano/129393-pedro-e-il-capitano.htm
-URL:https://www.mentelocale.it/milano/129393-pedro-e-il-capitano.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T154500
-DTEND;TZID=Europe/Rome:20261212T174500
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. Replica anche alle 19:30. https://teatrofrancoparenti
- .it/spettacolo/chi-come-me/
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T190000
-DTEND;TZID=Europe/Rome:20261212T210000
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-don-milani-la-parola-che-nutre@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T191500
-DTEND;TZID=Europe/Rome:20261212T211500
-SUMMARY:Don Milani. La parola che nutre
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Reading teatrale di e con Fausto Cabra sugli scritti di Don Mil
- ani\, con le musiche dal vivo di Mimosa Campironi. Da 15 €\, under 30 da
-  12 €. https://teatrofrancoparenti.it/spettacolo/don-milani/
-URL:https://teatrofrancoparenti.it/spettacolo/don-milani/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-a-che-serve-il-petrolio@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T193000
-DTEND;TZID=Europe/Rome:20261212T213000
-SUMMARY:A che serve il petrolio?
-LOCATION:Teatro Elfo Puccini - Sala Bausch (Corso Buenos Aires 33)
-DESCRIPTION:Un adolescente e un insegnante a confronto: inquinamento ambien
- tale ed emotivo\, ferite e desideri di chi deve diventare adulto. Di Luca 
- Cardetta\, finalista Premio Annoni. https://www.elfo.org/spettacoli/2026-2
- 027/a-che-serve-il-petrolio.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/a-che-serve-il-petrolio.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-tutti-gli-uomini-che-non-sono-con-paolo-calabres@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T194500
-DTEND;TZID=Europe/Rome:20261212T214500
-SUMMARY:Tutti gli uomini che non sono\, con Paolo Calabresi
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Paolo Calabresi racconta le sue imprese da impostore\, da finto
-  Nicolas Cage a San Siro in poi\, con Carolina Di Domenico. Da 25 €. htt
- ps://teatrofrancoparenti.it/spettacolo/tutti-gli-uomini-che-non-sono/
-URL:https://teatrofrancoparenti.it/spettacolo/tutti-gli-uomini-che-non-sono
- /
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-il-ritratto-di-dorian-gray-con-ferdinando-bruni@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T200000
-DTEND;TZID=Europe/Rome:20261212T220000
-SUMMARY:Il ritratto di Dorian Gray\, con Ferdinando Bruni
-LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
-DESCRIPTION:Ferdinando Bruni da solo in scena dà voce a tutti i personaggi
-  del romanzo di Wilde: bellezza\, giovinezza e il prezzo dell'apparire. 65
-  minuti. https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-g
- ray.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-le-nostre-prigioni-storie-di-pena-e-speranza@acculturiamoci.
- it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T200000
-DTEND;TZID=Europe/Rome:20261212T220000
-SUMMARY:Le nostre prigioni: storie di pena e speranza
-LOCATION:Teatro Gerolamo (piazza Beccaria 7)
-DESCRIPTION:Cinque storie di detenuti nate da conversazioni reali\, scritte
-  dall'ex magistrato Dino Petralia\, con Emanuele Montagna. https://www.men
- telocale.it/milano/139932-nostre-prigioni-storie-pena-speranza.htm
-URL:https://www.mentelocale.it/milano/139932-nostre-prigioni-storie-pena-sp
- eranza.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-bubaro-dei-bubari@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T203000
-DTEND;TZID=Europe/Rome:20261212T223000
-SUMMARY:Bùbaro dei Bùbari
-LOCATION:Teatro Litta (corso Magenta 24)
-DESCRIPTION:Un fratello e una sorella sopravvissuti all'incendio del campo 
- in cui sono nati si chiedono cosa voglia dire\, oggi\, essere nomadi. Con 
- Chiara Ferrara e Luca Ingravalle. https://www.mentelocale.it/milano/132103
- -b-baro-dei-b-bari.htm
-URL:https://www.mentelocale.it/milano/132103-b-baro-dei-b-bari.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-come-una-specie-di-vertigine-il-nano-calvino-la-@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T203000
-DTEND;TZID=Europe/Rome:20261212T223000
-SUMMARY:Come una specie di vertigine (il nano\, Calvino\, la libertà)
-LOCATION:Teatro Oscar
-DESCRIPTION:Mario Perrotta intreccia romanzi\, versi e canzoni attorno a It
- alo Calvino. https://www.mentelocale.it/milano/128393-come-una-specie-di-v
- ertigine-il-nano-calvino-la-libert.htm
-URL:https://www.mentelocale.it/milano/128393-come-una-specie-di-vertigine-i
- l-nano-calvino-la-libert.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-il-viale-del-tramonto@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T203000
-DTEND;TZID=Europe/Rome:20261212T223000
-SUMMARY:Il viale del tramonto
-LOCATION:Teatro Carcano
-DESCRIPTION:Iaia Forte nello spettacolo di Muta Imago ispirato al film di B
- illy Wilder. https://www.mentelocale.it/milano/130644-9z37j18mgunne5i.htm
-URL:https://www.mentelocale.it/milano/130644-9z37j18mgunne5i.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T203000
-DTEND;TZID=Europe/Rome:20261212T223000
-SUMMARY:Uno\, nessuno e centomila
-LOCATION:Teatro Leonardo (via Ampère 1)
-DESCRIPTION:Pirandello e la crisi d'identità di Vitangelo Moscarda\, in un
- a versione pensata soprattutto per i giovani. https://www.mentelocale.it/m
- ilano/132940-uno-nessuno-e-centomila.htm
-URL:https://www.mentelocale.it/milano/132940-uno-nessuno-e-centomila.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-un-marito-ideale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T203000
-DTEND;TZID=Europe/Rome:20261212T223000
-SUMMARY:Un marito ideale
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:Wilde secondo Bruni e Frongia: un politico stimato ricattato pe
- r un vecchio segreto\, tra intrighi e battute fulminanti. https://www.elfo
- .org/spettacoli/2026-2027/un-marito-ideale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-a-che-serve-il-petrolio@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T153000
-DTEND;TZID=Europe/Rome:20261213T173000
-SUMMARY:A che serve il petrolio?
-LOCATION:Teatro Elfo Puccini - Sala Bausch (Corso Buenos Aires 33)
-DESCRIPTION:Un adolescente e un insegnante a confronto: inquinamento ambien
- tale ed emotivo\, ferite e desideri di chi deve diventare adulto. Di Luca 
- Cardetta\, finalista Premio Annoni. https://www.elfo.org/spettacoli/2026-2
- 027/a-che-serve-il-petrolio.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/a-che-serve-il-petrolio.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-bubaro-dei-bubari@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T160000
-DTEND;TZID=Europe/Rome:20261213T180000
-SUMMARY:Bùbaro dei Bùbari
-LOCATION:Teatro Litta (corso Magenta 24)
-DESCRIPTION:Un fratello e una sorella sopravvissuti all'incendio del campo 
- in cui sono nati si chiedono cosa voglia dire\, oggi\, essere nomadi. Con 
- Chiara Ferrara e Luca Ingravalle. https://www.mentelocale.it/milano/132103
- -b-baro-dei-b-bari.htm
-URL:https://www.mentelocale.it/milano/132103-b-baro-dei-b-bari.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-come-una-specie-di-vertigine-il-nano-calvino-la-@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T160000
-DTEND;TZID=Europe/Rome:20261213T180000
-SUMMARY:Come una specie di vertigine (il nano\, Calvino\, la libertà)
-LOCATION:Teatro Oscar
-DESCRIPTION:Mario Perrotta intreccia romanzi\, versi e canzoni attorno a It
- alo Calvino. https://www.mentelocale.it/milano/128393-come-una-specie-di-v
- ertigine-il-nano-calvino-la-libert.htm
-URL:https://www.mentelocale.it/milano/128393-come-una-specie-di-vertigine-i
- l-nano-calvino-la-libert.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T160000
-DTEND;TZID=Europe/Rome:20261213T180000
-SUMMARY:Uno\, nessuno e centomila
-LOCATION:Teatro Leonardo (via Ampère 1)
-DESCRIPTION:Pirandello e la crisi d'identità di Vitangelo Moscarda\, in un
- a versione pensata soprattutto per i giovani. https://www.mentelocale.it/m
- ilano/132940-uno-nessuno-e-centomila.htm
-URL:https://www.mentelocale.it/milano/132940-uno-nessuno-e-centomila.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-i-nomi-l-ultima-notte-di-giancarlo-siani@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T160000
-DTEND;TZID=Europe/Rome:20261213T180000
-SUMMARY:I nomi: l'ultima notte di Giancarlo Siani
-LOCATION:Teatro Gerolamo (piazza Beccaria 7)
-DESCRIPTION:Il giornalista ucciso dalla camorra a 26 anni e il rapporto tra
-  un padre e un figlio\, con Francesco Della Volpe. Con il patrocinio di Li
- bera. https://www.mentelocale.it/milano/139933-nomi-ultima-notte-giancarlo
- -siani.htm
-URL:https://www.mentelocale.it/milano/139933-nomi-ultima-notte-giancarlo-si
- ani.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-il-ritratto-di-dorian-gray-con-ferdinando-bruni@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T160000
-DTEND;TZID=Europe/Rome:20261213T180000
-SUMMARY:Il ritratto di Dorian Gray\, con Ferdinando Bruni
-LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
-DESCRIPTION:Ferdinando Bruni da solo in scena dà voce a tutti i personaggi
-  del romanzo di Wilde: bellezza\, giovinezza e il prezzo dell'apparire. 65
-  minuti. https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-g
- ray.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-tutti-gli-uomini-che-non-sono-con-paolo-calabres@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T161500
-DTEND;TZID=Europe/Rome:20261213T181500
-SUMMARY:Tutti gli uomini che non sono\, con Paolo Calabresi
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Paolo Calabresi racconta le sue imprese da impostore\, da finto
-  Nicolas Cage a San Siro in poi\, con Carolina Di Domenico. Da 25 €. htt
- ps://teatrofrancoparenti.it/spettacolo/tutti-gli-uomini-che-non-sono/
-URL:https://teatrofrancoparenti.it/spettacolo/tutti-gli-uomini-che-non-sono
- /
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T163000
-DTEND;TZID=Europe/Rome:20261213T183000
-SUMMARY:Bullet Catch
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Un illusionista deve afferrare un proiettile con i denti\, con 
- l'aiuto di uno spettatore: teatro e magia dal testo di Rob Drummond\, con 
- Alex Cendron. 25 €\, under 30 18 €. https://teatrofrancoparenti.it/spe
- ttacolo/bullet-catch/
-URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-il-viale-del-tramonto@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T163000
-DTEND;TZID=Europe/Rome:20261213T183000
-SUMMARY:Il viale del tramonto
-LOCATION:Teatro Carcano
-DESCRIPTION:Iaia Forte nello spettacolo di Muta Imago ispirato al film di B
- illy Wilder. https://www.mentelocale.it/milano/130644-9z37j18mgunne5i.htm
-URL:https://www.mentelocale.it/milano/130644-9z37j18mgunne5i.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-un-marito-ideale@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T163000
-DTEND;TZID=Europe/Rome:20261213T183000
-SUMMARY:Un marito ideale
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:Wilde secondo Bruni e Frongia: un politico stimato ricattato pe
- r un vecchio segreto\, tra intrighi e battute fulminanti. https://www.elfo
- .org/spettacoli/2026-2027/un-marito-ideale.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/un-marito-ideale.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T170000
-DTEND;TZID=Europe/Rome:20261213T190000
-SUMMARY:Chi come me
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Adolescenti in un centro di salute mentale ritrovano se stessi 
- grazie al teatro: il testo di Roy Chen diretto da Andrée Ruth Shammah\, n
- ella nuova Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me
- /
-URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-il-ritratto-di-dorian-gray-con-ferdinando-bruni-2@acculturia
- moci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T183000
-DTEND;TZID=Europe/Rome:20261213T203000
-SUMMARY:Il ritratto di Dorian Gray\, con Ferdinando Bruni
-LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
-DESCRIPTION:Ferdinando Bruni da solo in scena dà voce a tutti i personaggi
-  del romanzo di Wilde: bellezza\, giovinezza e il prezzo dell'apparire. 65
-  minuti. https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-g
- ray.htm
-URL:https://www.elfo.org/spettacoli/2026-2027/il-ritratto-di-dorian-gray.ht
- m
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-14-odysseia-i-suoni-di-ulisse-teatro-patologico@acculturiamoci.
  it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261214T200000
 DTEND;TZID=Europe/Rome:20261214T220000
 SUMMARY:Odysseia: I suoni di Ulisse (Teatro Patologico)
@@ -2458,7 +40,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261215T193000
 DTEND;TZID=Europe/Rome:20261215T213000
 SUMMARY:Chi come me
@@ -2471,8 +53,23 @@ URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-15-salam-shalom-due-padri@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T193000
+DTEND;TZID=Europe/Rome:20261215T213000
+SUMMARY:Salām/Shalom. Due padri
+LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
+DESCRIPTION:Per chi si chiede se dal dolore più grande possa nascere qualc
+ osa che non sia vendetta. Dal romanzo Apeirogon di Colum McCann: un padre 
+ israeliano e uno palestinese\, entrambi in lutto per una figlia\, scelgono
+  la pace. https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri
+ .htm
+URL:https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-15-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261215T200000
 DTEND;TZID=Europe/Rome:20261215T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -2486,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261215T200000
 DTEND;TZID=Europe/Rome:20261215T220000
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -2500,8 +97,22 @@ URL:https://teatrofrancoparenti.it/spettacolo/la-reginetta-di-leenane-con-a
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-15-lo-schiaccianoci-di-nureyev-anteprima-under30@acculturiamoci
+ .it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T200000
+DTEND;TZID=Europe/Rome:20261215T220000
+SUMMARY:Lo schiaccianoci di Nureyev: anteprima Under30
+LOCATION:Teatro alla Scala
+DESCRIPTION:Il balletto di Čajkovskij nella coreografia di Rudolf Nureyev\
+ , in anteprima riservata agli under 30. https://www.teatroallascala.org/it
+ /calendario.html
+URL:https://www.teatroallascala.org/it/calendario.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-15-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261215T201500
 DTEND;TZID=Europe/Rome:20261215T221500
 SUMMARY:Bullet Catch
@@ -2514,9 +125,37 @@ URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-15-che-cosa-si-vede-al-buio@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T203000
+DTEND;TZID=Europe/Rome:20261215T223000
+SUMMARY:Che cosa si vede al buio?
+LOCATION:Teatro degli Angeli (via Pietro Colletta 21)
+DESCRIPTION:Monologo di Bianca Montanaro con Giulia Villa: un angelo custod
+ e prende corpo umano e scopre fame\, desiderio e solitudine. https://www.m
+ entelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
+URL:https://www.mentelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T203000
+DTEND;TZID=Europe/Rome:20261215T223000
+SUMMARY:La lettera\, di e con Paolo Nani
+LOCATION:Teatro Filodrammatici (piazza Paolo Ferrari 6)
+DESCRIPTION:Il celebre spettacolo muto di Paolo Nani: la stessa piccola sce
+ na ripetuta in quindici stili diversi. Per tutte le età. https://www.ment
+ elocale.it/milano/129271-la-lettera-spettacolo-per-tutte-le-et-di-e-con-pa
+ olo-nani.htm
+URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
+ e-le-et-di-e-con-paolo-nani.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-15-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261215T203000
 DTEND;TZID=Europe/Rome:20261215T223000
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -2532,7 +171,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261215T203000
 DTEND;TZID=Europe/Rome:20261215T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -2546,7 +185,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T191500
 DTEND;TZID=Europe/Rome:20261216T211500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -2561,9 +200,24 @@ URL:https://teatrofrancoparenti.it/spettacolo/recital-i-nostri-primi-40-ann
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-16-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T193000
+DTEND;TZID=Europe/Rome:20261216T213000
+SUMMARY:La lettera\, di e con Paolo Nani
+LOCATION:Teatro Filodrammatici (piazza Paolo Ferrari 6)
+DESCRIPTION:Il celebre spettacolo muto di Paolo Nani: la stessa piccola sce
+ na ripetuta in quindici stili diversi. Per tutte le età. https://www.ment
+ elocale.it/milano/129271-la-lettera-spettacolo-per-tutte-le-et-di-e-con-pa
+ olo-nani.htm
+URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
+ e-le-et-di-e-con-paolo-nani.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-16-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T194500
 DTEND;TZID=Europe/Rome:20261216T214500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -2577,8 +231,23 @@ URL:https://teatrofrancoparenti.it/spettacolo/la-reginetta-di-leenane-con-a
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-16-salam-shalom-due-padri@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T200000
+DTEND;TZID=Europe/Rome:20261216T220000
+SUMMARY:Salām/Shalom. Due padri
+LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
+DESCRIPTION:Per chi si chiede se dal dolore più grande possa nascere qualc
+ osa che non sia vendetta. Dal romanzo Apeirogon di Colum McCann: un padre 
+ israeliano e uno palestinese\, entrambi in lutto per una figlia\, scelgono
+  la pace. https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri
+ .htm
+URL:https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-16-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T201500
 DTEND;TZID=Europe/Rome:20261216T221500
 SUMMARY:Bullet Catch
@@ -2591,8 +260,21 @@ URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-16-che-cosa-si-vede-al-buio@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T203000
+DTEND;TZID=Europe/Rome:20261216T223000
+SUMMARY:Che cosa si vede al buio?
+LOCATION:Teatro degli Angeli (via Pietro Colletta 21)
+DESCRIPTION:Monologo di Bianca Montanaro con Giulia Villa: un angelo custod
+ e prende corpo umano e scopre fame\, desiderio e solitudine. https://www.m
+ entelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
+URL:https://www.mentelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-16-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T203000
 DTEND;TZID=Europe/Rome:20261216T223000
 SUMMARY:Chi come me
@@ -2606,7 +288,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T203000
 DTEND;TZID=Europe/Rome:20261216T223000
 SUMMARY:Don Chisciotte senza Mancia
@@ -2619,7 +301,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T203000
 DTEND;TZID=Europe/Rome:20261216T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -2632,7 +314,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -2646,7 +328,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -2658,9 +340,36 @@ URL:https://www.mentelocale.it/milano/137383-don-chisciotte-senza-mancia.ht
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-lo-schiaccianoci-di-nureyev-la-prima@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:Lo schiaccianoci di Nureyev: la prima
+LOCATION:Teatro alla Scala
+DESCRIPTION:Prima del balletto natalizio per eccellenza\, nella coreografia
+  di Nureyev. https://www.teatroallascala.org/it/calendario.html
+URL:https://www.teatroallascala.org/it/calendario.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-salam-shalom-due-padri@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:Salām/Shalom. Due padri
+LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
+DESCRIPTION:Per chi si chiede se dal dolore più grande possa nascere qualc
+ osa che non sia vendetta. Dal romanzo Apeirogon di Colum McCann: un padre 
+ israeliano e uno palestinese\, entrambi in lutto per una figlia\, scelgono
+  la pace. https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri
+ .htm
+URL:https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T201500
 DTEND;TZID=Europe/Rome:20261217T221500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -2676,7 +385,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Bullet Catch
@@ -2689,8 +398,36 @@ URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-che-cosa-si-vede-al-buio@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T203000
+DTEND;TZID=Europe/Rome:20261217T223000
+SUMMARY:Che cosa si vede al buio?
+LOCATION:Teatro degli Angeli (via Pietro Colletta 21)
+DESCRIPTION:Monologo di Bianca Montanaro con Giulia Villa: un angelo custod
+ e prende corpo umano e scopre fame\, desiderio e solitudine. https://www.m
+ entelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
+URL:https://www.mentelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T203000
+DTEND;TZID=Europe/Rome:20261217T223000
+SUMMARY:La lettera\, di e con Paolo Nani
+LOCATION:Teatro Filodrammatici (piazza Paolo Ferrari 6)
+DESCRIPTION:Il celebre spettacolo muto di Paolo Nani: la stessa piccola sce
+ na ripetuta in quindici stili diversi. Per tutte le età. https://www.ment
+ elocale.it/milano/129271-la-lettera-spettacolo-per-tutte-le-et-di-e-con-pa
+ olo-nani.htm
+URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
+ e-le-et-di-e-con-paolo-nani.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -2704,7 +441,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -2719,7 +456,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Bullet Catch
@@ -2734,7 +471,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T191500
 DTEND;TZID=Europe/Rome:20261218T211500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -2750,7 +487,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T193000
 DTEND;TZID=Europe/Rome:20261218T213000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -2765,7 +502,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T194500
 DTEND;TZID=Europe/Rome:20261218T214500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -2780,7 +517,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -2792,8 +529,35 @@ URL:https://www.mentelocale.it/milano/137383-don-chisciotte-senza-mancia.ht
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-lo-schiaccianoci-di-nureyev@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T200000
+DTEND;TZID=Europe/Rome:20261218T220000
+SUMMARY:Lo schiaccianoci di Nureyev
+LOCATION:Teatro alla Scala
+DESCRIPTION:Replica del balletto di Natale (anche alle 14:30). https://www.
+ teatroallascala.org/it/calendario.html
+URL:https://www.teatroallascala.org/it/calendario.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-salam-shalom-due-padri@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T200000
+DTEND;TZID=Europe/Rome:20261218T220000
+SUMMARY:Salām/Shalom. Due padri
+LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
+DESCRIPTION:Per chi si chiede se dal dolore più grande possa nascere qualc
+ osa che non sia vendetta. Dal romanzo Apeirogon di Colum McCann: un padre 
+ israeliano e uno palestinese\, entrambi in lutto per una figlia\, scelgono
+  la pace. https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri
+ .htm
+URL:https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T201500
 DTEND;TZID=Europe/Rome:20261218T221500
 SUMMARY:Chi come me
@@ -2806,8 +570,36 @@ URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-che-cosa-si-vede-al-buio@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T203000
+DTEND;TZID=Europe/Rome:20261218T223000
+SUMMARY:Che cosa si vede al buio?
+LOCATION:Teatro degli Angeli (via Pietro Colletta 21)
+DESCRIPTION:Monologo di Bianca Montanaro con Giulia Villa: un angelo custod
+ e prende corpo umano e scopre fame\, desiderio e solitudine. https://www.m
+ entelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
+URL:https://www.mentelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T203000
+DTEND;TZID=Europe/Rome:20261218T223000
+SUMMARY:La lettera\, di e con Paolo Nani
+LOCATION:Teatro Filodrammatici (piazza Paolo Ferrari 6)
+DESCRIPTION:Il celebre spettacolo muto di Paolo Nani: la stessa piccola sce
+ na ripetuta in quindici stili diversi. Per tutte le età. https://www.ment
+ elocale.it/milano/129271-la-lettera-spettacolo-per-tutte-le-et-di-e-con-pa
+ olo-nani.htm
+URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
+ e-le-et-di-e-con-paolo-nani.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -2820,7 +612,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261219T154500
 DTEND;TZID=Europe/Rome:20261219T174500
 SUMMARY:Chi come me
@@ -2833,8 +625,23 @@ URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-salam-shalom-due-padri@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T183000
+DTEND;TZID=Europe/Rome:20261219T203000
+SUMMARY:Salām/Shalom. Due padri
+LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
+DESCRIPTION:Per chi si chiede se dal dolore più grande possa nascere qualc
+ osa che non sia vendetta. Dal romanzo Apeirogon di Colum McCann: un padre 
+ israeliano e uno palestinese\, entrambi in lutto per una figlia\, scelgono
+  la pace. https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri
+ .htm
+URL:https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:Bullet Catch
@@ -2849,7 +656,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261219T191500
 DTEND;TZID=Europe/Rome:20261219T211500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -2866,7 +673,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261219T194500
 DTEND;TZID=Europe/Rome:20261219T214500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -2881,7 +688,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -2894,7 +701,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -2907,8 +714,23 @@ URL:https://www.mentelocale.it/milano/130645-c-chi-dice-no-renzo-lucia-i-gi
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T203000
+DTEND;TZID=Europe/Rome:20261219T223000
+SUMMARY:La lettera\, di e con Paolo Nani
+LOCATION:Teatro Filodrammatici (piazza Paolo Ferrari 6)
+DESCRIPTION:Il celebre spettacolo muto di Paolo Nani: la stessa piccola sce
+ na ripetuta in quindici stili diversi. Per tutte le età. https://www.ment
+ elocale.it/milano/129271-la-lettera-spettacolo-per-tutte-le-et-di-e-con-pa
+ olo-nani.htm
+URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
+ e-le-et-di-e-con-paolo-nani.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -2922,7 +744,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261220T154500
 DTEND;TZID=Europe/Rome:20261220T174500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -2937,8 +759,38 @@ URL:https://teatrofrancoparenti.it/spettacolo/recital-i-nostri-primi-40-ann
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:La lettera\, di e con Paolo Nani
+LOCATION:Teatro Filodrammatici (piazza Paolo Ferrari 6)
+DESCRIPTION:Il celebre spettacolo muto di Paolo Nani: la stessa piccola sce
+ na ripetuta in quindici stili diversi. Per tutte le età. https://www.ment
+ elocale.it/milano/129271-la-lettera-spettacolo-per-tutte-le-et-di-e-con-pa
+ olo-nani.htm
+URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
+ e-le-et-di-e-con-paolo-nani.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-salam-shalom-due-padri@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Salām/Shalom. Due padri
+LOCATION:Teatro Elfo Puccini\, Sala Fassbinder (corso Buenos Aires 33)
+DESCRIPTION:Per chi si chiede se dal dolore più grande possa nascere qualc
+ osa che non sia vendetta. Dal romanzo Apeirogon di Colum McCann: un padre 
+ israeliano e uno palestinese\, entrambi in lutto per una figlia\, scelgono
+  la pace. https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri
+ .htm
+URL:https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Uno\, nessuno e centomila
@@ -2952,7 +804,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261220T161500
 DTEND;TZID=Europe/Rome:20261220T181500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -2967,7 +819,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-bullet-catch@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Bullet Catch
@@ -2981,7 +833,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -2995,7 +847,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-chi-come-me@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Chi come me
@@ -3009,7 +861,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Don Chisciotte senza Mancia
@@ -3018,6 +870,93 @@ DESCRIPTION:Prima nazionale con Laura Curino e Anna Marcato. https://www.me
  ntelocale.it/milano/137383-don-chisciotte-senza-mancia.htm
 URL:https://www.mentelocale.it/milano/137383-don-chisciotte-senza-mancia.ht
  m
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-canto-di-natale-con-arianna-scommegna@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261221T200000
+DTEND;TZID=Europe/Rome:20261221T220000
+SUMMARY:Canto di Natale\, con Arianna Scommegna
+LOCATION:Teatro Gerolamo (piazza Beccaria 7)
+DESCRIPTION:Il racconto di Dickens affidato alla voce di Arianna Scommegna.
+  https://www.mentelocale.it/milano/139935-canto-natale.htm
+URL:https://www.mentelocale.it/milano/139935-canto-natale.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-la-storia-di-natale-con-maria-paiato@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261222T203000
+DTEND;TZID=Europe/Rome:20261222T223000
+SUMMARY:La storia di Natale\, con Maria Paiato
+LOCATION:Teatro Oscar (via Lattanzio 58a)
+DESCRIPTION:Maria Paiato e La Nave dei Folli raccontano il Natale tra grand
+ i testi letterari e leggende popolari. Adatto anche ai ragazzi. https://ww
+ w.mentelocale.it/milano/146450-vivono-uomini.htm
+URL:https://www.mentelocale.it/milano/146450-vivono-uomini.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-lo-schiaccianoci-di-nureyev@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261223T200000
+DTEND;TZID=Europe/Rome:20261223T220000
+SUMMARY:Lo schiaccianoci di Nureyev
+LOCATION:Teatro alla Scala
+DESCRIPTION:Replica dell'antivigilia (anche alle 14:30). https://www.teatro
+ allascala.org/it/calendario.html
+URL:https://www.teatroallascala.org/it/calendario.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-a-christmas-carol-il-musical@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261223T210000
+DTEND;TZID=Europe/Rome:20261223T230000
+SUMMARY:A Christmas Carol\, il musical
+LOCATION:Teatro Carcano (corso di Porta Romana 63)
+DESCRIPTION:Il Canto di Natale di Dickens in versione musical\, per le fest
+ e. https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
+URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-a-christmas-carol-il-musical@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261224T170000
+DTEND;TZID=Europe/Rome:20261224T190000
+SUMMARY:A Christmas Carol\, il musical
+LOCATION:Teatro Carcano (corso di Porta Romana 63)
+DESCRIPTION:Il Canto di Natale di Dickens in versione musical\, per le fest
+ e. https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
+URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-a-christmas-carol-il-musical@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T170000
+DTEND;TZID=Europe/Rome:20261226T190000
+SUMMARY:A Christmas Carol\, il musical
+LOCATION:Teatro Carcano (corso di Porta Romana 63)
+DESCRIPTION:Il Canto di Natale di Dickens in versione musical\, per le fest
+ e. Anche alle 21. https://www.mentelocale.it/milano/125185-a-christmas-car
+ ol-musical.htm
+URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-a-christmas-carol-il-musical@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261227T150000
+DTEND;TZID=Europe/Rome:20261227T170000
+SUMMARY:A Christmas Carol\, il musical
+LOCATION:Teatro Carcano (corso di Porta Romana 63)
+DESCRIPTION:Il Canto di Natale di Dickens in versione musical\, per le fest
+ e. Anche alle 18. https://www.mentelocale.it/milano/125185-a-christmas-car
+ ol-musical.htm
+URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
 CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR

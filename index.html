@@ -85,8 +85,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .badge.zero{display:none}
 .iglink{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--ink)}
 .iglink:hover{background:var(--grey)}
-.langbtn{border:1px solid var(--line);background:#fff;font:inherit;font-weight:800;font-size:13px;letter-spacing:.04em;padding:7px 10px;border-radius:999px;cursor:pointer;color:var(--ink)}
-.langbtn:hover{background:var(--grey)}
+.langsw{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px}
+.langsw button{border:0;background:none;font:inherit;font-weight:800;font-size:12.5px;letter-spacing:.04em;padding:6px 9px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.langsw button:hover{color:var(--ink)}
+.langsw button[aria-pressed=true]{background:var(--ink);color:#fff;cursor:default}
+@media (max-width:640px){.langsw button{padding:5px 7px}}
 .burger{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 8px 7px 14px}
 .burger:hover{box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .burger .av{display:block;line-height:0}
@@ -644,7 +647,7 @@ footer p{margin:0}
     <nav class="nav" aria-label="Sezioni">
       <a href="#stasera" data-i18n="nav1">Stasera</a><a href="#calendario" data-i18n="nav2">Calendario</a><a href="#segui" data-i18n="nav3">Segui i temi</a><a href="#organizzatori" class="orgl" data-i18n="nav4">Organizzi eventi?</a><a href="#club" class="clubl">Club</a>
     </nav>
-    <button type="button" class="langbtn" id="langBtn" aria-label="English version">EN</button>
+    <div class="langsw" id="langSw" role="group" aria-label="Lingua / Language"><button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="true">IT</button><button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div>
     <a class="iglink" href="https://www.instagram.com/acculturiamoci_official/" target="_blank" rel="noopener" aria-label="Instagram di Acculturiamoci"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
     <button type="button" class="planlink" data-favs aria-label="I miei preferiti"><span class="h">♥</span><span class="pl-t" data-i18n="fav">Preferiti</span><span class="badge zero" id="savedN">0</span></button>
   </div>
@@ -809,7 +812,7 @@ function applyLang(){
   if (lead) lead.innerHTML = LANG === "en" ? `<b>Tired of work, drinks, Netflix?</b> Here are this week's evenings to think in <span data-cityname></span>: talks, philosophy, psychoanalysis, theatre and open lectures, live.` : `<b>Stanchi di lavoro-aperitivo-Netflix?</b> Ecco le serate per pensare a <span data-cityname></span> questa settimana: talk, filosofia, psicoanalisi, teatro e lezioni aperte, dal vivo.`;
   const q = document.getElementById("q"); if (q) q.placeholder = T("Autore, teatro, tema…", "Author, theatre, topic…");
   const sb = document.getElementById("surpriseBtn"); if (sb) sb.setAttribute("aria-label", T("Sorprendimi: scegliamo noi un evento", "Surprise me: we pick an event for you"));
-  const lb = document.getElementById("langBtn"); if (lb){ lb.textContent = LANG === "en" ? "IT" : "EN"; lb.setAttribute("aria-label", LANG === "en" ? "Versione italiana" : "English version"); }
+  document.querySelectorAll("#langSw button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === LANG)));
   const fb = document.querySelector(".planlink"); if (fb) fb.setAttribute("aria-label", T("I miei preferiti", "My favourites"));
 }
 function setLang(l){
@@ -1597,7 +1600,7 @@ window.addEventListener("hashchange", () => {
   else if (sheetOpen){ closeSheet(); }
 });
 applyLang();
-$("#langBtn").onclick = () => setLang(LANG === "en" ? "it" : "en");
+document.querySelectorAll("#langSw button").forEach(b => b.onclick = () => { if (b.dataset.l !== LANG) setLang(b.dataset.l); });
 setInterval(() => { if (DATA && !$("#sheet").classList.contains("open") && !$("#stories").classList.contains("open") && S.view !== "map") render(); }, 5*60*1000);
 load();
 </script>

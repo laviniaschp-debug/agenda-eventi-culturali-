@@ -25,488 +25,88 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-25-solisti-aquilani-con-anna-tifu@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T204500
-DTEND;TZID=Europe/Rome:20261125T224500
-SUMMARY:Solisti Aquilani con Anna Tifu
-LOCATION:Conservatorio\, Sala Verdi
-DESCRIPTION:Società dei Concerti. https://www.mentelocale.it/milano/135021
- -i-solisti-aquilani-tifu.htm
-URL:https://www.mentelocale.it/milano/135021-i-solisti-aquilani-tifu.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-sonate-e-ballate-i-giovani-del-conservatorio-a-c@acculturiam
+UID:2026-12-14-dischi-e-tasti-le-sonate-op-7-13-e-49-di-beethov@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T163000
-DTEND;TZID=Europe/Rome:20261126T183000
-SUMMARY:Sonate e Ballate: i giovani del Conservatorio a Casa Verdi
-LOCATION:Casa di Riposo per Musicisti – Casa Verdi (piazza Buonarroti 29)
-DESCRIPTION:Recital pianistico tra Scarlatti\, Beethoven e Chopin degli all
- ievi del Conservatorio\, per la Società del Quartetto\, nella casa voluta
-  da Verdi. https://www.consmi.it/en/events/page/5/
-URL:https://www.consmi.it/en/events/page/5/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-concerto-civile-giorgio-ambrosoli@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T200000
-DTEND;TZID=Europe/Rome:20261126T220000
-SUMMARY:Concerto civile Giorgio Ambrosoli
-LOCATION:Conservatorio\, Sala Verdi
-DESCRIPTION:Orchestra Sinfonica del Conservatorio\, dir. Alessandro Bombona
- ti. https://www.consmi.it/en/events/page/5/
-URL:https://www.consmi.it/en/events/page/5/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-a-flauto-e-cembalo-milano-arte-musica@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:A flauto e cembalo (Milano Arte Musica)
-LOCATION:Sala Capitolare del Bergognone
-DESCRIPTION:Marco Scorticati e Davide Pozzi in un programma barocco per fla
- uto e clavicembalo. https://www.mentelocale.it/milano/146894-flauto-cembal
- o.htm
-URL:https://www.mentelocale.it/milano/146894-flauto-cembalo.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-beethoven-triplo-concerto-musorgskij-quadri@acculturiamoci.i
- t
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T200000
-DTEND;TZID=Europe/Rome:20261127T220000
-SUMMARY:Beethoven Triplo concerto / Musorgskij Quadri
-LOCATION:Auditorium di Milano (largo Mahler)
-DESCRIPTION:Dir. Emmanuel Tjeknavorian. https://sinfonicadimilano.org/en/ev
- enti/2026-27/beethoven-musorgskij
-URL:https://sinfonicadimilano.org/en/eventi/2026-27/beethoven-musorgskij
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-nun-komm-der-heiden-heiland-bach-e-lotti-in-san-@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T163000
-DTEND;TZID=Europe/Rome:20261128T183000
-SUMMARY:Nun komm der Heiden Heiland: Bach e Lotti in San Satiro
-LOCATION:Basilica di Santa Maria presso San Satiro (via Torino 17/19)
-DESCRIPTION:Fermarsi prima di Natale: Bach e Lotti per coro e organo\, in S
- an Satiro. Concerto spirituale d'Avvento (rassegna Parola e musica in Avve
- nto) del Coro Glass Armonico diretto da Anita Dordoni\, Matteo Galli all'o
- rgano. Ingresso libero fino a esaurimento posti. https://www.mi-lorenteggi
- o.com/2026/11/11/concerto-nun-komm-der-heiden-heiland-in-santa-maria-press
- o-san-satiro/
-URL:https://www.mi-lorenteggio.com/2026/11/11/concerto-nun-komm-der-heiden-
- heiland-in-santa-maria-presso-san-satiro/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-inaugurazione-anno-accademico-del-conservatorio@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T180000
-DTEND;TZID=Europe/Rome:20261128T200000
-SUMMARY:Inaugurazione anno accademico del Conservatorio
-LOCATION:Conservatorio\, Sala Verdi
-DESCRIPTION:Concerto orchestrale. https://www.consmi.it/en/events/page/5/
-URL:https://www.consmi.it/en/events/page/5/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-saint-nicolas-di-britten@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Saint Nicolas di Britten
-LOCATION:Chiesa di Santa Francesca Romana
-DESCRIPTION:La cantata di Britten con Intende Voci Chorus e Orchestra da Ca
- mera Canova. https://www.mentelocale.it/milano/144839-saint-nicolas.htm
-URL:https://www.mentelocale.it/milano/144839-saint-nicolas.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-trio-david-con-emanuele-orsini@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Trio David con Emanuele Orsini
-LOCATION:Villa Necchi Campiglio
-DESCRIPTION:Musica da camera nella rassegna Musica a Villa Necchi. https://
- www.mentelocale.it/milano/132574-trio-david-orsini.htm
-URL:https://www.mentelocale.it/milano/132574-trio-david-orsini.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-tjeknavorian-e-i-solisti-della-sinfonica-bartok-@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T110000
-DTEND;TZID=Europe/Rome:20261129T130000
-SUMMARY:Tjeknavorian e i Solisti della Sinfonica: Bartók\, Schubert
-LOCATION:Teatro Gerolamo
-DESCRIPTION:Musica da camera. https://sinfonicadimilano.org/en/eventi/2026-
- 27/bartok-hermann-schubert
-URL:https://sinfonicadimilano.org/en/eventi/2026-27/bartok-hermann-schubert
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-beethoven-triplo-concerto-musorgskij-quadri@acculturiamoci.i
- t
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T160000
-DTEND;TZID=Europe/Rome:20261129T180000
-SUMMARY:Beethoven Triplo concerto / Musorgskij Quadri
-LOCATION:Auditorium di Milano (largo Mahler)
-DESCRIPTION:Replica. https://sinfonicadimilano.org/en/eventi/2026-27/beetho
- ven-musorgskij
-URL:https://sinfonicadimilano.org/en/eventi/2026-27/beethoven-musorgskij
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-don-giovanni-in-versione-opera-breve@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T170000
-DTEND;TZID=Europe/Rome:20261129T190000
-SUMMARY:Don Giovanni in versione Opera Breve
-LOCATION:Teatro PIME (via Mosè Bianchi 94)
-DESCRIPTION:Il capolavoro di Mozart condensato in circa un'ora\, con musica
-  dal vivo e scenografie costruite dai ragazzi del Beccaria. https://www.me
- ntelocale.it/milano/147740-don-giovanni-al-teatro-pime-di-milano-mozart-in
- -versione-opera-breve-con-le-scenografie-dei-ragazzi-del-beccaria.htm
-URL:https://www.mentelocale.it/milano/147740-don-giovanni-al-teatro-pime-di
- -milano-mozart-in-versione-opera-breve-con-le-scenografie-dei-ragazzi-del-
- beccaria.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-filarmonica-della-scala-dir-timothy-brock@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T200000
-DTEND;TZID=Europe/Rome:20261129T220000
-SUMMARY:Filarmonica della Scala\, dir. Timothy Brock
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261214T180000
+DTEND;TZID=Europe/Rome:20261214T200000
+SUMMARY:Dischi e tasti: le Sonate op. 7\, 13 e 49 di Beethoven
 LOCATION:Teatro alla Scala
-DESCRIPTION:https://www.teatroallascala.org/it/calendario.html
+DESCRIPTION:Appuntamento del ciclo dedicato al pianoforte di Beethoven: tre
+  sonate giovanili\, compresa la Patetica. https://www.teatroallascala.org/
+ it/calendario.html
 URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-30-il-canto-di-orfeo-inner-spaces@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261130T203000
-DTEND;TZID=Europe/Rome:20261130T223000
-SUMMARY:Il canto di Orfeo (INNER_SPACES)
-LOCATION:Chiesa di San Fedele
-DESCRIPTION:Sacra rappresentazione con musiche di Arvo Pärt\, Ars Discanti
- ca e l'elettronica di Robert Lippok\; dirige Gianluca Capuano. https://www
- .centrosanfedele.net/musica/inner-spaces-autunnale-2026/
-URL:https://www.centrosanfedele.net/musica/inner-spaces-autunnale-2026/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-orchestra-dell-universita-bicocca-vivaldi-bach-p@acculturiam
+UID:2026-12-14-filarmonica-della-scala-diretta-da-michele-gamba@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261130T203000
-DTEND;TZID=Europe/Rome:20261130T223000
-SUMMARY:Orchestra dell'Università Bicocca: Vivaldi\, Bach\, Pleyel
-LOCATION:Chiesa del Sacro Volto (via Sebenico 31)
-DESCRIPTION:Concerto in chiesa\, all'Isola. https://www.unimib.it/node/3923
- 5
-URL:https://www.unimib.it/node/39235
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-fabrizio-meloni-e-mari-fujino@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261130T204500
-DTEND;TZID=Europe/Rome:20261130T224500
-SUMMARY:Fabrizio Meloni e Mari Fujino
-LOCATION:Conservatorio\, Sala Verdi
-DESCRIPTION:Il primo clarinetto della Scala in duo con il pianoforte (Serat
- e Musicali). https://www.seratemusicali.it/clarinetto-fabrizio-meloni-pian
- oforte-mari-fujino
-URL:https://www.seratemusicali.it/clarinetto-fabrizio-meloni-pianoforte-mar
- i-fujino
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-ettore-pagano-e-maximilian-kromer@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T203000
-DTEND;TZID=Europe/Rome:20261201T223000
-SUMMARY:Ettore Pagano e Maximilian Kromer
-LOCATION:Conservatorio\, Sala Verdi
-DESCRIPTION:Il giovane violoncellista con il pianoforte di Kromer\, per la 
- Società del Quartetto. https://www.quartettomilano.it/event-item/ettore-p
- agano-maximilian-kromer/
-URL:https://www.quartettomilano.it/event-item/ettore-pagano-maximilian-krom
- er/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-federico-nicoletta-ti-va-di-ballare@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T170000
-DTEND;TZID=Europe/Rome:20261202T190000
-SUMMARY:Federico Nicoletta\, Ti va di ballare?
-LOCATION:Conservatorio\, Sala Verdi
-DESCRIPTION:Recital pianistico sul valzer: Brahms op. 39\, Liszt dalle Soir
- ées de Vienne e La valse di Ravel (Società dei Concerti\, Serie Zaffiro)
- . https://www.mentelocale.it/milano/135005-federico-nicoletta.htm
-URL:https://www.mentelocale.it/milano/135005-federico-nicoletta.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-paul-lewis-mozart@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T204500
-DTEND;TZID=Europe/Rome:20261202T224500
-SUMMARY:Paul Lewis\, Mozart+
-LOCATION:Conservatorio\, Sala Verdi
-DESCRIPTION:Uno dei grandi pianisti di oggi\, tra Mozart\, Schubert e Chopi
- n. Il pianista inglese tra due sonate di Mozart\, i Klavierstücke D.946 d
- i Schubert e pagine di Chopin (Società dei Concerti\, Serie Smeraldo). ht
- tps://www.mentelocale.it/milano/135022-paul-lewis.htm
-URL:https://www.mentelocale.it/milano/135022-paul-lewis.htm
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-i-virtuosi-del-teatro-alla-scala-per-vidas@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T210000
-DTEND;TZID=Europe/Rome:20261202T230000
-SUMMARY:I Virtuosi del Teatro alla Scala per Vidas
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261214T200000
+DTEND;TZID=Europe/Rome:20261214T220000
+SUMMARY:Filarmonica della Scala diretta da Michele Gamba\, concerto benefic
+ o
 LOCATION:Teatro alla Scala
-DESCRIPTION:Concerto benefico per la Casa Sollievo Bimbi: Sinfonia dei gioc
- attoli\, Boccherini La casa del diavolo e Mozart K 522. https://www.teatro
- allascala.org/it/calendario.html
+DESCRIPTION:Serata della Filarmonica a sostegno della Fondazione Italiana D
+ iabete. https://www.mentelocale.it/milano/145371-fondazione-italiana-diabe
+ te-concerto-filarmonica-scala-michele-gamba.htm
+URL:https://www.mentelocale.it/milano/145371-fondazione-italiana-diabete-co
+ ncerto-filarmonica-scala-michele-gamba.htm
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-il-conservatorio-al-museo-teatrale-alla-scala@acculturiamoci
+ .it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T180000
+DTEND;TZID=Europe/Rome:20261215T200000
+SUMMARY:Il Conservatorio al Museo Teatrale alla Scala
+LOCATION:Museo Teatrale alla Scala
+DESCRIPTION:Giovani musicisti del Conservatorio in concerto tra le sale del
+  museo. https://www.consmi.it/en/events/settimana/2026-12-14/
+URL:https://www.consmi.it/en/events/settimana/2026-12-14/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-letture-e-note-al-museo-verdi-e-l-opera-italiana@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T180000
+DTEND;TZID=Europe/Rome:20261215T200000
+SUMMARY:Letture e note al museo: Verdi e l'opera italiana
+LOCATION:Museo Teatrale alla Scala
+DESCRIPTION:Letture e musica nelle sale del Museo Teatrale\, dedicate a Ver
+ di. https://www.teatroallascala.org/it/calendario.html
 URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-03-trii-di-schumann-e-mendelssohn-a-casa-verdi@acculturiamoci.i
- t
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T163000
-DTEND;TZID=Europe/Rome:20261203T183000
-SUMMARY:Trii di Schumann e Mendelssohn a Casa Verdi
-LOCATION:Casa di Riposo per Musicisti – Casa Verdi (piazza Buonarroti 29)
-DESCRIPTION:Musica da camera romantica con i giovani del Conservatorio\, pe
- r la Società del Quartetto\, nella casa di riposo dei musicisti voluta da
-  Verdi. https://www.consmi.it/en/events/page/5/
-URL:https://www.consmi.it/en/events/page/5/
+UID:2026-12-16-i-concerti-del-conservatorio-al-planetario@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T173000
+DTEND;TZID=Europe/Rome:20261216T193000
+SUMMARY:I concerti del Conservatorio al Planetario
+LOCATION:Civico Planetario Ulrico Hoepli (Corso Venezia 57)
+DESCRIPTION:Musica dal vivo sotto la cupola del Planetario. https://www.con
+ smi.it/en/events/settimana/2026-12-14/
+URL:https://www.consmi.it/en/events/settimana/2026-12-14/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-04-l-opera-all-opera-l-otello-di-verdi-raccontato-d@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T180000
-DTEND;TZID=Europe/Rome:20261204T200000
-SUMMARY:L'opera all'opera: l'Otello di Verdi raccontato da Enrico Reggiani
-LOCATION:Casa della Cultura (via Borgogna 3)
-DESCRIPTION:Lezione sull'Otello del 1887 a pochi giorni dalla Prima della S
- cala. Anche in streaming. https://www.casadellacultura.it/
-URL:https://www.casadellacultura.it/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-otello-anteprima-under-30@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T180000
-DTEND;TZID=Europe/Rome:20261204T200000
-SUMMARY:Otello: anteprima Under 30
+UID:2026-12-16-otello-di-giuseppe-verdi@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T200000
+DTEND;TZID=Europe/Rome:20261216T220000
+SUMMARY:Otello di Giuseppe Verdi
 LOCATION:Teatro alla Scala
-DESCRIPTION:Stesso cast della Prima (dir. Myung-Whun Chung\, regia Damiano 
- Michieletto)\, 20 € per chi ha meno di 30 anni. https://www.teatroallasc
- ala.org
-URL:https://www.teatroallascala.org
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-tjeknavorian-e-alexandra-dovgan-rachmaninov-cajk@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T200000
-DTEND;TZID=Europe/Rome:20261204T220000
-SUMMARY:Tjeknavorian e Alexandra Dovgan: Rachmaninov\, Čajkovskij\, Vacchi
-LOCATION:Auditorium di Milano (largo Mahler)
-DESCRIPTION:Orchestra Sinfonica di Milano: Voci di notte di Fabio Vacchi\, 
- la Rapsodia su un tema di Paganini con la giovane Dovgan\, Romeo e Giuliet
- ta e la Suite dallo Schiaccianoci. Alle 18:30 incontro con Vacchi in foyer
- . https://www.sinfonicadimilano.org/it/eventi/2026-27/vacchi-rachmaninov-c
- ajkovskij
-URL:https://www.sinfonicadimilano.org/it/eventi/2026-27/vacchi-rachmaninov-
- cajkovskij
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-freddy-kempf-pianoforte@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T204500
-DTEND;TZID=Europe/Rome:20261204T224500
-SUMMARY:Freddy Kempf\, pianoforte
-LOCATION:Conservatorio\, Sala Puccini
-DESCRIPTION:Recital per Serate Musicali\, recupero del concerto rinviato a 
- marzo. https://www.seratemusicali.it
-URL:https://www.seratemusicali.it
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-concerto-spirituale-d-avvento-in-san-satiro@acculturiamoci.i
- t
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T163000
-DTEND;TZID=Europe/Rome:20261205T183000
-SUMMARY:Concerto spirituale d'Avvento in San Satiro
-LOCATION:Basilica di Santa Maria presso San Satiro (via Torino 17/19)
-DESCRIPTION:Ogni sabato d'Avvento alle 16.30 un breve concerto nella chiesa
-  del Bramante con la finta prospettiva dell'abside\, prima della messa del
- le 18. Ingresso libero. Programma del giorno su chiesadimilano.it. https:/
- /www.centroculturaledellebasiliche.it/parola-e-musica-in-avvento-6/
-URL:https://www.centroculturaledellebasiliche.it/parola-e-musica-in-avvento
- -6/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-tjeknavorian-e-alexandra-dovgan-rachmaninov-cajk@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T160000
-DTEND;TZID=Europe/Rome:20261206T180000
-SUMMARY:Tjeknavorian e Alexandra Dovgan: Rachmaninov\, Čajkovskij\, Vacchi
-LOCATION:Auditorium di Milano (largo Mahler)
-DESCRIPTION:Replica domenicale: Rapsodia su un tema di Paganini\, Romeo e G
- iulietta e la Suite dallo Schiaccianoci con l'Orchestra Sinfonica di Milan
- o. https://www.sinfonicadimilano.org/it/eventi/2026-27/vacchi-rachmaninov-
- cajkovskij
-URL:https://www.sinfonicadimilano.org/it/eventi/2026-27/vacchi-rachmaninov-
- cajkovskij
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-07-prima-diffusa-otello-in-diretta-con-la-guida-all@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261207T170000
-DTEND;TZID=Europe/Rome:20261207T190000
-SUMMARY:Prima Diffusa: Otello in diretta con la guida all'ascolto di Carlo 
- Boccadoro
-LOCATION:Fondazione Feltrinelli (viale Pasubio 5)
-DESCRIPTION:La Prima della Scala senza smoking né biglietto: la si guarda 
- insieme\, con qualcuno che ti spiega cosa stai ascoltando. Proiezione dell
- a Prima della Scala (regia di Damiano Michieletto) introdotta dal composit
- ore Carlo Boccadoro. Ingresso libero\, prenotazione consigliata. https://f
- ondazionefeltrinelli.it/partecipa/prima-diffusa-2026-in-fondazione-feltrin
- elli/
-URL:https://fondazionefeltrinelli.it/partecipa/prima-diffusa-2026-in-fondaz
- ione-feltrinelli/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-07-otello-la-prima-della-scala@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261207T180000
-DTEND;TZID=Europe/Rome:20261207T200000
-SUMMARY:Otello: la Prima della Scala
-LOCATION:Teatro alla Scala
-DESCRIPTION:Sant'Ambrogio\, l'apertura di stagione. Anche in diretta in tan
- ti luoghi della città. https://www.teatroallascala.org
-URL:https://www.teatroallascala.org
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-07-duo-dragonfly-naomi-berrill-e-danusha-waskiewicz@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261207T200000
-DTEND;TZID=Europe/Rome:20261207T220000
-SUMMARY:Duo Dragonfly: Naomi Berrill e Danusha Waskiewicz (La Musica dei Ci
- eli)
-LOCATION:Tempio Valdese (via Francesco Sforza 12a)
-DESCRIPTION:Violoncello e viola\, tra repertorio colto e canzone\, nel temp
- io valdese. Ingresso gratuito fino a esaurimento posti. https://lamusicade
- icieli.it/evento/duo-dragon-fly-concerto/
-URL:https://lamusicadeicieli.it/evento/duo-dragon-fly-concerto/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-otello-di-verdi@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T200000
-DTEND;TZID=Europe/Rome:20261210T220000
-SUMMARY:Otello di Verdi
-LOCATION:Teatro alla Scala
-DESCRIPTION:Seconda recita dell'opera che ha inaugurato la stagione il 7 di
- cembre. https://www.teatroallascala.org/it/calendario.html
-URL:https://www.teatroallascala.org/it/calendario.html
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-lidia-bramani-don-giovanni-mozart-massone-e-illu@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T183000
-DTEND;TZID=Europe/Rome:20261211T203000
-SUMMARY:Lidia Bramani: Don Giovanni\, Mozart massone e illuminista
-LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
-DESCRIPTION:Il capolavoro di Mozart riletto dentro le idee del suo tempo\, 
- con Paolo Besana e Vittorio Lingiardi. Biglietto cortesia 5 €. https://t
- eatrofrancoparenti.it/spettacolo/incontro-con-lidia-bramani-fp/
-URL:https://teatrofrancoparenti.it/spettacolo/incontro-con-lidia-bramani-fp
- /
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-concerto-spirituale-d-avvento-in-san-satiro@acculturiamoci.i
- t
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T163000
-DTEND;TZID=Europe/Rome:20261212T183000
-SUMMARY:Concerto spirituale d'Avvento in San Satiro
-LOCATION:Basilica di Santa Maria presso San Satiro (via Torino 17/19)
-DESCRIPTION:Ogni sabato d'Avvento alle 16.30 un breve concerto nella chiesa
-  del Bramante\, prima della messa delle 18. Ingresso libero. Programma del
-  giorno su chiesadimilano.it. https://www.centroculturaledellebasiliche.it
- /parola-e-musica-in-avvento-6/
-URL:https://www.centroculturaledellebasiliche.it/parola-e-musica-in-avvento
- -6/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-professori-dell-orchestra-della-scala-mendelssoh@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T110000
-DTEND;TZID=Europe/Rome:20261213T130000
-SUMMARY:Professori dell'Orchestra della Scala: Mendelssohn e Bruch
-LOCATION:Teatro alla Scala
-DESCRIPTION:Concerto da camera della domenica mattina con le prime parti de
- ll'orchestra scaligera. https://www.teatroallascala.org/it/calendario.html
-URL:https://www.teatroallascala.org/it/calendario.html
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-otello-di-verdi@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T200000
-DTEND;TZID=Europe/Rome:20261213T220000
-SUMMARY:Otello di Verdi
-LOCATION:Teatro alla Scala
-DESCRIPTION:Recita del turno A dell'Otello inaugurale. https://www.teatroal
- lascala.org/it/calendario.html
+DESCRIPTION:Il dramma della gelosia di Verdi\, nel cartellone della stagion
+ e d'opera. https://www.teatroallascala.org/it/calendario.html
 URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-nicola-piovani-note-a-margine@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T203000
 DTEND;TZID=Europe/Rome:20261216T223000
 SUMMARY:Nicola Piovani: Note a margine
@@ -520,9 +120,64 @@ URL:https://www.mentelocale.it/milano/136181-note-a-margine.htm
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-i-concerti-del-conservatorio-a-casa-verdi@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T163000
+DTEND;TZID=Europe/Rome:20261217T183000
+SUMMARY:I concerti del Conservatorio a Casa Verdi
+LOCATION:Casa di Riposo per Musicisti – Casa Verdi (piazza Buonarroti 29)
+DESCRIPTION:Concerto pomeridiano degli allievi per la Società del Quartett
+ o\, nella casa voluta da Verdi. https://www.consmi.it/en/events/settimana/
+ 2026-12-14/
+URL:https://www.consmi.it/en/events/settimana/2026-12-14/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
+LOCATION:Teatro Gerolamo (piazza Beccaria 7)
+DESCRIPTION:L'ensemble d'archi dell'Orchestra Sinfonica di Milano in formaz
+ ione da camera\, nel teatrino di piazza Beccaria. https://www.mentelocale.
+ it/milano/139934-concerto-natale.htm
+URL:https://www.mentelocale.it/milano/139934-concerto-natale.htm
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T200000
+DTEND;TZID=Europe/Rome:20261218T220000
+SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
+LOCATION:Teatro Gerolamo (piazza Beccaria 7)
+DESCRIPTION:L'ensemble d'archi dell'Orchestra Sinfonica di Milano in formaz
+ ione da camera\, nel teatrino di piazza Beccaria. https://www.mentelocale.
+ it/milano/139934-concerto-natale.htm
+URL:https://www.mentelocale.it/milano/139934-concerto-natale.htm
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:L'oratorio natalizio di Händel diretto da Giulio Cilona. Orari
+  da verificare sul sito dell'orchestra. https://www.mentelocale.it/milano/
+ 134927-messiah-haendel-cilona.htm
+URL:https://www.mentelocale.it/milano/134927-messiah-haendel-cilona.htm
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-concerto-spirituale-d-avvento-in-san-satiro-ulti@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Concerto spirituale d'Avvento in San Satiro (ultimo della rassegna)
@@ -532,6 +187,153 @@ DESCRIPTION:Chiude la rassegna Parola e musica in Avvento. Ingresso libero
  ola-e-musica-in-avvento-6/
 URL:https://www.centroculturaledellebasiliche.it/parola-e-musica-in-avvento
  -6/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T200000
+DTEND;TZID=Europe/Rome:20261219T220000
+SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
+LOCATION:Teatro Gerolamo (piazza Beccaria 7)
+DESCRIPTION:L'ensemble d'archi dell'Orchestra Sinfonica di Milano in formaz
+ ione da camera\, nel teatrino di piazza Beccaria. https://www.mentelocale.
+ it/milano/139934-concerto-natale.htm
+URL:https://www.mentelocale.it/milano/139934-concerto-natale.htm
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-otello-di-giuseppe-verdi@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T200000
+DTEND;TZID=Europe/Rome:20261219T220000
+SUMMARY:Otello di Giuseppe Verdi
+LOCATION:Teatro alla Scala
+DESCRIPTION:Replica dell'Otello verdiano. https://www.teatroallascala.org/i
+ t/calendario.html
+URL:https://www.teatroallascala.org/it/calendario.html
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:L'oratorio natalizio di Händel diretto da Giulio Cilona. Orari
+  da verificare sul sito dell'orchestra. https://www.mentelocale.it/milano/
+ 134927-messiah-haendel-cilona.htm
+URL:https://www.mentelocale.it/milano/134927-messiah-haendel-cilona.htm
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-music-time-piano-time@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T110000
+DTEND;TZID=Europe/Rome:20261220T130000
+SUMMARY:Music Time: Piano Time
+LOCATION:Conservatorio di Milano - Sala Puccini (Via Conservatorio 12\, 201
+ 22)
+DESCRIPTION:Matinée pianistica della domenica in Sala Puccini. Ingresso li
+ bero con prenotazione. https://www.consmi.it/en/events/settimana/2026-12-1
+ 4/
+URL:https://www.consmi.it/en/events/settimana/2026-12-14/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
+LOCATION:Teatro Gerolamo (piazza Beccaria 7)
+DESCRIPTION:L'ensemble d'archi dell'Orchestra Sinfonica di Milano in formaz
+ ione da camera\, nel teatrino di piazza Beccaria. https://www.mentelocale.
+ it/milano/139934-concerto-natale.htm
+URL:https://www.mentelocale.it/milano/139934-concerto-natale.htm
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-concerto-di-natale-del-conservatorio@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T200000
+DTEND;TZID=Europe/Rome:20261220T220000
+SUMMARY:Concerto di Natale del Conservatorio
+LOCATION:Conservatorio di Milano\, Sala Verdi (via Conservatorio 12)
+DESCRIPTION:Il concerto natalizio del Conservatorio in Sala Verdi. https://
+ www.consmi.it/en/events/settimana/2026-12-14/
+URL:https://www.consmi.it/en/events/settimana/2026-12-14/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-concerto-di-natale-diretto-da-myung-whun-chung@acculturiamoc
+ i.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T200000
+DTEND;TZID=Europe/Rome:20261220T220000
+SUMMARY:Concerto di Natale diretto da Myung-Whun Chung
+LOCATION:Teatro alla Scala
+DESCRIPTION:Se vuoi un rito per entrare nelle feste\, questo è quello dell
+ a città. Il tradizionale concerto natalizio della Scala\, con Myung-Whun 
+ Chung sul podio. https://www.teatroallascala.org/it/calendario.html
+URL:https://www.teatroallascala.org/it/calendario.html
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
+LOCATION:Auditorium di Milano (largo Mahler)
+DESCRIPTION:L'oratorio natalizio di Händel diretto da Giulio Cilona. Orari
+  da verificare sul sito dell'orchestra. https://www.mentelocale.it/milano/
+ 134927-messiah-haendel-cilona.htm
+URL:https://www.mentelocale.it/milano/134927-messiah-haendel-cilona.htm
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-serate-musicali-concerto-di-natale-dell-ensemble@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261221T204500
+DTEND;TZID=Europe/Rome:20261221T224500
+SUMMARY:Serate Musicali: concerto di Natale dell'Ensemble Felice De Giardin
+ i
+LOCATION:Conservatorio di Milano\, Sala Verdi (via Conservatorio 12)
+DESCRIPTION:Orchestra da camera diretta da Roberto Salvalaio\, con il sopra
+ no Gabriela Istoc. https://www.mentelocale.it/milano/111973-concerto-di-na
+ tale.htm
+URL:https://www.mentelocale.it/milano/111973-concerto-di-natale.htm
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-otello-di-giuseppe-verdi@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261222T200000
+DTEND;TZID=Europe/Rome:20261222T220000
+SUMMARY:Otello di Giuseppe Verdi
+LOCATION:Teatro alla Scala
+DESCRIPTION:Ultima replica dell'Otello prima di Natale. https://www.teatroa
+ llascala.org/it/calendario.html
+URL:https://www.teatroallascala.org/it/calendario.html
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-i-concerti-del-conservatorio-al-planetario@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261223T173000
+DTEND;TZID=Europe/Rome:20261223T193000
+SUMMARY:I concerti del Conservatorio al Planetario
+LOCATION:Civico Planetario Ulrico Hoepli (Corso Venezia 57)
+DESCRIPTION:Ultimo concerto prima di Natale sotto la cupola del Planetario.
+  https://www.consmi.it/en/events/settimana/2026-12-21/
+URL:https://www.consmi.it/en/events/settimana/2026-12-21/
 CATEGORIES:Classica e chiese
 END:VEVENT
 END:VCALENDAR

@@ -25,127 +25,37 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-25-sartre-e-rossanda-una-ingombrante-intransigenza@acculturiamo
- ci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T163000
-DTEND;TZID=Europe/Rome:20261125T183000
-SUMMARY:Sartre e Rossanda: una ingombrante intransigenza
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4) · Padigli
- one 9a
-DESCRIPTION:Cosa vuol dire restare fedeli alle proprie idee? Sartre e Rossa
- nda\, con Luciana Castellina. Presentazione del libro con Luciana Castelli
- na\, Paola Cattani\, Filippo La Porta e la curatrice Sandra Tedoni. https:
- //www.mattatoioroma.it/evento/presentazione-del-libro-sartre-e-rossanda-un
- a-ingombrante-intransigenza
-URL:https://www.mattatoioroma.it/evento/presentazione-del-libro-sartre-e-ro
- ssanda-una-ingombrante-intransigenza
+UID:2026-12-15-antonio-spadaro-presenta-il-romanzo-di-gesu@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T183000
+DTEND;TZID=Europe/Rome:20261215T203000
+SUMMARY:Antonio Spadaro presenta Il romanzo di Gesù
+LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
+DESCRIPTION:Per chi\, a ridosso del Natale\, vuole tornare a chiedersi chi 
+ fosse davvero quell'uomo\, credente o no. Il gesuita e scrittore racconta 
+ la figura di Gesù come una storia da leggere da capo. https://www.palazzo
+ esposizioniroma.it/evento/presentazione-del-libro-il-romanzo-di-gesu-di-an
+ tonio-spadaro
+URL:https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-il
+ -romanzo-di-gesu-di-antonio-spadaro
 CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-25-vito-mancuso-filosofia-e-scienza-per-essere-uman@acculturiam
+UID:2026-12-17-occhio-per-occhio-la-vendetta-da-omero-a-tom-jer@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261125T190000
-DTEND;TZID=Europe/Rome:20261125T210000
-SUMMARY:Vito Mancuso: Filosofia e scienza per essere umani migliori
-LOCATION:Aula Odeion\, Museo dell'Arte Classica\, Sapienza (piazzale Aldo M
- oro 5)
-DESCRIPTION:Filosofia e scienza insieme\, tra i calchi delle statue antiche
- : come diventare persone migliori. Per la Giornata mondiale della filosofi
- a: Vito Mancuso con Manuela Di Paola (Nuova Acropoli). Ingresso libero. ht
- tps://www.nuovaacropoli.it/roma-vito-mancuso-in-filosofia-e-scienza-per-es
- sere-umani-migliori
-URL:https://www.nuovaacropoli.it/roma-vito-mancuso-in-filosofia-e-scienza-p
- er-essere-umani-migliori
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-marco-vannini-quale-uomo-quale-dio@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T190000
-DTEND;TZID=Europe/Rome:20261127T210000
-SUMMARY:Marco Vannini: Quale uomo\, quale Dio
-LOCATION:Libreria Rotondi (via Merulana 82)
-DESCRIPTION:Quale uomo\, quale Dio: le grandi domande con un filosofo della
-  mistica. Il filosofo della mistica presenta il suo libro\, per Libridine.
-  https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29
- -novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-festival-di-filosofia-al-femminile@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Festival di Filosofia al Femminile
-LOCATION:Casa del Municipio IV "Ipazia di Alessandria" (viale Rousseau 90)
-DESCRIPTION:Il pensiero delle donne\, nell'ultima giornata del festival. Ul
- tima giornata del festival della Società Filosofica Romana con Roma Tre e
-  Sapienza per la Giornata mondiale della filosofia: il pensiero delle donn
- e. https://www.turismoroma.it/fr/node/179745
-URL:https://www.turismoroma.it/fr/node/179745
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-si-puo-imparare-la-meraviglia-talk-con-gaia-terz@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T180000
-DTEND;TZID=Europe/Rome:20261128T200000
-SUMMARY:Si può imparare la meraviglia? Talk con Gaia Terzulli
-LOCATION:Libreria Eli (viale Somalia 50/a)
-DESCRIPTION:Hai smesso di stupirti? Un incontro su come ritrovare la meravi
- glia. Un incontro sul saper ancora stupirsi\, tra psicologia\, crescita e 
- sguardo sul mondo. https://libreriaeli.it/
-URL:https://libreriaeli.it/
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-il-desiderio-e-quel-che-resta@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T173000
-DTEND;TZID=Europe/Rome:20261129T193000
-SUMMARY:Il desiderio\, e quel che resta
-LOCATION:Libreria Eli (viale Somalia 50/a)
-DESCRIPTION:Cosa resta quando un desiderio si spegne? Parole e immagini per
-  pensarci. Terzo capitolo di Dissolvenze & Bagliori con Stefano Pierpaoli 
- ed Eva Sanna: parole e immagini sul desiderio. https://libreriaeli.it/
-URL:https://libreriaeli.it/
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-essere-e-tempo-la-vecchiaia-tra-arte-e-psicoanal@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T100000
-DTEND;TZID=Europe/Rome:20261213T120000
-SUMMARY:Essere e tempo: la vecchiaia\, tra arte e psicoanalisi
-LOCATION:MACRO (via Nizza 138)
-DESCRIPTION:Proiezione di Passeggiata in Paradiso di Stefania Galegati e di
- alogo con lo psicoanalista Domenico Chianese su memoria\, desiderio e temp
- o che passa. https://www.turismoroma.it/en/node/176693
-URL:https://www.turismoroma.it/en/node/176693
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-che-ne-sara-di-noi-i-trafficanti-della-sostenibi@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T110000
-DTEND;TZID=Europe/Rome:20261213T130000
-SUMMARY:Che ne sarà di noi? I trafficanti della sostenibilità\, con Franc
- esco Piccolo
-LOCATION:Teatro Valle
-DESCRIPTION:Per chi è stanco di sentirsi dire cosa è sostenibile e vuole 
- capire cosa conta davvero. Primo incontro della rassegna di Antonio Galdo:
-  che cosa resta della parola sostenibilità dopo tanti abusi. Letture di G
- iulia Trippetta. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-
- la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-ne-sara-di-noi/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-ne-sara-di-noi/
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T183000
+DTEND;TZID=Europe/Rome:20261217T203000
+SUMMARY:Occhio per occhio: la vendetta da Omero a Tom & Jerry
+LOCATION:Biblioteca Mameli (via del Pigneto 22)
+DESCRIPTION:Per chi si chiede perché il desiderio di vendetta ci attragga 
+ tanto\, nelle storie come nella vita. Lezione di Luca Ricci sulla vendetta
+  nelle storie\, seguita dalla festa di Officina Pigneto. https://culture.r
+ oma.it/appuntamento/occhio-per-occhio-la-vendetta-da-omero-a-tomjerry-e-fe
+ sta-di-officina-pigneto/
+URL:https://culture.roma.it/appuntamento/occhio-per-occhio-la-vendetta-da-o
+ mero-a-tomjerry-e-festa-di-officina-pigneto/
 CATEGORIES:Filosofia
 END:VEVENT
 END:VCALENDAR

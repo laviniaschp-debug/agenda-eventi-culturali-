@@ -25,102 +25,30 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-26-lo-zar-di-e-con-stefano-massini@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261126T190000
-DTEND;TZID=Europe/Rome:20261126T210000
-SUMMARY:Lo Zar\, di e con Stefano Massini
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Stefano Massini racconta da solo in scena l'ascesa al potere di
-  un anonimo funzionario del KGB\, tra materiali storici e interviste. http
- s://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-spettaco
- li-da-non-perdere/
-URL:https://www.firenzemadeintuscany.com/it/articolo/teatro-della-pergola-s
- pettacoli-da-non-perdere/
+UID:2026-12-15-piero-pelu-profumo-d-inferno-i-diari-di-kurt-cob@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T203000
+DTEND;TZID=Europe/Rome:20261215T223000
+SUMMARY:Piero Pelù: Profumo d'inferno\, i diari di Kurt Cobain
+LOCATION:Teatro della Pergola (via della Pergola 18)
+DESCRIPTION:Per chi ha avuto vent'anni con i Nirvana e si chiede ancora che
+  cosa resti di quella rabbia. Debutto teatrale di Pelù: i diari di Cobain
+  detti in prima persona\, tra musica e parola. https://www.mentelocale.it/
+ firenze/137766-profumo-inferno.htm
+URL:https://www.mentelocale.it/firenze/137766-profumo-inferno.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-27-limes-la-tempesta-americana-e-la-fine-dei-tabu@acculturiamoc
- i.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T180000
-DTEND;TZID=Europe/Rome:20261127T200000
-SUMMARY:Limes: la tempesta americana e la fine dei tabù
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Giuseppe De Ruvo e Agnese Rossi\, modera Fabrizio Maronta. Gior
- ni di Storia Festival\, con la rivista Limes. Ingresso gratuito\, prenotaz
- ione su bibliosesto.it. https://www.tempoliberotoscana.it/event/giorni-di-
- storia-festival-di-incontri-conferenze-spettacoli-e-letture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-da-notre-dame-a-santa-croce-vincent-dubois-all-o@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T210000
-DTEND;TZID=Europe/Rome:20261127T230000
-SUMMARY:Da Notre-Dame a Santa Croce: Vincent Dubois all'organo
-LOCATION:Basilica di Santa Croce (piazza Santa Croce 16)
-DESCRIPTION:L'organista di Notre-Dame\, nella più grande basilica francesc
- ana d'Europa. L'organista titolare di Notre-Dame di Parigi suona nella bas
- ilica francescana per gli 800 anni dalla morte di San Francesco. Toscana O
- rgan Festival. https://www.ansa.it/toscana/notizie/2026/11/23/da-notre-dam
- e-a-santa-croce-concerto-maestro-dubois-per-san-francesco_9e0970e3-1c34-46
- 6d-a99f-545e4344311c.html
-URL:https://www.ansa.it/toscana/notizie/2026/11/23/da-notre-dame-a-santa-cr
- oce-concerto-maestro-dubois-per-san-francesco_9e0970e3-1c34-466d-a99f-545e
- 4344311c.html
+UID:2026-12-19-daniele-gatti-dirige-elias-di-mendelssohn@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T180000
+DTEND;TZID=Europe/Rome:20261219T200000
+SUMMARY:Daniele Gatti dirige Elias di Mendelssohn
+LOCATION:Teatro del Maggio\, Auditorium (piazzale Vittorio Gui 1)
+DESCRIPTION:Il grande oratorio di Mendelssohn sul profeta Elia\, diretto da
+  Daniele Gatti. https://www.maggiofiorentino.com/calendario/
+URL:https://www.maggiofiorentino.com/calendario/
 CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-limes-l-italia-nell-arco-delle-crisi-con-alessan@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T180000
-DTEND;TZID=Europe/Rome:20261128T200000
-SUMMARY:Limes: l'Italia nell'arco delle crisi\, con Alessandro Aresu
-LOCATION:Biblioteca Ragionieri\, Sala Meucci (piazza della Biblioteca 4\, S
- esto Fiorentino)
-DESCRIPTION:Fabrizio Maronta e Alessandro Aresu. Giorni di Storia Festival\
- , con la rivista Limes. Ingresso gratuito\, prenotazione su bibliosesto.it
- . https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-inc
- ontri-conferenze-spettacoli-e-letture/
-URL:https://www.tempoliberotoscana.it/event/giorni-di-storia-festival-di-in
- contri-conferenze-spettacoli-e-letture/
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-l-analfabeta-federica-fracassi-e-agota-kristof@acculturiamoc
- i.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T203000
-DTEND;TZID=Europe/Rome:20261128T223000
-SUMMARY:L'analfabeta: Federica Fracassi è Agota Kristof
-LOCATION:Nuovo Rifredi Scena Aperta (via Vittorio Emanuele II 303)
-DESCRIPTION:Fanny & Alexander portano in scena il racconto autobiografico d
- i Kristof: la fuga\, l'esilio\, una lingua da imparare da capo. https://ww
- w.mentelocale.it/firenze/130759-nuovo-rifredi-10-spettacoli-turno-a-2026-2
- 027.htm
-URL:https://www.mentelocale.it/firenze/130759-nuovo-rifredi-10-spettacoli-t
- urno-a-2026-2027.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-le-ultime-lune-con-alessandro-haber@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261208T203000
-DTEND;TZID=Europe/Rome:20261208T223000
-SUMMARY:Le ultime lune\, con Alessandro Haber
-LOCATION:Teatro della Pergola (via della Pergola 12/32)
-DESCRIPTION:Per chi ha un genitore che invecchia\, o si chiede come sarà l
- a propria ultima stagione. Alessandro Haber è un vecchio professore che a
- spetta il figlio per essere portato in casa di riposo e intanto parla con 
- la moglie scomparsa. Testo di Furio Bordon\, regia di Paolo Valerio. https
- ://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-URL:https://www.teatrodellatoscana.it/it/evento/spettacolo/le-ultime-lune
-CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR

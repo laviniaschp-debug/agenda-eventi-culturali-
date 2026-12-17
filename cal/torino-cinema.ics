@@ -24,17 +24,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-03-terra-e-liberta-di-ken-loach@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T173000
-DTEND;TZID=Europe/Rome:20261203T193000
-SUMMARY:Terra e libertà di Ken Loach
-LOCATION:Polo del '900 (via del Carmine 14)
-DESCRIPTION:Proiezione del film sulla guerra civile spagnola nello Spazio I
- ncontri di Palazzo San Daniele. https://polodel900.it/eventi/terra-e-liber
- ta/
-URL:https://polodel900.it/eventi/terra-e-liberta/
-CATEGORIES:Cinema
-END:VEVENT
 END:VCALENDAR

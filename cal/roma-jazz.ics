@@ -25,128 +25,67 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-25-eugenio-in-via-di-gioia@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Eugenio in Via Di Gioia
-LOCATION:Atlantico (viale dell'Oceano Atlantico 271)
-DESCRIPTION:Concerto della band torinese. https://www.romapop.it/cosa-fare-
- a-roma-questa-settimana-gli-eventi-dal-23-al-29-novembre-2026/
-URL:https://www.romapop.it/cosa-fare-a-roma-questa-settimana-gli-eventi-dal
- -23-al-29-novembre-2026/
+UID:2026-12-18-christmas-in-jazz-lino-patruno-jazz-show@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T193000
+DTEND;TZID=Europe/Rome:20261218T213000
+SUMMARY:Christmas in Jazz: Lino Patruno Jazz Show
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Il banjo di Lino Patruno e il jazz tradizionale per le feste. h
+ ttps://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-27-sotto-le-stelle-del-jazz-the-scoop-jazz-band@acculturiamoci.
- it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T190000
-DTEND;TZID=Europe/Rome:20261127T210000
-SUMMARY:Sotto le stelle del jazz: The Scoop Jazz Band
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:La musica incontra l'arte: concerto jazz al museo. https://www.
- maxxi.art/events/the-scoop-jazz-band/
-URL:https://www.maxxi.art/events/the-scoop-jazz-band/
+UID:2026-12-19-christmas-in-jazz-michael-supnick-dixieland@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T193000
+DTEND;TZID=Europe/Rome:20261219T213000
+SUMMARY:Christmas in Jazz: Michael Supnick Dixieland
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Dixieland di New Orleans con il trombonista Michael Supnick. ht
+ tps://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-27-ditonellapiaga@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Ditonellapiaga
-LOCATION:Atlantico (viale dell'Oceano Atlantico 271)
-DESCRIPTION:Concerto della cantautrice romana. https://www.romapop.it/cosa-
- fare-a-roma-questa-settimana-gli-eventi-dal-23-al-29-novembre-2026/
-URL:https://www.romapop.it/cosa-fare-a-roma-questa-settimana-gli-eventi-dal
- -23-al-29-novembre-2026/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-buenos-aires-tango-musica-y-danza-en-concierto@acculturiamoc
- i.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T200000
-DTEND;TZID=Europe/Rome:20261128T220000
-SUMMARY:Buenos Aires Tango: música y danza en concierto
-LOCATION:Auditorium Parco della Musica · Sala Sinopoli
-DESCRIPTION:Musica e ballo del tango argentino dal vivo. https://www.audito
- rium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-anohni-wilderness@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T200000
-DTEND;TZID=Europe/Rome:20261129T220000
-SUMMARY:ANOHNI: Wilderness
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Una delle voci più emozionanti della musica di oggi\, in una s
- ala da brividi. La cantautrice dal vivo con il suo nuovo progetto. https:/
- /www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-dente-e-guido-catalano@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261130T200000
-DTEND;TZID=Europe/Rome:20261130T220000
-SUMMARY:Dente e Guido Catalano
-LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna (viale de Co
- ubertin 30)
-DESCRIPTION:Il cantautore e il poeta torinese insieme sul palco tra canzoni
-  e versi d'amore ironici. https://www.auditorium.com/it/event/dente-guido-
- catalano/
-URL:https://www.auditorium.com/it/event/dente-guido-catalano/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-miles-davis-100-l-arte-del-cambiamento@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261201T203000
-DTEND;TZID=Europe/Rome:20261201T223000
-SUMMARY:Miles Davis 100: l'arte del cambiamento
-LOCATION:Aula Magna della Sapienza (piazzale Aldo Moro 5)
-DESCRIPTION:Concerto straordinario della IUC per il centenario di Miles Dav
- is\, l'uomo che ha cambiato il jazz almeno tre volte. Dalle 16 mostra foto
- grafica dedicata. https://turismoroma.it/it/eventi/miles-davis-100-larte-d
- el-cambiamento
-URL:https://turismoroma.it/it/eventi/miles-davis-100-larte-del-cambiamento
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-joss-stone-merry-christmas-love@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T203000
-DTEND;TZID=Europe/Rome:20261205T223000
-SUMMARY:Joss Stone: Merry Christmas\, Love
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coub
- ertin 30)
-DESCRIPTION:La voce soul britannica con orchestra sinfonica dal vivo in un 
- programma natalizio. https://www.auditorium.com/it/event/joss-stone-merry-
- christmas-love-with-live-symphony-orchestra/
-URL:https://www.auditorium.com/it/event/joss-stone-merry-christmas-love-wit
- h-live-symphony-orchestra/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-patti-smith-words-and-music-where-francis-walked@acculturiam
+UID:2026-12-20-christmas-in-jazz-buddy-s-place-big-band-feat-pa@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261206T200000
-DTEND;TZID=Europe/Rome:20261206T220000
-SUMMARY:Patti Smith: Words and Music Where Francis Walked
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coub
- ertin 30)
-DESCRIPTION:Per chi cerca ancora qualcosa di sacro nelle parole di una rock
- er. Parole e musica di Patti Smith sulle tracce di san Francesco: reading 
- e canzoni. https://www.auditorium.com/it/event/patti-smith-words-and-music
- -where-francis-walked/
-URL:https://www.auditorium.com/it/event/patti-smith-words-and-music-where-f
- rancis-walked/
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T180000
+DTEND;TZID=Europe/Rome:20261220T200000
+SUMMARY:Christmas in Jazz: Buddy's Place Big Band feat. Patrizia Conte
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Big band e voce per lo swing natalizio (anche alle 20). https:/
+ /www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-christmas-in-jazz-silvia-manco-xmas-special-quar@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261225T180000
+DTEND;TZID=Europe/Rome:20261225T200000
+SUMMARY:Christmas in Jazz: Silvia Manco Xmas Special Quartet
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Il pomeriggio di Natale in jazz\, con pianoforte e voce di Silv
+ ia Manco. https://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-christmas-in-jazz-vera-dragone-e-i-five-freshmen@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T180000
+DTEND;TZID=Europe/Rome:20261226T200000
+SUMMARY:Christmas in Jazz: Vera Dragone e i Five Freshmen
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Echi degli anni Venti e Trenta con Vera Dragone e Massimo Piron
+ e. https://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
 CATEGORIES:Jazz e live
 END:VEVENT
 END:VCALENDAR

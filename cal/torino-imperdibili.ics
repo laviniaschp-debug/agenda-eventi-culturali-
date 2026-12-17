@@ -25,175 +25,36 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-ersilia-vaudo-una-storia-cosmica-di-luce-e-oscur@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T183000
-DTEND;TZID=Europe/Rome:20261127T203000
-SUMMARY:Ersilia Vaudo: una storia cosmica di luce e oscurità
-LOCATION:Museo Regionale di Scienze Naturali (via Accademia Albertina 15)
-DESCRIPTION:L'universo raccontato da chi ha passato la vita all'Agenzia Spa
- ziale Europea. Lectio dell'astrofisica Ersilia Vaudo\, a cura del Circolo 
- dei lettori. https://torino.circololettori.it/
-URL:https://torino.circololettori.it/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-eshkol-nevo-presenta-gramma@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261130T183000
-DTEND;TZID=Europe/Rome:20261130T203000
-SUMMARY:Eshkol Nevo presenta Gramma
-LOCATION:il Circolo dei lettori (via Bogino 9)
-DESCRIPTION:Lo scrittore israeliano presenta il nuovo romanzo pubblicato da
-  Feltrinelli. https://torino.circololettori.it/vita-e-scrittura/
-URL:https://torino.circololettori.it/vita-e-scrittura/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-donatella-di-pietrantonio-lasciarsi-tardi@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261201T210000
-DTEND;TZID=Europe/Rome:20261201T230000
-SUMMARY:Donatella Di Pietrantonio: Lasciarsi tardi
-LOCATION:il Circolo dei lettori (via Bogino 9)
-DESCRIPTION:Una storia su cosa resta di noi quando un amore lungo finisce. 
- La scrittrice presenta il nuovo romanzo Einaudi: dopo trent'anni insieme\,
-  una donna viene lasciata e torna a fare i conti con l'abbandono materno. 
- https://torino.circololettori.it/lasciarsi-tardi/
-URL:https://torino.circololettori.it/lasciarsi-tardi/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-danish-string-quartet-beethoven-op-131-e-sostako@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T203000
-DTEND;TZID=Europe/Rome:20261202T223000
-SUMMARY:Danish String Quartet: Beethoven op. 131 e Šostakovič
-LOCATION:Conservatorio Giuseppe Verdi (piazza Bodoni)
-DESCRIPTION:Per l'Unione Musicale il quartetto danese suona Carrot Revoluti
- on di Gabriella Smith\, il Quartetto n. 6 di Šostakovič e l'op. 131 di B
- eethoven. Biglietti 10-25 euro. https://unionemusicale.it/concerto/quartet
- to-danish/
-URL:https://unionemusicale.it/concerto/quartetto-danish/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-festival-del-classico-luciano-canfora-nel-labora@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T170000
-DTEND;TZID=Europe/Rome:20261209T190000
-SUMMARY:Festival del Classico: Luciano Canfora\, Nel laboratorio di Aristot
- ele
-LOCATION:il Circolo dei lettori (via Bogino 9)
-DESCRIPTION:Aristotele raccolse le costituzioni di 158 città per capire co
- me si vive insieme: la stessa domanda che ci facciamo oggi. Anteprima dell
- a nona edizione (Politeia/Convivenze) con Luciano Canfora e Ugo Cardinale:
-  la raccolta delle Politeiai. https://www.festivaldelclassico.it/
-URL:https://www.festivaldelclassico.it/
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-festival-del-classico-alberto-angela-apre-polite@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T210000
-DTEND;TZID=Europe/Rome:20261209T230000
-SUMMARY:Festival del Classico: Alberto Angela apre Politeia/Convivenze
-LOCATION:Conservatorio Giuseppe Verdi (piazza Bodoni)
-DESCRIPTION:Duemila anni dopo Cesare\, la domanda è la stessa: come si viv
- e insieme? Apertura del Festival del Classico: Alberto Angela parla di Giu
- lio Cesare e del rapporto tra potere personale e vita collettiva. Orari e 
- prenotazioni sul sito del festival. https://www.sbircialanotizia.it/artico
- li/2026/11/18/festival-classico-lxum4/
-URL:https://www.sbircialanotizia.it/articoli/2026/11/18/festival-classico-l
- xum4/
+UID:2026-12-14-john-foot-le-brigate-rosse-una-storia-1970-1988@acculturiamo
+ ci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261214T180000
+DTEND;TZID=Europe/Rome:20261214T200000
+SUMMARY:John Foot: Le Brigate Rosse. Una storia (1970-1988)
+LOCATION:Polo del '900 (via del Carmine 14)
+DESCRIPTION:Lo storico britannico presenta la sua storia delle BR. https://
+ polodel900.it/eventi/incontro-con-john-foot/
+URL:https://polodel900.it/eventi/incontro-con-john-foot/
 CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-10-osn-rai-michele-mariotti-dirige-schubert-e-strau@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T203000
-DTEND;TZID=Europe/Rome:20261210T223000
-SUMMARY:OSN Rai: Michele Mariotti dirige Schubert e Strauss
-LOCATION:Auditorium Rai Arturo Toscanini (via Rossini 15)
-DESCRIPTION:Primo concerto di Mariotti da direttore principale: la Nona "La
-  Grande" di Schubert e i Quattro ultimi Lieder di Strauss con il soprano M
- iah Persson. https://www.tpnews.it/2026/07/stagione-2026-2027-orchestra-ra
- i-torino-programma-e-biglietti/
-URL:https://www.tpnews.it/2026/07/stagione-2026-2027-orchestra-rai-torino-p
- rogramma-e-biglietti/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-philippe-jaroussky-ed-ensemble-matheus-corelli-v@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T203000
-DTEND;TZID=Europe/Rome:20261210T223000
-SUMMARY:Philippe Jaroussky ed Ensemble Matheus: Corelli\, Vivaldi\, Händel
+UID:2026-12-18-stefano-bollani-piano-solo@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T210000
+DTEND;TZID=Europe/Rome:20261218T230000
+SUMMARY:Stefano Bollani: Piano solo
 LOCATION:Auditorium Giovanni Agnelli del Lingotto (via Nizza 280)
-DESCRIPTION:Serata barocca per Lingotto Musica con il controtenore francese
-  e l'ensemble di Jean-Christophe Spinosi. https://lingottomusica.it/evento
- /ensemble-matheus/
-URL:https://lingottomusica.it/evento/ensemble-matheus/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-festival-del-classico-ivano-dionigi-e-luca-merca@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T180000
-DTEND;TZID=Europe/Rome:20261212T200000
-SUMMARY:Festival del Classico: Ivano Dionigi e Luca Mercalli\, Il nostro po
- sto nel mondo
-LOCATION:il Circolo dei lettori (via Bogino 9)
-DESCRIPTION:Un latinista e un climatologo sulla stessa domanda: siamo la mi
- sura del mondo o soltanto ospiti? Il latinista e il climatologo sulla comu
- nità dei viventi. https://www.mentelocale.it/torino/148420-nostro-posto-m
- ondo-comunita-viventi.htm
-URL:https://www.mentelocale.it/torino/148420-nostro-posto-mondo-comunita-vi
- venti.htm
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-festival-del-classico-telmo-pievani-tra-cooperaz@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T210000
-DTEND;TZID=Europe/Rome:20261212T230000
-SUMMARY:Festival del Classico: Telmo Pievani\, tra cooperazione e conflitto
-LOCATION:Torino (sede sul sito del festival)
-DESCRIPTION:L'evoluzione della convivenza raccontata dal filosofo della bio
- logia. https://www.festivaldelclassico.it/
-URL:https://www.festivaldelclassico.it/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-festival-del-classico-cio-che-ci-tiene-insieme-c@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T150000
-DTEND;TZID=Europe/Rome:20261213T170000
-SUMMARY:Festival del Classico: Ciò che ci tiene insieme\, con Giovanna Bot
- teri e Michela Marzano
-LOCATION:il Circolo dei lettori (via Bogino 9)
-DESCRIPTION:Che cosa tiene insieme una comunità quando tutto spinge a divi
- derla: una giornalista e una filosofa provano a rispondere. Voci\, legami 
- e possibilità di convivenza\, a partire da Soffiando nel vento e Qualcosa
-  che brilla. https://www.mentelocale.it/torino/148414-cio-ci-tiene-insieme
- -voci-legami-possibilita-convivenza.htm
-URL:https://www.mentelocale.it/torino/148414-cio-ci-tiene-insieme-voci-lega
- mi-possibilita-convivenza.htm
-CATEGORIES:Incontri e talk
+DESCRIPTION:Bollani da solo al pianoforte\, per Paideia. Biglietti da 35 
+ €. https://www.mentelocale.it/torino/142216-piano-solo-il-concerto-di-st
+ efano-bollani-all-auditorium-giovanni-agnelli.htm
+URL:https://www.mentelocale.it/torino/142216-piano-solo-il-concerto-di-stef
+ ano-bollani-all-auditorium-giovanni-agnelli.htm
+CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-concerto-di-natale-fabio-luisi-dirige-la-nona-di@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Concerto di Natale: Fabio Luisi dirige la Nona di Beethoven

@@ -25,2386 +25,137 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-24-un-americano-a-teheran@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T170000
-DTEND;TZID=Europe/Rome:20261124T190000
-SUMMARY:Un americano a Teheran
+UID:2026-12-14-teatro-al-di-qua-e-al-di-la-dell-oceano@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261214T170000
+DTEND;TZID=Europe/Rome:20261214T190000
+SUMMARY:Teatro al di qua e al di là dell'Oceano
 LOCATION:Centro Studi Americani (via Michelangelo Caetani 32)
-DESCRIPTION:Presentazione del libro di Stefano Cacciaguerra Ranghieri con l
- 'ambasciatore Maurizio Serra e lo storico Gerardo Nicolosi. https://centro
- studiamericani.org/event/un-americano-a-tehran/
-URL:https://centrostudiamericani.org/event/un-americano-a-tehran/
+DESCRIPTION:Presentazione del volume a cura di Francesco Cotticelli sugli s
+ cambi teatrali tra Italia e Americhe. https://centrostudiamericani.org/eve
+ nt/presentazione-teatro-al-di-qua-e-al-di-la-delloceano-a-cura-di-francesc
+ o-cotticelli/
+URL:https://centrostudiamericani.org/event/presentazione-teatro-al-di-qua-e
+ -al-di-la-delloceano-a-cura-di-francesco-cotticelli/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-checks-and-balances-l-equilibrio-dei-poteri-nell@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T173000
+DTEND;TZID=Europe/Rome:20261215T193000
+SUMMARY:Checks and Balances: l'equilibrio dei poteri nella democrazia ameri
+ cana
+LOCATION:Centro Studi Americani (via Michelangelo Caetani 32)
+DESCRIPTION:Incontro sui contrappesi istituzionali negli Stati Uniti\, tema
+  caldo del presente. https://centrostudiamericani.org/event/checks-and-bal
+ ances-equilibrio-dei-poteri-nella-democrazia-americana/
+URL:https://centrostudiamericani.org/event/checks-and-balances-equilibrio-d
+ ei-poteri-nella-democrazia-americana/
 CATEGORIES:Geopolitica
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-24-presentazione-del-volume-francesca-tulli@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T183000
-DTEND;TZID=Europe/Rome:20261124T203000
-SUMMARY:Presentazione del volume "Francesca Tulli"
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Incontro sull'artista con Daniela Lancioni\, Giulia Del Papa\, 
- Francesca Pietracci\, Massimo Scaringella e Jonathan Turner. https://www.p
- alazzoesposizioniroma.it/
-URL:https://www.palazzoesposizioniroma.it/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-sudori-freddi-l-uomo-che-sapeva-troppo-1934@acculturiamoci.i
+UID:2026-12-15-antonio-spadaro-presenta-il-romanzo-di-gesu@acculturiamoci.i
  t
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261124T200000
-DTEND;TZID=Europe/Rome:20261124T220000
-SUMMARY:Sudori freddi: L'uomo che sapeva troppo (1934)
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T183000
+DTEND;TZID=Europe/Rome:20261215T203000
+SUMMARY:Antonio Spadaro presenta Il romanzo di Gesù
 LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Rassegna dedicata al thriller: il primo Hitchcock inglese. http
- s://www.palazzoesposizioniroma.it/evento/luomo-che-sapeva-troppo-1934
-URL:https://www.palazzoesposizioniroma.it/evento/luomo-che-sapeva-troppo-19
- 34
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-otello@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-ri-generare-con-creativita-forum-nazionale-sulla@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Ri-generare con creatività: Forum nazionale sulla rigenerazione ur
- bana
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Cinque giorni di incontri tra architetti\, artisti\, curatori e
-  amministratori su come la cultura trasforma le città. Ingresso gratuito.
-  https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-for
- um-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cult
- ura-arte-e-trasformazione-delle-citta/
-URL:https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-f
- orum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cu
- ltura-arte-e-trasformazione-delle-citta/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-voci-dal-silenzio@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Voci dal silenzio
-LOCATION:Teatro Valle
-DESCRIPTION:Serata al Teatro Valle\, casa della nuova drammaturgia. https:/
- /www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-sartre-e-rossanda-una-ingombrante-intransigenza@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T163000
-DTEND;TZID=Europe/Rome:20261125T183000
-SUMMARY:Sartre e Rossanda: una ingombrante intransigenza
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4) · Padigli
- one 9a
-DESCRIPTION:Cosa vuol dire restare fedeli alle proprie idee? Sartre e Rossa
- nda\, con Luciana Castellina. Presentazione del libro con Luciana Castelli
- na\, Paola Cattani\, Filippo La Porta e la curatrice Sandra Tedoni. https:
- //www.mattatoioroma.it/evento/presentazione-del-libro-sartre-e-rossanda-un
- a-ingombrante-intransigenza
-URL:https://www.mattatoioroma.it/evento/presentazione-del-libro-sartre-e-ro
- ssanda-una-ingombrante-intransigenza
+DESCRIPTION:Per chi\, a ridosso del Natale\, vuole tornare a chiedersi chi 
+ fosse davvero quell'uomo\, credente o no. Il gesuita e scrittore racconta 
+ la figura di Gesù come una storia da leggere da capo. https://www.palazzo
+ esposizioniroma.it/evento/presentazione-del-libro-il-romanzo-di-gesu-di-an
+ tonio-spadaro
+URL:https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-il
+ -romanzo-di-gesu-di-antonio-spadaro
 CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-25-il-campidoglio-si-illumina-con-il-1522@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T173000
-DTEND;TZID=Europe/Rome:20261125T193000
-SUMMARY:Il Campidoglio si illumina con il 1522
-LOCATION:Campidoglio\, piazza del Campidoglio
-DESCRIPTION:Passarci stasera e fotografarlo: un modo semplice per far girar
- e il numero. Per la Giornata contro la violenza sulle donne\, dalle 17:30 
- alle 23 la facciata del Campidoglio mostra il 1522\, il numero antiviolenz
- a gratuito e attivo 24 ore su 24. https://www.ilfaroonline.it/2026/11/23/2
- 5-novembre-a-roma-cosa-fare-e-dove-andare-tutti-gli-eventi-contro-la-viole
- nza-sulle-donne/659839
-URL:https://www.ilfaroonline.it/2026/11/23/25-novembre-a-roma-cosa-fare-e-d
- ove-andare-tutti-gli-eventi-contro-la-violenza-sulle-donne/659839
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-monica-cristina-storini-leggere-deledda@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T173000
-DTEND;TZID=Europe/Rome:20261125T193000
-SUMMARY:Monica Cristina Storini: Leggere Deledda
-LOCATION:Mondadori Bookstore (piazza Vittorio Emanuele 108)
-DESCRIPTION:Incontro sulla scrittrice premio Nobel\, per Libridine. https:/
- /www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembr
- e-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-andrea-scarpa-mettetevi-comodi-il-libro-intervis@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T180000
-DTEND;TZID=Europe/Rome:20261125T200000
-SUMMARY:Andrea Scarpa: Mettetevi comodi (il libro-intervista a Renzo Arbore
- )
-LOCATION:Feltrinelli Piazza Pio XI
-DESCRIPTION:Presentazione del libro-intervista a Renzo Arbore\, per Libridi
- ne. https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21
- -29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-mamma-mia-guida-senza-patente-per-un-amore-sfren@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T180000
-DTEND;TZID=Europe/Rome:20261125T200000
-SUMMARY:Mamma mia! Guida senza patente per un amore sfrenato
-LOCATION:Libreria Eli (viale Somalia 50/a)
-DESCRIPTION:La maternità senza manuali\, tra amore\, dubbi e ironia. Laura
-  Cervellione presenta il suo libro sulla maternità vissuta senza manuali\
- , tra amore\, dubbi e ironia. https://libreriaeli.it/
-URL:https://libreriaeli.it/
-CATEGORIES:Psiche e salute
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-nicola-lagioia-santa-barbara@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T180000
-DTEND;TZID=Europe/Rome:20261125T200000
-SUMMARY:Nicola Lagioia: Santa Barbara
-LOCATION:Mondadori Bookstore EUR (viale Europa 88)
-DESCRIPTION:Lagioia racconta il suo nuovo romanzo corale: una serata da let
- tori veri. Il nuovo romanzo corale di Nicola Lagioia\, presentato dall'aut
- ore. Per Libridine\, ingresso libero. https://www.romatoday.it/eventi/libr
- idine-festival-diffuso-librerie-21-29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-sibyl-von-der-schulenburg-lo-sguardo-di-napoleon@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T180000
-DTEND;TZID=Europe/Rome:20261125T200000
-SUMMARY:Sibyl von der Schulenburg: Lo sguardo di Napoleone
+UID:2026-12-15-hitchcock-a-palazzo-il-ladro@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261215T200000
+DTEND;TZID=Europe/Rome:20261215T220000
+SUMMARY:Hitchcock a Palazzo: Il ladro
 LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Presentazione del libro in dialogo con Elena Del Drago\, con la
-  restauratrice Simona Floris. https://www.palazzoesposizioniroma.it/evento
- /presentazione-del-libro-lo-sguardo-di-napoleone-di-sibyl-von-der-schulenb
- urg
-URL:https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-lo
- -sguardo-di-napoleone-di-sibyl-von-der-schulenburg
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-maurizio-massari-i-dieci-anni-che-hanno-sconvolt@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T183000
-DTEND;TZID=Europe/Rome:20261125T203000
-SUMMARY:Maurizio Massari: I dieci anni che hanno sconvolto il mondo
-LOCATION:Feltrinelli Largo di Torre Argentina
-DESCRIPTION:Presentazione del libro dell'ambasciatore\, in dialogo con Pier
-  Ferdinando Casini. https://www.lafeltrinelli.it/punto-vendita/roma/ms-rom
- a-argentina/555
-URL:https://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-argentina/555
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-saperi-in-fermento-aperitivo-di-biodiversita@acculturiamoci.
- it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T183000
-DTEND;TZID=Europe/Rome:20261125T203000
-SUMMARY:Saperi in fermento: aperitivo di biodiversità
-LOCATION:Museo di Anatomia Comparata\, Sapienza (via Borelli 50)
-DESCRIPTION:Serata-aperitivo su esseri umani e natura con il direttore del 
- museo Carlo Rondinini. Prenotazione a ridosso dell'evento. https://www.ogg
- iroma.it/eventi/spettacoli/saperi-in-fermento-aperitivi-di-biodiversita/95
- 080/
-URL:https://www.oggiroma.it/eventi/spettacoli/saperi-in-fermento-aperitivi-
- di-biodiversita/95080/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-vito-mancuso-filosofia-e-scienza-per-essere-uman@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T190000
-DTEND;TZID=Europe/Rome:20261125T210000
-SUMMARY:Vito Mancuso: Filosofia e scienza per essere umani migliori
-LOCATION:Aula Odeion\, Museo dell'Arte Classica\, Sapienza (piazzale Aldo M
- oro 5)
-DESCRIPTION:Filosofia e scienza insieme\, tra i calchi delle statue antiche
- : come diventare persone migliori. Per la Giornata mondiale della filosofi
- a: Vito Mancuso con Manuela Di Paola (Nuova Acropoli). Ingresso libero. ht
- tps://www.nuovaacropoli.it/roma-vito-mancuso-in-filosofia-e-scienza-per-es
- sere-umani-migliori
-URL:https://www.nuovaacropoli.it/roma-vito-mancuso-in-filosofia-e-scienza-p
- er-essere-umani-migliori
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-organum-multiplum-heinali-saienko-e-lindwall-a-s@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T193000
-DTEND;TZID=Europe/Rome:20261125T213000
-SUMMARY:Organum Multiplum: Heinali\, Saienko e Lindwall a Santa Cecilia
-LOCATION:Basilica di Santa Cecilia in Trastevere (piazza di Santa Cecilia 2
- 2)
-DESCRIPTION:Organo antico e musica contemporanea nella rassegna di Villa Lo
- ntana. Gratis con prenotazione. https://www.turismoroma.it/it/node/178678
-URL:https://www.turismoroma.it/it/node/178678
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-lezioni-di-ascolto-valvole-contro-transistor@acculturiamoci.
- it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T200000
-DTEND;TZID=Europe/Rome:20261125T220000
-SUMMARY:Lezioni di ascolto: valvole contro transistor
-LOCATION:Auditorium Parco della Musica · Studio 3
-DESCRIPTION:Come funziona l'audio che ascoltiamo: lezione divulgativa di Gi
- ancarlo Valletta e Giulio Salvioni. https://www.auditorium.com/it/rassegne
- /lezioni-di-ascolto-2026-2027/
-URL:https://www.auditorium.com/it/rassegne/lezioni-di-ascolto-2026-2027/
-CATEGORIES:Tech e digitale
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-sol-gabetta-e-bertrand-chamayou@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T200000
-DTEND;TZID=Europe/Rome:20261125T220000
-SUMMARY:Sol Gabetta e Bertrand Chamayou
-LOCATION:Auditorium Parco della Musica · Sala Sinopoli
-DESCRIPTION:Violoncello e pianoforte per la stagione da camera di Santa Cec
- ilia. https://www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-sudori-freddi-il-club-dei-39@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T200000
-DTEND;TZID=Europe/Rome:20261125T220000
-SUMMARY:Sudori freddi: Il club dei 39
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Hitchcock e la caccia all'uomo attraverso la Scozia\, nella ras
- segna sul thriller. https://www.palazzoesposizioniroma.it/evento/il-club-d
- ei-39
-URL:https://www.palazzoesposizioniroma.it/evento/il-club-dei-39
+DESCRIPTION:Proiezione nel ciclo dedicato ad Alfred Hitchcock. https://www.
+ palazzoesposizioniroma.it/evento/il-ladro
+URL:https://www.palazzoesposizioniroma.it/evento/il-ladro
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-25-stand-up-comedy-al-b-folk@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261125T213000
-DTEND;TZID=Europe/Rome:20261125T233000
-SUMMARY:Stand-up comedy al B-Folk
-LOCATION:B-Folk (via dei Faggi 129/A)
-DESCRIPTION:Ogni mercoledì il B-Folk apre il palco alla stand-up. 5 euro c
- on tessera. https://pleasestandup.it/serate/stand-up-comedy-roma-25-novemb
- re-2026/
-URL:https://pleasestandup.it/serate/stand-up-comedy-roma-25-novembre-2026/
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-eugenio-in-via-di-gioia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Eugenio in Via Di Gioia
-LOCATION:Atlantico (viale dell'Oceano Atlantico 271)
-DESCRIPTION:Concerto della band torinese. https://www.romapop.it/cosa-fare-
- a-roma-questa-settimana-gli-eventi-dal-23-al-29-novembre-2026/
-URL:https://www.romapop.it/cosa-fare-a-roma-questa-settimana-gli-eventi-dal
- -23-al-29-novembre-2026/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:I am the Wind
-LOCATION:Teatro India
-DESCRIPTION:Spettacolo della stagione del Teatro di Roma al Teatro India. h
- ttps://www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
+UID:2026-12-15-strappo-alla-regola@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Strappo alla regola
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:In scena al Quirino. Orario da verificare. https://www.teatroqu
+ irino.it/
+URL:https://www.teatroquirino.it/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-25-otello@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-ri-generare-con-creativita-forum-nazionale-sulla@acculturiam
+UID:2026-12-16-bright-lights-bookclub-due-o-tre-cose-che-so-di-@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Ri-generare con creatività: Forum nazionale sulla rigenerazione ur
- bana
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Cinque giorni di incontri tra architetti\, artisti\, curatori e
-  amministratori su come la cultura trasforma le città. Ingresso gratuito.
-  https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-for
- um-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cult
- ura-arte-e-trasformazione-delle-citta/
-URL:https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-f
- orum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cu
- ltura-arte-e-trasformazione-delle-citta/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-venerdi-13@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Venerdì 13
-LOCATION:Teatro Parioli Costanzo
-DESCRIPTION:Commedia in atto unico tra equivoci e colpi di scena\, regia di
-  Roberto Ciufoli. https://www.ilparioli.it/events/venerdi-13/
-URL:https://www.ilparioli.it/events/venerdi-13/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-stefano-mancuso-la-citta-vivente@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T173000
-DTEND;TZID=Europe/Rome:20261126T193000
-SUMMARY:Stefano Mancuso: La città vivente
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:Il botanico più amato d'Italia spiega cosa le piante possono i
- nsegnare alle città. Lectio magistralis: imparare dalla natura per ripens
- are il futuro delle città. https://www.maxxi.art/events/categories/eventi
- /
-URL:https://www.maxxi.art/events/categories/eventi/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-cesare-pavese-poesie-del-disamore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T180000
-DTEND;TZID=Europe/Rome:20261126T200000
-SUMMARY:Cesare Pavese: Poesie del disamore
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Pavese e il disamore: per chi sa cos'è un amore che finisce. I
- ncontro sul volume di poesie di Pavese con Nicola Argenti\, Gisella Blanco
-  e Dario Pontuale. https://www.palazzoesposizioniroma.it/evento/presentazi
- one-del-libro-poesie-del-disamore-di-cesare-pavese
-URL:https://www.palazzoesposizioniroma.it/evento/presentazione-del-libro-po
- esie-del-disamore-di-cesare-pavese
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-giovanna-cuce-la-storia-di-rita-atria@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T180000
-DTEND;TZID=Europe/Rome:20261126T200000
-SUMMARY:Giovanna Cucè: la storia di Rita Atria
-LOCATION:Pellicanolibri (via Gattico 1)
-DESCRIPTION:Incontro sulla giovane testimone di giustizia contro la mafia\,
-  per Libridine. https://www.romatoday.it/eventi/libridine-festival-diffuso
- -librerie-21-29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-luiz-valerio-p-trindade-social-media-odio-online@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T183000
-DTEND;TZID=Europe/Rome:20261126T203000
-SUMMARY:Luiz Valério P. Trindade: social media\, odio online ed eredità c
- oloniale
-LOCATION:Libreria Tra le Righe (viale Gorizia 29)
-DESCRIPTION:Incontro su discorsi d'odio in rete e passato coloniale\, per L
- ibridine. https://www.romatoday.it/eventi/libridine-festival-diffuso-libre
- rie-21-29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-daniel-harding-dirige-brahms-e-strauss@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T193000
-DTEND;TZID=Europe/Rome:20261126T213000
-SUMMARY:Daniel Harding dirige Brahms e Strauss
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Stagione sinfonica di Santa Cecilia: Don Juan\, gli Ultimi quat
- tro Lieder e Brahms. https://www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T200000
-DTEND;TZID=Europe/Rome:20261126T220000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Il romanzo del premio Nobel Han Kang portato in scena da Daria 
- Deflorian. Daria Deflorian adatta Non dico addio di Han Kang: due amiche e
-  la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e P
- iseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vi
- ta-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terrib
- ile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-sudori-freddi-la-signora-scompare@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261126T200000
-DTEND;TZID=Europe/Rome:20261126T220000
-SUMMARY:Sudori freddi: La signora scompare
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Una passeggera svanisce su un treno: il giallo di Hitchcock del
-  1938. https://www.palazzoesposizioniroma.it/evento/la-signora-scompare
-URL:https://www.palazzoesposizioniroma.it/evento/la-signora-scompare
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:I am the Wind
-LOCATION:Teatro India
-DESCRIPTION:Spettacolo della stagione del Teatro di Roma al Teatro India. h
- ttps://www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-otello@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-qui-non-c-e-nessuna-donna-il-film-su-ingeborg-ba@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Qui non c'è nessuna donna: il film su Ingeborg Bachmann
-LOCATION:Cinema delle Provincie (viale delle Provincie 41)
-DESCRIPTION:Documentario sulla grande poetessa austriaca\, che a Roma visse
-  a lungo e morì nel 1973. https://www.adelphi.it/agenda/list
-URL:https://www.adelphi.it/agenda/list
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-ri-generare-con-creativita-forum-nazionale-sulla@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Ri-generare con creatività: Forum nazionale sulla rigenerazione ur
- bana
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Cinque giorni di incontri tra architetti\, artisti\, curatori e
-  amministratori su come la cultura trasforma le città. Ingresso gratuito.
-  https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-for
- um-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cult
- ura-arte-e-trasformazione-delle-citta/
-URL:https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-f
- orum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cu
- ltura-arte-e-trasformazione-delle-citta/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-venerdi-13@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Venerdì 13
-LOCATION:Teatro Parioli Costanzo
-DESCRIPTION:Commedia in atto unico tra equivoci e colpi di scena\, regia di
-  Roberto Ciufoli. https://www.ilparioli.it/events/venerdi-13/
-URL:https://www.ilparioli.it/events/venerdi-13/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-monica-calcagni-il-mio-viaggio-al-fianco-delle-d@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T160000
-DTEND;TZID=Europe/Rome:20261127T180000
-SUMMARY:Monica Calcagni: Il mio viaggio al fianco delle donne
-LOCATION:Spazio Sette (via dei Barbieri 7)
-DESCRIPTION:Una ginecologa racconta il suo lavoro al fianco delle donne. Un
- a ginecologa racconta il suo lavoro con le donne\, per Libridine. https://
- www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-novembre
- -2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Psiche e salute
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-marinetti-l-uomo-che-invento-il-futuro-talk-film@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T180000
-DTEND;TZID=Europe/Rome:20261127T200000
-SUMMARY:Marinetti\, l'uomo che inventò il futuro (talk + film)
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:Talk e proiezione sulle intuizioni del Futurismo che parlano an
- cora al presente. https://www.maxxi.art/events/categories/eventi/
-URL:https://www.maxxi.art/events/categories/eventi/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-marco-vannini-quale-uomo-quale-dio@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T190000
-DTEND;TZID=Europe/Rome:20261127T210000
-SUMMARY:Marco Vannini: Quale uomo\, quale Dio
-LOCATION:Libreria Rotondi (via Merulana 82)
-DESCRIPTION:Quale uomo\, quale Dio: le grandi domande con un filosofo della
-  mistica. Il filosofo della mistica presenta il suo libro\, per Libridine.
-  https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29
- -novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-sotto-le-stelle-del-jazz-the-scoop-jazz-band@acculturiamoci.
- it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T190000
-DTEND;TZID=Europe/Rome:20261127T210000
-SUMMARY:Sotto le stelle del jazz: The Scoop Jazz Band
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:La musica incontra l'arte: concerto jazz al museo. https://www.
- maxxi.art/events/the-scoop-jazz-band/
-URL:https://www.maxxi.art/events/the-scoop-jazz-band/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T200000
-DTEND;TZID=Europe/Rome:20261127T220000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Amicizia e memoria di una strage: Han Kang a teatro\, con Daria
-  Deflorian. Daria Deflorian adatta Non dico addio di Han Kang: due amiche 
- e la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e 
- Piseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-v
- ita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terri
- bile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-daniel-harding-dirige-brahms-e-strauss@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T200000
-DTEND;TZID=Europe/Rome:20261127T220000
-SUMMARY:Daniel Harding dirige Brahms e Strauss
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Stagione sinfonica di Santa Cecilia: Don Juan\, gli Ultimi quat
- tro Lieder e Brahms. https://www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-sudori-freddi-rebecca-la-prima-moglie@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261127T200000
-DTEND;TZID=Europe/Rome:20261127T220000
-SUMMARY:Sudori freddi: Rebecca\, la prima moglie
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Il primo film americano di Hitchcock\, dal romanzo di Daphne du
-  Maurier. https://www.palazzoesposizioniroma.it/evento/rebecca-la-prima-mo
- glie
-URL:https://www.palazzoesposizioniroma.it/evento/rebecca-la-prima-moglie
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-ditonellapiaga@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Ditonellapiaga
-LOCATION:Atlantico (viale dell'Oceano Atlantico 271)
-DESCRIPTION:Concerto della cantautrice romana. https://www.romapop.it/cosa-
- fare-a-roma-questa-settimana-gli-eventi-dal-23-al-29-novembre-2026/
-URL:https://www.romapop.it/cosa-fare-a-roma-questa-settimana-gli-eventi-dal
- -23-al-29-novembre-2026/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-esperide-fantasie-barocche-sant-ivo-alla-sapienz@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Esperide · Fantasie barocche: Sant'Ivo alla Sapienza e Sant'Agnese
-  in Agone
-LOCATION:Sant'Ivo alla Sapienza (corso del Rinascimento 40)
-DESCRIPTION:Visita guidata ai capolavori di Borromini con l'associazione Es
- peride. Prenotazione: info@esperide.it. https://esperide.it/attivita/
-URL:https://esperide.it/attivita/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-festival-di-filosofia-al-femminile@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Festival di Filosofia al Femminile
-LOCATION:Casa del Municipio IV "Ipazia di Alessandria" (viale Rousseau 90)
-DESCRIPTION:Il pensiero delle donne\, nell'ultima giornata del festival. Ul
- tima giornata del festival della Società Filosofica Romana con Roma Tre e
-  Sapienza per la Giornata mondiale della filosofia: il pensiero delle donn
- e. https://www.turismoroma.it/fr/node/179745
-URL:https://www.turismoroma.it/fr/node/179745
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:I am the Wind
-LOCATION:Teatro India
-DESCRIPTION:Spettacolo della stagione del Teatro di Roma al Teatro India. h
- ttps://www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-masterclass-i-segreti-della-tosca@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Masterclass: i segreti della Tosca
-LOCATION:Campidoglio\, Sala della Promoteca
-DESCRIPTION:Una masterclass per scoprire l'opera di Puccini da dentro. http
- s://www.romatoday.it/eventi/
-URL:https://www.romatoday.it/eventi/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-otello@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-pinocchia-adolescente-di-legno@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Pinocchia\, adolescente di legno
-LOCATION:Teatro India
-DESCRIPTION:Una rilettura al femminile di Pinocchio\, per ragazzi. https://
- www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-ri-generare-con-creativita-forum-nazionale-sulla@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Ri-generare con creatività: Forum nazionale sulla rigenerazione ur
- bana
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Cinque giorni di incontri tra architetti\, artisti\, curatori e
-  amministratori su come la cultura trasforma le città. Ingresso gratuito.
-  https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-for
- um-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cult
- ura-arte-e-trasformazione-delle-citta/
-URL:https://www.romaedintorninotizie.it/notizie-dalla-rete/roma-al-via-il-f
- orum-nazionale-sulla-rigenerazione-urbana-cinque-giorni-di-incontri-tra-cu
- ltura-arte-e-trasformazione-delle-citta/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-francesco-ai-santi-apostoli-visita-racconto-e-co@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T160000
-DTEND;TZID=Europe/Rome:20261128T180000
-SUMMARY:Francesco ai Santi Apostoli: visita\, racconto e concerto
-LOCATION:Basilica dei Santi XII Apostoli (piazza dei Santi Apostoli 51)
-DESCRIPTION:Ultimo dei quattro sabati per l'VIII centenario francescano: vi
- sita guidata\, approfondimento e concerto. https://www.romatoday.it/eventi
- /san-francesco-incontri-basilica-santi-xii-apostoli-7-28-novembre-2026.htm
- l
-URL:https://www.romatoday.it/eventi/san-francesco-incontri-basilica-santi-x
- ii-apostoli-7-28-novembre-2026.html
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-il-corpo-gioca-e-il-gioco-riunisce-5-11-anni@acculturiamoci.
- it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T163000
-DTEND;TZID=Europe/Rome:20261128T183000
-SUMMARY:Il corpo gioca e il gioco riunisce (5-11 anni)
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:Attività per famiglie al museo. https://www.maxxi.art/events/i
- l-corpo-gioca-e-il-gioco-riunisce/
-URL:https://www.maxxi.art/events/il-corpo-gioca-e-il-gioco-riunisce/
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-baby-sound-0-2-anni-e-donne-in-gravidanza@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T170000
-DTEND;TZID=Europe/Rome:20261128T190000
-SUMMARY:Baby sound (0-2 anni e donne in gravidanza)
-LOCATION:Auditorium Parco della Musica · Studio 1
-DESCRIPTION:Incontro musicale di Santa Cecilia per i più piccoli e per chi
-  li aspetta. https://www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-esperide-gli-appartamenti-segreti-doria-pamphilj@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T170000
-DTEND;TZID=Europe/Rome:20261128T190000
-SUMMARY:Esperide · Gli appartamenti segreti Doria Pamphilj
-LOCATION:Palazzo Doria Pamphilj (via del Corso 305)
-DESCRIPTION:Visita guidata agli ambienti privati del palazzo\, gruppo ristr
- etto. 18 € soci\, 22 € esterni\, biglietto incluso\; ritrovo 20 minuti
-  prima. Prenotazione: info@esperide.it. https://esperide.it/attivita/gli-a
- ppartamenti-segreti-doria-pamphilj/
-URL:https://esperide.it/attivita/gli-appartamenti-segreti-doria-pamphilj/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-daniel-harding-dirige-brahms-e-strauss@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T180000
-DTEND;TZID=Europe/Rome:20261128T200000
-SUMMARY:Daniel Harding dirige Brahms e Strauss
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Stagione sinfonica di Santa Cecilia: Don Juan\, gli Ultimi quat
- tro Lieder e Brahms. https://www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-la-buena-letra-di-celia-rico-clavellino-scoprir@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T180000
-DTEND;TZID=Europe/Rome:20261128T200000
-SUMMARY:La buena letra di Celia Rico Clavellino (Scoprir)
-LOCATION:Casa del Cinema · Sala Cinecittà
-DESCRIPTION:Film spagnolo nella mostra del cinema iberoamericano Scoprir. h
- ttps://www.tusciatimes.eu/la-casa-del-cinema-a-roma-ospitera-dal-26-al-28-
- novembre-2026-scoprir/
-URL:https://www.tusciatimes.eu/la-casa-del-cinema-a-roma-ospitera-dal-26-al
- -28-novembre-2026-scoprir/
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-si-puo-imparare-la-meraviglia-talk-con-gaia-terz@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T180000
-DTEND;TZID=Europe/Rome:20261128T200000
-SUMMARY:Si può imparare la meraviglia? Talk con Gaia Terzulli
-LOCATION:Libreria Eli (viale Somalia 50/a)
-DESCRIPTION:Hai smesso di stupirti? Un incontro su come ritrovare la meravi
- glia. Un incontro sul saper ancora stupirsi\, tra psicologia\, crescita e 
- sguardo sul mondo. https://libreriaeli.it/
-URL:https://libreriaeli.it/
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-umberto-guidoni-ascensore-per-marte@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T180000
-DTEND;TZID=Europe/Rome:20261128T200000
-SUMMARY:Umberto Guidoni: Ascensore per Marte
-LOCATION:Pellicanolibri (via Gattico 1)
-DESCRIPTION:L'astronauta racconta il viaggio verso Marte\, per Libridine. h
- ttps://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-29-n
- ovembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-lorenzo-pinna-cento-anni-in-compagnia-dell-atomo@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T183000
-DTEND;TZID=Europe/Rome:20261128T203000
-SUMMARY:Lorenzo Pinna: Cento anni in compagnia dell'atomo
-LOCATION:Libreria Equilibri
-DESCRIPTION:Lo storico autore di Quark racconta un secolo di fisica atomica
- \, per Libridine. https://www.romatoday.it/eventi/libridine-festival-diffu
- so-librerie-21-29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T190000
-DTEND;TZID=Europe/Rome:20261128T210000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Amicizia e memoria di una strage: Han Kang a teatro\, con Daria
-  Deflorian. Daria Deflorian adatta Non dico addio di Han Kang: due amiche 
- e la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e 
- Piseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-v
- ita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terri
- bile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-massimo-staich-con-la-febbre-tra-le-ali@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T190000
-DTEND;TZID=Europe/Rome:20261128T210000
-SUMMARY:Massimo Staich: Con la febbre tra le ali
-LOCATION:Spazio Rossellini (via della Vasca Navale 58)
-DESCRIPTION:Incontro condotto da Marina Rippa e Mariateresa Surianello\, pe
- r i Premi Tuttoteatro. https://culture.roma.it/incontri/
-URL:https://culture.roma.it/incontri/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-buenos-aires-tango-musica-y-danza-en-concierto@acculturiamoc
- i.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261128T200000
-DTEND;TZID=Europe/Rome:20261128T220000
-SUMMARY:Buenos Aires Tango: música y danza en concierto
-LOCATION:Auditorium Parco della Musica · Sala Sinopoli
-DESCRIPTION:Musica e ballo del tango argentino dal vivo. https://www.audito
- rium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-esperide-visita-all-abbazia-delle-tre-fontane@acculturiamoci
- .it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Esperide · Visita all'Abbazia delle Tre Fontane
-LOCATION:Abbazia delle Tre Fontane (via Acque Salvie 1)
-DESCRIPTION:Visita guidata con l'associazione Esperide. Prenotazione: info@
- esperide.it. https://esperide.it/attivita/
-URL:https://esperide.it/attivita/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:I am the Wind
-LOCATION:Teatro India
-DESCRIPTION:Spettacolo della stagione del Teatro di Roma al Teatro India. h
- ttps://www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-otello@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-pinocchia-adolescente-di-legno@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Pinocchia\, adolescente di legno
-LOCATION:Teatro India
-DESCRIPTION:Una rilettura al femminile di Pinocchio\, per ragazzi. https://
- www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-the-shape-of-sound-liquid-conversation@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:The Shape of Sound: Liquid Conversation
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Installazione sonora del Festival di Nuova Consonanza\, fino al
-  20 dicembre. https://www.mattatoioroma.it/evento/the-shape-of-sound-liqui
- d-conversation
-URL:https://www.mattatoioroma.it/evento/the-shape-of-sound-liquid-conversat
- ion
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-visita-per-ragazzi-alla-mostra-di-richard-avedon@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T110000
-DTEND;TZID=Europe/Rome:20261129T130000
-SUMMARY:Visita per ragazzi alla mostra di Richard Avedon
-LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
-DESCRIPTION:Visita guidata pensata per ragazzi. https://www.palazzoesposizi
- oniroma.it/
-URL:https://www.palazzoesposizioniroma.it/
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-comedian-per-gaza-una-giornata-di-stand-up@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T120000
-DTEND;TZID=Europe/Rome:20261129T140000
-SUMMARY:Comedian per Gaza: una giornata di stand-up
-LOCATION:C.S. Brancaleone
-DESCRIPTION:Sei turni di stand-up dalle 12 alle 22\, con tra gli altri Dani
- ele Fabbri\, Velia Lalli\, Carlotta Spallino\, Beatrice Rigillo e Xhuliano
-  Dule. https://pleasestandup.it/serate/comedian-per-gaza-roma-1200-headlin
- er-giulio-armeni-luca-zesi-eduardo-mattiozzi-mc-leo-masti/
-URL:https://pleasestandup.it/serate/comedian-per-gaza-roma-1200-headliner-g
- iulio-armeni-luca-zesi-eduardo-mattiozzi-mc-leo-masti/
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-cercasi-elfo-lettura-e-laboratorio@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T163000
-DTEND;TZID=Europe/Rome:20261129T183000
-SUMMARY:Cercasi Elfo: lettura e laboratorio
-LOCATION:Una Montagnola di Storie (via Fonte Buono 33)
-DESCRIPTION:Lettura e laboratorio con l'illustratrice Cecilia Fallongo. Su 
- prenotazione. https://www.romatoday.it/eventi/libridine-festival-diffuso-l
- ibrerie-21-29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T170000
-DTEND;TZID=Europe/Rome:20261129T190000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Amicizia e memoria di una strage: Han Kang a teatro\, con Daria
-  Deflorian. Daria Deflorian adatta Non dico addio di Han Kang: due amiche 
- e la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e 
- Piseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-v
- ita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terri
- bile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-csaba-dalla-zorza-io-sono-adele@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T170000
-DTEND;TZID=Europe/Rome:20261129T190000
-SUMMARY:Csaba dalla Zorza: Io sono Adele
-LOCATION:Mondadori Bookstore EUR (viale Europa 88)
-DESCRIPTION:Presentazione del libro\, per Libridine. https://www.romatoday.
- it/eventi/libridine-festival-diffuso-librerie-21-29-novembre-2026.html
-URL:https://www.romatoday.it/eventi/libridine-festival-diffuso-librerie-21-
- 29-novembre-2026.html
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-il-desiderio-e-quel-che-resta@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T173000
-DTEND;TZID=Europe/Rome:20261129T193000
-SUMMARY:Il desiderio\, e quel che resta
-LOCATION:Libreria Eli (viale Somalia 50/a)
-DESCRIPTION:Cosa resta quando un desiderio si spegne? Parole e immagini per
-  pensarci. Terzo capitolo di Dissolvenze & Bagliori con Stefano Pierpaoli 
- ed Eva Sanna: parole e immagini sul desiderio. https://libreriaeli.it/
-URL:https://libreriaeli.it/
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-lezione-concerto-erik-bertsch-suona-saariaho-ben@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T173000
-DTEND;TZID=Europe/Rome:20261129T193000
-SUMMARY:Lezione concerto: Erik Bertsch suona Saariaho\, Benjamin e Kurtág
-LOCATION:Accademia Filarmonica Romana (via Flaminia 118)
-DESCRIPTION:Lezione concerto del pianista Erik Bertsch sulla musica d'oggi\
- , nella stagione della Filarmonica Romana. https://www.classicalive.it/it/
- rassegne/accademia-filarmonica-romana/2026-2027
-URL:https://www.classicalive.it/it/rassegne/accademia-filarmonica-romana/20
- 26-2027
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-nazarin-di-luis-bunuel@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T180000
-DTEND;TZID=Europe/Rome:20261129T200000
-SUMMARY:Nazarín di Luis Buñuel
-LOCATION:Casa del Cinema · Sala Cinecittà
-DESCRIPTION:Il prete idealista di Buñuel\, in versione originale sottotito
- lata. https://www.casadelcinema.it/it/event/nazarin/
-URL:https://www.casadelcinema.it/it/event/nazarin/
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-anohni-wilderness@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T200000
-DTEND;TZID=Europe/Rome:20261129T220000
-SUMMARY:ANOHNI: Wilderness
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Una delle voci più emozionanti della musica di oggi\, in una s
- ala da brividi. La cantautrice dal vivo con il suo nuovo progetto. https:/
- /www.auditorium.com/it/
-URL:https://www.auditorium.com/it/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-quell-oscuro-oggetto-del-desiderio-di-luis-bunue@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261129T200000
-DTEND;TZID=Europe/Rome:20261129T220000
-SUMMARY:Quell'oscuro oggetto del desiderio di Luis Buñuel
-LOCATION:Casa del Cinema · Sala Cinecittà
-DESCRIPTION:L'ultimo film di Buñuel\, in versione originale sottotitolata.
-  https://www.casadelcinema.it/it/event/cet-obscur-objet-du-desir-2/
-URL:https://www.casadelcinema.it/it/event/cet-obscur-objet-du-desir-2/
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-esperide-visita-alla-casa-dei-cavalieri-di-rodi@acculturiamo
- ci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Esperide · Visita alla Casa dei Cavalieri di Rodi
-LOCATION:Casa dei Cavalieri di Rodi (piazza del Grillo 1)
-DESCRIPTION:Visita guidata sopra il Foro di Augusto con l'associazione Espe
- ride. Prenotazione: info@esperide.it. https://esperide.it/attivita/
-URL:https://esperide.it/attivita/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:I am the Wind
-LOCATION:Teatro India
-DESCRIPTION:Spettacolo della stagione del Teatro di Roma al Teatro India. h
- ttps://www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-il-ballo-reading-con-laura-morante-ed-eugenia-co@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Il ballo\, reading con Laura Morante ed Eugenia Costantini
-LOCATION:Teatro Palladium
-DESCRIPTION:Reading musicale con Antonello D'Onofrio al pianoforte. https:/
- /www.oggiroma.it/eventi/
-URL:https://www.oggiroma.it/eventi/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-lezioni-di-storia-francesca-cenerini-gli-annali-@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Lezioni di Storia · Francesca Cenerini: gli Annali di Tacito
-LOCATION:Auditorium Parco della Musica
-DESCRIPTION:Il potere degli uomini sulle donne\, letto attraverso Tacito. h
- ttps://www.auditorium.com/it/rassegne/lezioni-di-storia-2026-2027-il-poter
- e-dei-classici/
-URL:https://www.auditorium.com/it/rassegne/lezioni-di-storia-2026-2027-il-p
- otere-dei-classici/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-otello@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-pinocchia-adolescente-di-legno@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Pinocchia\, adolescente di legno
-LOCATION:Teatro India
-DESCRIPTION:Una rilettura al femminile di Pinocchio\, per ragazzi. https://
- www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-esperide-corso-sul-rinascimento-donatello@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261130T153000
-DTEND;TZID=Europe/Rome:20261130T173000
-SUMMARY:Esperide · Corso sul Rinascimento: Donatello
-LOCATION:Galleria Cabaret Voltaire (via Panisperna 87)
-DESCRIPTION:Seconda lezione del corso di storia dell'arte sul Quattro-Cinqu
- ecento. Lezione singola 15 €\, posti limitati\; prenotazione: info@esper
- ide.it. https://esperide.it/attivita/il-rinascimento-e-i-suoi-protagonisti
- /
-URL:https://esperide.it/attivita/il-rinascimento-e-i-suoi-protagonisti/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-vis-a-vis-carlo-levi-e-alberto-savinio-due-pitto@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261130T173000
-DTEND;TZID=Europe/Rome:20261130T193000
-SUMMARY:Vis à vis: Carlo Levi e Alberto Savinio\, due pittori-scrittori de
- l Novecento
-LOCATION:Biblioteca Casa delle Letterature (piazza dell'Orologio 3)
-DESCRIPTION:Incontro a tema nella casa romana della letteratura contemporan
- ea. https://www.bibliotechediroma.it/opac/library/biblioteca-casa-delle-le
- tterature/RMBA7
-URL:https://www.bibliotechediroma.it/opac/library/biblioteca-casa-delle-let
- terature/RMBA7
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-il-fascino-discreto-della-borghesia-di-luis-bunu@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261130T200000
-DTEND;TZID=Europe/Rome:20261130T220000
-SUMMARY:Il fascino discreto della borghesia di Luis Buñuel
-LOCATION:Casa del Cinema · Sala Cinecittà
-DESCRIPTION:La satira premio Oscar di Buñuel su una cena che non arriva ma
- i\, in v.o. sottotitolata. https://www.casadelcinema.it/it/event/le-charme
- -discret-de-la-bourgeoisie-2/
-URL:https://www.casadelcinema.it/it/event/le-charme-discret-de-la-bourgeois
- ie-2/
-CATEGORIES:Cinema
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-dente-e-guido-catalano@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261130T200000
-DTEND;TZID=Europe/Rome:20261130T220000
-SUMMARY:Dente e Guido Catalano
-LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna (viale de Co
- ubertin 30)
-DESCRIPTION:Il cantautore e il poeta torinese insieme sul palco tra canzoni
-  e versi d'amore ironici. https://www.auditorium.com/it/event/dente-guido-
- catalano/
-URL:https://www.auditorium.com/it/event/dente-guido-catalano/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-automotive-tra-competitivita-e-autodistruzione@acculturiamoc
- i.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T170000
-DTEND;TZID=Europe/Rome:20261201T190000
-SUMMARY:Automotive: tra competitività e autodistruzione
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T173000
+DTEND;TZID=Europe/Rome:20261216T193000
+SUMMARY:Bright Lights Bookclub: Due o tre cose che so di sicuro di Dorothy 
+ Allison
 LOCATION:Centro Studi Americani (via Michelangelo Caetani 32)
-DESCRIPTION:Incontro sul futuro dell'industria dell'auto\, con ASviS. https
- ://centrostudiamericani.org/event/automotive-competitivita/
-URL:https://centrostudiamericani.org/event/automotive-competitivita/
-CATEGORIES:Geopolitica
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-love-cello-duet-chopin-e-beethoven-a-piazza-navo@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T174500
-DTEND;TZID=Europe/Rome:20261201T194500
-SUMMARY:Love Cello Duet: Chopin e Beethoven a piazza Navona
-LOCATION:Sant'Agnese in Agone\, Sacrestia del Borromini (piazza Navona)
-DESCRIPTION:Violoncello e pianoforte con Marco Algenti e Lisa Francese nell
- a sacrestia barocca del Borromini. Un'ora\, da circa 23 euro. https://www.
- classictic.com/it/city/roma-t14/concierti-a-roma-a-dicembre/
-URL:https://www.classictic.com/it/city/roma-t14/concierti-a-roma-a-dicembre
- /
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-miles-davis-100-l-arte-del-cambiamento@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T203000
-DTEND;TZID=Europe/Rome:20261201T223000
-SUMMARY:Miles Davis 100: l'arte del cambiamento
-LOCATION:Aula Magna della Sapienza (piazzale Aldo Moro 5)
-DESCRIPTION:Concerto straordinario della IUC per il centenario di Miles Dav
- is\, l'uomo che ha cambiato il jazz almeno tre volte. Dalle 16 mostra foto
- grafica dedicata. https://turismoroma.it/it/eventi/miles-davis-100-larte-d
- el-cambiamento
-URL:https://turismoroma.it/it/eventi/miles-davis-100-larte-del-cambiamento
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-steve-reich-al-pantheon-organum-multiplum@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261201T210000
-DTEND;TZID=Europe/Rome:20261201T230000
-SUMMARY:Steve Reich al Pantheon (Organum Multiplum)
-LOCATION:Pantheon · Basilica di Santa Maria ad Martyres (piazza della Roto
- nda)
-DESCRIPTION:Il capitolo finale di Organum Multiplum porta la musica di Stev
- e Reich sotto la cupola del Pantheon. Gratis con prenotazione: i posti fin
- iscono in fretta. https://www.turismoroma.it/de/node/179515
-URL:https://www.turismoroma.it/de/node/179515
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Amicizia e memoria di una strage: Han Kang a teatro\, con Daria
-  Deflorian. Daria Deflorian adatta Non dico addio di Han Kang: due amiche 
- e la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e 
- Piseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-v
- ita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terri
- bile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-festival-beautiful-minds-l-innovazione-che-fa-be@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Festival Beautiful Minds: l'innovazione che fa bene a tutti
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:Tre giorni con premi Nobel\, scienziati e innovatori sull'innov
- azione che migliora la vita delle persone e del pianeta. Programma e orari
-  sul sito del MAXXI. https://www.maxxi.art/
-URL:https://www.maxxi.art/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-odio-un-blues-di-vittorio-pavoncello@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T170000
-DTEND;TZID=Europe/Rome:20261202T190000
-SUMMARY:Odio. Un blues di Vittorio Pavoncello
-LOCATION:Biblioteca Casa della Memoria e della Storia (via San Francesco di
-  Sales 5)
-DESCRIPTION:Presentazione del libro alla Casa della Memoria. https://www.bi
- bliotechediroma.it/opac/.do
-URL:https://www.bibliotechediroma.it/opac/.do
+DESCRIPTION:Ultimo incontro del gruppo di lettura sulla letteratura america
+ na. https://centrostudiamericani.org/event/bright-lights-bookclub-6/
+URL:https://centrostudiamericani.org/event/bright-lights-bookclub-6/
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-02-raffaella-rumiati-invecchiare-bene-e-la-riserva-@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T170000
-DTEND;TZID=Europe/Rome:20261202T190000
-SUMMARY:Raffaella Rumiati: invecchiare bene e la riserva cognitiva
-LOCATION:Policlinico Umberto I\, Aula A di Patologia Generale (viale Regina
-  Elena 324)
-DESCRIPTION:Conferenza dell'Accademia Medica di Roma su come il cervello si
-  protegge con gli anni. https://www.accademiamedicadiroma.it/conferenze/
-URL:https://www.accademiamedicadiroma.it/conferenze/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-luca-berretta-nell-ombra-del-nilo@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T183000
-DTEND;TZID=Europe/Rome:20261202T203000
-SUMMARY:Luca Berretta: Nell'ombra del Nilo
-LOCATION:Feltrinelli Largo di Torre Argentina
-DESCRIPTION:Giambattista Belzoni\, l'uomo che scese nella storia: presentaz
- ione del libro. https://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-ar
- gentina/555
-URL:https://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-argentina/555
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T200000
-DTEND;TZID=Europe/Rome:20261202T220000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Daria Deflorian adatta Non dico addio di Han Kang: due amiche e
-  la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e P
- iseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vi
- ta-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terrib
- ile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-stand-up-comedy-al-b-folk@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261202T213000
-DTEND;TZID=Europe/Rome:20261202T233000
-SUMMARY:Stand-up comedy al B-Folk
-LOCATION:B-Folk (via dei Faggi 129/A)
-DESCRIPTION:Ogni mercoledì il B-Folk apre il palco alla stand-up. 5 euro c
- on tessera. https://zero.eu/en/eventi/377059-stand-up-comedy-roma-2026-12\
- ,roma/
-URL:https://zero.eu/en/eventi/377059-stand-up-comedy-roma-2026-12,roma/
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-festival-beautiful-minds-l-innovazione-che-fa-be@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Festival Beautiful Minds: l'innovazione che fa bene a tutti
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:Seconda giornata del festival con premi Nobel\, scienziati e in
- novatori. Programma e orari sul sito del MAXXI. https://www.maxxi.art/
-URL:https://www.maxxi.art/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia di John Ford nel cartellone del Teatro di Roma (2-1
- 3 dicembre). https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-s
- tagione-2026-2027-del-teatro-di-roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-il-lavoro-informatico-e-l-ai-quale-futuro@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T093000
-DTEND;TZID=Europe/Rome:20261203T113000
-SUMMARY:Il lavoro informatico e l'AI: quale futuro?
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Incontro su come l'intelligenza artificiale cambia il lavoro di
- gitale. https://www.mattatoioroma.it/evento/il-lavoro-informatico-e-lai-qu
- ale-futuro
-URL:https://www.mattatoioroma.it/evento/il-lavoro-informatico-e-lai-quale-f
- uturo
-CATEGORIES:Tech e digitale
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-capriccio-italiano-festival-pianoforte-nella-sac@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T174500
-DTEND;TZID=Europe/Rome:20261203T194500
-SUMMARY:Capriccio Italiano Festival: pianoforte nella Sacrestia del Borromi
- ni
-LOCATION:Sant'Agnese in Agone\, Sacrestia del Borromini (piazza Navona)
-DESCRIPTION:Beethoven\, Schubert\, Liszt e Chopin in un recital per pianofo
- rte di un'ora\, a due passi da piazza Navona. https://www.eventbrite.it/e/
- piano-concert-in-borrominis-sacristy-piazza-navona-rome-tickets-2004435703
- 146
-URL:https://www.eventbrite.it/e/piano-concert-in-borrominis-sacristy-piazza
- -navona-rome-tickets-2004435703146
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-gramsci-togliatti-longo-berlinguer-ai-giovani@acculturiamoci
- .it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T180000
-DTEND;TZID=Europe/Rome:20261203T200000
-SUMMARY:Gramsci\, Togliatti\, Longo\, Berlinguer: Ai giovani
-LOCATION:Biblioteca Casa della Memoria e della Storia (via San Francesco di
-  Sales 5)
-DESCRIPTION:Presentazione del libro: antifascismo\, pace\, democrazia\, soc
- ialismo nelle parole rivolte ai giovani. https://www.bibliotechediroma.it/
- opac/.do
-URL:https://www.bibliotechediroma.it/opac/.do
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T190000
-DTEND;TZID=Europe/Rome:20261203T210000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Daria Deflorian adatta Non dico addio di Han Kang: due amiche e
-  la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e P
- iseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vi
- ta-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terrib
- ile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-racconti-romani-il-ladro-dei-lumi-e-altri-raccon@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T200000
-DTEND;TZID=Europe/Rome:20261203T220000
-SUMMARY:Racconti romani: Il ladro dei lumi e altri racconti
-LOCATION:Teatro Torlonia (via Nomentana 70)
-DESCRIPTION:Messa in scena essenziale dai racconti di Elsa Morante (Lo scia
- lle andaluso)\, regia di Danilo Capezzani. https://www.teatrodiroma.net/sp
- ettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-
- torlonia/racconti-romani-2026/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-torlonia/racconti-romani-2026/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-maurizio-lastrico-sul-lastrico@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261203T203000
-DTEND;TZID=Europe/Rome:20261203T223000
-SUMMARY:Maurizio Lastrico: Sul Lastrico
-LOCATION:Teatro Olimpico (piazza Gentile da Fabriano 17)
-DESCRIPTION:Teatro\, cabaret e stand-up: la comicità di Lastrico costruita
-  sul linguaggio e sulla vita di tutti i giorni. https://pleasestandup.it/s
- erate/maurizio-lastrico-sul-lastrico-roma-3-dicembre-2026/
-URL:https://pleasestandup.it/serate/maurizio-lastrico-sul-lastrico-roma-3-d
- icembre-2026/
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-festival-beautiful-minds-l-innovazione-che-fa-be@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Festival Beautiful Minds: l'innovazione che fa bene a tutti
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:Ultima giornata del festival con premi Nobel\, scienziati e inn
- ovatori. Programma e orari sul sito del MAXXI. https://www.maxxi.art/
-URL:https://www.maxxi.art/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia di John Ford nel cartellone del Teatro di Roma (2-1
- 3 dicembre). https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-s
- tagione-2026-2027-del-teatro-di-roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-piu-libri-piu-liberi-fiera-della-piccola-e-media@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T100000
-DTEND;TZID=Europe/Rome:20261204T120000
-SUMMARY:Più libri più liberi: fiera della piccola e media editoria
-LOCATION:La Nuvola (viale Asia 40)
-DESCRIPTION:La festa dei libri indipendenti: centinaia di editori e incontr
- i in un solo posto. Cinque giorni di libri e incontri con centinaia di edi
- tori indipendenti. Aperta dalle 10 alle 20. https://plpl.it/
-URL:https://plpl.it/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-sergio-garavini-cent-anni-dopo-cultura-e-politic@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T110000
-DTEND;TZID=Europe/Rome:20261204T130000
-SUMMARY:Sergio Garavini cent'anni dopo: cultura e politica
-LOCATION:Ex Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
-DESCRIPTION:Incontro per il centenario della nascita del sindacalista e pol
- itico. https://www.mattatoioroma.it/evento/centenario-della-nascita-di-ser
- gio-garavini-cultura-e-politica
-URL:https://www.mattatoioroma.it/evento/centenario-della-nascita-di-sergio-
- garavini-cultura-e-politica
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T160000
-DTEND;TZID=Europe/Rome:20261204T180000
-SUMMARY:E.D.U.A. – Enciclopedia di un attore
-LOCATION:Teatro Argentina
-DESCRIPTION:Sei monologhi itineranti su Eduardo De Filippo\, testi di Fabio
-  Pisano e regia di Claudio Di Palma. Massimo 35 spettatori\, biglietti 15/
- 10 €. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagio
- ne-2026-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore
- /
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T200000
-DTEND;TZID=Europe/Rome:20261204T220000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Daria Deflorian adatta Non dico addio di Han Kang: due amiche e
-  la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e P
- iseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vi
- ta-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terrib
- ile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-racconti-romani-il-ladro-dei-lumi-e-altri-raccon@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261204T200000
-DTEND;TZID=Europe/Rome:20261204T220000
-SUMMARY:Racconti romani: Il ladro dei lumi e altri racconti
-LOCATION:Teatro Torlonia (via Nomentana 70)
-DESCRIPTION:Messa in scena essenziale dai racconti di Elsa Morante (Lo scia
- lle andaluso)\, regia di Danilo Capezzani. https://www.teatrodiroma.net/sp
- ettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-
- torlonia/racconti-romani-2026/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-torlonia/racconti-romani-2026/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford in scena all'Argentina f
- ino al 13 dicembre. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vi
- ta-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-f
- osse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-ritrovarsi-il-nuovo-allestimento-della-collezion@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Ritrovarsi: il nuovo allestimento della Collezione MAXXI
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:Apre la nuova collezione del museo a cura di Luigia Lonardelli\
- , in galleria 3: opere fragili come brani di tessuto da ricucire insieme. 
- Fino al 5 settembre 2027. https://www.maxxi.art/events/collezione-maxxi-ri
- trovarsi/
-URL:https://www.maxxi.art/events/collezione-maxxi-ritrovarsi/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-piu-libri-piu-liberi-fiera-della-piccola-e-media@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T100000
-DTEND;TZID=Europe/Rome:20261205T120000
-SUMMARY:Più libri più liberi: fiera della piccola e media editoria
-LOCATION:La Nuvola (viale Asia 40)
-DESCRIPTION:Cinque giorni di libri e incontri con centinaia di editori indi
- pendenti. Aperta dalle 10 alle 20. https://plpl.it/
-URL:https://plpl.it/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T160000
-DTEND;TZID=Europe/Rome:20261205T180000
-SUMMARY:E.D.U.A. – Enciclopedia di un attore
-LOCATION:Teatro Argentina
-DESCRIPTION:Sei monologhi itineranti negli spazi del teatro sui temi di Edu
- ardo De Filippo\, per un massimo di 35 spettatori. Biglietti 15/10 euro. h
- ttps://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2
- 027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-laurie-anderson-a-hole-in-the-sky@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T190000
-DTEND;TZID=Europe/Rome:20261205T210000
-SUMMARY:Laurie Anderson: A Hole in the Sky
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:Laurie Anderson dal vivo: una leggenda dell'arte e della musica
- \, a pochi metri. Performance dell'artista e musicista americana. https://
- www.maxxi.art/events/a-hole-in-the-sky/
-URL:https://www.maxxi.art/events/a-hole-in-the-sky/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T190000
-DTEND;TZID=Europe/Rome:20261205T210000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-nuova-consonanza-philippe-manoury@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T200000
-DTEND;TZID=Europe/Rome:20261205T220000
-SUMMARY:Nuova Consonanza: Philippe Manoury
-LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna (viale de Co
- ubertin 30)
-DESCRIPTION:Il Festival di Nuova Consonanza dedica una serata al compositor
- e francese\, tra i protagonisti della musica elettroacustica. https://www.
- auditorium.com/it/event/festival-di-nuova-consonanza-philippe-manoury/
-URL:https://www.auditorium.com/it/event/festival-di-nuova-consonanza-philip
- pe-manoury/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-joss-stone-merry-christmas-love@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261205T203000
-DTEND;TZID=Europe/Rome:20261205T223000
-SUMMARY:Joss Stone: Merry Christmas\, Love
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coub
- ertin 30)
-DESCRIPTION:La voce soul britannica con orchestra sinfonica dal vivo in un 
- programma natalizio. https://www.auditorium.com/it/event/joss-stone-merry-
- christmas-love-with-live-symphony-orchestra/
-URL:https://www.auditorium.com/it/event/joss-stone-merry-christmas-love-wit
- h-live-symphony-orchestra/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-piu-libri-piu-liberi-fiera-della-piccola-e-media@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T100000
-DTEND;TZID=Europe/Rome:20261206T120000
-SUMMARY:Più libri più liberi: fiera della piccola e media editoria
-LOCATION:La Nuvola (viale Asia 40)
-DESCRIPTION:Cinque giorni di libri e incontri con centinaia di editori indi
- pendenti. Aperta dalle 10 alle 20. https://plpl.it/
-URL:https://plpl.it/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-lo-stetoscopio-parlante-arte-e-malattia@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T110000
-DTEND;TZID=Europe/Rome:20261206T130000
-SUMMARY:Lo stetoscopio parlante: arte e malattia
-LOCATION:Libreria Eli (viale Somalia 50/a)
-DESCRIPTION:Il cardiologo Francesco Fedele racconta come pittori e scrittor
- i hanno guardato alla malattia e alla cura. https://libreriaeli.it/
-URL:https://libreriaeli.it/
-CATEGORIES:Psiche e salute
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T170000
-DTEND;TZID=Europe/Rome:20261206T190000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-geografie-di-lettura-giancarlo-de-cataldo-con-le@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T173000
-DTEND;TZID=Europe/Rome:20261206T193000
-SUMMARY:Geografie di lettura: Giancarlo De Cataldo con le letture di Massim
- o Popolizio
-LOCATION:La Nuvola (viale Asia 40)\, Più libri più liberi
-DESCRIPTION:Scoprire quali libri hanno formato uno scrittore è il modo pi
- ù rapido per trovare il tuo prossimo libro. Ultimo incontro del ciclo per
-  i 30 anni delle Biblioteche di Roma: lo scrittore apre la sua biblioteca 
- personale. Gratuito\, anche in streaming. https://www.informagiovaniroma.i
- t/geografie-di-lettura-le-biblioteche-degli-autori/
-URL:https://www.informagiovaniroma.it/geografie-di-lettura-le-biblioteche-d
- egli-autori/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-patti-smith-words-and-music-where-francis-walked@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261206T200000
-DTEND;TZID=Europe/Rome:20261206T220000
-SUMMARY:Patti Smith: Words and Music Where Francis Walked
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coub
- ertin 30)
-DESCRIPTION:Per chi cerca ancora qualcosa di sacro nelle parole di una rock
- er. Parole e musica di Patti Smith sulle tracce di san Francesco: reading 
- e canzoni. https://www.auditorium.com/it/event/patti-smith-words-and-music
- -where-francis-walked/
-URL:https://www.auditorium.com/it/event/patti-smith-words-and-music-where-f
- rancis-walked/
-CATEGORIES:Jazz e live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-07-piu-libri-piu-liberi-fiera-della-piccola-e-media@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261207T100000
-DTEND;TZID=Europe/Rome:20261207T120000
-SUMMARY:Più libri più liberi: fiera della piccola e media editoria
-LOCATION:La Nuvola (viale Asia 40)
-DESCRIPTION:Cinque giorni di libri e incontri con centinaia di editori indi
- pendenti. Aperta dalle 10 alle 20. https://plpl.it/
-URL:https://plpl.it/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-07-carlo-salvemini-e-marco-damilano-cambiare-sguard@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261207T160000
-DTEND;TZID=Europe/Rome:20261207T180000
-SUMMARY:Carlo Salvemini e Marco Damilano: Cambiare sguardo. L'Italia che no
- n vediamo
-LOCATION:La Nuvola (viale Asia 40)\, Più libri più liberi
-DESCRIPTION:L'ex sindaco di Lecce presenta il suo libro in dialogo con Marc
- o Damilano\, in Sala Marte. Ingresso con biglietto della fiera. https://ww
- w.plpl.it/news/event/cambiare-sguardo-litalia-che-non-vediamo/
-URL:https://www.plpl.it/news/event/cambiare-sguardo-litalia-che-non-vediamo
- /
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-07-ansia-a-mille-adolescenza-paure-e-liberta-di-sce@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261207T183000
-DTEND;TZID=Europe/Rome:20261207T203000
-SUMMARY:Ansia a mille: adolescenza\, paure e libertà di scegliere
-LOCATION:La Nuvola\, Sala Venere (viale Asia 40)
-DESCRIPTION:Presentazione Erickson a Più libri più liberi: come stare acc
- anto ai ragazzi quando l'ansia prende il comando. Ingresso con biglietto d
- ella fiera. https://www.erickson.it/it/mondo-erickson/agenda
-URL:https://www.erickson.it/it/mondo-erickson/agenda
-CATEGORIES:Psiche e salute
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-piu-libri-piu-liberi-fiera-della-piccola-e-media@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261208T100000
-DTEND;TZID=Europe/Rome:20261208T120000
-SUMMARY:Più libri più liberi: fiera della piccola e media editoria
-LOCATION:La Nuvola (viale Asia 40)
-DESCRIPTION:Cinque giorni di libri e incontri con centinaia di editori indi
- pendenti. Aperta dalle 10 alle 20. https://plpl.it/
-URL:https://plpl.it/
-CATEGORIES:Incontri e talk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261208T200000
-DTEND;TZID=Europe/Rome:20261208T220000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T190000
-DTEND;TZID=Europe/Rome:20261209T210000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-jordi-savall-magnificat-e-gloria-di-vivaldi@acculturiamoci.i
+UID:2026-12-16-salvatore-di-gesualdo-la-fisarmonica-nobile@acculturiamoci.i
  t
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T200000
-DTEND;TZID=Europe/Rome:20261209T220000
-SUMMARY:Jordi Savall: Magnificat e Gloria di Vivaldi
-LOCATION:Auditorium Parco della Musica · Sala Sinopoli (viale de Coubertin
-  30)
-DESCRIPTION:La Capella Reial de Catalunya e Les Musiciennes du Concert des 
- Nations diretti da Savall\, stagione da camera di Santa Cecilia. https://s
- antacecilia.it/wp-content/uploads/2026/03/Camera_26_27.pdf
-URL:https://santacecilia.it/wp-content/uploads/2026/03/Camera_26_27.pdf
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T180000
+DTEND;TZID=Europe/Rome:20261216T200000
+SUMMARY:Salvatore di Gesualdo. La fisarmonica nobile
+LOCATION:Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
+DESCRIPTION:Presentazione del volume di Patrizia Angeloni su un protagonist
+ a della fisarmonica da concerto. https://culture.roma.it/appuntamento/salv
+ atore-di-gesualdo-la-fisarmonica-nobile/
+URL:https://culture.roma.it/appuntamento/salvatore-di-gesualdo-la-fisarmoni
+ ca-nobile/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-09-jordi-savall-vivaldi@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T200000
-DTEND;TZID=Europe/Rome:20261209T220000
-SUMMARY:Jordi Savall: Vivaldi
-LOCATION:Auditorium Parco della Musica · Sala Sinopoli
-DESCRIPTION:Il maestro catalano della musica antica dirige una serata dedic
- ata a Vivaldi\, per l'Accademia di Santa Cecilia. https://www.wantedinrome
- .com/whatson/rome-accademia-nazionale-di-santa-cecilia-concerts.html
-URL:https://www.wantedinrome.com/whatson/rome-accademia-nazionale-di-santa-
- cecilia-concerts.html
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-casanova-dell-infinita-fuga@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T200000
-DTEND;TZID=Europe/Rome:20261209T220000
-SUMMARY:Casanova\, dell'infinita fuga
-LOCATION:Teatro Valle
-DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
- Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
-  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
- eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
- ro-di-roma/teatro-valle/casanova/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/casanova/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-stand-up-comedy-al-b-folk@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261209T213000
-DTEND;TZID=Europe/Rome:20261209T233000
-SUMMARY:Stand-up comedy al B-Folk
-LOCATION:B-Folk (via dei Faggi 129/A)
-DESCRIPTION:Ogni mercoledì il B-Folk apre il palco alla stand-up. 5 euro c
- on tessera. https://zero.eu/en/eventi/377060-stand-up-comedy-roma-2026-13\
- ,roma/
-URL:https://zero.eu/en/eventi/377060-stand-up-comedy-roma-2026-13,roma/
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-esperide-lazio-medievale-il-sacro-speco-di-subia@acculturiam
+UID:2026-12-16-hitchcock-a-palazzo-la-donna-che-visse-due-volte@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T160000
-DTEND;TZID=Europe/Rome:20261210T180000
-SUMMARY:Esperide · Lazio medievale: il Sacro Speco di Subiaco
-LOCATION:Galleria Cabaret Voltaire (via Panisperna 87)
-DESCRIPTION:Incontro di storia dell'arte del ciclo sul Lazio medievale. 15 
- € a incontro\, prenotazione: info@esperide.it. https://esperide.it/attiv
- ita/
-URL:https://esperide.it/attivita/
-CATEGORIES:Arte e storia
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T200000
+DTEND;TZID=Europe/Rome:20261216T220000
+SUMMARY:Hitchcock a Palazzo: La donna che visse due volte
+LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
+DESCRIPTION:Vertigo sul grande schermo\, nel ciclo dedicato a Hitchcock. ht
+ tps://www.palazzoesposizioniroma.it/evento/la-donna-che-visse-due-volte-su
+ dori-freddi
+URL:https://www.palazzoesposizioniroma.it/evento/la-donna-che-visse-due-vol
+ te-sudori-freddi
+CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-10-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T170000
-DTEND;TZID=Europe/Rome:20261210T190000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-le-olimpiadi-del-1944@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T180000
-DTEND;TZID=Europe/Rome:20261210T200000
-SUMMARY:Le olimpiadi del 1944
-LOCATION:Centro Studi Americani (via Michelangelo Caetani 32)
-DESCRIPTION:Presentazione del libro di Mario Tedeschini Lalli. https://cent
- rostudiamericani.org/event/presentazione-le-olimpiadi-del-1944-di-mario-te
- deschini-lalli/
-URL:https://centrostudiamericani.org/event/presentazione-le-olimpiadi-del-1
- 944-di-mario-tedeschini-lalli/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-oratorio-di-natale-di-bach-con-enrico-onofri@acculturiamoci.
- it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T193000
-DTEND;TZID=Europe/Rome:20261210T213000
-SUMMARY:Oratorio di Natale di Bach con Enrico Onofri
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale de Coub
- ertin 30)
-DESCRIPTION:Orchestra e Coro di Santa Cecilia nelle prime tre cantate dell'
- Oratorio di Natale. Repliche l'11 e il 12 dicembre. https://santacecilia.i
- t/wp-content/uploads/2026/06/Sinfonica_26_27.pdf
-URL:https://santacecilia.it/wp-content/uploads/2026/06/Sinfonica_26_27.pdf
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-casanova-dell-infinita-fuga@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T200000
-DTEND;TZID=Europe/Rome:20261210T220000
-SUMMARY:Casanova\, dell'infinita fuga
-LOCATION:Teatro Valle
-DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
- Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
-  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
- eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
- ro-di-roma/teatro-valle/casanova/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/casanova/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-trio-concept-dumky-di-dvorak-e-trio-di-cajkovski@acculturiam
+UID:2026-12-16-mario-natangelo-e-marco-travaglio-lo-sai-come-fa@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T210000
-DTEND;TZID=Europe/Rome:20261210T230000
-SUMMARY:Trio Concept: Dumky di Dvořák e Trio di Čajkovskij
-LOCATION:Teatro Argentina (largo di Torre Argentina 52)
-DESCRIPTION:Giovane trio con pianoforte per la stagione dell'Accademia Fila
- rmonica Romana: due capolavori romantici tra malinconia e slancio. https:/
- /filarmonicaromana.org/Stagione26-27.pdf
-URL:https://filarmonicaromana.org/Stagione26-27.pdf
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-trio-concept-dvorak-e-cajkovskij@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261210T210000
-DTEND;TZID=Europe/Rome:20261210T230000
-SUMMARY:Trio Concept: Dvořák e Čajkovskij
-LOCATION:Teatro Argentina (largo di Torre Argentina 52)
-DESCRIPTION:Il giovane trio con pianoforte\, nominato Rising Star dalle gra
- ndi sale europee\, suona il trio "Dumky" di Dvořák e il Trio op. 50 di 
- Čajkovskij. Stagione della Filarmonica Romana. https://www.trioconcept.it
- /show/accademia-filarmonica-romana/
-URL:https://www.trioconcept.it/show/accademia-filarmonica-romana/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T160000
-DTEND;TZID=Europe/Rome:20261211T180000
-SUMMARY:E.D.U.A. – Enciclopedia di un attore
-LOCATION:Teatro Argentina
-DESCRIPTION:Sei monologhi itineranti negli spazi del teatro sui temi di Edu
- ardo De Filippo\, per un massimo di 35 spettatori. Biglietti 15/10 euro. h
- ttps://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2
- 027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-oratorio-di-natale-di-bach-con-enrico-onofri@acculturiamoci.
- it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T200000
-DTEND;TZID=Europe/Rome:20261211T220000
-SUMMARY:Oratorio di Natale di Bach con Enrico Onofri
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Orchestra e Coro dell'Accademia di Santa Cecilia diretti da Enr
- ico Onofri nell'Oratorio di Natale di Bach. https://santacecilia.it/stagio
- ne/
-URL:https://santacecilia.it/stagione/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-casanova-dell-infinita-fuga@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T200000
-DTEND;TZID=Europe/Rome:20261211T220000
-SUMMARY:Casanova\, dell'infinita fuga
-LOCATION:Teatro Valle
-DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
- Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
-  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
- eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
- ro-di-roma/teatro-valle/casanova/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/casanova/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261211T200000
-DTEND;TZID=Europe/Rome:20261211T220000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-an-idiot-s-guide-to-wine-stand-up-e-degustazione@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:An Idiot's Guide to Wine: stand-up e degustazione
-LOCATION:Teatro Centrale (via Celsa 6)
-DESCRIPTION:Stand-up comedy con degustazione di vino\, in italiano\, circa 
- 70 minuti. Solo maggiorenni\, da 32 euro. Orario sulla pagina dei bigliett
- i. https://www.roma-events.it/2026/11/12/risate-e-serate-comiche-spettacol
- i-da-vedere-nei-prossimi-mesi/
-URL:https://www.roma-events.it/2026/11/12/risate-e-serate-comiche-spettacol
- i-da-vedere-nei-prossimi-mesi/
-CATEGORIES:Stand-up comedy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-from-vivaldi-to-traditionals-king-s-school-a-san@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:From Vivaldi to Traditionals: King's School a San Paolo entro le Mu
- ra
-LOCATION:Chiesa di San Paolo entro le Mura (via Nazionale 16/A)
-DESCRIPTION:Concerto gratuito di un coro e orchestra scolastica australiana
-  nella chiesa anglicana con i mosaici di Burne-Jones. https://www.romatoda
- y.it/eventi/tipo/concerti/
-URL:https://www.romatoday.it/eventi/tipo/concerti/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T160000
-DTEND;TZID=Europe/Rome:20261212T180000
-SUMMARY:E.D.U.A. – Enciclopedia di un attore
-LOCATION:Teatro Argentina
-DESCRIPTION:Sei monologhi itineranti negli spazi del teatro sui temi di Edu
- ardo De Filippo\, per un massimo di 35 spettatori. Biglietti 15/10 euro. h
- ttps://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2
- 027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-oratorio-di-natale-di-bach-con-enrico-onofri@acculturiamoci.
- it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T180000
-DTEND;TZID=Europe/Rome:20261212T200000
-SUMMARY:Oratorio di Natale di Bach con Enrico Onofri
-LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia
-DESCRIPTION:Ultima replica dell'Oratorio di Natale di Bach con Orchestra e 
- Coro di Santa Cecilia diretti da Enrico Onofri. https://santacecilia.it/st
- agione/
-URL:https://santacecilia.it/stagione/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T190000
-DTEND;TZID=Europe/Rome:20261212T210000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-casanova-dell-infinita-fuga@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261212T200000
-DTEND;TZID=Europe/Rome:20261212T220000
-SUMMARY:Casanova\, dell'infinita fuga
-LOCATION:Teatro Valle
-DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
- Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
-  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
- eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
- ro-di-roma/teatro-valle/casanova/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/casanova/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-esperide-pontormo-alle-scuderie-del-quirinale@acculturiamoci
- .it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Esperide · Pontormo alle Scuderie del Quirinale
-LOCATION:Scuderie del Quirinale (via XXIV Maggio 16)
-DESCRIPTION:Visita guidata alla mostra su Pontormo con l'associazione Esper
- ide. Prenotazione a info@esperide.it\, prezzo e orario sul sito. https://e
- speride.it/attivita/
-URL:https://esperide.it/attivita/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-essere-e-tempo-la-vecchiaia-tra-arte-e-psicoanal@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T100000
-DTEND;TZID=Europe/Rome:20261213T120000
-SUMMARY:Essere e tempo: la vecchiaia\, tra arte e psicoanalisi
-LOCATION:MACRO (via Nizza 138)
-DESCRIPTION:Proiezione di Passeggiata in Paradiso di Stefania Galegati e di
- alogo con lo psicoanalista Domenico Chianese su memoria\, desiderio e temp
- o che passa. https://www.turismoroma.it/en/node/176693
-URL:https://www.turismoroma.it/en/node/176693
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-lezioni-di-storia-maurizio-viroli-il-principe-di@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T110000
-DTEND;TZID=Europe/Rome:20261213T130000
-SUMMARY:Lezioni di Storia · Maurizio Viroli: Il Principe di Machiavelli\, 
- il potere delle parole
-LOCATION:Auditorium Parco della Musica (viale Pietro de Coubertin 30)
-DESCRIPTION:Ciclo Laterza Il potere dei classici: come un libro ha cambiato
-  la storia della politica. https://www.auditorium.com/it/rassegne/lezioni-
- di-storia-2026-2027-il-potere-dei-classici/
-URL:https://www.auditorium.com/it/rassegne/lezioni-di-storia-2026-2027-il-p
- otere-dei-classici/
-CATEGORIES:Arte e storia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-che-ne-sara-di-noi-i-trafficanti-della-sostenibi@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T110000
-DTEND;TZID=Europe/Rome:20261213T130000
-SUMMARY:Che ne sarà di noi? I trafficanti della sostenibilità\, con Franc
- esco Piccolo
-LOCATION:Teatro Valle
-DESCRIPTION:Per chi è stanco di sentirsi dire cosa è sostenibile e vuole 
- capire cosa conta davvero. Primo incontro della rassegna di Antonio Galdo:
-  che cosa resta della parola sostenibilità dopo tanti abusi. Letture di G
- iulia Trippetta. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-
- la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-ne-sara-di-noi/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-ne-sara-di-noi/
-CATEGORIES:Filosofia
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-casanova-dell-infinita-fuga@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T170000
-DTEND;TZID=Europe/Rome:20261213T190000
-SUMMARY:Casanova\, dell'infinita fuga
-LOCATION:Teatro Valle
-DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
- Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
-  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
- eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
- ro-di-roma/teatro-valle/casanova/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/casanova/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T170000
-DTEND;TZID=Europe/Rome:20261213T190000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-42-concerto-di-natale-in-cattedrale-con-marco-fr@acculturiam
- oci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261213T203000
-DTEND;TZID=Europe/Rome:20261213T223000
-SUMMARY:42° Concerto di Natale in Cattedrale con Marco Frisina
-LOCATION:Basilica di San Giovanni in Laterano (piazza di San Giovanni in La
- terano 4)
-DESCRIPTION:Coro della Diocesi di Roma e Nova Opera Orchestra diretti da Mo
- ns. Marco Frisina. Ingresso libero e gratuito\, porte dalle 19: arriva pre
- sto per i controlli. https://www.concertodinataleincattedrale.it/
-URL:https://www.concertodinataleincattedrale.it/
-CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-esperide-parliamo-d-arte-aperitivo-su-guttuso@acculturiamoci
- .it
-DTSTAMP:20261130T093236Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Esperide · Parliamo d'arte: aperitivo su Guttuso
-LOCATION:Galleria Cabaret Voltaire (via Panisperna 87)
-DESCRIPTION:Incontro-aperitivo dedicato a Renato Guttuso. Prenotazione a in
- fo@esperide.it\, orario e costo sul sito. https://esperide.it/attivita/
-URL:https://esperide.it/attivita/
-CATEGORIES:Arte e storia
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261216T210000
+DTEND;TZID=Europe/Rome:20261216T230000
+SUMMARY:Mario Natangelo e Marco Travaglio: Lo sai come fa il cuore
+LOCATION:Nuovo Cinema Aquila (via L'Aquila 66)
+DESCRIPTION:Il vignettista presenta il suo libro in dialogo con Marco Trava
+ glio. https://culture.roma.it/appuntamento/lo-sai-come-fa-il-cuore/
+URL:https://culture.roma.it/appuntamento/lo-sai-come-fa-il-cuore/
+CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-stand-up-comedy-al-b-folk@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261216T213000
 DTEND;TZID=Europe/Rome:20261216T233000
 SUMMARY:Stand-up comedy al B-Folk
@@ -2418,7 +169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-verdi-wagner-e-musorgskij-nella-sacrestia-del-bo@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T174500
 DTEND;TZID=Europe/Rome:20261217T194500
 SUMMARY:Verdi\, Wagner e Musorgskij nella Sacrestia del Borromini
@@ -2432,9 +183,26 @@ URL:https://www.eventbrite.it/e/piano-concert-in-borrominis-sacristy-piazza
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-occhio-per-occhio-la-vendetta-da-omero-a-tom-jer@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T183000
+DTEND;TZID=Europe/Rome:20261217T203000
+SUMMARY:Occhio per occhio: la vendetta da Omero a Tom & Jerry
+LOCATION:Biblioteca Mameli (via del Pigneto 22)
+DESCRIPTION:Per chi si chiede perché il desiderio di vendetta ci attragga 
+ tanto\, nelle storie come nella vita. Lezione di Luca Ricci sulla vendetta
+  nelle storie\, seguita dalla festa di Officina Pigneto. https://culture.r
+ oma.it/appuntamento/occhio-per-occhio-la-vendetta-da-omero-a-tomjerry-e-fe
+ sta-di-officina-pigneto/
+URL:https://culture.roma.it/appuntamento/occhio-per-occhio-la-vendetta-da-o
+ mero-a-tomjerry-e-festa-di-officina-pigneto/
+CATEGORIES:Filosofia
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -2445,9 +213,22 @@ URL:https://santacecilia.it/stagione/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-hitchcock-a-palazzo-intrigo-internazionale@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:Hitchcock a Palazzo: Intrigo internazionale
+LOCATION:Palazzo delle Esposizioni (via Nazionale 194)
+DESCRIPTION:Cary Grant in fuga sul Monte Rushmore: ultimo titolo della sett
+ imana hitchcockiana. https://www.palazzoesposizioniroma.it/evento/intrigo-
+ internazionale
+URL:https://www.palazzoesposizioniroma.it/evento/intrigo-internazionale
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-mozart-mendelssohn-e-handel-a@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Concerto di Natale: Mozart\, Mendelssohn e Händel a San Paolo entr
@@ -2460,8 +241,21 @@ URL:https://www.turismoroma.it/it/eventi/concerto-di-natale-roma
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-una-messa-per-il-natale-coro-femminile-eos-al-go@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261217T203000
+DTEND;TZID=Europe/Rome:20261217T223000
+SUMMARY:Una Messa per il Natale: Coro Femminile EOS al Gonfalone
+LOCATION:Oratorio del Gonfalone (via del Gonfalone 32/a)
+DESCRIPTION:Purcell\, Britten\, Chilcott e canti tradizionali\, diretti da 
+ Fabrizio Barchi. Posto unico 30 €. https://www.oratoriogonfalone.eu/
+URL:https://www.oratoriogonfalone.eu/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-spritzalibro-i-giovedi-della-letteratura@acculturiamoci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Spritzalibro: i giovedì della letteratura
@@ -2473,9 +267,38 @@ URL:https://turismoroma.it/fr/node/179842
 CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-canonica-e-la-sua-musica-impressioni-di-un-artis@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T163000
+DTEND;TZID=Europe/Rome:20261218T183000
+SUMMARY:Canonica e la sua musica: Impressioni di un artista a tutto tondo
+LOCATION:Museo Pietro Canonica (viale Pietro Canonica 2\, Villa Borghese)
+DESCRIPTION:Incontro a cura di Tania De Nile sul lato musicale dello sculto
+ re. https://culture.roma.it/appuntamento/canonica-e-la-sua-musica-impressi
+ oni-di-un-artista-a-tutto-tondo/
+URL:https://culture.roma.it/appuntamento/canonica-e-la-sua-musica-impressio
+ ni-di-un-artista-a-tutto-tondo/
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-enciclopedia-della-musica-contemporanea@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T180000
+DTEND;TZID=Europe/Rome:20261218T200000
+SUMMARY:Enciclopedia della Musica Contemporanea
+LOCATION:Mattatoio di Testaccio (piazza Orazio Giustiniani 4)
+DESCRIPTION:Con Sandro Cappelletto\, Stefano Oliva e Susanna Pasticci: una 
+ mappa della musica d'oggi. https://culture.roma.it/appuntamento/encicloped
+ ia-della-musica-contemporanea/
+URL:https://culture.roma.it/appuntamento/enciclopedia-della-musica-contempo
+ ranea/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-natale-austriaco-rafael-fingerlos-sascha-el-moui@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Natale austriaco: Rafael Fingerlos\, Sascha El Mouissi e Fabian Ste
@@ -2488,9 +311,21 @@ URL:https://www.austriacult.roma.it/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-christmas-in-jazz-lino-patruno-jazz-show@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261218T193000
+DTEND;TZID=Europe/Rome:20261218T213000
+SUMMARY:Christmas in Jazz: Lino Patruno Jazz Show
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Il banjo di Lino Patruno e il jazz tradizionale per le feste. h
+ ttps://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -2503,7 +338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-an-idiot-s-guide-to-wine-stand-up-e-degustazione@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:An Idiot's Guide to Wine: stand-up e degustazione
@@ -2517,9 +352,21 @@ URL:https://www.roma-events.it/2026/11/12/risate-e-serate-comiche-spettacol
 CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-chiara-gamberale-firma-liberi-tutti@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T103000
+DTEND;TZID=Europe/Rome:20261219T123000
+SUMMARY:Chiara Gamberale firma Liberi tutti
+LOCATION:Feltrinelli Largo Argentina (largo di Torre Argentina 5)
+DESCRIPTION:Firmacopie natalizio con la scrittrice e il suo nuovo libro. ht
+ tps://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-argentina/555
+URL:https://www.lafeltrinelli.it/punto-vendita/roma/ms-roma-argentina/555
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261130T093236Z
+DTSTAMP:20261216T232422Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -2530,18 +377,309 @@ URL:https://santacecilia.it/stagione/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-i-pastori-di-betlemme-di-kapsberger@acculturiamoci.it
-DTSTAMP:20261130T093236Z
-DTSTART;TZID=Europe/Rome:20261220T173000
-DTEND;TZID=Europe/Rome:20261220T193000
-SUMMARY:I Pastori di Betlemme di Kapsberger
-LOCATION:Accademia Filarmonica Romana
-DESCRIPTION:Un "dialogo in musica" natalizio del liutista Kapsberger\, prot
- agonista del primo Barocco romano. Sede e biglietti sul sito della Filarmo
- nica. https://www.controluce.it/la-stagione-2026-27-dellaccademia-filarmon
- ica-romana/
-URL:https://www.controluce.it/la-stagione-2026-27-dellaccademia-filarmonica
- -romana/
+UID:2026-12-19-christmas-in-jazz-michael-supnick-dixieland@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T193000
+DTEND;TZID=Europe/Rome:20261219T213000
+SUMMARY:Christmas in Jazz: Michael Supnick Dixieland
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Dixieland di New Orleans con il trombonista Michael Supnick. ht
+ tps://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-giorgio-barberio-corsetti-questa-e-la-fine@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T203000
+DTEND;TZID=Europe/Rome:20261219T223000
+SUMMARY:Giorgio Barberio Corsetti: Questa è la fine
+LOCATION:Nuovo Teatro Ateneo (piazzale Aldo Moro 5)
+DESCRIPTION:Terza parte del Progetto Bardo: uno schermo deformabile\, due a
+ ttori e le immagini di un diario immaginario. https://turismoroma.it/it/ev
+ enti/giorgio-barberio-corsetti-questa-%C3%A8-la-fine
+URL:https://turismoroma.it/it/eventi/giorgio-barberio-corsetti-questa-%C3%A
+ 8-la-fine
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-gonfalone-si-racconta-concerto-e-visita-guida@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T110000
+DTEND;TZID=Europe/Rome:20261220T130000
+SUMMARY:Il Gonfalone si racconta: concerto e visita guidata
+LOCATION:Oratorio del Gonfalone (via del Gonfalone 32/a)
+DESCRIPTION:Cavalli\, Stradella e Vivaldi per clavicembalo e controtenore\,
+  con visita agli affreschi. 20 €\, prenotazione obbligatoria. https://ww
+ w.oratoriogonfalone.eu/
+URL:https://www.oratoriogonfalone.eu/
 CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-i-pastori-di-betlemme-di-kapsberger@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T170000
+DTEND;TZID=Europe/Rome:20261220T190000
+SUMMARY:I Pastori di Betlemme di Kapsberger
+LOCATION:Teatro Valle (via del Teatro Valle 21)
+DESCRIPTION:Concerto di Natale della Filarmonica Romana: l'oratorio di Kaps
+ berger con l'ensemble I Bassifondi diretto da Simone Vallerotonda. https:/
+ /filarmonicaromana.org/Stagione26-27.pdf
+URL:https://filarmonicaromana.org/Stagione26-27.pdf
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-christmas-in-jazz-buddy-s-place-big-band-feat-pa@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T180000
+DTEND;TZID=Europe/Rome:20261220T200000
+SUMMARY:Christmas in Jazz: Buddy's Place Big Band feat. Patrizia Conte
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Big band e voce per lo swing natalizio (anche alle 20). https:/
+ /www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-silvia-gallerano-la-rivolta-della-gioia@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T180000
+DTEND;TZID=Europe/Rome:20261220T200000
+SUMMARY:Silvia Gallerano: La rivolta della gioia
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Il racconto evangelico riscritto in canzoni da Cristian Ceresol
+ i: giovani che si ribellano alla guerra\, con il pubblico che canta. https
+ ://turismoroma.it/it/eventi/la-rivolta-della-gioia-silvia-gallerano-e-cris
+ tian-ceresoli-2
+URL:https://turismoroma.it/it/eventi/la-rivolta-della-gioia-silvia-galleran
+ o-e-cristian-ceresoli-2
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-giorgio-barberio-corsetti-questa-e-la-fine@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T203000
+DTEND;TZID=Europe/Rome:20261220T223000
+SUMMARY:Giorgio Barberio Corsetti: Questa è la fine
+LOCATION:Nuovo Teatro Ateneo (piazzale Aldo Moro 5)
+DESCRIPTION:Seconda e ultima sera del terzo capitolo del Progetto Bardo. ht
+ tps://turismoroma.it/it/eventi/giorgio-barberio-corsetti-questa-%C3%A8-la-
+ fine
+URL:https://turismoroma.it/it/eventi/giorgio-barberio-corsetti-questa-%C3%A
+ 8-la-fine
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-maccio-capatonda-a-teatro@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261221T203000
+DTEND;TZID=Europe/Rome:20261221T223000
+SUMMARY:Maccio Capatonda a teatro
+LOCATION:Teatro Olimpico (piazza Gentile da Fabriano 17)
+DESCRIPTION:Il primo spettacolo teatrale di Maccio Capatonda: comicità sur
+ reale tra palco\, video e finti spot. https://turismoroma.it/it/eventi/mac
+ cio-capatonda-%E2%80%93-spettacolo-teatrale
+URL:https://turismoroma.it/it/eventi/maccio-capatonda-%E2%80%93-spettacolo-
+ teatrale
+CATEGORIES:Stand-up comedy
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-restituire-interrogare-rilanciare@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261222T180000
+DTEND;TZID=Europe/Rome:20261222T200000
+SUMMARY:Restituire\, interrogare\, rilanciare
+LOCATION:MICRO 104 (via delle Palme 104)
+DESCRIPTION:Incontro pubblico di restituzione e confronto nello spazio cult
+ urale di Centocelle. https://culture.roma.it/appuntamento/restituire-inter
+ rogare-rilanciare/
+URL:https://culture.roma.it/appuntamento/restituire-interrogare-rilanciare/
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-maccio-capatonda-a-teatro@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261222T203000
+DTEND;TZID=Europe/Rome:20261222T223000
+SUMMARY:Maccio Capatonda a teatro
+LOCATION:Teatro Olimpico (piazza Gentile da Fabriano 17)
+DESCRIPTION:Seconda serata romana di Maccio Capatonda. https://turismoroma.
+ it/it/eventi/maccio-capatonda-%E2%80%93-spettacolo-teatrale
+URL:https://turismoroma.it/it/eventi/maccio-capatonda-%E2%80%93-spettacolo-
+ teatrale
+CATEGORIES:Stand-up comedy
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261222T210000
+DTEND;TZID=Europe/Rome:20261222T230000
+SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideog
+ rammi mobili\, sculture e lingua spezzata. https://turismoroma.it/it/event
+ i/7-14-21-28
+URL:https://turismoroma.it/it/eventi/7-14-21-28
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261222T210000
+DTEND;TZID=Europe/Rome:20261222T230000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
+ e e ironia. https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spet
+ tacolo-di-ferzan-ozpetek
+URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
+ -ferzan-ozpetek
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-malinconico-moderatamente-felice-con-massimilian@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Malinconico. Moderatamente felice\, con Massimiliano Gallo
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:Debutto romano dello spettacolo dal personaggio dell'avvocato M
+ alinconico. Orario da verificare. https://turismoroma.it/it/eventi/malinco
+ nico-moderatamente-felice
+URL:https://turismoroma.it/it/eventi/malinconico-moderatamente-felice
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261223T210000
+DTEND;TZID=Europe/Rome:20261223T230000
+SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideog
+ rammi mobili\, sculture e lingua spezzata. https://turismoroma.it/it/event
+ i/7-14-21-28
+URL:https://turismoroma.it/it/eventi/7-14-21-28
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261223T210000
+DTEND;TZID=Europe/Rome:20261223T230000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
+ e e ironia. https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spet
+ tacolo-di-ferzan-ozpetek
+URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
+ -ferzan-ozpetek
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-christmas-in-jazz-silvia-manco-xmas-special-quar@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261225T180000
+DTEND;TZID=Europe/Rome:20261225T200000
+SUMMARY:Christmas in Jazz: Silvia Manco Xmas Special Quartet
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Il pomeriggio di Natale in jazz\, con pianoforte e voce di Silv
+ ia Manco. https://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-christmas-in-jazz-vera-dragone-e-i-five-freshmen@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T180000
+DTEND;TZID=Europe/Rome:20261226T200000
+SUMMARY:Christmas in Jazz: Vera Dragone e i Five Freshmen
+LOCATION:Casa del Jazz\, Sala Trovajoli (viale di Porta Ardeatina 55)
+DESCRIPTION:Echi degli anni Venti e Trenta con Vera Dragone e Massimo Piron
+ e. https://www.casadeljazz.com/
+URL:https://www.casadeljazz.com/
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-giovanni-allevi-christmas-concert@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T180000
+DTEND;TZID=Europe/Rome:20261226T200000
+SUMMARY:Giovanni Allevi: Christmas Concert
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia (viale Pietro 
+ de Coubertin 30)
+DESCRIPTION:Il pianista e compositore nel suo concerto di Santo Stefano. ht
+ tps://turismoroma.it/it/node/180087
+URL:https://turismoroma.it/it/node/180087
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T180000
+DTEND;TZID=Europe/Rome:20261226T200000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
+ e e ironia. https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spet
+ tacolo-di-ferzan-ozpetek
+URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
+ -ferzan-ozpetek
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T190000
+DTEND;TZID=Europe/Rome:20261226T210000
+SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideog
+ rammi mobili\, sculture e lingua spezzata. https://turismoroma.it/it/event
+ i/7-14-21-28
+URL:https://turismoroma.it/it/eventi/7-14-21-28
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261227T170000
+DTEND;TZID=Europe/Rome:20261227T190000
+SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideog
+ rammi mobili\, sculture e lingua spezzata. https://turismoroma.it/it/event
+ i/7-14-21-28
+URL:https://turismoroma.it/it/eventi/7-14-21-28
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261227T170000
+DTEND;TZID=Europe/Rome:20261227T190000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
+ e e ironia. https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spet
+ tacolo-di-ferzan-ozpetek
+URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
+ -ferzan-ozpetek
+CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR

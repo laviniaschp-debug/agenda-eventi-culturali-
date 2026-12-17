@@ -25,67 +25,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-25-che-fai-tu-luna-in-ciel-leopardi-e-il-cielo@acculturiamoci.i
- t
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Che fai tu\, Luna\, in ciel? Leopardi e il cielo
-LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
-DESCRIPTION:Serata al museo tra poesia e astronomia. https://www.mentelocal
- e.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-the-dark-side-of-the-light-l-inquinamento-lumino@acculturiam
- oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:The Dark Side of the... Light: l'inquinamento luminoso
-LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
-DESCRIPTION:Incontro su come la luce artificiale ci sta rubando il cielo st
- ellato. https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-il-cielo-del-mese@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Il cielo del mese
-LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
-DESCRIPTION:Guida al cielo di dicembre: pianeti\, stelle e costellazioni da
-  riconoscere a occhio nudo. https://www.mentelocale.it/firenze/
-URL:https://www.mentelocale.it/firenze/
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-plutone-da-nono-pianeta-a-pianeta-nano@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Plutone: da nono pianeta a pianeta nano
-LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
-DESCRIPTION:Serata di divulgazione astronomica sulla storia di Plutone e su
- lla sua discussa retrocessione. Biglietti su Happyticket. https://www.ment
- elocale.it/firenze/136440-plutone-nono-nano.htm
-URL:https://www.mentelocale.it/firenze/136440-plutone-nono-nano.htm
-CATEGORIES:Scienza
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-come-nascono-le-stelle@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Come nascono le stelle
-LOCATION:Fondazione Scienza e Tecnica (via Giusti 29)
-DESCRIPTION:Viaggio immaginario nelle nubi dove si formano le stelle\, al p
- lanetario della Fondazione. Biglietti su Happyticket. https://www.menteloc
- ale.it/firenze/136445-come-nascono-stelle.htm
-URL:https://www.mentelocale.it/firenze/136445-come-nascono-stelle.htm
+UID:2026-12-19-paolo-borzacchiello-usa-il-cervello@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T203000
+DTEND;TZID=Europe/Rome:20261219T223000
+SUMMARY:Paolo Borzacchiello: Usa il cervello
+LOCATION:Teatro Puccini (via delle Cascine 41)
+DESCRIPTION:Spettacolo divulgativo su linguaggio\, cervello e comportamento
+ . https://www.teatropuccini.it/
+URL:https://www.teatropuccini.it/
 CATEGORIES:Scienza
 END:VEVENT
 END:VCALENDAR

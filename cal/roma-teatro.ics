@@ -25,713 +25,189 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-24-otello@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
+UID:2026-12-15-strappo-alla-regola@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Strappo alla regola
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:In scena al Quirino. Orario da verificare. https://www.teatroqu
+ irino.it/
+URL:https://www.teatroquirino.it/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-24-voci-dal-silenzio@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Voci dal silenzio
-LOCATION:Teatro Valle
-DESCRIPTION:Serata al Teatro Valle\, casa della nuova drammaturgia. https:/
- /www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
+UID:2026-12-19-giorgio-barberio-corsetti-questa-e-la-fine@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261219T203000
+DTEND;TZID=Europe/Rome:20261219T223000
+SUMMARY:Giorgio Barberio Corsetti: Questa è la fine
+LOCATION:Nuovo Teatro Ateneo (piazzale Aldo Moro 5)
+DESCRIPTION:Terza parte del Progetto Bardo: uno schermo deformabile\, due a
+ ttori e le immagini di un diario immaginario. https://turismoroma.it/it/ev
+ enti/giorgio-barberio-corsetti-questa-%C3%A8-la-fine
+URL:https://turismoroma.it/it/eventi/giorgio-barberio-corsetti-questa-%C3%A
+ 8-la-fine
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-25-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:I am the Wind
-LOCATION:Teatro India
-DESCRIPTION:Spettacolo della stagione del Teatro di Roma al Teatro India. h
- ttps://www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
+UID:2026-12-20-silvia-gallerano-la-rivolta-della-gioia@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T180000
+DTEND;TZID=Europe/Rome:20261220T200000
+SUMMARY:Silvia Gallerano: La rivolta della gioia
+LOCATION:Auditorium Parco della Musica Ennio Morricone (viale Pietro de Cou
+ bertin 30)
+DESCRIPTION:Il racconto evangelico riscritto in canzoni da Cristian Ceresol
+ i: giovani che si ribellano alla guerra\, con il pubblico che canta. https
+ ://turismoroma.it/it/eventi/la-rivolta-della-gioia-silvia-gallerano-e-cris
+ tian-ceresoli-2
+URL:https://turismoroma.it/it/eventi/la-rivolta-della-gioia-silvia-galleran
+ o-e-cristian-ceresoli-2
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-25-otello@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
+UID:2026-12-20-giorgio-barberio-corsetti-questa-e-la-fine@acculturiamoci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261220T203000
+DTEND;TZID=Europe/Rome:20261220T223000
+SUMMARY:Giorgio Barberio Corsetti: Questa è la fine
+LOCATION:Nuovo Teatro Ateneo (piazzale Aldo Moro 5)
+DESCRIPTION:Seconda e ultima sera del terzo capitolo del Progetto Bardo. ht
+ tps://turismoroma.it/it/eventi/giorgio-barberio-corsetti-questa-%C3%A8-la-
+ fine
+URL:https://turismoroma.it/it/eventi/giorgio-barberio-corsetti-questa-%C3%A
+ 8-la-fine
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-25-venerdi-13@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Venerdì 13
-LOCATION:Teatro Parioli Costanzo
-DESCRIPTION:Commedia in atto unico tra equivoci e colpi di scena\, regia di
-  Roberto Ciufoli. https://www.ilparioli.it/events/venerdi-13/
-URL:https://www.ilparioli.it/events/venerdi-13/
+UID:2026-12-22-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261222T210000
+DTEND;TZID=Europe/Rome:20261222T230000
+SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideog
+ rammi mobili\, sculture e lingua spezzata. https://turismoroma.it/it/event
+ i/7-14-21-28
+URL:https://turismoroma.it/it/eventi/7-14-21-28
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-26-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261126T200000
-DTEND;TZID=Europe/Rome:20261126T220000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Il romanzo del premio Nobel Han Kang portato in scena da Daria 
- Deflorian. Daria Deflorian adatta Non dico addio di Han Kang: due amiche e
-  la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e P
- iseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vi
- ta-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terrib
- ile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:I am the Wind
-LOCATION:Teatro India
-DESCRIPTION:Spettacolo della stagione del Teatro di Roma al Teatro India. h
- ttps://www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-otello@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-venerdi-13@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Venerdì 13
-LOCATION:Teatro Parioli Costanzo
-DESCRIPTION:Commedia in atto unico tra equivoci e colpi di scena\, regia di
-  Roberto Ciufoli. https://www.ilparioli.it/events/venerdi-13/
-URL:https://www.ilparioli.it/events/venerdi-13/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261127T200000
-DTEND;TZID=Europe/Rome:20261127T220000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Amicizia e memoria di una strage: Han Kang a teatro\, con Daria
-  Deflorian. Daria Deflorian adatta Non dico addio di Han Kang: due amiche 
- e la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e 
- Piseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-v
- ita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terri
- bile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:I am the Wind
-LOCATION:Teatro India
-DESCRIPTION:Spettacolo della stagione del Teatro di Roma al Teatro India. h
- ttps://www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-otello@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T190000
-DTEND;TZID=Europe/Rome:20261128T210000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Amicizia e memoria di una strage: Han Kang a teatro\, con Daria
-  Deflorian. Daria Deflorian adatta Non dico addio di Han Kang: due amiche 
- e la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e 
- Piseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-v
- ita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terri
- bile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-massimo-staich-con-la-febbre-tra-le-ali@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261128T190000
-DTEND;TZID=Europe/Rome:20261128T210000
-SUMMARY:Massimo Staich: Con la febbre tra le ali
-LOCATION:Spazio Rossellini (via della Vasca Navale 58)
-DESCRIPTION:Incontro condotto da Marina Rippa e Mariateresa Surianello\, pe
- r i Premi Tuttoteatro. https://culture.roma.it/incontri/
-URL:https://culture.roma.it/incontri/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:I am the Wind
-LOCATION:Teatro India
-DESCRIPTION:Spettacolo della stagione del Teatro di Roma al Teatro India. h
- ttps://www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-otello@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261129T170000
-DTEND;TZID=Europe/Rome:20261129T190000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Amicizia e memoria di una strage: Han Kang a teatro\, con Daria
-  Deflorian. Daria Deflorian adatta Non dico addio di Han Kang: due amiche 
- e la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e 
- Piseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-v
- ita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terri
- bile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-i-am-the-wind@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:I am the Wind
-LOCATION:Teatro India
-DESCRIPTION:Spettacolo della stagione del Teatro di Roma al Teatro India. h
- ttps://www.teatrodiroma.net/calendario/
-URL:https://www.teatrodiroma.net/calendario/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-il-ballo-reading-con-laura-morante-ed-eugenia-co@acculturiam
+UID:2026-12-22-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Il ballo\, reading con Laura Morante ed Eugenia Costantini
-LOCATION:Teatro Palladium
-DESCRIPTION:Reading musicale con Antonello D'Onofrio al pianoforte. https:/
- /www.oggiroma.it/eventi/
-URL:https://www.oggiroma.it/eventi/
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261222T210000
+DTEND;TZID=Europe/Rome:20261222T230000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
+ e e ironia. https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spet
+ tacolo-di-ferzan-ozpetek
+URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
+ -ferzan-ozpetek
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-29-otello@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Otello
-LOCATION:Teatro Argentina
-DESCRIPTION:Shakespeare ambientato in un Sud coloniale\, nel cartellone del
-  Teatro di Roma. Ultime repliche\, fino al 29 novembre. https://www.teatro
- diroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di
- -roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Amicizia e memoria di una strage: Han Kang a teatro\, con Daria
-  Deflorian. Daria Deflorian adatta Non dico addio di Han Kang: due amiche 
- e la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e 
- Piseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-v
- ita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terri
- bile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261202T200000
-DTEND;TZID=Europe/Rome:20261202T220000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Daria Deflorian adatta Non dico addio di Han Kang: due amiche e
-  la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e P
- iseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vi
- ta-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terrib
- ile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia di John Ford nel cartellone del Teatro di Roma (2-1
- 3 dicembre). https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-s
- tagione-2026-2027-del-teatro-di-roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T190000
-DTEND;TZID=Europe/Rome:20261203T210000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Daria Deflorian adatta Non dico addio di Han Kang: due amiche e
-  la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e P
- iseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vi
- ta-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terrib
- ile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-racconti-romani-il-ladro-dei-lumi-e-altri-raccon@acculturiam
+UID:2026-12-22-malinconico-moderatamente-felice-con-massimilian@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261203T200000
-DTEND;TZID=Europe/Rome:20261203T220000
-SUMMARY:Racconti romani: Il ladro dei lumi e altri racconti
-LOCATION:Teatro Torlonia (via Nomentana 70)
-DESCRIPTION:Messa in scena essenziale dai racconti di Elsa Morante (Lo scia
- lle andaluso)\, regia di Danilo Capezzani. https://www.teatrodiroma.net/sp
- ettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-
- torlonia/racconti-romani-2026/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-torlonia/racconti-romani-2026/
+DTSTAMP:20261216T232422Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Malinconico. Moderatamente felice\, con Massimiliano Gallo
+LOCATION:Teatro Quirino (via delle Vergini 7)
+DESCRIPTION:Debutto romano dello spettacolo dal personaggio dell'avvocato M
+ alinconico. Orario da verificare. https://turismoroma.it/it/eventi/malinco
+ nico-moderatamente-felice
+URL:https://turismoroma.it/it/eventi/malinconico-moderatamente-felice
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-03-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia di John Ford nel cartellone del Teatro di Roma (2-1
- 3 dicembre). https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-s
- tagione-2026-2027-del-teatro-di-roma/teatro-argentina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/
+UID:2026-12-23-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261223T210000
+DTEND;TZID=Europe/Rome:20261223T230000
+SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideog
+ rammi mobili\, sculture e lingua spezzata. https://turismoroma.it/it/event
+ i/7-14-21-28
+URL:https://turismoroma.it/it/eventi/7-14-21-28
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-04-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261204T160000
-DTEND;TZID=Europe/Rome:20261204T180000
-SUMMARY:E.D.U.A. – Enciclopedia di un attore
-LOCATION:Teatro Argentina
-DESCRIPTION:Sei monologhi itineranti su Eduardo De Filippo\, testi di Fabio
-  Pisano e regia di Claudio Di Palma. Massimo 35 spettatori\, biglietti 15/
- 10 €. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagio
- ne-2026-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore
- /
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-che-dolore-terribile-e-l-amore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261204T200000
-DTEND;TZID=Europe/Rome:20261204T220000
-SUMMARY:Che dolore terribile è l'amore
-LOCATION:Teatro Valle
-DESCRIPTION:Daria Deflorian adatta Non dico addio di Han Kang: due amiche e
-  la memoria della strage di Jeju del 1948. Con Deflorian\, Mandruzzato e P
- iseddu\, 80 minuti. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vi
- ta-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-dolore-terrib
- ile-e-lamore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/che-dolore-terribile-e-lamore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-racconti-romani-il-ladro-dei-lumi-e-altri-raccon@acculturiam
+UID:2026-12-23-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
  oci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261204T200000
-DTEND;TZID=Europe/Rome:20261204T220000
-SUMMARY:Racconti romani: Il ladro dei lumi e altri racconti
-LOCATION:Teatro Torlonia (via Nomentana 70)
-DESCRIPTION:Messa in scena essenziale dai racconti di Elsa Morante (Lo scia
- lle andaluso)\, regia di Danilo Capezzani. https://www.teatrodiroma.net/sp
- ettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-
- torlonia/racconti-romani-2026/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-torlonia/racconti-romani-2026/
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261223T210000
+DTEND;TZID=Europe/Rome:20261223T230000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
+ e e ironia. https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spet
+ tacolo-di-ferzan-ozpetek
+URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
+ -ferzan-ozpetek
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-04-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford in scena all'Argentina f
- ino al 13 dicembre. https://www.teatrodiroma.net/spettacoli/il-teatro-e-vi
- ta-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-f
- osse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
+UID:2026-12-26-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T180000
+DTEND;TZID=Europe/Rome:20261226T200000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
+ e e ironia. https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spet
+ tacolo-di-ferzan-ozpetek
+URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
+ -ferzan-ozpetek
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-05-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T160000
-DTEND;TZID=Europe/Rome:20261205T180000
-SUMMARY:E.D.U.A. – Enciclopedia di un attore
-LOCATION:Teatro Argentina
-DESCRIPTION:Sei monologhi itineranti negli spazi del teatro sui temi di Edu
- ardo De Filippo\, per un massimo di 35 spettatori. Biglietti 15/10 euro. h
- ttps://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2
- 027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
+UID:2026-12-26-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261226T190000
+DTEND;TZID=Europe/Rome:20261226T210000
+SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideog
+ rammi mobili\, sculture e lingua spezzata. https://turismoroma.it/it/event
+ i/7-14-21-28
+URL:https://turismoroma.it/it/eventi/7-14-21-28
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-05-laurie-anderson-a-hole-in-the-sky@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T190000
-DTEND;TZID=Europe/Rome:20261205T210000
-SUMMARY:Laurie Anderson: A Hole in the Sky
-LOCATION:MAXXI (via Guido Reni 4a)
-DESCRIPTION:Laurie Anderson dal vivo: una leggenda dell'arte e della musica
- \, a pochi metri. Performance dell'artista e musicista americana. https://
- www.maxxi.art/events/a-hole-in-the-sky/
-URL:https://www.maxxi.art/events/a-hole-in-the-sky/
+UID:2026-12-27-antonio-rezza-e-flavia-mastrella-7-14-21-28@acculturiamoci.i
+ t
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261227T170000
+DTEND;TZID=Europe/Rome:20261227T190000
+SUMMARY:Antonio Rezza e Flavia Mastrella: 7-14-21-28
+LOCATION:Teatro Vascello (via Giacinto Carini 78)
+DESCRIPTION:Il nuovo lavoro di Rezza e Mastrella con Ivan Bellavista: ideog
+ rammi mobili\, sculture e lingua spezzata. https://turismoroma.it/it/event
+ i/7-14-21-28
+URL:https://turismoroma.it/it/eventi/7-14-21-28
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-05-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261205T190000
-DTEND;TZID=Europe/Rome:20261205T210000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261206T170000
-DTEND;TZID=Europe/Rome:20261206T190000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261208T200000
-DTEND;TZID=Europe/Rome:20261208T220000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T190000
-DTEND;TZID=Europe/Rome:20261209T210000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-casanova-dell-infinita-fuga@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261209T200000
-DTEND;TZID=Europe/Rome:20261209T220000
-SUMMARY:Casanova\, dell'infinita fuga
-LOCATION:Teatro Valle
-DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
- Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
-  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
- eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
- ro-di-roma/teatro-valle/casanova/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/casanova/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T170000
-DTEND;TZID=Europe/Rome:20261210T190000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-casanova-dell-infinita-fuga@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261210T200000
-DTEND;TZID=Europe/Rome:20261210T220000
-SUMMARY:Casanova\, dell'infinita fuga
-LOCATION:Teatro Valle
-DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
- Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
-  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
- eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
- ro-di-roma/teatro-valle/casanova/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/casanova/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261211T160000
-DTEND;TZID=Europe/Rome:20261211T180000
-SUMMARY:E.D.U.A. – Enciclopedia di un attore
-LOCATION:Teatro Argentina
-DESCRIPTION:Sei monologhi itineranti negli spazi del teatro sui temi di Edu
- ardo De Filippo\, per un massimo di 35 spettatori. Biglietti 15/10 euro. h
- ttps://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2
- 027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-casanova-dell-infinita-fuga@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261211T200000
-DTEND;TZID=Europe/Rome:20261211T220000
-SUMMARY:Casanova\, dell'infinita fuga
-LOCATION:Teatro Valle
-DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
- Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
-  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
- eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
- ro-di-roma/teatro-valle/casanova/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/casanova/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261211T200000
-DTEND;TZID=Europe/Rome:20261211T220000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-e-d-u-a-enciclopedia-di-un-attore@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T160000
-DTEND;TZID=Europe/Rome:20261212T180000
-SUMMARY:E.D.U.A. – Enciclopedia di un attore
-LOCATION:Teatro Argentina
-DESCRIPTION:Sei monologhi itineranti negli spazi del teatro sui temi di Edu
- ardo De Filippo\, per un massimo di 35 spettatori. Biglietti 15/10 euro. h
- ttps://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2
- 027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/enciclopedia-di-un-attore/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T190000
-DTEND;TZID=Europe/Rome:20261212T210000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-casanova-dell-infinita-fuga@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261212T200000
-DTEND;TZID=Europe/Rome:20261212T220000
-SUMMARY:Casanova\, dell'infinita fuga
-LOCATION:Teatro Valle
-DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
- Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
-  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
- eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
- ro-di-roma/teatro-valle/casanova/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/casanova/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-casanova-dell-infinita-fuga@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T170000
-DTEND;TZID=Europe/Rome:20261213T190000
-SUMMARY:Casanova\, dell'infinita fuga
-LOCATION:Teatro Valle
-DESCRIPTION:Ruggero Cappuccio racconta un Casanova anziano nel castello di 
- Dux\, tra ricordi e confessioni: un uomo che ascolta più che sedurre. Con
-  Claudio Di Palma e la voce di Sonia Bergamasco\, 75 minuti. https://www.t
- eatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teat
- ro-di-roma/teatro-valle/casanova/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-valle/casanova/
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-peccato-che-fosse-una-sgualdrina@acculturiamoci.it
-DTSTAMP:20261130T093237Z
-DTSTART;TZID=Europe/Rome:20261213T170000
-DTEND;TZID=Europe/Rome:20261213T190000
-SUMMARY:Peccato che fosse una sgualdrina
-LOCATION:Teatro Argentina
-DESCRIPTION:La tragedia elisabettiana di John Ford sull'amore proibito tra 
- due fratelli\, in chiave noir anni Quaranta. Regia di Luca De Fusco\, con 
- Mersila Sokoli e Gianluca Merolli. https://www.teatrodiroma.net/spettacoli
- /il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentin
- a/peccato-che-fosse-una-sgualdrina/
-URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-20
- 26-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgualdri
- na/
+UID:2026-12-27-ruoli-secondari-il-nuovo-spettacolo-di-ferzan-oz@acculturiam
+ oci.it
+DTSTAMP:20261216T232422Z
+DTSTART;TZID=Europe/Rome:20261227T170000
+DTEND;TZID=Europe/Rome:20261227T190000
+SUMMARY:Ruoli secondari\, il nuovo spettacolo di Ferzan Ozpetek
+LOCATION:Teatro Ambra Jovinelli (via Guglielmo Pepe 43)
+DESCRIPTION:Ferzan Ozpetek firma e dirige un nuovo spettacolo tra commozion
+ e e ironia. https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spet
+ tacolo-di-ferzan-ozpetek
+URL:https://turismoroma.it/it/eventi/ruoli-secondari-il-nuovo-spettacolo-di
+ -ferzan-ozpetek
 CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR
