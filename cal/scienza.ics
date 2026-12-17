@@ -24,4 +24,45 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-18-dalle-stelle-alle-aurore-serata-con-musica-dal-v@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T210000
+DTEND;TZID=Europe/Rome:20261218T230000
+SUMMARY:Dalle stelle alle aurore: serata con musica dal vivo
+LOCATION:Civico Planetario Ulrico Hoepli (Corso Venezia 57)
+DESCRIPTION:Viaggio sotto la cupola tra cielo stellato e aurore polari\, ac
+ compagnato da musica dal vivo. https://lofficina.eu/event-category/spettac
+ oli-speciali/
+URL:https://lofficina.eu/event-category/spettacoli-speciali/
+CATEGORIES:Scienza
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-incontri-ravvicinati-al-planetario@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T183000
+DTEND;TZID=Europe/Rome:20261226T203000
+SUMMARY:Incontri ravvicinati… al Planetario
+LOCATION:Civico Planetario Ulrico Hoepli (Corso Venezia 57)
+DESCRIPTION:Serata speciale di Santo Stefano tra cielo e cinema\, dedicata 
+ agli incontri extraterrestri sullo schermo. https://lofficina.eu/event-cat
+ egory/spettacoli-speciali/
+URL:https://lofficina.eu/event-category/spettacoli-speciali/
+CATEGORIES:Scienza
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-il-nostro-universo-stelle-galassie-nebulose@acculturiamoci.i
+ t
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T173000
+DTEND;TZID=Europe/Rome:20261230T193000
+SUMMARY:Il nostro universo: stelle\, galassie\, nebulose
+LOCATION:Civico Planetario Ulrico Hoepli (Corso Venezia 57)
+DESCRIPTION:Lezione-spettacolo sotto la cupola alla scoperta di stelle\, ga
+ lassie e nebulose. https://lofficina.eu/event/il-nostro-universo-stelle-30
+ 122026-1730/
+URL:https://lofficina.eu/event/il-nostro-universo-stelle-30122026-1730/
+CATEGORIES:Scienza
+END:VEVENT
 END:VCALENDAR

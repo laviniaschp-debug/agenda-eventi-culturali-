@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-hitchcock-a-palazzo-intrigo-internazionale@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Hitchcock a Palazzo: Intrigo internazionale

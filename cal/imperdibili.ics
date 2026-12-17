@@ -25,9 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-17-lezione-di-cinema-con-ferzan-ozpetek@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T190000
+DTEND;TZID=Europe/Rome:20261217T210000
+SUMMARY:Lezione di cinema con Ferzan Ozpetek
+LOCATION:Anteo Palazzo del Cinema (via Milazzo 9)
+DESCRIPTION:Dopo la proiezione delle 19 di Nella gioia e nel dolore\, il re
+ gista racconta il suo cinema al pubblico. Biglietto su 18tickets. https://
+ www.spaziocinema.info/milano/eventi-e-rassegne/lezione-di-cinema-con-ferza
+ n-ozpetek
+URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/lezione-di-cinem
+ a-con-ferzan-ozpetek
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-in-duomo-con-labarocca-e-la-s@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Concerto di Natale in Duomo con laBarocca e la Schola Cantorum
@@ -43,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-rose-anteprima-con-markus-schleinzer-al-cinema-g@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Rose\, anteprima con Markus Schleinzer al Cinema Godard
@@ -56,9 +71,25 @@ URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-per-jafar-panahi-il-cerchio-presentato-da-albert@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T103000
+DTEND;TZID=Europe/Rome:20261220T123000
+SUMMARY:Per Jafar Panahi: Il cerchio presentato da Alberto Barbera
+LOCATION:Anteo Palazzo del Cinema (via Milazzo 9)
+DESCRIPTION:Proiezione di solidarietà del Leone d'oro 2000\, introdotta da
+ l direttore della Mostra di Venezia. Gratis con prenotazione. https://www.
+ spaziocinema.info/milano/eventi-e-rassegne/per-jafar-panahi-per-la-liberta
+ -di-espressione
+URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/per-jafar-panahi
+ -per-la-liberta-di-espressione
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-diretto-da-myung-whun-chung@acculturiamoc
  i.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale diretto da Myung-Whun Chung
@@ -70,9 +101,22 @@ URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-29-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T193000
+DTEND;TZID=Europe/Rome:20261229T213000
+SUMMARY:La noce d'Alfonse\, Cirque Alfonse
+LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
+DESCRIPTION:Il collettivo circense del Québec porta in scena una festa di 
+ nozze fatta di acrobazie e musica dal vivo\, fino al 10 gennaio. Da 21 €
+ . https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse
+URL:https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T220000
 SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil
@@ -86,18 +130,5 @@ DESCRIPTION:Case Scaglione dirige Orchestra e Coro Sinfonico di Milano nell
 URL:https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA
  %20DI%20MILANO%20-%20EVENTI%20DICEMBRE-GENNAIO.pdf
 CATEGORIES:Classica e chiese
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:La noce d'Alfonse\, Cirque Alfonse
-LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
-DESCRIPTION:Il collettivo circense del Québec porta in scena una festa di 
- nozze fatta di acrobazie e musica dal vivo\, fino al 10 gennaio. Da 21 €
- . https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
-CATEGORIES:Famiglie
 END:VEVENT
 END:VCALENDAR

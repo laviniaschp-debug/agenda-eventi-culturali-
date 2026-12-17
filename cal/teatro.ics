@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -39,8 +39,48 @@ URL:https://www.mentelocale.it/milano/130645-c-chi-dice-no-renzo-lucia-i-gi
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T193000
+DTEND;TZID=Europe/Rome:20261217T213000
+SUMMARY:Di madre in figlia\, con Concita De Gregorio
+LOCATION:Piccolo Teatro Grassi (via Rovello 2)
+DESCRIPTION:Concita De Gregorio scrive e interpreta un racconto su tre gene
+ razioni di donne\, tra parole e silenzi\, con la regia di Gaia Saitta. Da 
+ 21 €. https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
+URL:https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-julie-julie-vr@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T193000
+DTEND;TZID=Europe/Rome:20261217T213000
+SUMMARY:Julie + Julie VR
+LOCATION:PACTA Salone (via Ulisse Dini 7)
+DESCRIPTION:La Signorina Julie di Strindberg con una telecamera in scena ch
+ e rende il pubblico voyeur\; versione in realtà virtuale a 360° su preno
+ tazione. Biglietti 13-22 €. https://www.pacta.org/eventi/juliejulievr/
+URL:https://www.pacta.org/eventi/juliejulievr/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T193000
+DTEND;TZID=Europe/Rome:20261217T213000
+SUMMARY:La Medium\, di e con Marta Cuscunà
+LOCATION:Piccolo Teatro Studio Melato (via Rivoli 6)
+DESCRIPTION:Spettacolo di mentalismo femminista ispirato alla storia vera d
+ i Hersilie Rouy\, internata nell'Ottocento. Da 18 €. Dopo lo spettacolo 
+ incontro con gli artisti. https://www.piccoloteatro.org/it/2026-2027/la-me
+ dium
+URL:https://www.piccoloteatro.org/it/2026-2027/la-medium
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -53,7 +93,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-lo-schiaccianoci-di-nureyev-la-prima@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Lo schiaccianoci di Nureyev: la prima
@@ -65,7 +105,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Salām/Shalom. Due padri
@@ -79,9 +119,26 @@ URL:https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
+ y Allen
+LOCATION:Teatro Menotti (via Ciro Menotti 11)
+DESCRIPTION:Cabaret teatrale di Emilio Russo sul mondo di Woody Allen\, tra
+  scene dei suoi film e canzoni italiane anni '50-'60 suonate dal vivo. Sal
+ a 500\, 90 minuti. https://www.teatromenotti.org/evento/volete-sapere-perc
+ he-vale-la-pena-vivere--parole-e-musica-per-woody-allen.aspx
+URL:https://www.teatromenotti.org/evento/volete-sapere-perche-vale-la-pena-
+ vivere--parole-e-musica-per-woody-allen.aspx
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T201500
 DTEND;TZID=Europe/Rome:20261217T221500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -97,7 +154,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Bullet Catch
@@ -110,21 +167,8 @@ URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-17-che-cosa-si-vede-al-buio@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;TZID=Europe/Rome:20261217T203000
-DTEND;TZID=Europe/Rome:20261217T223000
-SUMMARY:Che cosa si vede al buio?
-LOCATION:Teatro degli Angeli (via Pietro Colletta 21)
-DESCRIPTION:Monologo di Bianca Montanaro con Giulia Villa: un angelo custod
- e prende corpo umano e scopre fame\, desiderio e solitudine. https://www.m
- entelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
-URL:https://www.mentelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -138,8 +182,21 @@ URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-quando-saro-immortale@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T203000
+DTEND;TZID=Europe/Rome:20261217T223000
+SUMMARY:Quando sarò immortale
+LOCATION:Teatro degli Angeli (via Pietro Colletta 21)
+DESCRIPTION:Monologo di Bianca Montanaro con Giulia Villa: un angelo custod
+ e prende corpo umano e scopre fame\, desiderio e solitudine. https://incam
+ minati.teatrooscar.it/che-cosa-si-vede-al-buio/
+URL:https://incamminati.teatrooscar.it/che-cosa-si-vede-al-buio/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -151,9 +208,23 @@ URL:https://www.mentelocale.it/milano/132940-uno-nessuno-e-centomila.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T204500
+DTEND;TZID=Europe/Rome:20261217T224500
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -167,12 +238,12 @@ URL:https://teatrofrancoparenti.it/spettacolo/la-reginetta-di-leenane-con-a
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-17-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+UID:2026-12-18-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T190000
+DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:A che serve il petrolio?\, lettura scenica
-LOCATION:Teatro Elfo Puccini (corso Buenos Aires 33)
+LOCATION:Teatro Elfo Puccini\, Sala Bausch (corso Buenos Aires 33)
 DESCRIPTION:Lettura del testo di Luca Cardetta con Giovanni Franzoni e Toni
   Bia: un adolescente e un insegnante\, l'inquinamento come metafora di fer
  ite e fallimenti. Regia di Francesco Frongia. https://www.elfo.org/static/
@@ -182,34 +253,8 @@ URL:https://www.elfo.org/static/repository/EP%2026-27%20PROGRAMMA_GIUGNO_WE
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-17-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Di madre in figlia\, con Concita De Gregorio
-LOCATION:Piccolo Teatro Grassi (via Rovello 2)
-DESCRIPTION:Concita De Gregorio scrive e interpreta un racconto su tre gene
- razioni di donne\, tra parole e silenzi\, con la regia di Gaia Saitta. Da 
- 21 €. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:La Medium\, di e con Marta Cuscunà
-LOCATION:Piccolo Teatro Studio Melato (via Rivoli 6)
-DESCRIPTION:Spettacolo di mentalismo femminista ispirato alla storia vera d
- i Hersilie Rouy\, internata nell'Ottocento. Da 18 €. Dopo lo spettacolo 
- incontro con gli artisti. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Bullet Catch
@@ -224,7 +269,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T191500
 DTEND;TZID=Europe/Rome:20261218T211500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -240,7 +285,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T193000
 DTEND;TZID=Europe/Rome:20261218T213000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -255,7 +300,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T194500
 DTEND;TZID=Europe/Rome:20261218T214500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -270,7 +315,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -283,7 +328,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-lo-schiaccianoci-di-nureyev@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Lo schiaccianoci di Nureyev
@@ -295,7 +340,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Salām/Shalom. Due padri
@@ -309,8 +354,39 @@ URL:https://www.elfo.org/spettacoli/2026-2027/salam-shalom-due-padri.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T200000
+DTEND;TZID=Europe/Rome:20261218T220000
+SUMMARY:Un marito ideale\, di Oscar Wilde
+LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
+DESCRIPTION:La commedia di Wilde sul politico irreprensibile ricattato per 
+ un vecchio segreto\, nella regia di Bruni e Frongia (Elfo con LAC Lugano).
+  In scena fino al 6 gennaio. https://ticket.elfo.org/selection/event/date?
+ productId=10228683528141
+URL:https://ticket.elfo.org/selection/event/date?productId=10228683528141
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T200000
+DTEND;TZID=Europe/Rome:20261218T220000
+SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
+ y Allen
+LOCATION:Teatro Menotti (via Ciro Menotti 11)
+DESCRIPTION:Cabaret teatrale di Emilio Russo sul mondo di Woody Allen\, tra
+  scene dei suoi film e canzoni italiane anni '50-'60 suonate dal vivo. Sal
+ a 500\, 90 minuti. https://www.teatromenotti.org/evento/volete-sapere-perc
+ he-vale-la-pena-vivere--parole-e-musica-per-woody-allen.aspx
+URL:https://www.teatromenotti.org/evento/volete-sapere-perche-vale-la-pena-
+ vivere--parole-e-musica-per-woody-allen.aspx
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T201500
 DTEND;TZID=Europe/Rome:20261218T221500
 SUMMARY:Chi come me
@@ -323,21 +399,34 @@ URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-18-che-cosa-si-vede-al-buio@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+UID:2026-12-18-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
-SUMMARY:Che cosa si vede al buio?
-LOCATION:Teatro degli Angeli (via Pietro Colletta 21)
-DESCRIPTION:Monologo di Bianca Montanaro con Giulia Villa: un angelo custod
- e prende corpo umano e scopre fame\, desiderio e solitudine. https://www.m
- entelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
-URL:https://www.mentelocale.it/milano/128454-che-cosa-si-vede-al-buio.htm
+SUMMARY:Di madre in figlia\, con Concita De Gregorio
+LOCATION:Piccolo Teatro Grassi (via Rovello 2)
+DESCRIPTION:Concita De Gregorio scrive e interpreta un racconto su tre gene
+ razioni di donne\, tra parole e silenzi\, con la regia di Gaia Saitta. Da 
+ 21 €. https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
+URL:https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T203000
+DTEND;TZID=Europe/Rome:20261218T223000
+SUMMARY:La Medium\, di e con Marta Cuscunà
+LOCATION:Piccolo Teatro Studio Melato (via Rivoli 6)
+DESCRIPTION:Spettacolo di mentalismo femminista ispirato alla storia vera d
+ i Hersilie Rouy\, internata nell'Ottocento. Da 18 €. https://www.piccolo
+ teatro.org/it/2026-2027/la-medium
+URL:https://www.piccoloteatro.org/it/2026-2027/la-medium
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -351,8 +440,21 @@ URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-quando-saro-immortale@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T203000
+DTEND;TZID=Europe/Rome:20261218T223000
+SUMMARY:Quando sarò immortale
+LOCATION:Teatro degli Angeli (via Pietro Colletta 21)
+DESCRIPTION:Monologo di Bianca Montanaro con Giulia Villa: un angelo custod
+ e prende corpo umano e scopre fame\, desiderio e solitudine. https://incam
+ minati.teatrooscar.it/che-cosa-si-vede-al-buio/
+URL:https://incamminati.teatrooscar.it/che-cosa-si-vede-al-buio/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -364,62 +466,22 @@ URL:https://www.mentelocale.it/milano/132940-uno-nessuno-e-centomila.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-18-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:A che serve il petrolio?\, lettura scenica
-LOCATION:Teatro Elfo Puccini (corso Buenos Aires 33)
-DESCRIPTION:Lettura del testo di Luca Cardetta con Giovanni Franzoni e Toni
-  Bia: un adolescente e un insegnante\, l'inquinamento come metafora di fer
- ite e fallimenti. Regia di Francesco Frongia. https://www.elfo.org/static/
- repository/EP%2026-27%20PROGRAMMA_GIUGNO_WEB.pdf
-URL:https://www.elfo.org/static/repository/EP%2026-27%20PROGRAMMA_GIUGNO_WE
- B.pdf
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Di madre in figlia\, con Concita De Gregorio
-LOCATION:Piccolo Teatro Grassi (via Rovello 2)
-DESCRIPTION:Concita De Gregorio scrive e interpreta un racconto su tre gene
- razioni di donne\, tra parole e silenzi\, con la regia di Gaia Saitta. Da 
- 21 €. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:La Medium\, di e con Marta Cuscunà
-LOCATION:Piccolo Teatro Studio Melato (via Rivoli 6)
-DESCRIPTION:Spettacolo di mentalismo femminista ispirato alla storia vera d
- i Hersilie Rouy\, internata nell'Ottocento. Da 18 €. https://www.piccolo
- teatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Un marito ideale\, di Oscar Wilde
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:La commedia di Wilde sul politico irreprensibile ricattato per 
- un vecchio segreto\, nella regia di Bruni e Frongia (Elfo con LAC Lugano).
-  In scena fino al 6 gennaio. https://invitoateatro.elfo.org/list/events
-URL:https://invitoateatro.elfo.org/list/events
+UID:2026-12-18-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T204500
+DTEND;TZID=Europe/Rome:20261218T224500
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T154500
 DTEND;TZID=Europe/Rome:20261219T174500
 SUMMARY:Chi come me
@@ -433,7 +495,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T183000
 DTEND;TZID=Europe/Rome:20261219T203000
 SUMMARY:Salām/Shalom. Due padri
@@ -448,7 +510,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:Bullet Catch
@@ -463,7 +525,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T191500
 DTEND;TZID=Europe/Rome:20261219T211500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -478,9 +540,80 @@ URL:https://teatrofrancoparenti.it/spettacolo/recital-i-nostri-primi-40-ann
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T193000
+DTEND;TZID=Europe/Rome:20261219T213000
+SUMMARY:A che serve il petrolio?\, lettura scenica
+LOCATION:Teatro Elfo Puccini\, Sala Bausch (corso Buenos Aires 33)
+DESCRIPTION:Lettura del testo di Luca Cardetta con Giovanni Franzoni e Toni
+  Bia: un adolescente e un insegnante\, l'inquinamento come metafora di fer
+ ite e fallimenti. Regia di Francesco Frongia. https://www.elfo.org/static/
+ repository/EP%2026-27%20PROGRAMMA_GIUGNO_WEB.pdf
+URL:https://www.elfo.org/static/repository/EP%2026-27%20PROGRAMMA_GIUGNO_WE
+ B.pdf
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-chi-come-me-replica-serale@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T193000
+DTEND;TZID=Europe/Rome:20261219T213000
+SUMMARY:Chi come me (replica serale)
+LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
+DESCRIPTION:Il testo di Roy Chen diretto da Andrée Ruth Shammah: un gruppo
+  di adolescenti in un reparto psichiatrico\, tra fragilità e voglia di vi
+ vere. Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me/
+URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T193000
+DTEND;TZID=Europe/Rome:20261219T213000
+SUMMARY:Di madre in figlia\, con Concita De Gregorio
+LOCATION:Piccolo Teatro Grassi (via Rovello 2)
+DESCRIPTION:Concita De Gregorio scrive e interpreta un racconto su tre gene
+ razioni di donne\, tra parole e silenzi\, con la regia di Gaia Saitta. Da 
+ 21 €. Sovratitoli in inglese. https://www.piccoloteatro.org/it/2026-2027
+ /di-madre-in-figlia
+URL:https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T193000
+DTEND;TZID=Europe/Rome:20261219T213000
+SUMMARY:La Medium\, di e con Marta Cuscunà
+LOCATION:Piccolo Teatro Studio Melato (via Rivoli 6)
+DESCRIPTION:Spettacolo di mentalismo femminista ispirato alla storia vera d
+ i Hersilie Rouy\, internata nell'Ottocento. Da 18 €. Sovratitoli in ingl
+ ese. https://www.piccoloteatro.org/it/2026-2027/la-medium
+URL:https://www.piccoloteatro.org/it/2026-2027/la-medium
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-re-play-esercizi-di-drammaturgia-dello-sport@acculturiamoci.
+ it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T193000
+DTEND;TZID=Europe/Rome:20261219T213000
+SUMMARY:RE_PLAY\, esercizi di drammaturgia dello sport
+LOCATION:Teatro Fontana (via Boltraffio 21)
+DESCRIPTION:Biancofango attraversa l'Iliade e il tema della violenza con gi
+ ovani attori e studenti\, tra teatro e sport. Domenica segue una tavola ro
+ tonda. Ingresso libero con prenotazione. https://teatrofontana.it/evento/r
+ e_play-esercizi-di-drammaturgia-dello-sport/
+URL:https://teatrofontana.it/evento/re_play-esercizi-di-drammaturgia-dello-
+ sport/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T194500
 DTEND;TZID=Europe/Rome:20261219T214500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -495,7 +628,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -507,8 +640,25 @@ URL:https://www.mentelocale.it/milano/137383-don-chisciotte-senza-mancia.ht
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T200000
+DTEND;TZID=Europe/Rome:20261219T220000
+SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
+ y Allen
+LOCATION:Teatro Menotti (via Ciro Menotti 11)
+DESCRIPTION:Cabaret teatrale di Emilio Russo sul mondo di Woody Allen\, tra
+  scene dei suoi film e canzoni italiane anni '50-'60 suonate dal vivo. Sal
+ a 500\, 90 minuti. https://www.teatromenotti.org/evento/volete-sapere-perc
+ he-vale-la-pena-vivere--parole-e-musica-per-woody-allen.aspx
+URL:https://www.teatromenotti.org/evento/volete-sapere-perche-vale-la-pena-
+ vivere--parole-e-musica-per-woody-allen.aspx
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -522,7 +672,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -536,8 +686,22 @@ URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T203000
+DTEND;TZID=Europe/Rome:20261219T223000
+SUMMARY:Un marito ideale\, di Oscar Wilde
+LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
+DESCRIPTION:La commedia di Wilde sul politico irreprensibile ricattato per 
+ un vecchio segreto\, nella regia di Bruni e Frongia (Elfo con LAC Lugano).
+  In scena fino al 6 gennaio. https://ticket.elfo.org/selection/event/date?
+ productId=10228683528141
+URL:https://ticket.elfo.org/selection/event/date?productId=10228683528141
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -549,12 +713,53 @@ URL:https://www.mentelocale.it/milano/132940-uno-nessuno-e-centomila.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+UID:2026-12-19-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T204500
+DTEND;TZID=Europe/Rome:20261219T224500
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-sister-act-il-musical@acculturiamoci.it
+DTSTAMP:20261217T222340Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
+SUMMARY:Sister Act\, il musical
+LOCATION:Teatro Nazionale Italiana Assicurazioni (piazza Piemonte 12)
+DESCRIPTION:Il musical tratto dal film con Whoopi Goldberg\, regia di Chiar
+ a Noschese\; Speranza Tesoro è Deloris. In scena fino al 17 gennaio. http
+ s://teatronazionale.it/produzione/sister-act-il-musical-2/
+URL:https://teatronazionale.it/produzione/sister-act-il-musical-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T153000
+DTEND;TZID=Europe/Rome:20261220T173000
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T153000
+DTEND;TZID=Europe/Rome:20261220T173000
 SUMMARY:A che serve il petrolio?\, lettura scenica
-LOCATION:Teatro Elfo Puccini (corso Buenos Aires 33)
+LOCATION:Teatro Elfo Puccini\, Sala Bausch (corso Buenos Aires 33)
 DESCRIPTION:Lettura del testo di Luca Cardetta con Giovanni Franzoni e Toni
   Bia: un adolescente e un insegnante\, l'inquinamento come metafora di fer
  ite e fallimenti. Regia di Francesco Frongia. https://www.elfo.org/static/
@@ -564,49 +769,9 @@ URL:https://www.elfo.org/static/repository/EP%2026-27%20PROGRAMMA_GIUGNO_WE
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Di madre in figlia\, con Concita De Gregorio
-LOCATION:Piccolo Teatro Grassi (via Rovello 2)
-DESCRIPTION:Concita De Gregorio scrive e interpreta un racconto su tre gene
- razioni di donne\, tra parole e silenzi\, con la regia di Gaia Saitta. Da 
- 21 €. Sovratitoli in inglese. https://www.piccoloteatro.org/en/node/1989
- 84
-URL:https://www.piccoloteatro.org/en/node/198984
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:La Medium\, di e con Marta Cuscunà
-LOCATION:Piccolo Teatro Studio Melato (via Rivoli 6)
-DESCRIPTION:Spettacolo di mentalismo femminista ispirato alla storia vera d
- i Hersilie Rouy\, internata nell'Ottocento. Da 18 €. Sovratitoli in ingl
- ese. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Un marito ideale\, di Oscar Wilde
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:La commedia di Wilde sul politico irreprensibile ricattato per 
- un vecchio segreto\, nella regia di Bruni e Frongia (Elfo con LAC Lugano).
-  In scena fino al 6 gennaio. https://invitoateatro.elfo.org/list/events
-URL:https://invitoateatro.elfo.org/list/events
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T154500
 DTEND;TZID=Europe/Rome:20261220T174500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -621,8 +786,35 @@ URL:https://teatrofrancoparenti.it/spettacolo/recital-i-nostri-primi-40-ann
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Di madre in figlia\, con Concita De Gregorio
+LOCATION:Piccolo Teatro Grassi (via Rovello 2)
+DESCRIPTION:Concita De Gregorio scrive e interpreta un racconto su tre gene
+ razioni di donne\, tra parole e silenzi\, con la regia di Gaia Saitta. Da 
+ 21 €. Sovratitoli in inglese. https://www.piccoloteatro.org/it/2026-2027
+ /di-madre-in-figlia
+URL:https://www.piccoloteatro.org/it/2026-2027/di-madre-in-figlia
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:La Medium\, di e con Marta Cuscunà
+LOCATION:Piccolo Teatro Studio Melato (via Rivoli 6)
+DESCRIPTION:Spettacolo di mentalismo femminista ispirato alla storia vera d
+ i Hersilie Rouy\, internata nell'Ottocento. Da 18 €. Sovratitoli in ingl
+ ese. https://www.piccoloteatro.org/it/2026-2027/la-medium
+URL:https://www.piccoloteatro.org/it/2026-2027/la-medium
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -636,8 +828,24 @@ URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-re-play-esercizi-di-drammaturgia-dello-sport@acculturiamoci.
+ it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:RE_PLAY\, esercizi di drammaturgia dello sport
+LOCATION:Teatro Fontana (via Boltraffio 21)
+DESCRIPTION:Biancofango attraversa l'Iliade e il tema della violenza con gi
+ ovani attori e studenti\, tra teatro e sport. Domenica segue una tavola ro
+ tonda. Ingresso libero con prenotazione. https://teatrofontana.it/evento/r
+ e_play-esercizi-di-drammaturgia-dello-sport/
+URL:https://teatrofontana.it/evento/re_play-esercizi-di-drammaturgia-dello-
+ sport/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Salām/Shalom. Due padri
@@ -652,7 +860,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Uno\, nessuno e centomila
@@ -666,7 +874,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T161500
 DTEND;TZID=Europe/Rome:20261220T181500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -681,7 +889,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Bullet Catch
@@ -695,7 +903,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -708,8 +916,39 @@ URL:https://www.mentelocale.it/milano/130645-c-chi-dice-no-renzo-lucia-i-gi
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T163000
+DTEND;TZID=Europe/Rome:20261220T183000
+SUMMARY:Un marito ideale\, di Oscar Wilde
+LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
+DESCRIPTION:La commedia di Wilde sul politico irreprensibile ricattato per 
+ un vecchio segreto\, nella regia di Bruni e Frongia (Elfo con LAC Lugano).
+  In scena fino al 6 gennaio. https://ticket.elfo.org/selection/event/date?
+ productId=10228683528141
+URL:https://ticket.elfo.org/selection/event/date?productId=10228683528141
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T163000
+DTEND;TZID=Europe/Rome:20261220T183000
+SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
+ y Allen
+LOCATION:Teatro Menotti (via Ciro Menotti 11)
+DESCRIPTION:Cabaret teatrale di Emilio Russo sul mondo di Woody Allen\, tra
+  scene dei suoi film e canzoni italiane anni '50-'60 suonate dal vivo. Sal
+ a 500\, 90 minuti. https://www.teatromenotti.org/evento/volete-sapere-perc
+ he-vale-la-pena-vivere--parole-e-musica-per-woody-allen.aspx
+URL:https://www.teatromenotti.org/evento/volete-sapere-perche-vale-la-pena-
+ vivere--parole-e-musica-per-woody-allen.aspx
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Chi come me
@@ -723,7 +962,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Don Chisciotte senza Mancia
@@ -735,63 +974,21 @@ URL:https://www.mentelocale.it/milano/137383-don-chisciotte-senza-mancia.ht
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+UID:2026-12-20-sister-act-il-musical@acculturiamoci.it
+DTSTAMP:20261217T222340Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:A che serve il petrolio?\, lettura scenica
-LOCATION:Teatro Elfo Puccini (corso Buenos Aires 33)
-DESCRIPTION:Lettura del testo di Luca Cardetta con Giovanni Franzoni e Toni
-  Bia: un adolescente e un insegnante\, l'inquinamento come metafora di fer
- ite e fallimenti. Regia di Francesco Frongia. https://www.elfo.org/static/
- repository/EP%2026-27%20PROGRAMMA_GIUGNO_WEB.pdf
-URL:https://www.elfo.org/static/repository/EP%2026-27%20PROGRAMMA_GIUGNO_WE
- B.pdf
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Di madre in figlia\, con Concita De Gregorio
-LOCATION:Piccolo Teatro Grassi (via Rovello 2)
-DESCRIPTION:Concita De Gregorio scrive e interpreta un racconto su tre gene
- razioni di donne\, tra parole e silenzi\, con la regia di Gaia Saitta. Da 
- 21 €. Sovratitoli in inglese. https://www.piccoloteatro.org/en/node/1989
- 84
-URL:https://www.piccoloteatro.org/en/node/198984
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:La Medium\, di e con Marta Cuscunà
-LOCATION:Piccolo Teatro Studio Melato (via Rivoli 6)
-DESCRIPTION:Spettacolo di mentalismo femminista ispirato alla storia vera d
- i Hersilie Rouy\, internata nell'Ottocento. Da 18 €. Sovratitoli in ingl
- ese. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Un marito ideale\, di Oscar Wilde
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:La commedia di Wilde sul politico irreprensibile ricattato per 
- un vecchio segreto\, nella regia di Bruni e Frongia (Elfo con LAC Lugano).
-  In scena fino al 6 gennaio. https://invitoateatro.elfo.org/list/events
-URL:https://invitoateatro.elfo.org/list/events
+SUMMARY:Sister Act\, il musical
+LOCATION:Teatro Nazionale Italiana Assicurazioni (piazza Piemonte 12)
+DESCRIPTION:Il musical tratto dal film con Whoopi Goldberg\, regia di Chiar
+ a Noschese\; Speranza Tesoro è Deloris. In scena fino al 17 gennaio. http
+ s://teatronazionale.it/produzione/sister-act-il-musical-2/
+URL:https://teatronazionale.it/produzione/sister-act-il-musical-2/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-canto-di-natale-con-arianna-scommegna@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261221T200000
 DTEND;TZID=Europe/Rome:20261221T220000
 SUMMARY:Canto di Natale\, con Arianna Scommegna
@@ -802,22 +999,67 @@ URL:https://www.mentelocale.it/milano/139935-canto-natale.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261222T193000
+DTEND;TZID=Europe/Rome:20261222T213000
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-chi-come-me@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261222T193000
+DTEND;TZID=Europe/Rome:20261222T213000
+SUMMARY:Chi come me
+LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
+DESCRIPTION:Il testo di Roy Chen diretto da Andrée Ruth Shammah: un gruppo
+  di adolescenti in un reparto psichiatrico\, tra fragilità e voglia di vi
+ vere. Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me/
+URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-le-voci-della-pietra-servillo-nelle-chiese-di-lo@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261222T193000
 DTEND;TZID=Europe/Rome:20261222T213000
 SUMMARY:Le voci della pietra. Servillo nelle chiese di Lombardia
 LOCATION:Piccolo Teatro Grassi (via Rovello 2)
-DESCRIPTION:Serata al Teatro Grassi legata al progetto del Piccolo che ha p
- ortato Toni Servillo a leggere Dante nelle chiese lombarde. https://ticket
- shop.piccoloteatro.org/list/events
-URL:https://ticketshop.piccoloteatro.org/list/events
+DESCRIPTION:Proiezione del primo episodio della docuserie sul tour delle Vo
+ ci di Dante di Toni Servillo in sei chiese lombarde\, con incontro. Gratis
+  con prenotazione. https://www.piccoloteatro.org/it/2026-2027/le-voci-dell
+ a-pietra
+URL:https://www.piccoloteatro.org/it/2026-2027/le-voci-della-pietra
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261222T200000
+DTEND;TZID=Europe/Rome:20261222T220000
+SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
+ y Allen
+LOCATION:Teatro Menotti (via Ciro Menotti 11)
+DESCRIPTION:Cabaret teatrale di Emilio Russo sul mondo di Woody Allen\, tra
+  scene dei suoi film e canzoni italiane anni '50-'60 suonate dal vivo. Sal
+ a 500\, 90 minuti. https://www.teatromenotti.org/evento/volete-sapere-perc
+ he-vale-la-pena-vivere--parole-e-musica-per-woody-allen.aspx
+URL:https://www.teatromenotti.org/evento/volete-sapere-perche-vale-la-pena-
+ vivere--parole-e-musica-per-woody-allen.aspx
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-la-storia-di-natale-con-maria-paiato@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:La storia di Natale\, con Maria Paiato
@@ -829,8 +1071,37 @@ URL:https://www.mentelocale.it/milano/146450-vivono-uomini.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-lo-schiaccianoci-di-nureyev-pomeridiana@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261223T143000
+DTEND;TZID=Europe/Rome:20261223T163000
+SUMMARY:Lo schiaccianoci di Nureyev (pomeridiana)
+LOCATION:Teatro alla Scala
+DESCRIPTION:Il balletto natalizio di Čajkovskij nella coreografia di Rudol
+ f Nureyev\, recita pomeridiana fuori abbonamento con riduzioni per giovani
+ . Esaurito: provare per resi in biglietteria. https://www.teatroallascala.
+ org/en/season/2026-2027/ballet/the-nutcracker.html
+URL:https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcrack
+ er.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261223T193000
+DTEND;TZID=Europe/Rome:20261223T213000
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-lo-schiaccianoci-di-nureyev@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261223T200000
 DTEND;TZID=Europe/Rome:20261223T220000
 SUMMARY:Lo schiaccianoci di Nureyev
@@ -841,8 +1112,38 @@ URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261223T200000
+DTEND;TZID=Europe/Rome:20261223T220000
+SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
+ y Allen
+LOCATION:Teatro Menotti (via Ciro Menotti 11)
+DESCRIPTION:Cabaret teatrale di Emilio Russo sul mondo di Woody Allen\, tra
+  scene dei suoi film e canzoni italiane anni '50-'60 suonate dal vivo. Sal
+ a 500\, 90 minuti. https://www.teatromenotti.org/evento/volete-sapere-perc
+ he-vale-la-pena-vivere--parole-e-musica-per-woody-allen.aspx
+URL:https://www.teatromenotti.org/evento/volete-sapere-perche-vale-la-pena-
+ vivere--parole-e-musica-per-woody-allen.aspx
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-chi-come-me@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261223T203000
+DTEND;TZID=Europe/Rome:20261223T223000
+SUMMARY:Chi come me
+LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
+DESCRIPTION:Il testo di Roy Chen diretto da Andrée Ruth Shammah: un gruppo
+  di adolescenti in un reparto psichiatrico\, tra fragilità e voglia di vi
+ vere. Sala A2A. https://teatrofrancoparenti.it/spettacolo/chi-come-me/
+URL:https://teatrofrancoparenti.it/spettacolo/chi-come-me/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261223T210000
 DTEND;TZID=Europe/Rome:20261223T230000
 SUMMARY:A Christmas Carol\, il musical
@@ -854,7 +1155,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261224T170000
 DTEND;TZID=Europe/Rome:20261224T190000
 SUMMARY:A Christmas Carol\, il musical
@@ -865,8 +1166,36 @@ URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261225T193000
+DTEND;TZID=Europe/Rome:20261225T213000
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T163000
+DTEND;TZID=Europe/Rome:20261226T183000
+SUMMARY:Un marito ideale\, di Oscar Wilde
+LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
+DESCRIPTION:La commedia di Oscar Wilde su ricatti politici\, matrimonio e i
+ pocrisia nella Londra vittoriana\, nuova produzione dell'Elfo. Biglietti 1
+ 6-38 €. https://ticket.elfo.org/selection/event/date?productId=102286835
+ 28141
+URL:https://ticket.elfo.org/selection/event/date?productId=10228683528141
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261226T170000
 DTEND;TZID=Europe/Rome:20261226T190000
 SUMMARY:A Christmas Carol\, il musical
@@ -878,8 +1207,52 @@ URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T193000
+DTEND;TZID=Europe/Rome:20261226T213000
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T200000
+DTEND;TZID=Europe/Rome:20261226T220000
+SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
+ y Allen
+LOCATION:Teatro Menotti (via Ciro Menotti 11)
+DESCRIPTION:Cabaret teatrale di Emilio Russo sul mondo di Woody Allen\, tra
+  scene dei suoi film e canzoni italiane anni '50-'60 suonate dal vivo. Sal
+ a 500\, 90 minuti. https://www.teatromenotti.org/evento/volete-sapere-perc
+ he-vale-la-pena-vivere--parole-e-musica-per-woody-allen.aspx
+URL:https://www.teatromenotti.org/evento/volete-sapere-perche-vale-la-pena-
+ vivere--parole-e-musica-per-woody-allen.aspx
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-sister-act-il-musical@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Sister Act\, il musical
+LOCATION:Teatro Nazionale Italiana Assicurazioni (piazza Piemonte 12)
+DESCRIPTION:Il musical tratto dal film con Whoopi Goldberg\, regia di Chiar
+ a Noschese\; Speranza Tesoro è Deloris. In scena fino al 17 gennaio. http
+ s://teatronazionale.it/produzione/sister-act-il-musical-2/
+URL:https://teatronazionale.it/produzione/sister-act-il-musical-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261227T150000
 DTEND;TZID=Europe/Rome:20261227T170000
 SUMMARY:A Christmas Carol\, il musical
@@ -891,8 +1264,125 @@ URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical.htm
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T153000
+DTEND;TZID=Europe/Rome:20261227T173000
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T163000
+DTEND;TZID=Europe/Rome:20261227T183000
+SUMMARY:Un marito ideale\, di Oscar Wilde
+LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
+DESCRIPTION:La commedia di Oscar Wilde su ricatti politici\, matrimonio e i
+ pocrisia nella Londra vittoriana\, nuova produzione dell'Elfo. Biglietti 1
+ 6-38 €. https://ticket.elfo.org/selection/event/date?productId=102286835
+ 28141
+URL:https://ticket.elfo.org/selection/event/date?productId=10228683528141
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T163000
+DTEND;TZID=Europe/Rome:20261227T183000
+SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
+ y Allen
+LOCATION:Teatro Menotti (via Ciro Menotti 11)
+DESCRIPTION:Cabaret teatrale di Emilio Russo sul mondo di Woody Allen\, tra
+  scene dei suoi film e canzoni italiane anni '50-'60 suonate dal vivo. Sal
+ a 500\, 90 minuti. https://www.teatromenotti.org/evento/volete-sapere-perc
+ he-vale-la-pena-vivere--parole-e-musica-per-woody-allen.aspx
+URL:https://www.teatromenotti.org/evento/volete-sapere-perche-vale-la-pena-
+ vivere--parole-e-musica-per-woody-allen.aspx
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-sister-act-il-musical@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Sister Act\, il musical
+LOCATION:Teatro Nazionale Italiana Assicurazioni (piazza Piemonte 12)
+DESCRIPTION:Il musical tratto dal film con Whoopi Goldberg\, regia di Chiar
+ a Noschese\; Speranza Tesoro è Deloris. In scena fino al 17 gennaio. http
+ s://teatronazionale.it/produzione/sister-act-il-musical-2/
+URL:https://teatronazionale.it/produzione/sister-act-il-musical-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261228T193000
+DTEND;TZID=Europe/Rome:20261228T213000
+SUMMARY:Un marito ideale\, di Oscar Wilde
+LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
+DESCRIPTION:La commedia di Oscar Wilde su ricatti politici\, matrimonio e i
+ pocrisia nella Londra vittoriana\, nuova produzione dell'Elfo. Biglietti 1
+ 6-38 €. https://ticket.elfo.org/selection/event/date?productId=102286835
+ 28141
+URL:https://ticket.elfo.org/selection/event/date?productId=10228683528141
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T193000
+DTEND;TZID=Europe/Rome:20261229T213000
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T200000
+DTEND;TZID=Europe/Rome:20261229T220000
+SUMMARY:Un marito ideale\, di Oscar Wilde
+LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
+DESCRIPTION:La commedia di Wilde sul politico irreprensibile ricattato per 
+ un vecchio segreto\, nella regia di Bruni e Frongia (Elfo con LAC Lugano).
+  In scena fino al 6 gennaio. https://ticket.elfo.org/selection/event/date?
+ productId=10228683528141
+URL:https://ticket.elfo.org/selection/event/date?productId=10228683528141
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T200000
+DTEND;TZID=Europe/Rome:20261229T220000
+SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
+ y Allen
+LOCATION:Teatro Menotti (via Ciro Menotti 11)
+DESCRIPTION:Cabaret teatrale di Emilio Russo sul mondo di Woody Allen\, tra
+  scene dei suoi film e canzoni italiane anni '50-'60 suonate dal vivo. Sal
+ a 500\, 90 minuti. https://www.teatromenotti.org/evento/volete-sapere-perc
+ he-vale-la-pena-vivere--parole-e-musica-per-woody-allen.aspx
+URL:https://www.teatromenotti.org/evento/volete-sapere-perche-vale-la-pena-
+ vivere--parole-e-musica-per-woody-allen.aspx
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-tape-di-stephen-belber@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261229T203000
 DTEND;TZID=Europe/Rome:20261229T223000
 SUMMARY:Tape\, di Stephen Belber
@@ -908,7 +1398,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261229T210000
 DTEND;TZID=Europe/Rome:20261229T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -922,21 +1412,22 @@ URL:https://www.unibocconi.it/sites/default/files/media/attachments/Teatro%
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-29-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Un marito ideale\, di Oscar Wilde
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:La commedia di Wilde sul politico irreprensibile ricattato per 
- un vecchio segreto\, nella regia di Bruni e Frongia (Elfo con LAC Lugano).
-  In scena fino al 6 gennaio. https://invitoateatro.elfo.org/list/events
-URL:https://invitoateatro.elfo.org/list/events
+UID:2026-12-30-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T193000
+DTEND;TZID=Europe/Rome:20261230T213000
+SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:La commedia di Vincenzo Salemme per i suoi 50 anni di teatro: t
+ re fratelli costretti a convivere per l'eredità e per accudire il maggior
+ e\, autistico. Da 32 €. https://www.teatromanzoni.it/eventi/e-fuori-nevi
+ ca/
+URL:https://www.teatromanzoni.it/eventi/e-fuori-nevica/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-tape-di-stephen-belber@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261230T193000
 DTEND;TZID=Europe/Rome:20261230T213000
 SUMMARY:Tape\, di Stephen Belber
@@ -951,8 +1442,54 @@ URL:https://www.mentelocale.it/milano/150342-le-feste-al-teatro-filodrammat
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-30-lo-schiaccianoci-di-nureyev@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T200000
+DTEND;TZID=Europe/Rome:20261230T220000
+SUMMARY:Lo schiaccianoci di Nureyev
+LOCATION:Teatro alla Scala
+DESCRIPTION:Ultima recita dell'anno del balletto di Čajkovskij con il Corp
+ o di Ballo della Scala nella coreografia di Nureyev. Fuori abbonamento\, u
+ ltimi posti. https://www.teatroallascala.org/en/season/2026-2027/ballet/th
+ e-nutcracker.html
+URL:https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcrack
+ er.html
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T200000
+DTEND;TZID=Europe/Rome:20261230T220000
+SUMMARY:Un marito ideale\, di Oscar Wilde
+LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
+DESCRIPTION:La commedia di Wilde sul politico irreprensibile ricattato per 
+ un vecchio segreto\, nella regia di Bruni e Frongia (Elfo con LAC Lugano).
+  In scena fino al 6 gennaio. https://ticket.elfo.org/selection/event/date?
+ productId=10228683528141
+URL:https://ticket.elfo.org/selection/event/date?productId=10228683528141
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T200000
+DTEND;TZID=Europe/Rome:20261230T220000
+SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
+ y Allen
+LOCATION:Teatro Menotti (via Ciro Menotti 11)
+DESCRIPTION:Cabaret teatrale di Emilio Russo sul mondo di Woody Allen\, tra
+  scene dei suoi film e canzoni italiane anni '50-'60 suonate dal vivo. Sal
+ a 500\, 90 minuti. https://www.teatromenotti.org/evento/volete-sapere-perc
+ he-vale-la-pena-vivere--parole-e-musica-per-woody-allen.aspx
+URL:https://www.teatromenotti.org/evento/volete-sapere-perche-vale-la-pena-
+ vivere--parole-e-musica-per-woody-allen.aspx
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-30-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261230T210000
 DTEND;TZID=Europe/Rome:20261230T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -963,19 +1500,6 @@ DESCRIPTION:Commedia degli equivoci di Ray Cooney diretta da Matteo Vacca\,
  itt%20locandina%2026-27.pdf
 URL:https://www.unibocconi.it/sites/default/files/media/attachments/Teatro%
  20Martinitt%20locandina%2026-27.pdf
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-30-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Un marito ideale\, di Oscar Wilde
-LOCATION:Teatro Elfo Puccini\, Sala Shakespeare (corso Buenos Aires 33)
-DESCRIPTION:La commedia di Wilde sul politico irreprensibile ricattato per 
- un vecchio segreto\, nella regia di Bruni e Frongia (Elfo con LAC Lugano).
-  In scena fino al 6 gennaio. https://invitoateatro.elfo.org/list/events
-URL:https://invitoateatro.elfo.org/list/events
 CATEGORIES:Teatro
 END:VEVENT
 END:VCALENDAR

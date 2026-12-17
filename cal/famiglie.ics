@@ -25,39 +25,210 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-17-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
- oci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
- la
-LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
-DESCRIPTION:Il balletto di Prokof'ev danzato dagli allievi della Scuola di 
- Ballo dell'Accademia della Scala\, coreografia di Frédéric Olivieri. Big
- lietti da 18 €. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
+UID:2026-12-18-aspettando-il-natale-storie-piccolissime@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T103000
+DTEND;TZID=Europe/Rome:20261218T123000
+SUMMARY:Aspettando il Natale: storie piccolissime
+LOCATION:Biblioteca Quarto Oggiaro (via Otranto angolo via Carbonia)
+DESCRIPTION:Letture per bambini fino a 3 anni. Gratis con prenotazione. htt
+ ps://www.milanodapiccoli.it/eventi/biblioteca-quarto-oggiaro-storie-piccol
+ issime
+URL:https://www.milanodapiccoli.it/eventi/biblioteca-quarto-oggiaro-storie-
+ piccolissime
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T203000
+DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
  la
 LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
 DESCRIPTION:Il balletto di Prokof'ev danzato dagli allievi della Scuola di 
  Ballo dell'Accademia della Scala\, coreografia di Frédéric Olivieri. Big
- lietti da 18 €. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
+ lietti da 18 €. https://www.piccoloteatro.org/it/2026-2027/cenerentola
+URL:https://www.piccoloteatro.org/it/2026-2027/cenerentola
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-cenerentola-on-ice-the-imperial-ice-stars@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Cenerentola on Ice\, The Imperial Ice Stars
+LOCATION:Teatro Arcimboldi (viale dell'Innovazione 20)
+DESCRIPTION:La fiaba di Cenerentola danzata sul ghiaccio dai pattinatori de
+ ll'Imperial Ice Stars\, tra balletto e acrobazie. https://circolomilano.un
+ icredit.it/Milano/downloads/Servizi/Spettacoli%20Teatrali/Arcimboldi/2026/
+ T.ARCIMBOLDI_Cenerentola%20on%20ice.pdf
+URL:https://circolomilano.unicredit.it/Milano/downloads/Servizi/Spettacoli%
+ 20Teatrali/Arcimboldi/2026/T.ARCIMBOLDI_Cenerentola%20on%20ice.pdf
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-lo-schiaccianoci-balletto-di-milano@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Lo schiaccianoci\, Balletto di Milano
+LOCATION:Teatro Lirico Giorgio Gaber (via Larga 14)
+DESCRIPTION:Il Balletto di Milano porta in scena lo Schiaccianoci di Čajko
+ vskij in una versione dall'ambientazione Art Déco. https://www.ilgiorno.i
+ t/cultura/natale-sulle-punte-dal-balletto-de930a6d
+URL:https://www.ilgiorno.it/cultura/natale-sulle-punte-dal-balletto-de930a6
+ d
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-coccole-d-inverno-nati-per-leggere@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T101500
+DTEND;TZID=Europe/Rome:20261219T121500
+SUMMARY:Coccole d'inverno – Nati per Leggere
+LOCATION:Biblioteca Affori (viale Affori 21)
+DESCRIPTION:Letture per bambini da 1 a 3 anni\, in due turni (10:15 e 11:15
+ ). Gratis con prenotazione. https://www.milanodapiccoli.it/eventi/bibliote
+ ca-affori-nati-per-leggere
+URL:https://www.milanodapiccoli.it/eventi/biblioteca-affori-nati-per-legger
+ e
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-accendiamo-il-natale-laboratorio-al-junior-lab@acculturiamoc
+ i.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T103000
+DTEND;TZID=Europe/Rome:20261219T123000
+SUMMARY:Accendiamo il Natale: laboratorio al Junior Lab
+LOCATION:ADI Design Museum (piazza Compasso d'Oro 1)
+DESCRIPTION:Bambini 3-12 anni progettano una decorazione luminosa\; si ripe
+ te il 20. Incluso il quaderno Design a Natale. https://www.eventbrite.it/e
+ /accendiamo-il-natale-tickets-2005638865838
+URL:https://www.eventbrite.it/e/accendiamo-il-natale-tickets-2005638865838
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-il-pianeta-degli-alberi-di-natale@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T103000
+DTEND;TZID=Europe/Rome:20261219T123000
+SUMMARY:Il pianeta degli alberi di Natale
+LOCATION:Biblioteca Lorenteggio (via Odazio 9)
+DESCRIPTION:Lettura e laboratorio per bambini 4-7 anni. Gratis con prenotaz
+ ione. https://www.milanodapiccoli.it/eventi/biblioteca-lorenteggio-lettura
+ -e-laboratorio-per-bambini-e-famiglie
+URL:https://www.milanodapiccoli.it/eventi/biblioteca-lorenteggio-lettura-e-
+ laboratorio-per-bambini-e-famiglie
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-il-piccolo-principe@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T110000
+DTEND;TZID=Europe/Rome:20261219T130000
+SUMMARY:Il Piccolo Principe
+LOCATION:Teatro Nazionale Italiana Assicurazioni (piazza Piemonte 12)
+DESCRIPTION:Il Piccolo Principe tra teatro\, musica\, videoproiezioni e mag
+ ia\, diretto da Chiara Noschese con Cristian Ruiz: per bambini\, adulti e 
+ sognatori. https://teatronazionale.it/produzione/il-piccolo-principe/
+URL:https://teatronazionale.it/produzione/il-piccolo-principe/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-la-favolosa-storia-del-grinch-che-rubo-il-natale@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T110000
+DTEND;TZID=Europe/Rome:20261219T130000
+SUMMARY:La favolosa storia del Grinch che rubò il Natale
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:Il Grinch\, unico a odiare il Natale\, cambia cuore grazie a un
+ a bambina: spettacolo colorato per piccoli e grandi\, 60 minuti. Biglietti
+  15-19 €. https://www.teatromanzoni.it/eventi/la-favolosa-storia-del-gri
+ nch-che-rubo-il-natale/
+URL:https://www.teatromanzoni.it/eventi/la-favolosa-storia-del-grinch-che-r
+ ubo-il-natale/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-e-natale-tavola-in-festa@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T110000
+DTEND;TZID=Europe/Rome:20261219T130000
+SUMMARY:È Natale… tavola in festa!
+LOCATION:Biblioteca Accursio (piazzale Accursio 5)
+DESCRIPTION:Laboratorio creativo natalizio per bambini 6-11 anni. Gratis co
+ n prenotazione. https://www.milanodapiccoli.it/eventi/biblioteca-accursio-
+ illuminiamo-l-inverno-laboratorio-creativo-per-bambini-e-bambine
+URL:https://www.milanodapiccoli.it/eventi/biblioteca-accursio-illuminiamo-l
+ -inverno-laboratorio-creativo-per-bambini-e-bambine
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T150000
+DTEND;TZID=Europe/Rome:20261219T170000
+SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
+ la
+LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
+DESCRIPTION:Il balletto di Prokof'ev danzato dagli allievi della Scuola di 
+ Ballo dell'Accademia della Scala\, coreografia di Frédéric Olivieri. Big
+ lietti da 18 €. https://www.piccoloteatro.org/it/2026-2027/cenerentola
+URL:https://www.piccoloteatro.org/it/2026-2027/cenerentola
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-favole-di-natale-visita-e-letture@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T150000
+DTEND;TZID=Europe/Rome:20261219T170000
+SUMMARY:Favole di Natale: visita e letture
+LOCATION:Museo Bagatti Valsecchi (via Gesù 5)
+DESCRIPTION:Visita animata con letture di Natale nella casa-museo. Bambini 
+ 10 €\, adulti 18 €. https://www.milanodapiccoli.it/eventi/museo-bagatt
+ i-valsecchi-visita-laboratorio-famiglie
+URL:https://www.milanodapiccoli.it/eventi/museo-bagatti-valsecchi-visita-la
+ boratorio-famiglie
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-la-notte-in-cui-babbo-divenne-natale@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T150000
+DTEND;TZID=Europe/Rome:20261219T170000
+SUMMARY:La notte in cui Babbo divenne Natale
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:Due elfi cercano chi possa incarnare lo spirito del Natale e sc
+ oprono a Londra l'origine di Babbo Natale: fiaba comica di 60 minuti. Bigl
+ ietti 15-19 €. https://www.teatromanzoni.it/eventi/la-notte-in-cui-babbo
+ -divenne-natale/
+URL:https://www.teatromanzoni.it/eventi/la-notte-in-cui-babbo-divenne-natal
+ e/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-il-sacco-di-babbo-natale-visita-gioco@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T160000
+DTEND;TZID=Europe/Rome:20261219T180000
+SUMMARY:Il sacco di Babbo Natale: visita gioco
+LOCATION:Acquario Civico (viale Gadio 2)
+DESCRIPTION:Visita gioco tra le vasche per bambini 5-10 anni. 7 € a bambi
+ no più ingresso adulti. https://www.milanodapiccoli.it/eventi/acquario-ci
+ vico-milano-laboratorio-per-bambini-e-famiglie
+URL:https://www.milanodapiccoli.it/eventi/acquario-civico-milano-laboratori
+ o-per-bambini-e-famiglie
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Cappuccetto Rosso. Nella pancia del Lupo (da 5 anni)
@@ -72,7 +243,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-baule-di-natale-3-7-anni@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Il baule di Natale (3-7 anni)
@@ -85,23 +256,170 @@ URL:https://www.mentelocale.it/milano/132354-il-baule-di-natale
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
+UID:2026-12-19-la-notte-in-cui-babbo-divenne-natale-seconda-rep@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T173000
+DTEND;TZID=Europe/Rome:20261219T193000
+SUMMARY:La notte in cui Babbo divenne Natale (seconda replica)
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:Due elfi cercano chi possa incarnare lo spirito del Natale e sc
+ oprono a Londra l'origine di Babbo Natale: fiaba comica di 60 minuti. Bigl
+ ietti 15-19 €. https://www.teatromanzoni.it/eventi/la-notte-in-cui-babbo
+ -divenne-natale/
+URL:https://www.teatromanzoni.it/eventi/la-notte-in-cui-babbo-divenne-natal
+ e/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-ritrovarsi-in-un-sogno-bolle-e-magia@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T180000
+DTEND;TZID=Europe/Rome:20261219T200000
+SUMMARY:Ritrovarsi in un sogno\, bolle e magia
+LOCATION:PimOff (via Selvanesco 75)
+DESCRIPTION:Marco Bellomo e il suo spettacolo di bolle di sapone\, magia\, 
+ musica e luci\, con il pubblico coinvolto. Adulti 10 €\, bambini 5 €\;
+  tessera PimOff gratuita obbligatoria. https://www.pimoff.it/kids/18-ritro
+ varsi-in-un-sogno
+URL:https://www.pimoff.it/kids/18-ritrovarsi-in-un-sogno
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-cenerentola-balletto-degli-allievi-dell-accademi-2@acculturi
+ amoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T193000
+DTEND;TZID=Europe/Rome:20261219T213000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
- la
+ la (replica serale)
 LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
 DESCRIPTION:Il balletto di Prokof'ev danzato dagli allievi della Scuola di 
  Ballo dell'Accademia della Scala\, coreografia di Frédéric Olivieri. Big
- lietti da 18 €. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
+ lietti da 18 €. https://www.piccoloteatro.org/it/2026-2027/cenerentola
+URL:https://www.piccoloteatro.org/it/2026-2027/cenerentola
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-lo-schiaccianoci-con-pigiama-party-da-3-anni@acculturiamoci.
+ it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T203000
+DTEND;TZID=Europe/Rome:20261219T223000
+SUMMARY:Lo schiaccianoci\, con pigiama party (da 3 anni)
+LOCATION:PACTA Salone (via Ulisse Dini 7)
+DESCRIPTION:Spettacolo interattivo sulle musiche di Čajkovskij con soldati
+ ni e topi guerrieri\, seguito da giochi natalizi in pigiama fino a mezzano
+ tte (su prenotazione). 9 €. https://www.pacta.org/eventi/loschiaccianoci
+ /
+URL:https://www.pacta.org/eventi/loschiaccianoci/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-cenerentola-on-ice-the-imperial-ice-stars@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Cenerentola on Ice\, The Imperial Ice Stars
+LOCATION:Teatro Arcimboldi (viale dell'Innovazione 20)
+DESCRIPTION:La fiaba di Cenerentola danzata sul ghiaccio dai pattinatori de
+ ll'Imperial Ice Stars\, tra balletto e acrobazie. https://circolomilano.un
+ icredit.it/Milano/downloads/Servizi/Spettacoli%20Teatrali/Arcimboldi/2026/
+ T.ARCIMBOLDI_Cenerentola%20on%20ice.pdf
+URL:https://circolomilano.unicredit.it/Milano/downloads/Servizi/Spettacoli%
+ 20Teatrali/Arcimboldi/2026/T.ARCIMBOLDI_Cenerentola%20on%20ice.pdf
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-lo-schiaccianoci-balletto-di-milano@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lo schiaccianoci\, Balletto di Milano
+LOCATION:Teatro Lirico Giorgio Gaber (via Larga 14)
+DESCRIPTION:Il Balletto di Milano porta in scena lo Schiaccianoci di Čajko
+ vskij in una versione dall'ambientazione Art Déco. https://www.ilgiorno.i
+ t/cultura/natale-sulle-punte-dal-balletto-de930a6d
+URL:https://www.ilgiorno.it/cultura/natale-sulle-punte-dal-balletto-de930a6
+ d
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-caccia-al-tesoro-natalizia-al-castello@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T103000
+DTEND;TZID=Europe/Rome:20261220T123000
+SUMMARY:Caccia al tesoro natalizia al Castello
+LOCATION:Castello Sforzesco (piazza Castello)
+DESCRIPTION:Caccia al tesoro per bambini 6-10 anni\; ritrovo all'infopoint 
+ sotto la Torre del Filarete. Bambini 10 €\, adulti 21\,20 €. https://w
+ ww.milanodapiccoli.it/eventi/castello-sforzesco-caccia-al-tesoro-per-bambi
+ ni-natale
+URL:https://www.milanodapiccoli.it/eventi/castello-sforzesco-caccia-al-teso
+ ro-per-bambini-natale
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-piccolo-principe@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T110000
+DTEND;TZID=Europe/Rome:20261220T130000
+SUMMARY:Il Piccolo Principe
+LOCATION:Teatro Nazionale Italiana Assicurazioni (piazza Piemonte 12)
+DESCRIPTION:Il Piccolo Principe tra teatro\, musica\, videoproiezioni e mag
+ ia\, diretto da Chiara Noschese con Cristian Ruiz: per bambini\, adulti e 
+ sognatori. https://teatronazionale.it/produzione/il-piccolo-principe/
+URL:https://teatronazionale.it/produzione/il-piccolo-principe/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-soldatino-di-piombo-i-piccoli-pomeriggi-music@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T110000
+DTEND;TZID=Europe/Rome:20261220T130000
+SUMMARY:Il soldatino di piombo\, I Piccoli Pomeriggi Musicali
+LOCATION:Teatro Dal Verme (via San Giovanni sul Muro 2)
+DESCRIPTION:Concerto-spettacolo per bambini e famiglie sulla fiaba di Ander
+ sen\, con l'orchestra dei Pomeriggi Musicali. Sala Grande. https://www.ipo
+ meriggi.it/eventi/il-soldatino-di-piombo-piccoli-pomeriggi-2026-2027/
+URL:https://www.ipomeriggi.it/eventi/il-soldatino-di-piombo-piccoli-pomerig
+ gi-2026-2027/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-soldatino-di-piombo-concerto-spettacolo-dei-p@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T110000
+DTEND;TZID=Europe/Rome:20261220T130000
+SUMMARY:Il soldatino di piombo\, concerto-spettacolo dei Piccoli Pomeriggi 
+ Musicali
+LOCATION:Teatro Dal Verme (via San Giovanni sul Muro 2)
+DESCRIPTION:La fiaba di Andersen raccontata con musica dal vivo dall'orches
+ tra\, per bambini e famiglie la domenica mattina. https://ipomeriggi.it/
+URL:https://ipomeriggi.it/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-la-favolosa-storia-del-grinch-che-rubo-il-natale@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T110000
+DTEND;TZID=Europe/Rome:20261220T130000
+SUMMARY:La favolosa storia del Grinch che rubò il Natale
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:Il Grinch\, unico a odiare il Natale\, cambia cuore grazie a un
+ a bambina: spettacolo colorato per piccoli e grandi\, 60 minuti. Biglietti
+  15-19 €. https://www.teatromanzoni.it/eventi/la-favolosa-storia-del-gri
+ nch-che-rubo-il-natale/
+URL:https://www.teatromanzoni.it/eventi/la-favolosa-storia-del-grinch-che-r
+ ubo-il-natale/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-signor-nielsen-e-lo-spirito-del-natale@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T113000
 DTEND;TZID=Europe/Rome:20261220T133000
 SUMMARY:Il signor Nielsen e lo spirito del Natale
@@ -116,7 +434,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-mimi-teo-e-la-camera-dei-regali@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T150000
 DTEND;TZID=Europe/Rome:20261220T170000
 SUMMARY:Mimì & Teo e... La camera dei regali
@@ -127,8 +445,23 @@ URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
+ la
+LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
+DESCRIPTION:Il balletto di Prokof'ev danzato dagli allievi della Scuola di 
+ Ballo dell'Accademia della Scala\, coreografia di Frédéric Olivieri. Big
+ lietti da 18 €. https://www.piccoloteatro.org/it/2026-2027/cenerentola
+URL:https://www.piccoloteatro.org/it/2026-2027/cenerentola
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-lo-schiaccianoci-balletto-per-famiglie@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Lo schiaccianoci\, balletto per famiglie
@@ -142,8 +475,22 @@ URL:https://www.mentelocale.it/milano/128369-lo-schiaccianoci-spettacolo-di
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-ritrovarsi-in-un-sogno-bolle-e-magia@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T160000
+DTEND;TZID=Europe/Rome:20261220T180000
+SUMMARY:Ritrovarsi in un sogno\, bolle e magia
+LOCATION:PimOff (via Selvanesco 75)
+DESCRIPTION:Marco Bellomo e il suo spettacolo di bolle di sapone\, magia\, 
+ musica e luci\, con il pubblico coinvolto. Adulti 10 €\, bambini 5 €\;
+  tessera PimOff gratuita obbligatoria. https://www.pimoff.it/kids/18-ritro
+ varsi-in-un-sogno
+URL:https://www.pimoff.it/kids/18-ritrovarsi-in-un-sogno
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-un-natale-da-favola@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Un Natale da favola
@@ -158,7 +505,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Cappuccetto Rosso. Nella pancia del Lupo (da 5 anni)
@@ -173,7 +520,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-baule-di-natale-3-7-anni@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Il baule di Natale (3-7 anni)
@@ -186,24 +533,83 @@ URL:https://www.mentelocale.it/milano/132354-il-baule-di-natale
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
- oci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:2026-12-20-la-favolosa-storia-del-grinch-che-rubo-il-natale-2@acculturi
+ amoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T184500
+DTEND;TZID=Europe/Rome:20261220T204500
+SUMMARY:La favolosa storia del Grinch che rubò il Natale (replica serale)
+LOCATION:Teatro Manzoni (via Alessandro Manzoni 42)
+DESCRIPTION:Il Grinch\, unico a odiare il Natale\, cambia cuore grazie a un
+ a bambina: spettacolo colorato per piccoli e grandi\, 60 minuti. Biglietti
+  15-19 €. https://www.teatromanzoni.it/eventi/la-favolosa-storia-del-gri
+ nch-che-rubo-il-natale/
+URL:https://www.teatromanzoni.it/eventi/la-favolosa-storia-del-grinch-che-r
+ ubo-il-natale/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-cenerentola-balletto-degli-allievi-dell-accademi-2@acculturi
+ amoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T203000
+DTEND;TZID=Europe/Rome:20261220T223000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
- la
+ la (replica serale)
 LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
 DESCRIPTION:Il balletto di Prokof'ev danzato dagli allievi della Scuola di 
  Ballo dell'Accademia della Scala\, coreografia di Frédéric Olivieri. Big
- lietti da 18 €. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
+ lietti da 18 €. https://www.piccoloteatro.org/it/2026-2027/cenerentola
+URL:https://www.piccoloteatro.org/it/2026-2027/cenerentola
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-cenerentola-on-ice-the-imperial-ice-stars@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Cenerentola on Ice\, The Imperial Ice Stars
+LOCATION:Teatro Arcimboldi (viale dell'Innovazione 20)
+DESCRIPTION:La fiaba di Cenerentola danzata sul ghiaccio dai pattinatori de
+ ll'Imperial Ice Stars\, tra balletto e acrobazie. https://circolomilano.un
+ icredit.it/Milano/downloads/Servizi/Spettacoli%20Teatrali/Arcimboldi/2026/
+ T.ARCIMBOLDI_Cenerentola%20on%20ice.pdf
+URL:https://circolomilano.unicredit.it/Milano/downloads/Servizi/Spettacoli%
+ 20Teatrali/Arcimboldi/2026/T.ARCIMBOLDI_Cenerentola%20on%20ice.pdf
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-lo-schiaccianoci-balletto-di-milano@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Lo schiaccianoci\, Balletto di Milano
+LOCATION:Teatro Lirico Giorgio Gaber (via Larga 14)
+DESCRIPTION:Il Balletto di Milano porta in scena lo Schiaccianoci di Čajko
+ vskij in una versione dall'ambientazione Art Déco. https://www.ilgiorno.i
+ t/cultura/natale-sulle-punte-dal-balletto-de930a6d
+URL:https://www.ilgiorno.it/cultura/natale-sulle-punte-dal-balletto-de930a6
+ d
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-tra-le-cose-un-mondo-animato-corti-per-famiglie@acculturiamo
+ ci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Tra le cose. Un mondo animato: corti per famiglie
+LOCATION:Triennale Milano (viale Alemagna 6)
+DESCRIPTION:Rassegna di cortometraggi d'animazione per bambini 3-12 anni\, 
+ in programma fino al 30 dicembre. Gratis con registrazione. https://www.mi
+ lanoweekend.it/articoli/eventi-milano-weekend-466/
+URL:https://www.milanoweekend.it/articoli/eventi-milano-weekend-466/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-risate-senza-tempo-stanlio-e-olio-cineconcerto@acculturiamoc
  i.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261223T100000
 DTEND;TZID=Europe/Rome:20261223T120000
 SUMMARY:Risate senza tempo: Stanlio e Olio\, cineconcerto
@@ -217,22 +623,118 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261223T204500
+DTEND;TZID=Europe/Rome:20261223T224500
 SUMMARY:Peter Pan\, il musical
 LOCATION:Teatro Arcimboldi (viale dell'Innovazione 20)
 DESCRIPTION:Il musical di Peter Pan debutta per le feste all'Arcimboldi\, i
- n scena dal 23 dicembre al 10 gennaio. https://www.ilgiorno.it/cultura/cla
- ssici-santi-e-favole-sorpresa-87e79bbd
-URL:https://www.ilgiorno.it/cultura/classici-santi-e-favole-sorpresa-87e79b
- bd
+ n scena dal 23 dicembre al 10 gennaio. https://www.teatroarcimboldi.it/fat
+ -event/peterpan-il-musical/
+URL:https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-shrek-al-cinema-ducale@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T113000
+DTEND;TZID=Europe/Rome:20261226T133000
+SUMMARY:Shrek al Cinema Ducale
+LOCATION:Cinema Ducale (piazza Napoli 27)
+DESCRIPTION:Proiezione gratuita del classico DreamWorks per bambini e famig
+ lie la mattina di Santo Stefano. https://www.milanodapiccoli.it/eventi/cin
+ ema-ducale-shrek
+URL:https://www.milanodapiccoli.it/eventi/cinema-ducale-shrek
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-il-gruffalo-gruffalo-e-la-sua-piccolina-accendi-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T150000
+DTEND;TZID=Europe/Rome:20261226T170000
+SUMMARY:Il Gruffalò & Gruffalò e la sua piccolina (Accendi il cinema! Kid
+ s)
+LOCATION:Cineteca Milano MIC (viale Fulvio Testi 121)
+DESCRIPTION:I due corti animati tratti dai libri di Julia Donaldson\, per i
+  più piccoli a Santo Stefano. https://www.cinetecamilano.it/rassegna/acce
+ ndi-il-cinema-kids/
+URL:https://www.cinetecamilano.it/rassegna/accendi-il-cinema-kids/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-il-paravento-delle-meraviglie-visita-e-laborator@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T153000
+DTEND;TZID=Europe/Rome:20261226T173000
+SUMMARY:Il paravento delle meraviglie: visita e laboratorio
+LOCATION:MUDEC (via Tortona 56)
+DESCRIPTION:Visita guidata e laboratorio per famiglie di 90 minuti. Gratuit
+ o\, prenotazione su Eventbrite. https://www.eventbrite.com/cc/il-paravento
+ -delle-meraviglie-speciale-turisanda-4879859/
+URL:https://www.eventbrite.com/cc/il-paravento-delle-meraviglie-speciale-tu
+ risanda-4879859/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-cavalieri-carte-d-oro-e-il-dolce-di-toni@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T160000
+DTEND;TZID=Europe/Rome:20261226T180000
+SUMMARY:Cavalieri\, carte d'oro e il dolce di Toni
+LOCATION:Castello Sforzesco (piazza Castello)
+DESCRIPTION:Visita animata al Castello per bambini 6-10 anni\, tra cavalier
+ i e la leggenda del panettone. Bambini 10 €\, adulti 20 €. https://www
+ .milanodapiccoli.it/eventi/tour-castello-sforzesco
+URL:https://www.milanodapiccoli.it/eventi/tour-castello-sforzesco
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-peter-pan-il-musical@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T160000
+DTEND;TZID=Europe/Rome:20261226T180000
+SUMMARY:Peter Pan\, il musical
+LOCATION:Teatro Arcimboldi (viale dell'Innovazione 20)
+DESCRIPTION:Il musical con le canzoni di Edoardo Bennato\, con Leonardo Cec
+ chi (Peter Pan)\, Martha Rossi (Wendy) e Filippo Strocchi (Capitan Uncino)
+ . https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
+URL:https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-speciale-natale-laboratorio-al-poldi-pezzoli@acculturiamoci.
+ it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T160000
+DTEND;TZID=Europe/Rome:20261226T180000
+SUMMARY:Speciale Natale: laboratorio al Poldi Pezzoli
+LOCATION:Museo Poldi Pezzoli (via Manzoni 12)
+DESCRIPTION:Laboratorio creativo per famiglie a Santo Stefano\, incluso nel
+  biglietto del museo. https://www.milanodapiccoli.it/eventi/museo-poldi-pe
+ zzoli-laboratorio-creativo-al-museo
+URL:https://www.milanodapiccoli.it/eventi/museo-poldi-pezzoli-laboratorio-c
+ reativo-al-museo
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-peter-pan-il-musical-replica-serale@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T204500
+DTEND;TZID=Europe/Rome:20261226T224500
+SUMMARY:Peter Pan\, il musical (replica serale)
+LOCATION:Teatro Arcimboldi (viale dell'Innovazione 20)
+DESCRIPTION:Il musical con le canzoni di Edoardo Bennato\, con Leonardo Cec
+ chi (Peter Pan)\, Martha Rossi (Wendy) e Filippo Strocchi (Capitan Uncino)
+ . https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
+URL:https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-a-christmas-carol-il-musical-replica-serale@acculturiamoci.i
  t
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261226T210000
 DTEND;TZID=Europe/Rome:20261226T230000
 SUMMARY:A Christmas Carol\, il musical (replica serale)
@@ -244,8 +746,78 @@ URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-il-piccolo-principe@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T110000
+DTEND;TZID=Europe/Rome:20261227T130000
+SUMMARY:Il Piccolo Principe
+LOCATION:Teatro Nazionale Italiana Assicurazioni (piazza Piemonte 12)
+DESCRIPTION:Il Piccolo Principe tra teatro\, musica\, videoproiezioni e mag
+ ia\, diretto da Chiara Noschese con Cristian Ruiz: per bambini\, adulti e 
+ sognatori. https://teatronazionale.it/produzione/il-piccolo-principe/
+URL:https://teatronazionale.it/produzione/il-piccolo-principe/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-chi-si-nasconde-sotto-al-fiocco-visita-animata@acculturiamoc
+ i.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T150000
+DTEND;TZID=Europe/Rome:20261227T170000
+SUMMARY:Chi si nasconde sotto al fiocco? Visita animata
+LOCATION:Acquario Civico (viale Gadio 2)
+DESCRIPTION:Visita animata per bambini 5-10 anni. 10 € a persona più ing
+ resso adulti. https://www.milanodapiccoli.it/eventi/acquario-civico-milano
+ -laboratorio-per-bambini-halloween
+URL:https://www.milanodapiccoli.it/eventi/acquario-civico-milano-laboratori
+ o-per-bambini-halloween
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-un-topolino-sotto-l-albero-accendi-il-cinema-kid@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T150000
+DTEND;TZID=Europe/Rome:20261227T170000
+SUMMARY:Un topolino sotto l'albero (Accendi il cinema! Kids)
+LOCATION:Cineteca Milano MIC (viale Fulvio Testi 121)
+DESCRIPTION:Film d'animazione norvegese (80'): una famiglia di topi prepara
+  le feste finché arrivano gli umani. https://www.cinetecamilano.it/rasseg
+ na/accendi-il-cinema-kids/
+URL:https://www.cinetecamilano.it/rassegna/accendi-il-cinema-kids/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T160000
+DTEND;TZID=Europe/Rome:20261227T180000
+SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
+ gli
+LOCATION:Piccolo Teatro Grassi (via Rovello 2)
+DESCRIPTION:La fiaba delle Mille e una notte raccontata con le storiche mar
+ ionette a fili dei Colla\, in scena per le feste fino al 6 gennaio. Da 22 
+ €. https://www.piccoloteatro.org/it/2026-2027/la-lampada-di-aladino
+URL:https://www.piccoloteatro.org/it/2026-2027/la-lampada-di-aladino
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-peter-pan-il-musical@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T160000
+DTEND;TZID=Europe/Rome:20261227T180000
+SUMMARY:Peter Pan\, il musical
+LOCATION:Teatro Arcimboldi (viale dell'Innovazione 20)
+DESCRIPTION:Il musical con le canzoni di Edoardo Bennato\, con Leonardo Cec
+ chi (Peter Pan)\, Martha Rossi (Wendy) e Filippo Strocchi (Capitan Uncino)
+ . https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
+URL:https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-qualcuno-ha-visto-babbo-natale@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Qualcuno ha visto Babbo Natale?
@@ -258,9 +830,38 @@ URL:https://www.mentelocale.it/milano/132223-qualcuno-ha-visto-babbo-natale
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-un-presepe-tutto-d-oro-visita-per-famiglie@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T160000
+DTEND;TZID=Europe/Rome:20261227T180000
+SUMMARY:Un presepe tutto d'oro: visita per famiglie
+LOCATION:Castello Sforzesco (piazza Castello)
+DESCRIPTION:Visita speciale Natale per bambini 6-10 anni\, ritrovo all'info
+ point Torre del Filarete. Bambini 10 €\, adulti 20 €. https://www.mila
+ nodapiccoli.it/eventi/castello-sforzesco-un-presepe-tutto-d-oro-speciale-n
+ atale
+URL:https://www.milanodapiccoli.it/eventi/castello-sforzesco-un-presepe-tut
+ to-d-oro-speciale-natale
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-c-era-2-volte-1-cuore-da-3-anni@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T163000
+DTEND;TZID=Europe/Rome:20261227T183000
+SUMMARY:C'era 2 volte 1 cuore (da 3 anni)
+LOCATION:Teatro Franco Parenti (via Pier Lombardo 14)
+DESCRIPTION:Due bambini in attesa di nascere costruiscono il mondo con acqu
+ a\, foglie e piume\, sulle canzoni di Brel e Trenet. TIB Teatro\, 50 min. 
+ Biglietti 12-15 €\, pacchetto famiglia 36 €. https://teatrofrancoparen
+ ti.it/spettacolo/cera-2-volte-1-cuore/
+URL:https://teatrofrancoparenti.it/spettacolo/cera-2-volte-1-cuore/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-a-christmas-carol-il-musical-replica-serale@acculturiamoci.i
  t
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:A Christmas Carol\, il musical (replica serale)
@@ -273,74 +874,98 @@ URL:https://www.mentelocale.it/milano/125185-a-christmas-carol-musical
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-27-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
- oci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
- gli
-LOCATION:Piccolo Teatro Grassi (via Rovello 2)
-DESCRIPTION:La fiaba delle Mille e una notte raccontata con le storiche mar
- ionette a fili dei Colla\, in scena per le feste fino al 6 gennaio. Da 22 
- €. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-29-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T160000
+DTEND;TZID=Europe/Rome:20261229T180000
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
  gli
 LOCATION:Piccolo Teatro Grassi (via Rovello 2)
 DESCRIPTION:La fiaba delle Mille e una notte raccontata con le storiche mar
  ionette a fili dei Colla\, in scena per le feste fino al 6 gennaio. Da 22 
- €. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
+ €. https://www.piccoloteatro.org/it/2026-2027/la-lampada-di-aladino
+URL:https://www.piccoloteatro.org/it/2026-2027/la-lampada-di-aladino
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T193000
+DTEND;TZID=Europe/Rome:20261229T213000
 SUMMARY:La noce d'Alfonse\, Cirque Alfonse
 LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
 DESCRIPTION:Il collettivo circense del Québec porta in scena una festa di 
  nozze fatta di acrobazie e musica dal vivo\, fino al 10 gennaio. Da 21 €
- . https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
+ . https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse
+URL:https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-peter-pan-il-musical@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T204500
+DTEND;TZID=Europe/Rome:20261229T224500
+SUMMARY:Peter Pan\, il musical
+LOCATION:Teatro Arcimboldi (viale dell'Innovazione 20)
+DESCRIPTION:Il musical con le canzoni di Edoardo Bennato\, con Leonardo Cec
+ chi (Peter Pan)\, Martha Rossi (Wendy) e Filippo Strocchi (Capitan Uncino)
+ . https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
+URL:https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-il-piccolo-principe@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T153000
+DTEND;TZID=Europe/Rome:20261230T173000
+SUMMARY:Il Piccolo Principe
+LOCATION:Teatro Nazionale Italiana Assicurazioni (piazza Piemonte 12)
+DESCRIPTION:Il Piccolo Principe tra teatro\, musica\, videoproiezioni e mag
+ ia\, diretto da Chiara Noschese con Cristian Ruiz: per bambini\, adulti e 
+ sognatori. https://teatronazionale.it/produzione/il-piccolo-principe/
+URL:https://teatronazionale.it/produzione/il-piccolo-principe/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T160000
+DTEND;TZID=Europe/Rome:20261230T180000
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
  gli
 LOCATION:Piccolo Teatro Grassi (via Rovello 2)
 DESCRIPTION:La fiaba delle Mille e una notte raccontata con le storiche mar
  ionette a fili dei Colla\, in scena per le feste fino al 6 gennaio. Da 22 
- €. https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
+ €. https://www.piccoloteatro.org/it/2026-2027/la-lampada-di-aladino
+URL:https://www.piccoloteatro.org/it/2026-2027/la-lampada-di-aladino
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
-DTSTAMP:20261217T094723Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T203000
+DTEND;TZID=Europe/Rome:20261230T223000
 SUMMARY:La noce d'Alfonse\, Cirque Alfonse
 LOCATION:Piccolo Teatro Strehler (largo Greppi 1)
 DESCRIPTION:Il collettivo circense del Québec porta in scena una festa di 
  nozze fatta di acrobazie e musica dal vivo\, fino al 10 gennaio. Da 21 €
- . https://www.piccoloteatro.org/en/node/198984
-URL:https://www.piccoloteatro.org/en/node/198984
+ . https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse
+URL:https://www.piccoloteatro.org/it/2026-2027/la-noce-d-alfonse
+CATEGORIES:Famiglie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-peter-pan-il-musical@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T204500
+DTEND;TZID=Europe/Rome:20261230T224500
+SUMMARY:Peter Pan\, il musical
+LOCATION:Teatro Arcimboldi (viale dell'Innovazione 20)
+DESCRIPTION:Il musical con le canzoni di Edoardo Bennato\, con Leonardo Cec
+ chi (Peter Pan)\, Martha Rossi (Wendy) e Filippo Strocchi (Capitan Uncino)
+ . https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
+URL:https://www.teatroarcimboldi.it/fat-event/peterpan-il-musical/
 CATEGORIES:Famiglie
 END:VEVENT
 END:VCALENDAR

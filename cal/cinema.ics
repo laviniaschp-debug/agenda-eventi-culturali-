@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T143000
 DTEND;TZID=Europe/Rome:20261217T163000
 SUMMARY:Fjord al Cinemino
@@ -38,7 +38,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T170000
 DTEND;TZID=Europe/Rome:20261217T190000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -50,7 +50,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-swear-e-piu-forte-di-me-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T183000
 DTEND;TZID=Europe/Rome:20261217T203000
 SUMMARY:I Swear – È più forte di me al Cinema Godard
@@ -63,8 +63,22 @@ URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-l-albero-degli-zoccoli-soggettiva-brueghel-alla-@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T184500
+DTEND;TZID=Europe/Rome:20261217T204500
+SUMMARY:L'albero degli zoccoli (Soggettiva Brueghel) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Il capolavoro contadino di Ermanno Olmi (186') nella rassegna l
+ egata alla mostra di Brueghel a Palazzo Reale. https://www.cinetecamilano.
+ it/rassegna/soggettiva-brueghel/
+URL:https://www.cinetecamilano.it/rassegna/soggettiva-brueghel/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T190000
 DTEND;TZID=Europe/Rome:20261217T210000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -76,9 +90,38 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-lezione-di-cinema-con-ferzan-ozpetek@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T190000
+DTEND;TZID=Europe/Rome:20261217T210000
+SUMMARY:Lezione di cinema con Ferzan Ozpetek
+LOCATION:Anteo Palazzo del Cinema (via Milazzo 9)
+DESCRIPTION:Dopo la proiezione delle 19 di Nella gioia e nel dolore\, il re
+ gista racconta il suo cinema al pubblico. Biglietto su 18tickets. https://
+ www.spaziocinema.info/milano/eventi-e-rassegne/lezione-di-cinema-con-ferza
+ n-ozpetek
+URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/lezione-di-cinem
+ a-con-ferzan-ozpetek
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-per-sempre-incontro-con-romano-reggiani@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T193000
+DTEND;TZID=Europe/Rome:20261217T213000
+SUMMARY:Per sempre: incontro con Romano Reggiani
+LOCATION:Anteo Palazzo del Cinema (via Milazzo 9)
+DESCRIPTION:Il regista e attore incontra il pubblico all'Anteo per presenta
+ re il suo film. https://www.spaziocinema.info/milano/eventi-e-rassegne/per
+ -sempre-incontro-con-il-regista-e-attore-romano-reggiani
+URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/per-sempre-incon
+ tro-con-il-regista-e-attore-romano-reggiani
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-camp-miasma-adolescenza-sesso-e-morte-al-cinema-@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T204500
 DTEND;TZID=Europe/Rome:20261217T224500
 SUMMARY:Camp Miasma: Adolescenza\, sesso e morte al Cinema Godard
@@ -91,9 +134,22 @@ URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-cineforum-san-fedele-nino@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T204500
+DTEND;TZID=Europe/Rome:20261217T224500
+SUMMARY:Cineforum San Fedele: Nino
+LOCATION:Auditorium San Fedele (via Hoepli 3/b)
+DESCRIPTION:Il film di Pauline Loquès con Théodore Pellerin in versione o
+ riginale\, nel cineforum (anche alle 15:15). https://www.centrosanfedele.n
+ et/cinema/nino/
+URL:https://www.centrosanfedele.net/cinema/nino/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -105,7 +161,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T143000
 DTEND;TZID=Europe/Rome:20261218T163000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -117,7 +173,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-primetime-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T160000
 DTEND;TZID=Europe/Rome:20261218T180000
 SUMMARY:Primetime al Cinema Godard
@@ -131,7 +187,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T163000
 DTEND;TZID=Europe/Rome:20261218T183000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -144,7 +200,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-lady-bird-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T183000
 DTEND;TZID=Europe/Rome:20261218T203000
 SUMMARY:Lady Bird al Cinema Godard
@@ -157,9 +213,23 @@ URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-audition-tokyo-esterno-notte-alla-cineteca@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T184500
+DTEND;TZID=Europe/Rome:20261218T204500
+SUMMARY:Audition (Tokyo: esterno notte) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:L'horror di Takashi Miike tratto da Ryū Murakami\, nell'omaggi
+ o allo scrittore giapponese. Versione originale sottotitolata. https://www
+ .cinetecamilano.it/rassegna/tokyo-esterno-notte-omaggio-a-ryu-murakami/
+URL:https://www.cinetecamilano.it/rassegna/tokyo-esterno-notte-omaggio-a-ry
+ u-murakami/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -170,8 +240,22 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-nostos-il-ritorno-doppio-sogno-alla-cineteca@acculturiamoci.
+ it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T200000
+DTEND;TZID=Europe/Rome:20261218T220000
+SUMMARY:Nostos – Il ritorno (Doppio sogno) alla Cineteca
+LOCATION:Cineteca Milano MIC (viale Fulvio Testi 121)
+DESCRIPTION:Il poema visivo di Franco Piavoli (1989) nella rassegna dedicat
+ a all'immaginario di Gianluigi Toccafondo. https://www.cinetecamilano.it/r
+ assegna/doppio-sogno/
+URL:https://www.cinetecamilano.it/rassegna/doppio-sogno/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-the-lighthouse-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:The Lighthouse al Cinema Godard
@@ -184,8 +268,22 @@ URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-naked-il-segreto-di-mike-leigh-alla-cineteca@acculturiamoci.
+ it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261218T210000
+DTEND;TZID=Europe/Rome:20261218T230000
+SUMMARY:Naked (Il segreto di Mike Leigh) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Apre la retrospettiva integrale su Mike Leigh: la Londra nottur
+ na e feroce del film premiato a Cannes 1993. Versione originale sottotitol
+ ata. https://www.cinetecamilano.it/rassegna/il-segreto-di-mike-leigh/
+URL:https://www.cinetecamilano.it/rassegna/il-segreto-di-mike-leigh/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T213000
 DTEND;TZID=Europe/Rome:20261218T233000
 SUMMARY:Fjord al Cinemino
@@ -197,9 +295,24 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-rose-proiezione-speciale-con-markus-schleinzer@acculturiamoc
+ i.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T110000
+DTEND;TZID=Europe/Rome:20261219T130000
+SUMMARY:Rose\, proiezione speciale con Markus Schleinzer
+LOCATION:Anteo Palazzo del Cinema (via Milazzo 9)
+DESCRIPTION:Matinée con il regista austriaco\, in dialogo con Mattia Carza
+ niga dopo il film. https://www.spaziocinema.info/milano/eventi-e-rassegne/
+ rose-2013-proiezione-speciale-con-markus-schleinzer
+URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/rose-2013-proiez
+ ione-speciale-con-markus-schleinzer
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T143000
 DTEND;TZID=Europe/Rome:20261219T163000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -210,8 +323,23 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-gangster-story-gene-hackman-alla-cineteca@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T150000
+DTEND;TZID=Europe/Rome:20261219T170000
+SUMMARY:Gangster Story (Gene Hackman) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Bonnie e Clyde di Arthur Penn\, primo grande ruolo di Gene Hack
+ man\, nella retrospettiva a lui dedicata. Versione originale sottotitolata
+ . https://www.cinetecamilano.it/rassegna/gene-hackman-una-faccia-per-il-ci
+ nema/
+URL:https://www.cinetecamilano.it/rassegna/gene-hackman-una-faccia-per-il-c
+ inema/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-il-corsetto-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T153000
 DTEND;TZID=Europe/Rome:20261219T173000
 SUMMARY:Il Corsetto al Cinema Godard
@@ -225,7 +353,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T170000
 DTEND;TZID=Europe/Rome:20261219T190000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -236,8 +364,22 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-marketa-lazarova-soggettiva-brueghel-alla-cinete@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T170000
+DTEND;TZID=Europe/Rome:20261219T190000
+SUMMARY:Marketa Lazarová (Soggettiva Brueghel) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:L'epopea medievale ceca di František Vláčil (1967)\, affresc
+ o brueghelliano di 162 minuti. Versione originale sottotitolata. https://w
+ ww.cinetecamilano.it/rassegna/soggettiva-brueghel/
+URL:https://www.cinetecamilano.it/rassegna/soggettiva-brueghel/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-club-kid-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T173000
 DTEND;TZID=Europe/Rome:20261219T193000
 SUMMARY:Club Kid al Cinema Godard
@@ -251,7 +393,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:Fjord al Cinemino
@@ -265,7 +407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-rose-anteprima-con-markus-schleinzer-al-cinema-g@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Rose\, anteprima con Markus Schleinzer al Cinema Godard
@@ -279,7 +421,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T213000
 DTEND;TZID=Europe/Rome:20261219T233000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -291,8 +433,22 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-cine-book-club-a-talent-for-murder-con-marta-per@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Cine Book Club: A Talent for Murder con Marta Perego
+LOCATION:Cinema Colosseo (viale Monte Nero 84)
+DESCRIPTION:Il film di Anton Corbijn con Helen Mirren in lingua originale\,
+  seguito da analisi e dibattito con Marta Perego. https://www.milanoweeken
+ d.it/articoli/eventi-milano-weekend-466/
+URL:https://www.milanoweekend.it/articoli/eventi-milano-weekend-466/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-colazione-al-cinema-fjord@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T103000
 DTEND;TZID=Europe/Rome:20261220T123000
 SUMMARY:Colazione al cinema: Fjord
@@ -305,8 +461,38 @@ URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/colazione-al-cin
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-per-jafar-panahi-il-cerchio-presentato-da-albert@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T103000
+DTEND;TZID=Europe/Rome:20261220T123000
+SUMMARY:Per Jafar Panahi: Il cerchio presentato da Alberto Barbera
+LOCATION:Anteo Palazzo del Cinema (via Milazzo 9)
+DESCRIPTION:Proiezione di solidarietà del Leone d'oro 2000\, introdotta da
+ l direttore della Mostra di Venezia. Gratis con prenotazione. https://www.
+ spaziocinema.info/milano/eventi-e-rassegne/per-jafar-panahi-per-la-liberta
+ -di-espressione
+URL:https://www.spaziocinema.info/milano/eventi-e-rassegne/per-jafar-panahi
+ -per-la-liberta-di-espressione
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-il-settimo-sigillo-soggettiva-brueghel-alla-cine@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T110000
+DTEND;TZID=Europe/Rome:20261220T130000
+SUMMARY:Il settimo sigillo (Soggettiva Brueghel) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:La partita a scacchi con la Morte di Ingmar Bergman\, matinée 
+ domenicale nella rassegna su Brueghel. Versione originale sottotitolata. h
+ ttps://www.cinetecamilano.it/rassegna/soggettiva-brueghel/
+URL:https://www.cinetecamilano.it/rassegna/soggettiva-brueghel/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-wild-horse-nine-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T143000
 DTEND;TZID=Europe/Rome:20261220T163000
 SUMMARY:Wild Horse Nine al Cinemino
@@ -320,7 +506,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-microcosmos-il-popolo-dell-erba-al-cinema-godard@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Microcosmos – Il popolo dell'erba al Cinema Godard
@@ -334,7 +520,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-dio-ride-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Dio Ride al Cinemino
@@ -345,8 +531,22 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-il-segreto-di-vera-drake-il-segreto-di-mike-leig@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T170000
+DTEND;TZID=Europe/Rome:20261220T190000
+SUMMARY:Il segreto di Vera Drake (Il segreto di Mike Leigh) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Il Leone d'oro 2004 di Mike Leigh: una donna nella Londra anni 
+ '50 e una scelta proibita. Versione originale sottotitolata. https://www.c
+ inetecamilano.it/rassegna/il-segreto-di-mike-leigh/
+URL:https://www.cinetecamilano.it/rassegna/il-segreto-di-mike-leigh/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-odissea-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T174500
 DTEND;TZID=Europe/Rome:20261220T194500
 SUMMARY:Odissea al Cinema Godard
@@ -360,7 +560,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T190000
 DTEND;TZID=Europe/Rome:20261220T210000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -372,9 +572,23 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-i-tenenbaum-gene-hackman-alla-cineteca@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T191500
+DTEND;TZID=Europe/Rome:20261220T211500
+SUMMARY:I Tenenbaum (Gene Hackman) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:La famiglia disfunzionale di Wes Anderson con un Gene Hackman p
+ atriarca irresistibile. Versione originale sottotitolata. https://www.cine
+ tecamilano.it/rassegna/gene-hackman-una-faccia-per-il-cinema/
+URL:https://www.cinetecamilano.it/rassegna/gene-hackman-una-faccia-per-il-c
+ inema/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T210000
 DTEND;TZID=Europe/Rome:20261220T230000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -387,7 +601,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-lost-in-translation-l-amore-tradotto-al-cinema-g@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T210000
 DTEND;TZID=Europe/Rome:20261220T230000
 SUMMARY:Lost in Translation – L'amore tradotto al Cinema Godard
@@ -400,8 +614,22 @@ URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-piercing-tokyo-esterno-notte-alla-cineteca@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T211500
+DTEND;TZID=Europe/Rome:20261220T231500
+SUMMARY:Piercing (Tokyo: esterno notte) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Thriller nero di Nicolas Pesce da un romanzo di Ryū Murakami. 
+ Versione originale sottotitolata. https://www.cinetecamilano.it/rassegna/t
+ okyo-esterno-notte-omaggio-a-ryu-murakami/
+URL:https://www.cinetecamilano.it/rassegna/tokyo-esterno-notte-omaggio-a-ry
+ u-murakami/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-dio-ride-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261221T143000
 DTEND;TZID=Europe/Rome:20261221T163000
 SUMMARY:Dio Ride al Cinemino
@@ -413,7 +641,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261221T163000
 DTEND;TZID=Europe/Rome:20261221T183000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -425,7 +653,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261221T183000
 DTEND;TZID=Europe/Rome:20261221T203000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -437,8 +665,23 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-21-the-dreamers-bertolucci-i-capolavori-alla-cinete@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261221T210000
+DTEND;TZID=Europe/Rome:20261221T230000
+SUMMARY:The Dreamers (Bertolucci: i capolavori) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Parigi 1968 e tre ragazzi chiusi in un appartamento: Bertolucci
+  nella retrospettiva dei capolavori. Versione originale sottotitolata. htt
+ ps://www.cinetecamilano.it/rassegna/bernardo-bertolucci-i-capolavori/
+URL:https://www.cinetecamilano.it/rassegna/bernardo-bertolucci-i-capolavori
+ /
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-lei-che-brilla-nella-battaglia-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261222T143000
 DTEND;TZID=Europe/Rome:20261222T163000
 SUMMARY:Lei che Brilla nella Battaglia al Cinemino
@@ -450,7 +693,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-al-cinema-con-te-una-storia@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261222T150000
 DTEND;TZID=Europe/Rome:20261222T170000
 SUMMARY:Al cinema con te: Una storia
@@ -465,7 +708,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261222T163000
 DTEND;TZID=Europe/Rome:20261222T183000
 SUMMARY:Fjord al Cinemino
@@ -478,7 +721,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261222T170000
 DTEND;TZID=Europe/Rome:20261222T190000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -489,8 +732,22 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-hard-to-be-a-god-soggettiva-brueghel-alla-cinete@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261222T183000
+DTEND;TZID=Europe/Rome:20261222T203000
+SUMMARY:Hard to Be a God (Soggettiva Brueghel) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:L'ultimo\, visionario film di Aleksej German (170')\, un medioe
+ vo alieno che sembra un quadro di Brueghel. Versione originale sottotitola
+ ta. https://www.cinetecamilano.it/rassegna/soggettiva-brueghel/
+URL:https://www.cinetecamilano.it/rassegna/soggettiva-brueghel/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261222T210000
 DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -502,9 +759,24 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-piccolo-buddha-bertolucci-i-capolavori-alla-cine@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261222T213000
+DTEND;TZID=Europe/Rome:20261222T233000
+SUMMARY:Piccolo Buddha (Bertolucci: i capolavori) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Bertolucci tra Seattle e il Nepal sulle tracce della reincarnaz
+ ione di un lama. Versione originale sottotitolata. https://www.cinetecamil
+ ano.it/rassegna/bernardo-bertolucci-i-capolavori/
+URL:https://www.cinetecamilano.it/rassegna/bernardo-bertolucci-i-capolavori
+ /
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261223T143000
 DTEND;TZID=Europe/Rome:20261223T163000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -516,7 +788,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-lei-che-brilla-nella-battaglia-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261223T170000
 DTEND;TZID=Europe/Rome:20261223T190000
 SUMMARY:Lei che Brilla nella Battaglia al Cinemino
@@ -528,8 +800,22 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-all-or-nothing-il-segreto-di-mike-leigh-alla-cin@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261223T190000
+DTEND;TZID=Europe/Rome:20261223T210000
+SUMMARY:All or Nothing (Il segreto di Mike Leigh) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Famiglie di periferia londinese e un amore da ritrovare\, nella
+  retrospettiva Mike Leigh. Versione originale sottotitolata. https://www.c
+ inetecamilano.it/rassegna/il-segreto-di-mike-leigh/
+URL:https://www.cinetecamilano.it/rassegna/il-segreto-di-mike-leigh/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261223T190000
 DTEND;TZID=Europe/Rome:20261223T210000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -542,7 +828,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261223T210000
 DTEND;TZID=Europe/Rome:20261223T230000
 SUMMARY:Fjord al Cinemino
@@ -554,8 +840,51 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-love-pop-tokyo-esterno-notte-alla-cineteca@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261223T211500
+DTEND;TZID=Europe/Rome:20261223T231500
+SUMMARY:Love & Pop (Tokyo: esterno notte) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Il primo film dal vero di Hideaki Anno (Evangelion)\, da Ryū M
+ urakami. Versione originale sottotitolata. https://www.cinetecamilano.it/r
+ assegna/tokyo-esterno-notte-omaggio-a-ryu-murakami/
+URL:https://www.cinetecamilano.it/rassegna/tokyo-esterno-notte-omaggio-a-ry
+ u-murakami/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-happy-go-lucky-il-segreto-di-mike-leigh-alla-cin@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261225T180000
+DTEND;TZID=Europe/Rome:20261225T200000
+SUMMARY:Happy-Go-Lucky (Il segreto di Mike Leigh) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Un film luminoso per la sera di Natale: l'ottimismo contagioso 
+ di Poppy secondo Mike Leigh. Versione originale sottotitolata. https://www
+ .cinetecamilano.it/rassegna/il-segreto-di-mike-leigh/
+URL:https://www.cinetecamilano.it/rassegna/il-segreto-di-mike-leigh/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-piume-di-struzzo-gene-hackman-alla-cineteca@acculturiamoci.i
+ t
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T150000
+DTEND;TZID=Europe/Rome:20261226T170000
+SUMMARY:Piume di struzzo (Gene Hackman) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Commedia di Mike Nichols con Robin Williams\, Nathan Lane e Gen
+ e Hackman\, per Santo Stefano. Versione originale sottotitolata. https://w
+ ww.cinetecamilano.it/rassegna/gene-hackman-una-faccia-per-il-cinema/
+URL:https://www.cinetecamilano.it/rassegna/gene-hackman-una-faccia-per-il-c
+ inema/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-tempi-moderni-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261226T160000
 DTEND;TZID=Europe/Rome:20261226T180000
 SUMMARY:Tempi moderni al Cinema Godard
@@ -569,7 +898,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-la-gradiva-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261226T174500
 DTEND;TZID=Europe/Rome:20261226T194500
 SUMMARY:La Gradiva al Cinema Godard
@@ -582,8 +911,23 @@ URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-il-servo-omaggio-a-joseph-losey-alla-cineteca@acculturiamoci
+ .it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261226T190000
+DTEND;TZID=Europe/Rome:20261226T210000
+SUMMARY:Il servo (Omaggio a Joseph Losey) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Il primo incontro Losey-Pinter: servo e padrone si scambiano i 
+ ruoli\, con Dirk Bogarde. Versione originale sottotitolata. https://www.ci
+ netecamilano.it/rassegna/linganno-delle-apparenze-omaggio-a-joseph-losey/
+URL:https://www.cinetecamilano.it/rassegna/linganno-delle-apparenze-omaggio
+ -a-joseph-losey/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-drive-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261226T203000
 DTEND;TZID=Europe/Rome:20261226T223000
 SUMMARY:Drive al Cinema Godard
@@ -596,9 +940,23 @@ URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-turner-il-segreto-di-mike-leigh-alla-cineteca@acculturiamoci
+ .it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261227T150000
+DTEND;TZID=Europe/Rome:20261227T170000
+SUMMARY:Turner (Il segreto di Mike Leigh) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Timothy Spall è il pittore William Turner nel ritratto di Mike
+  Leigh. Versione originale sottotitolata. https://www.cinetecamilano.it/ra
+ ssegna/il-segreto-di-mike-leigh/
+URL:https://www.cinetecamilano.it/rassegna/il-segreto-di-mike-leigh/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-il-corsetto-versione-italiana-al-cinema-godard@acculturiamoc
  i.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Il Corsetto (versione italiana) al Cinema Godard
@@ -612,7 +970,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-i-diavoli-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:I Diavoli al Cinema Godard
@@ -625,7 +983,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-se-mi-lasci-ti-cancello-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261227T203000
 DTEND;TZID=Europe/Rome:20261227T223000
 SUMMARY:Se mi lasci ti cancello al Cinema Godard
@@ -638,9 +996,22 @@ URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-questa-e-la-vita-doppio-sogno-alla-cineteca@acculturiamoci.i
+ t
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261228T150000
+DTEND;TZID=Europe/Rome:20261228T170000
+SUMMARY:Questa è la vita (Doppio sogno) alla Cineteca
+LOCATION:Cineteca Milano MIC (viale Fulvio Testi 121)
+DESCRIPTION:Film a episodi del 1954 da novelle di Pirandello\, nella rasseg
+ na su Toccafondo. https://www.cinetecamilano.it/rassegna/doppio-sogno/
+URL:https://www.cinetecamilano.it/rassegna/doppio-sogno/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-28-minotaur-nel-labirinto-del-potere-al-cinema-goda@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261228T160000
 DTEND;TZID=Europe/Rome:20261228T180000
 SUMMARY:Minotaur – Nel labirinto del potere al Cinema Godard
@@ -654,7 +1025,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-a-new-dawn-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261228T184500
 DTEND;TZID=Europe/Rome:20261228T204500
 SUMMARY:A New Dawn al Cinema Godard
@@ -668,7 +1039,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-digger-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261228T203000
 DTEND;TZID=Europe/Rome:20261228T223000
 SUMMARY:Digger al Cinema Godard
@@ -681,8 +1052,93 @@ URL:https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.asp
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-ultimo-tango-a-parigi-bertolucci-i-capolavori-al@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261228T211500
+DTEND;TZID=Europe/Rome:20261228T231500
+SUMMARY:Ultimo tango a Parigi (Bertolucci: i capolavori) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Marlon Brando e Maria Schneider nel film più discusso di Berto
+ lucci. Versione originale sottotitolata. https://www.cinetecamilano.it/ras
+ segna/bernardo-bertolucci-i-capolavori/
+URL:https://www.cinetecamilano.it/rassegna/bernardo-bertolucci-i-capolavori
+ /
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-47-morto-che-parla-doppio-sogno-alla-cineteca@acculturiamoci
+ .it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T150000
+DTEND;TZID=Europe/Rome:20261229T170000
+SUMMARY:47 morto che parla (Doppio sogno) alla Cineteca
+LOCATION:Cineteca Milano MIC (viale Fulvio Testi 121)
+DESCRIPTION:Totò avaro e truffatore nella commedia di Carlo Ludovico Braga
+ glia (1950). https://www.cinetecamilano.it/rassegna/doppio-sogno/
+URL:https://www.cinetecamilano.it/rassegna/doppio-sogno/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-ryuichi-sakamoto-opus-bertolucci-i-capolavori-al@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T150000
+DTEND;TZID=Europe/Rome:20261229T170000
+SUMMARY:Ryuichi Sakamoto | Opus (Bertolucci: i capolavori) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:L'ultimo concerto per pianoforte di Sakamoto\, filmato da Neo S
+ ora\, nella rassegna Bertolucci. Versione originale sottotitolata. https:/
+ /www.cinetecamilano.it/rassegna/bernardo-bertolucci-i-capolavori/
+URL:https://www.cinetecamilano.it/rassegna/bernardo-bertolucci-i-capolavori
+ /
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-peterloo-il-segreto-di-mike-leigh-alla-cineteca@acculturiamo
+ ci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T183000
+DTEND;TZID=Europe/Rome:20261229T203000
+SUMMARY:Peterloo (Il segreto di Mike Leigh) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Il massacro di Manchester del 1819 ricostruito da Mike Leigh. V
+ ersione originale sottotitolata. https://www.cinetecamilano.it/rassegna/il
+ -segreto-di-mike-leigh/
+URL:https://www.cinetecamilano.it/rassegna/il-segreto-di-mike-leigh/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-messaggero-d-amore-omaggio-a-joseph-losey-alla-c@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T144500
+DTEND;TZID=Europe/Rome:20261230T164500
+SUMMARY:Messaggero d'amore (Omaggio a Joseph Losey) alla Cineteca
+LOCATION:Cineteca Arlecchino (via San Pietro all'Orto 9)
+DESCRIPTION:Palma d'oro 1971 su sceneggiatura di Harold Pinter: un'estate i
+ nglese e un segreto. Versione originale sottotitolata. https://www.cinetec
+ amilano.it/rassegna/linganno-delle-apparenze-omaggio-a-joseph-losey/
+URL:https://www.cinetecamilano.it/rassegna/linganno-delle-apparenze-omaggio
+ -a-joseph-losey/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-le-streghe-doppio-sogno-alla-cineteca@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261230T150000
+DTEND;TZID=Europe/Rome:20261230T170000
+SUMMARY:Le streghe (Doppio sogno) alla Cineteca
+LOCATION:Cineteca Milano MIC (viale Fulvio Testi 121)
+DESCRIPTION:Silvana Mangano in cinque episodi firmati da Visconti\, Pasolin
+ i\, De Sica e altri (1967). https://www.cinetecamilano.it/rassegna/doppio-
+ sogno/
+URL:https://www.cinetecamilano.it/rassegna/doppio-sogno/
+CATEGORIES:Cinema
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-30-l-estranea-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261230T160000
 DTEND;TZID=Europe/Rome:20261230T180000
 SUMMARY:L'estranea al Cinema Godard
@@ -696,7 +1152,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-josephine-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261230T181500
 DTEND;TZID=Europe/Rome:20261230T201500
 SUMMARY:Josephine al Cinema Godard
@@ -710,7 +1166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-the-debut-la-grande-occasione-al-cinema-godard@acculturiamoc
  i.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261230T203000
 DTEND;TZID=Europe/Rome:20261230T223000
 SUMMARY:The Debut – La grande occasione al Cinema Godard

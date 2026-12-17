@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -53,9 +53,23 @@ URL:https://www.mentelocale.it/milano/131099-04-forbici-e-follia.htm
 CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-andrea-perroni-meglio-dal-vivo@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T204500
+DTEND;TZID=Europe/Rome:20261219T224500
+SUMMARY:Andrea Perroni: Meglio dal vivo
+LOCATION:EcoTeatro (via Fezzan 11)
+DESCRIPTION:Varietà comico tra stand-up\, racconto e improvvisazione: Andr
+ ea Perroni prende in giro social e vita digitale. https://www.mentelocale.
+ it/milano/137401-andrea-perroni-meglio-dal-vivo.htm
+URL:https://www.mentelocale.it/milano/137401-andrea-perroni-meglio-dal-vivo
+ .htm
+CATEGORIES:Stand-up comedy
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -69,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -81,8 +95,23 @@ URL:https://www.mentelocale.it/milano/131099-04-forbici-e-follia.htm
 CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-21-diego-abatantuono-una-serata-con-diego@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Diego Abatantuono: una serata con Diego
+LOCATION:Teatro Nazionale Italiana Assicurazioni (piazza Piemonte 12)
+DESCRIPTION:Diego Abatantuono racconta aneddoti inediti e surreali della su
+ a carriera\, in dialogo con Giovanni Veronesi. Aperitivo prenotabile col b
+ iglietto. https://teatronazionale.it/produzione/diego-abatantuono-una-sera
+ ta-con-diego-2/
+URL:https://teatronazionale.it/produzione/diego-abatantuono-una-serata-con-
+ diego-2/
+CATEGORIES:Stand-up comedy
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261226T210000
 DTEND;TZID=Europe/Rome:20261226T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -95,7 +124,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:Due cuori in chat\, di Ray Cooney

@@ -25,8 +25,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-17-i-pomeriggi-musicali-in-anteprima-i-valzer-degli@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T100000
+DTEND;TZID=Europe/Rome:20261217T120000
+SUMMARY:I Pomeriggi Musicali in anteprima: i valzer degli Strauss
+LOCATION:Teatro Dal Verme (via San Giovanni sul Muro 2)
+DESCRIPTION:Anteprima mattutina a prezzo ridotto del concerto di Natale dei
+  Pomeriggi Musicali\, con i valzer degli Strauss. https://ipomeriggi.it/
+URL:https://ipomeriggi.it/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-i-concerti-del-conservatorio-a-casa-verdi@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T163000
 DTEND;TZID=Europe/Rome:20261217T183000
 SUMMARY:I concerti del Conservatorio a Casa Verdi
@@ -40,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -54,7 +67,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-in-duomo-con-labarocca-e-la-s@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Concerto di Natale in Duomo con laBarocca e la Schola Cantorum
@@ -68,9 +81,23 @@ URL:https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-i-pomeriggi-musicali-concerto-di-natale-i-valzer@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T200000
+DTEND;TZID=Europe/Rome:20261217T220000
+SUMMARY:I Pomeriggi Musicali: Concerto di Natale\, i valzer degli Strauss
+LOCATION:Teatro Dal Verme (via San Giovanni sul Muro 2)
+DESCRIPTION:L'orchestra I Pomeriggi Musicali festeggia il Natale con valzer
+  e polke della famiglia Strauss\, in stile Capodanno viennese. Biglietti s
+ u TicketOne. https://ipomeriggi.it/
+URL:https://ipomeriggi.it/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-la-musica-dei-cieli-carolina-deslandes-in-acusti@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:La Musica dei Cieli: Carolina Deslandes in acustico
@@ -85,7 +112,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-sa-roc-con-malasartoria-milano@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Sa-Roc con Malasartoria Milano
@@ -96,9 +123,28 @@ URL:https://www.bikoclub.net/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-the-sound-of-christmas-swing-con-la-millennial-s@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261217T210000
+DTEND;TZID=Europe/Rome:20261217T230000
+SUMMARY:The Sound of Christmas Swing con la Millennial's Orchestra e Giulia
+ no Ligabue
+LOCATION:Teatro PIME (via Mosè Bianchi 94)
+DESCRIPTION:Big band di giovani jazzisti con il crooner Giuliano Ligabue e 
+ un quintetto d'archi di Milano Classica: i classici di Natale in chiave sw
+ ing. https://www.mentelocale.it/milano/149920-the-sound-of-christmas-swing
+ -al-teatro-pime-di-milano-giuliano-ligabue-e-la-millennials-orchestra-per-
+ il-concerto-di-natale.htm
+URL:https://www.mentelocale.it/milano/149920-the-sound-of-christmas-swing-a
+ l-teatro-pime-di-milano-giuliano-ligabue-e-la-millennials-orchestra-per-il
+ -concerto-di-natale.htm
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -111,7 +157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -125,7 +171,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
@@ -141,7 +187,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -154,7 +200,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-soul-circus-christmas-party@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261218T220000
 DTEND;TZID=Europe/Rome:20261219T000000
 SUMMARY:Soul Circus Christmas Party
@@ -167,7 +213,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -180,7 +226,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-giovanni-lindo-ferretti-percuotendo-in-cadenza@acculturiamoc
  i.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T143000
 DTEND;TZID=Europe/Rome:20261219T163000
 SUMMARY:Giovanni Lindo Ferretti: Percuotendo\, in cadenza
@@ -195,7 +241,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-spirituale-d-avvento-in-san-satiro-ulti@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Concerto spirituale d'Avvento in San Satiro (ultimo della rassegna)
@@ -210,7 +256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-gran-gala-lyric-pop-natalizio-la-lirica-in-perif@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Gran Galà Lyric-Pop natalizio (La Lirica in Periferia)
@@ -223,8 +269,23 @@ URL:https://www.eventiatmilano.it/2026/12/concerti-di-natale-milano-2026/
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-o-magnum-mysterium-concerto-di-natale-in-san-fed@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T163000
+DTEND;TZID=Europe/Rome:20261219T183000
+SUMMARY:O magnum mysterium: concerto di Natale in San Fedele
+LOCATION:Chiesa di San Fedele (piazza San Fedele 4)
+DESCRIPTION:Il Coro da Camera di Varese diretto da Gabriele Conti canta Vic
+ toria\, Pärt\, Palestrina\, Britten e Poulenc. Ingresso libero. https://w
+ ww.centrosanfedele.net/musica/concerto-di-natale-o-magnum-mysterium/
+URL:https://www.centrosanfedele.net/musica/concerto-di-natale-o-magnum-myst
+ erium/
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-the-jazz-room-omaggio-a-marvin-gaye@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:The Jazz Room: omaggio a Marvin Gaye
@@ -240,7 +301,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -253,7 +314,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-otello-di-giuseppe-verdi@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Otello di Giuseppe Verdi
@@ -265,7 +326,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -277,7 +338,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-milano-oldies-club-con-tiny-t@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261219T220000
 DTEND;TZID=Europe/Rome:20261220T000000
 SUMMARY:Milano Oldies Club con Tiny T
@@ -288,9 +349,24 @@ URL:https://www.bikoclub.net/
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-holy-swing-night-con-la-spirit-swing-band@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261219T223000
+DTEND;TZID=Europe/Rome:20261220T003000
+SUMMARY:Holy Swing Night con la Spirit Swing Band
+LOCATION:Spirit de Milan (area Ex Macello\, viale Molise)
+DESCRIPTION:Swing e jazz da sala da ballo anni Trenta dal vivo\, poi dj set
+ . Ingresso 7 € con cena o aperitivo\, 15 € con consumazione dopocena (
+ 12 € soci). https://www.mentelocale.it/milano/150377-spirit-de-milan-con
+ tinuano-gli-eventi-in-vista-di-natale-2026-e-capodanno-2027.htm
+URL:https://www.mentelocale.it/milano/150377-spirit-de-milan-continuano-gli
+ -eventi-in-vista-di-natale-2026-e-capodanno-2027.htm
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -302,7 +378,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-music-time-piano-time@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Music Time: Piano Time
@@ -317,7 +393,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -331,7 +407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
@@ -347,7 +423,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-candlelight-le-colonne-sonore-del-natale@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T173000
 DTEND;TZID=Europe/Rome:20261220T193000
 SUMMARY:Candlelight: le colonne sonore del Natale
@@ -360,7 +436,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-del-conservatorio@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale del Conservatorio
@@ -373,7 +449,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-diretto-da-myung-whun-chung@acculturiamoc
  i.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale diretto da Myung-Whun Chung
@@ -385,9 +461,25 @@ URL:https://www.teatroallascala.org/it/calendario.html
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-the-mama-bluegrass-band-allo-spirit-de-milan@acculturiamoci.
+ it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261220T213000
+DTEND;TZID=Europe/Rome:20261220T233000
+SUMMARY:The Mama Bluegrass Band allo Spirit de Milan
+LOCATION:Spirit de Milan (area Ex Macello\, viale Molise)
+DESCRIPTION:Bluegrass e folk americano tradizionale dal vivo nel tendone de
+ llo Spirit de Milan. Ingresso gratuito\, porte alle 18:30. https://www.men
+ telocale.it/milano/150377-spirit-de-milan-continuano-gli-eventi-in-vista-d
+ i-natale-2026-e-capodanno-2027.htm
+URL:https://www.mentelocale.it/milano/150377-spirit-de-milan-continuano-gli
+ -eventi-in-vista-di-natale-2026-e-capodanno-2027.htm
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-roberto-gatto-4tet-feat-pietro-tonolo-around-mil@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Roberto Gatto 4tet feat. Pietro Tonolo: Around Miles & Trane
@@ -400,7 +492,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-la-notte-del-gospel-vincent-bohanan-the-victorio@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:La notte del Gospel: Vincent Bohanan & The Victorious Army
@@ -414,7 +506,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-radio-classica-concerto-di-natale-con-il-trio-du@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:Radio Classica: concerto di Natale con il Trio Duettango
@@ -428,7 +520,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-the-medium-opera-da-camera-di-gian-carlo-menotti@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:The Medium\, opera da camera di Gian Carlo Menotti
@@ -442,7 +534,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-concerto-di-natale-gospel-con-gli-old-spirit-gos@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261221T204500
 DTEND;TZID=Europe/Rome:20261221T224500
 SUMMARY:Concerto di Natale gospel con gli Old Spirit Gospel Singers
@@ -456,7 +548,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-serate-musicali-concerto-di-natale-dell-ensemble@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261221T204500
 DTEND;TZID=Europe/Rome:20261221T224500
 SUMMARY:Serate Musicali: concerto di Natale dell'Ensemble Felice De Giardin
@@ -470,7 +562,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-chicago-blues-night@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Chicago Blues Night
@@ -482,7 +574,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-otello-di-giuseppe-verdi@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261222T200000
 DTEND;TZID=Europe/Rome:20261222T220000
 SUMMARY:Otello di Giuseppe Verdi
@@ -495,7 +587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-milano-arte-musica-sacrae-cantiones-a-roma-con-c@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Milano Arte Musica: Sacrae Cantiones a Roma con Concerto Romano
@@ -511,7 +603,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-una-razza-in-estinzione-tributo-a-giorgio-gaber@acculturiamo
  ci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261222T210000
 DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:Una razza in estinzione: tributo a Giorgio Gaber
@@ -522,8 +614,22 @@ URL:https://www.mentelocale.it/milano/126819-tributo-a-gaber.htm
 CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-martedi-in-jazz-christmas-jam-session-e-open-sta@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261222T213000
+DTEND;TZID=Europe/Rome:20261222T233000
+SUMMARY:Martedì in Jazz: Christmas Jam Session e open stage
+LOCATION:Arci Bellezza (via Giovanni Bellezza 16/A)
+DESCRIPTION:Jam session natalizia a palco aperto con i musicisti di Jazz@Mi
+ lano: si ascolta o si porta lo strumento. Serve tessera Arci. https://alle
+ vents.in/milano/jazz
+URL:https://allevents.in/milano/jazz
+CATEGORIES:Jazz e live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-22-black-ball-boogie@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Black Ball Boogie
@@ -535,7 +641,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-i-concerti-del-conservatorio-al-planetario@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261223T173000
 DTEND;TZID=Europe/Rome:20261223T193000
 SUMMARY:I concerti del Conservatorio al Planetario
@@ -547,7 +653,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261226T230000
 DTEND;TZID=Europe/Rome:20261227T010000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -561,7 +667,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-candlelight-queen-vs-abba@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261227T200000
 DTEND;TZID=Europe/Rome:20261227T220000
 SUMMARY:Candlelight: Queen vs ABBA
@@ -575,7 +681,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261227T223000
 DTEND;TZID=Europe/Rome:20261228T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -588,7 +694,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261228T223000
 DTEND;TZID=Europe/Rome:20261229T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -603,7 +709,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T220000
 SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil
@@ -619,8 +725,21 @@ URL:https://www.unimib.it/sites/default/files/2026-11/ORCHESTRA%20SINFONICA
 CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-29-otello-di-giuseppe-verdi@acculturiamoci.it
+DTSTAMP:20261217T222340Z
+DTSTART;TZID=Europe/Rome:20261229T200000
+DTEND;TZID=Europe/Rome:20261229T220000
+SUMMARY:Otello di Giuseppe Verdi
+LOCATION:Teatro alla Scala
+DESCRIPTION:L'Otello che ha inaugurato la stagione\, diretto da Myung-Whun 
+ Chung: recita fuori abbonamento\, ultimi posti disponibili. https://www.te
+ atroallascala.org/it/stagione/2026-2027/opera/otello.html
+URL:https://www.teatroallascala.org/it/stagione/2026-2027/opera/otello.html
+CATEGORIES:Classica e chiese
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261229T223000
 DTEND;TZID=Europe/Rome:20261230T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -635,7 +754,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
  oci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261230T200000
 DTEND;TZID=Europe/Rome:20261230T220000
 SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil
@@ -652,7 +771,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261230T223000
 DTEND;TZID=Europe/Rome:20261231T003000
 SUMMARY:Harlem Gospel Choir: Christmas show

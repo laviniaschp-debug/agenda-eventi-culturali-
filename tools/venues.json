@@ -1,5 +1,125 @@
 [
  {
+  "match": "Chiesa di San Fedele",
+  "lat": 45.4673,
+  "lng": 9.1912,
+  "zona": "Centro"
+ },
+ {
+  "match": "Biblioteca Accursio",
+  "lat": 45.4925,
+  "lng": 9.1485,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Biblioteca Lorenteggio",
+  "lat": 45.4505,
+  "lng": 9.131,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Biblioteca Quarto Oggiaro",
+  "lat": 45.5135,
+  "lng": 9.1385,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Cinema Colosseo",
+  "lat": 45.4595,
+  "lng": 9.2085,
+  "zona": "Porta Romana · Vittoria"
+ },
+ {
+  "match": "Cinema Ducale",
+  "lat": 45.4535,
+  "lng": 9.1525,
+  "zona": "Navigli · Tortona · S. Ambrogio"
+ },
+ {
+  "match": "MUDEC",
+  "lat": 45.4524,
+  "lng": 9.1636,
+  "zona": "Navigli · Tortona · S. Ambrogio"
+ },
+ {
+  "match": "ADI Design Museum",
+  "lat": 45.4867,
+  "lng": 9.1782,
+  "zona": "Brera · Garibaldi · Isola"
+ },
+ {
+  "match": "Acquario Civico",
+  "lat": 45.4745,
+  "lng": 9.1795,
+  "zona": "Sempione · CityLife"
+ },
+ {
+  "match": "Museo Diocesano",
+  "lat": 45.4545,
+  "lng": 9.181,
+  "zona": "Navigli · Tortona · S. Ambrogio"
+ },
+ {
+  "match": "Planetario Ulrico Hoepli",
+  "lat": 45.4745,
+  "lng": 9.2035,
+  "zona": "Porta Venezia · Città Studi"
+ },
+ {
+  "match": "Cineteca Milano MIC",
+  "lat": 45.5125,
+  "lng": 9.2065,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Arci Bellezza",
+  "lat": 45.4517,
+  "lng": 9.1953,
+  "zona": "Porta Romana · Vittoria"
+ },
+ {
+  "match": "Spirit de Milan",
+  "lat": 45.4545,
+  "lng": 9.2285,
+  "zona": "Porta Romana · Vittoria"
+ },
+ {
+  "match": "Teatro degli Angeli",
+  "lat": 45.4522,
+  "lng": 9.2106,
+  "zona": "Porta Romana · Vittoria"
+ },
+ {
+  "match": "EcoTeatro",
+  "lat": 45.459,
+  "lng": 9.147,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Teatro Nazionale",
+  "lat": 45.4683,
+  "lng": 9.1591,
+  "zona": "Sempione · CityLife"
+ },
+ {
+  "match": "PimOff",
+  "lat": 45.4188,
+  "lng": 9.183,
+  "zona": "Fuori centro"
+ },
+ {
+  "match": "Teatro Menotti",
+  "lat": 45.4691,
+  "lng": 9.2153,
+  "zona": "Porta Venezia · Città Studi"
+ },
+ {
+  "match": "Teatro Manzoni",
+  "lat": 45.4703,
+  "lng": 9.1937,
+  "zona": "Centro"
+ },
+ {
   "match": "Cinemino",
   "lat": 45.4553,
   "lng": 9.2122,

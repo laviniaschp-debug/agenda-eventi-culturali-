@@ -25,9 +25,64 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-17-artemisia-gentileschi-annunciazione-speciale-pau@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Artemisia Gentileschi\, Annunciazione: speciale pausa pranzo
+LOCATION:Museo Diocesano Carlo Maria Martini (piazza Sant'Eustorgio 3)
+DESCRIPTION:Mini visite con il direttore del museo al capolavoro di Natale 
+ esposto nel Chiostro. Ingresso 10 €. https://museodiocesano.it/eventi/na
+ tale-in-chiostro/
+URL:https://museodiocesano.it/eventi/natale-in-chiostro/
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-visita-narrata-artemisia-gentileschi-annunciazio@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Visita narrata: Artemisia Gentileschi\, Annunciazione
+LOCATION:Museo Diocesano Carlo Maria Martini (piazza Sant'Eustorgio 3)
+DESCRIPTION:Racconto guidato dell'Annunciazione di Artemisia\, il Capolavor
+ o per Milano 2026. Ingresso museo 10 €. https://museodiocesano.it/eventi
+ /natale-in-chiostro/
+URL:https://museodiocesano.it/eventi/natale-in-chiostro/
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-visita-narrata-federico-garolla-gente-d-italia@acculturiamoc
+ i.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Visita narrata: Federico Garolla\, Gente d'Italia
+LOCATION:Museo Diocesano Carlo Maria Martini (piazza Sant'Eustorgio 3)
+DESCRIPTION:Visita guidata alla mostra di fotografie dell'Italia 1949-1968 
+ di Federico Garolla. https://museodiocesano.it/eventi/natale-in-chiostro/
+URL:https://museodiocesano.it/eventi/natale-in-chiostro/
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-visita-narrata-artemisia-gentileschi-annunciazio@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Visita narrata: Artemisia Gentileschi\, Annunciazione
+LOCATION:Museo Diocesano Carlo Maria Martini (piazza Sant'Eustorgio 3)
+DESCRIPTION:Racconto guidato dell'Annunciazione di Artemisia\, il Capolavor
+ o per Milano 2026. Ingresso museo 10 €. https://museodiocesano.it/eventi
+ /natale-in-chiostro/
+URL:https://museodiocesano.it/eventi/natale-in-chiostro/
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-aventino-storia-di-un-opposizione-al-regime@acculturiamoci.i
  t
-DTSTAMP:20261217T094723Z
+DTSTAMP:20261217T222340Z
 DTSTART;TZID=Europe/Rome:20261221T180000
 DTEND;TZID=Europe/Rome:20261221T200000
 SUMMARY:Aventino: storia di un'opposizione al regime
@@ -36,6 +91,48 @@ DESCRIPTION:Claudia Baldoli e Luigi Petrella presentano il loro libro sulla
   secessione dell'Aventino. https://www.casadellacultura.it/casa-della-cult
  ura-calendario.php
 URL:https://www.casadellacultura.it/casa-della-cultura-calendario.php
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-visita-narrata-artemisia-gentileschi-annunciazio@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Visita narrata: Artemisia Gentileschi\, Annunciazione
+LOCATION:Museo Diocesano Carlo Maria Martini (piazza Sant'Eustorgio 3)
+DESCRIPTION:Racconto guidato dell'Annunciazione di Artemisia\, il Capolavor
+ o per Milano 2026. Ingresso museo 10 €. https://museodiocesano.it/eventi
+ /natale-in-chiostro/
+URL:https://museodiocesano.it/eventi/natale-in-chiostro/
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-visita-narrata-artemisia-gentileschi-annunciazio@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Visita narrata: Artemisia Gentileschi\, Annunciazione
+LOCATION:Museo Diocesano Carlo Maria Martini (piazza Sant'Eustorgio 3)
+DESCRIPTION:Racconto guidato dell'Annunciazione di Artemisia\, il Capolavor
+ o per Milano 2026. Ingresso museo 10 €. https://museodiocesano.it/eventi
+ /natale-in-chiostro/
+URL:https://museodiocesano.it/eventi/natale-in-chiostro/
+CATEGORIES:Arte e storia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-visita-narrata-artemisia-gentileschi-annunciazio@acculturiam
+ oci.it
+DTSTAMP:20261217T222340Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Visita narrata: Artemisia Gentileschi\, Annunciazione
+LOCATION:Museo Diocesano Carlo Maria Martini (piazza Sant'Eustorgio 3)
+DESCRIPTION:Racconto guidato dell'Annunciazione di Artemisia\, il Capolavor
+ o per Milano 2026. Ingresso museo 10 €. https://museodiocesano.it/eventi
+ /natale-in-chiostro/
+URL:https://museodiocesano.it/eventi/natale-in-chiostro/
 CATEGORIES:Arte e storia
 END:VEVENT
 END:VCALENDAR
