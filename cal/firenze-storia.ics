@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-i-tempieri-di-firenze-i-templari-in-citta@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261217T170000
 DTEND;TZID=Europe/Rome:20261217T190000
 SUMMARY:I Tempieri di Firenze: i Templari in città
@@ -40,7 +40,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-i-leoni-in-palazzo-e-in-citta@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261218T170000
 DTEND;TZID=Europe/Rome:20261218T190000
 SUMMARY:I leoni in palazzo e in città
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-sculture-senza-tempo-talk-degli-studenti-su-mark@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:Sculture senza tempo: talk degli studenti su Mark Manders

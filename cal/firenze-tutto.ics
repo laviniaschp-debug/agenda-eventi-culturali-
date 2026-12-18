@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-una-parte-per-il-tutto-performance-di-danza-nell@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261217T160000
 DTEND;TZID=Europe/Rome:20261217T180000
 SUMMARY:Una parte per il tutto: performance di danza nella mostra Broken
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-parlando-di-opera-les-contes-d-hoffmann-con-marc@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261217T163000
 DTEND;TZID=Europe/Rome:20261217T183000
 SUMMARY:Parlando di opera: Les contes d'Hoffmann con Marco Mangani
@@ -55,7 +55,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-tempieri-di-firenze-i-templari-in-citta@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261217T170000
 DTEND;TZID=Europe/Rome:20261217T190000
 SUMMARY:I Tempieri di Firenze: i Templari in città
@@ -70,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-raccontare-il-racconto-sandro-lombardi-legge-dar@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261217T173000
 DTEND;TZID=Europe/Rome:20261217T193000
 SUMMARY:Raccontare il racconto: Sandro Lombardi legge Dario Fo
@@ -83,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-lodo-guenzi-in-morte-accidentale-di-un-anarchico@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Lodo Guenzi in Morte accidentale di un anarchico
@@ -95,7 +95,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-i-leoni-in-palazzo-e-in-citta@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261218T170000
 DTEND;TZID=Europe/Rome:20261218T190000
 SUMMARY:I leoni in palazzo e in città
@@ -109,7 +109,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-candlelight-i-classici-del-natale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261218T193000
 DTEND;TZID=Europe/Rome:20261218T213000
 SUMMARY:Candlelight: I classici del Natale
@@ -124,7 +124,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-amelie-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261218T204500
 DTEND;TZID=Europe/Rome:20261218T224500
 SUMMARY:Amélie\, il musical
@@ -139,7 +139,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-federica-camba-e-gianluca-fubelli-io-marte-tu-me@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Federica Camba e Gianluca Fubelli: Io marte tu mercole R-Evolution
@@ -151,7 +151,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-ape-regina-una-giornata-per-molly-bloom@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261218T213000
 DTEND;TZID=Europe/Rome:20261218T233000
 SUMMARY:Ape Regina\, una giornata per Molly Bloom
@@ -164,7 +164,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-sculture-senza-tempo-talk-degli-studenti-su-mark@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:Sculture senza tempo: talk degli studenti su Mark Manders
@@ -177,7 +177,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-canto-di-natale-i-pinguini-theater@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261219T170000
 DTEND;TZID=Europe/Rome:20261219T190000
 SUMMARY:Il canto di Natale - I Pinguini Theater
@@ -190,7 +190,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-daniele-gatti-dirige-elias-di-mendelssohn@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Daniele Gatti dirige Elias di Mendelssohn
@@ -202,7 +202,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-don-chisciotte-con-le-marionette@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Don Chisciotte con le marionette
@@ -216,7 +216,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-paolo-borzacchiello-usa-il-cervello@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Paolo Borzacchiello: Usa il cervello
@@ -228,7 +228,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-amelie-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261219T204500
 DTEND;TZID=Europe/Rome:20261219T224500
 SUMMARY:Amélie\, il musical
@@ -242,7 +242,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-astrolabio@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261220T113000
 DTEND;TZID=Europe/Rome:20261220T133000
 SUMMARY:Concerto Astrolabio
@@ -254,7 +254,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-don-chisciotte-con-le-marionette@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Don Chisciotte con le marionette
@@ -268,7 +268,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-amelie-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261220T164500
 DTEND;TZID=Europe/Rome:20261220T184500
 SUMMARY:Amélie\, il musical
@@ -282,7 +282,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Les contes d'Hoffmann di Offenbach
@@ -295,7 +295,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-christmas-rock-con-stef-burns-fede-poggipollini-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261220T210000
 DTEND;TZID=Europe/Rome:20261220T230000
 SUMMARY:Christmas Rock con Stef Burns\, Fede Poggipollini e Giuseppe Scarpa
@@ -309,7 +309,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-cielo-di-babbo-natale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Il Cielo di Babbo Natale
@@ -323,7 +323,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-musei-in-musica-concerto-diffuso-a-palazzo-vecch@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Musei in musica: Concerto diffuso a Palazzo Vecchio
@@ -336,7 +336,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-vinicio-capossela-e-morte-non-avra-dominio@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261221T204500
 DTEND;TZID=Europe/Rome:20261221T224500
 SUMMARY:Vinicio Capossela: E morte non avrà dominio
@@ -350,7 +350,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-professori-dell-orchestra-del-maggio-da-jobim-a-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261221T211500
 DTEND;TZID=Europe/Rome:20261221T231500
 SUMMARY:Professori dell'Orchestra del Maggio: da Jobim a Cole Porter
@@ -366,7 +366,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-canti-di-natale-fantastici-presentazione-con-giu@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261222T170000
 DTEND;TZID=Europe/Rome:20261222T190000
 SUMMARY:Canti di Natale fantastici: presentazione con Giulia Pratelli
@@ -380,7 +380,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-il-natale-del-grinch@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261223T154500
 DTEND;TZID=Europe/Rome:20261223T174500
 SUMMARY:Il Natale del Grinch
@@ -395,7 +395,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-gianandrea-noseda-lo-schiaccianoci-in-forma-di-c@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261223T200000
 DTEND;TZID=Europe/Rome:20261223T220000
 SUMMARY:Gianandrea Noseda: Lo schiaccianoci in forma di concerto
@@ -407,7 +407,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-il-telescopio-spaziale-james-webb@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Il Telescopio Spaziale James Webb
@@ -422,7 +422,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-ort-concerto-di-natale-diretto-da-diego-ceretta@acculturiamo
  ci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261224T170000
 DTEND;TZID=Europe/Rome:20261224T190000
 SUMMARY:ORT: Concerto di Natale diretto da Diego Ceretta
@@ -439,7 +439,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-paolo-ruffini-din-don-down-alla-ricerca-di-d-io@acculturiamo
  ci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261226T164500
 DTEND;TZID=Europe/Rome:20261226T184500
 SUMMARY:Paolo Ruffini: Din Don Down - Alla ricerca di (D)io
@@ -454,7 +454,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-pimpa-il-musical-a-pois@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261226T164500
 DTEND;TZID=Europe/Rome:20261226T184500
 SUMMARY:Pimpa\, il musical a pois
@@ -466,7 +466,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261227T153000
 DTEND;TZID=Europe/Rome:20261227T173000
 SUMMARY:Les contes d'Hoffmann di Offenbach
@@ -479,7 +479,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-paolo-ruffini-din-don-down-alla-ricerca-di-d-io@acculturiamo
  ci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261227T164500
 DTEND;TZID=Europe/Rome:20261227T184500
 SUMMARY:Paolo Ruffini: Din Don Down - Alla ricerca di (D)io
@@ -494,7 +494,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-pimpa-il-musical-a-pois@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261227T164500
 DTEND;TZID=Europe/Rome:20261227T184500
 SUMMARY:Pimpa\, il musical a pois
@@ -506,7 +506,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-lo-schiaccianoci-roma-city-ballet-company@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261228T204500
 DTEND;TZID=Europe/Rome:20261228T224500
 SUMMARY:Lo Schiaccianoci - Roma City Ballet Company
@@ -520,7 +520,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-ritorno-a-casa-gori-con-alessandro-benvenuti@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261229T203000
 DTEND;TZID=Europe/Rome:20261229T223000
 SUMMARY:Ritorno a casa Gori con Alessandro Benvenuti
@@ -535,7 +535,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-benvenuti-in-casa-esposito@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261229T204500
 DTEND;TZID=Europe/Rome:20261229T224500
 SUMMARY:Benvenuti in casa Esposito
@@ -549,7 +549,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-il-piccolo-principe-al-planetario@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Il Piccolo Principe al planetario
@@ -563,7 +563,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-ritorno-a-casa-gori-con-alessandro-benvenuti@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261230T190000
 DTEND;TZID=Europe/Rome:20261230T210000
 SUMMARY:Ritorno a casa Gori con Alessandro Benvenuti
@@ -578,7 +578,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-les-contes-d-hoffmann-di-offenbach@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261230T200000
 DTEND;TZID=Europe/Rome:20261230T220000
 SUMMARY:Les contes d'Hoffmann di Offenbach
@@ -592,7 +592,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-benvenuti-in-casa-esposito@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261230T204500
 DTEND;TZID=Europe/Rome:20261230T224500
 SUMMARY:Benvenuti in casa Esposito
@@ -606,7 +606,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-banda-osiris-finale-e-gran-finale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261230T210000
 DTEND;TZID=Europe/Rome:20261230T230000
 SUMMARY:Banda Osiris: Finale e Gran Finale

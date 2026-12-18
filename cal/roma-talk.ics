@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-spritzalibro-i-giovedi-della-letteratura@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Spritzalibro: i giovedì della letteratura
@@ -39,7 +39,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-chiara-gamberale-firma-liberi-tutti@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261219T103000
 DTEND;TZID=Europe/Rome:20261219T123000
 SUMMARY:Chiara Gamberale firma Liberi tutti
@@ -51,7 +51,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-restituire-interrogare-rilanciare@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070204Z
 DTSTART;TZID=Europe/Rome:20261222T180000
 DTEND;TZID=Europe/Rome:20261222T200000
 SUMMARY:Restituire\, interrogare\, rilanciare

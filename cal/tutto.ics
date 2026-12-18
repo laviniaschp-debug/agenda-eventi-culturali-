@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-i-pomeriggi-musicali-in-anteprima-i-valzer-degli@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T100000
 DTEND;TZID=Europe/Rome:20261217T120000
 SUMMARY:I Pomeriggi Musicali in anteprima: i valzer degli Strauss
@@ -39,7 +39,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T143000
 DTEND;TZID=Europe/Rome:20261217T163000
 SUMMARY:Fjord al Cinemino
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-le-opere-e-i-giorni-voci-e-dialoghi-fra-culture-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T153000
 DTEND;TZID=Europe/Rome:20261217T173000
 SUMMARY:Le opere e i giorni: voci e dialoghi fra culture\, per la Giornata 
@@ -66,7 +66,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-concerti-del-conservatorio-a-casa-verdi@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T163000
 DTEND;TZID=Europe/Rome:20261217T183000
 SUMMARY:I concerti del Conservatorio a Casa Verdi
@@ -79,7 +79,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T170000
 DTEND;TZID=Europe/Rome:20261217T190000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -92,7 +92,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-anti-illuminismo-nella-storia-e-nei-tempi-presen@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T180000
 DTEND;TZID=Europe/Rome:20261217T200000
 SUMMARY:Anti-illuminismo: nella storia e nei tempi presenti
@@ -105,7 +105,7 @@ CATEGORIES:Filosofia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-swear-e-piu-forte-di-me-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T183000
 DTEND;TZID=Europe/Rome:20261217T203000
 SUMMARY:I Swear – È più forte di me al Cinema Godard
@@ -120,7 +120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-l-albero-degli-zoccoli-soggettiva-brueghel-alla-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T184500
 DTEND;TZID=Europe/Rome:20261217T204500
 SUMMARY:L'albero degli zoccoli (Soggettiva Brueghel) alla Cineteca
@@ -133,7 +133,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T190000
 DTEND;TZID=Europe/Rome:20261217T210000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -146,7 +146,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-lezione-di-cinema-con-ferzan-ozpetek@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T190000
 DTEND;TZID=Europe/Rome:20261217T210000
 SUMMARY:Lezione di cinema con Ferzan Ozpetek
@@ -161,7 +161,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -175,7 +175,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:Di madre in figlia\, con Concita De Gregorio
@@ -188,7 +188,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-julie-julie-vr@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:Julie + Julie VR
@@ -201,7 +201,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:La Medium\, di e con Marta Cuscunà
@@ -215,7 +215,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-per-sempre-incontro-con-romano-reggiani@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:Per sempre: incontro con Romano Reggiani
@@ -230,7 +230,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -244,7 +244,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-in-duomo-con-labarocca-e-la-s@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Concerto di Natale in Duomo con laBarocca e la Schola Cantorum
@@ -259,7 +259,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -273,7 +273,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-pomeriggi-musicali-concerto-di-natale-i-valzer@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:I Pomeriggi Musicali: Concerto di Natale\, i valzer degli Strauss
@@ -287,7 +287,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-la-musica-dei-cieli-carolina-deslandes-in-acusti@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:La Musica dei Cieli: Carolina Deslandes in acustico
@@ -302,7 +302,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-lo-schiaccianoci-di-nureyev-la-prima@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Lo schiaccianoci di Nureyev: la prima
@@ -314,7 +314,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Salām/Shalom. Due padri
@@ -330,7 +330,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
@@ -347,7 +347,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T201500
 DTEND;TZID=Europe/Rome:20261217T221500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -363,7 +363,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Bullet Catch
@@ -377,7 +377,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -392,7 +392,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-quando-saro-immortale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Quando sarò immortale
@@ -405,7 +405,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -418,7 +418,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T204500
 DTEND;TZID=Europe/Rome:20261217T224500
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -433,7 +433,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-camp-miasma-adolescenza-sesso-e-morte-al-cinema-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T204500
 DTEND;TZID=Europe/Rome:20261217T224500
 SUMMARY:Camp Miasma: Adolescenza\, sesso e morte al Cinema Godard
@@ -447,7 +447,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-cineforum-san-fedele-nino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T204500
 DTEND;TZID=Europe/Rome:20261217T224500
 SUMMARY:Cineforum San Fedele: Nino
@@ -461,7 +461,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -474,7 +474,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -488,7 +488,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -503,7 +503,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-sa-roc-con-malasartoria-milano@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Sa-Roc con Malasartoria Milano
@@ -516,7 +516,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-the-sound-of-christmas-swing-con-la-millennial-s@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:The Sound of Christmas Swing con la Millennial's Orchestra e Giulia
@@ -535,7 +535,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-artemisia-gentileschi-annunciazione-speciale-pau@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Artemisia Gentileschi\, Annunciazione: speciale pausa pranzo
@@ -549,7 +549,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -561,7 +561,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-aspettando-il-natale-storie-piccolissime@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T103000
 DTEND;TZID=Europe/Rome:20261218T123000
 SUMMARY:Aspettando il Natale: storie piccolissime
@@ -575,7 +575,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T143000
 DTEND;TZID=Europe/Rome:20261218T163000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -587,7 +587,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-primetime-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T160000
 DTEND;TZID=Europe/Rome:20261218T180000
 SUMMARY:Primetime al Cinema Godard
@@ -601,7 +601,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T163000
 DTEND;TZID=Europe/Rome:20261218T183000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -615,7 +615,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-capitalismo-e-democrazia-ridurre-le-disuguaglian@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T173000
 DTEND;TZID=Europe/Rome:20261218T193000
 SUMMARY:Capitalismo e democrazia: ridurre le disuguaglianze
@@ -628,7 +628,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-lady-bird-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T183000
 DTEND;TZID=Europe/Rome:20261218T203000
 SUMMARY:Lady Bird al Cinema Godard
@@ -642,7 +642,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-audition-tokyo-esterno-notte-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T184500
 DTEND;TZID=Europe/Rome:20261218T204500
 SUMMARY:Audition (Tokyo: esterno notte) alla Cineteca
@@ -656,7 +656,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:A che serve il petrolio?\, lettura scenica
@@ -672,7 +672,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -684,7 +684,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Bullet Catch
@@ -697,9 +697,24 @@ URL:https://teatrofrancoparenti.it/spettacolo/bullet-catch/
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-naoperformingfestival-quantum-lettera-aperta-stu@acculturiam
+ oci.it
+DTSTAMP:20261218T070203Z
+DTSTART;TZID=Europe/Rome:20261218T190000
+DTEND;TZID=Europe/Rome:20261218T210000
+SUMMARY:NAOperformingfestival QUANTUM: Lettera aperta (studio)
+LOCATION:Fabbrica del Vapore (via Procaccini 4)
+DESCRIPTION:Studio performativo di Frani Dibiase e Roberto Leandro Pau al D
+ iDstudio\, poi incontro e aperitivo. Apre il festival di performance sul t
+ ema dell'indeterminazione. Ingresso libero. https://oazis.app/en/event/nao
+ performingfestival2026-quantum
+URL:https://oazis.app/en/event/naoperformingfestival2026-quantum
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T191500
 DTEND;TZID=Europe/Rome:20261218T211500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -715,7 +730,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T193000
 DTEND;TZID=Europe/Rome:20261218T213000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -730,7 +745,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T194500
 DTEND;TZID=Europe/Rome:20261218T214500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -746,7 +761,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -759,7 +774,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -772,7 +787,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-lo-schiaccianoci-di-nureyev@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Lo schiaccianoci di Nureyev
@@ -785,7 +800,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
@@ -801,7 +816,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-moni-ovadia-legge-la-laudato-si@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Moni Ovadia legge la Laudato si'
@@ -817,7 +832,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-nostos-il-ritorno-doppio-sogno-alla-cineteca@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Nostos – Il ritorno (Doppio sogno) alla Cineteca
@@ -830,7 +845,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Salām/Shalom. Due padri
@@ -845,7 +860,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -860,7 +875,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
@@ -876,7 +891,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T201500
 DTEND;TZID=Europe/Rome:20261218T221500
 SUMMARY:Chi come me
@@ -891,7 +906,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -905,7 +920,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Di madre in figlia\, con Concita De Gregorio
@@ -918,7 +933,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:La Medium\, di e con Marta Cuscunà
@@ -931,7 +946,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -945,8 +960,22 @@ URL:https://www.mentelocale.it/milano/129271-la-lettera-spettacolo-per-tutt
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-naoperformingfestival-quantum-jalousie-des-tempe@acculturiam
+ oci.it
+DTSTAMP:20261218T070203Z
+DTSTART;TZID=Europe/Rome:20261218T203000
+DTEND;TZID=Europe/Rome:20261218T223000
+SUMMARY:NAOperformingfestival QUANTUM: Jalousie des tempêtes di Emma Saba
+LOCATION:Fabbrica del Vapore (via Procaccini 4)
+DESCRIPTION:Performance di Emma Saba nello Spazio AiEP\, dentro il festival
+  di danza e performance contemporanea. Ingresso libero. https://oazis.app/
+ en/event/naoperformingfestival2026-quantum
+URL:https://oazis.app/en/event/naoperformingfestival2026-quantum
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-quando-saro-immortale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Quando sarò immortale
@@ -959,7 +988,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-the-lighthouse-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:The Lighthouse al Cinema Godard
@@ -973,7 +1002,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -986,7 +1015,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T204500
 DTEND;TZID=Europe/Rome:20261218T224500
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -1000,7 +1029,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -1014,7 +1043,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-dalle-stelle-alle-aurore-serata-con-musica-dal-v@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Dalle stelle alle aurore: serata con musica dal vivo
@@ -1028,7 +1057,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -1042,7 +1071,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-naked-il-segreto-di-mike-leigh-alla-cineteca@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Naked (Il segreto di Mike Leigh) alla Cineteca
@@ -1055,7 +1084,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T213000
 DTEND;TZID=Europe/Rome:20261218T233000
 SUMMARY:Fjord al Cinemino
@@ -1068,7 +1097,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-soul-circus-christmas-party@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T220000
 DTEND;TZID=Europe/Rome:20261219T000000
 SUMMARY:Soul Circus Christmas Party
@@ -1080,7 +1109,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-cenerentola-on-ice-the-imperial-ice-stars@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cenerentola on Ice\, The Imperial Ice Stars
@@ -1095,7 +1124,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-lo-schiaccianoci-balletto-di-milano@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Lo schiaccianoci\, Balletto di Milano
@@ -1108,9 +1137,27 @@ URL:https://www.ilgiorno.it/cultura/natale-sulle-punte-dal-balletto-de930a6
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-metamorfosi-creativa-teatro-a-vapore-d-inverno@acculturiamoc
+ i.it
+DTSTAMP:20261218T070203Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Metamorfosi Creativa: teatro a Vapore d'inverno
+LOCATION:Fabbrica del Vapore (via Procaccini 4)
+DESCRIPTION:Proposta teatrale dell'associazione Metamorfosi Creativa\, sele
+ zionata dalla call di Vapore d'inverno. Orario e prezzo da verificare. htt
+ ps://www.mentelocale.it/milano/147774-vapore-d-inverno-2026-il-programma-c
+ ulturale-alla-fabbrica-del-vapore-tra-mostre-musica-spettacoli-e-iniziativ
+ e-per-famiglie.htm
+URL:https://www.mentelocale.it/milano/147774-vapore-d-inverno-2026-il-progr
+ amma-culturale-alla-fabbrica-del-vapore-tra-mostre-musica-spettacoli-e-ini
+ ziative-per-famiglie.htm
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -1122,7 +1169,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-coccole-d-inverno-nati-per-leggere@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T101500
 DTEND;TZID=Europe/Rome:20261219T121500
 SUMMARY:Coccole d'inverno – Nati per Leggere
@@ -1137,7 +1184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-accendiamo-il-natale-laboratorio-al-junior-lab@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T103000
 DTEND;TZID=Europe/Rome:20261219T123000
 SUMMARY:Accendiamo il Natale: laboratorio al Junior Lab
@@ -1150,7 +1197,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-pianeta-degli-alberi-di-natale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T103000
 DTEND;TZID=Europe/Rome:20261219T123000
 SUMMARY:Il pianeta degli alberi di Natale
@@ -1164,7 +1211,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-piccolo-principe@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T110000
 DTEND;TZID=Europe/Rome:20261219T130000
 SUMMARY:Il Piccolo Principe
@@ -1178,7 +1225,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-favolosa-storia-del-grinch-che-rubo-il-natale@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T110000
 DTEND;TZID=Europe/Rome:20261219T130000
 SUMMARY:La favolosa storia del Grinch che rubò il Natale
@@ -1194,7 +1241,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-rose-proiezione-speciale-con-markus-schleinzer@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T110000
 DTEND;TZID=Europe/Rome:20261219T130000
 SUMMARY:Rose\, proiezione speciale con Markus Schleinzer
@@ -1208,7 +1255,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-e-natale-tavola-in-festa@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T110000
 DTEND;TZID=Europe/Rome:20261219T130000
 SUMMARY:È Natale… tavola in festa!
@@ -1223,7 +1270,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T143000
 DTEND;TZID=Europe/Rome:20261219T163000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -1236,7 +1283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-giovanni-lindo-ferretti-percuotendo-in-cadenza@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T143000
 DTEND;TZID=Europe/Rome:20261219T163000
 SUMMARY:Giovanni Lindo Ferretti: Percuotendo\, in cadenza
@@ -1251,7 +1298,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -1265,7 +1312,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-favole-di-natale-visita-e-letture@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:Favole di Natale: visita e letture
@@ -1279,7 +1326,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-gangster-story-gene-hackman-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:Gangster Story (Gene Hackman) alla Cineteca
@@ -1294,7 +1341,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-notte-in-cui-babbo-divenne-natale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:La notte in cui Babbo divenne Natale
@@ -1308,8 +1355,24 @@ URL:https://www.teatromanzoni.it/eventi/la-notte-in-cui-babbo-divenne-natal
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-naoperformingfestival-quantum-coreomorfosi-incon@acculturiam
+ oci.it
+DTSTAMP:20261218T070203Z
+DTSTART;TZID=Europe/Rome:20261219T150000
+DTEND;TZID=Europe/Rome:20261219T170000
+SUMMARY:NAOperformingfestival QUANTUM: Coreomorfosi\, incontro con Gilles J
+ obin
+LOCATION:Fabbrica del Vapore (via Procaccini 4)
+DESCRIPTION:Lezione del coreografo svizzero Gilles Jobin con Susana Panadè
+ s Díaz su danza e tecnologie digitali\, poi un dialogo sul performare. In
+ gresso libero. https://oazis.app/en/event/naoperformingfestival2026-quantu
+ m
+URL:https://oazis.app/en/event/naoperformingfestival2026-quantum
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-il-corsetto-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T153000
 DTEND;TZID=Europe/Rome:20261219T173000
 SUMMARY:Il Corsetto al Cinema Godard
@@ -1323,7 +1386,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T154500
 DTEND;TZID=Europe/Rome:20261219T174500
 SUMMARY:Chi come me
@@ -1337,7 +1400,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-sacco-di-babbo-natale-visita-gioco@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T160000
 DTEND;TZID=Europe/Rome:20261219T180000
 SUMMARY:Il sacco di Babbo Natale: visita gioco
@@ -1352,7 +1415,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Cappuccetto Rosso. Nella pancia del Lupo (da 5 anni)
@@ -1368,7 +1431,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-spirituale-d-avvento-in-san-satiro-ulti@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Concerto spirituale d'Avvento in San Satiro (ultimo della rassegna)
@@ -1383,7 +1446,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-gran-gala-lyric-pop-natalizio-la-lirica-in-perif@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Gran Galà Lyric-Pop natalizio (La Lirica in Periferia)
@@ -1397,7 +1460,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-baule-di-natale-3-7-anni@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Il baule di Natale (3-7 anni)
@@ -1412,7 +1475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-o-magnum-mysterium-concerto-di-natale-in-san-fed@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:O magnum mysterium: concerto di Natale in San Fedele
@@ -1426,7 +1489,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T170000
 DTEND;TZID=Europe/Rome:20261219T190000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -1439,7 +1502,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-marketa-lazarova-soggettiva-brueghel-alla-cinete@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T170000
 DTEND;TZID=Europe/Rome:20261219T190000
 SUMMARY:Marketa Lazarová (Soggettiva Brueghel) alla Cineteca
@@ -1452,7 +1515,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-club-kid-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T173000
 DTEND;TZID=Europe/Rome:20261219T193000
 SUMMARY:Club Kid al Cinema Godard
@@ -1467,7 +1530,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-notte-in-cui-babbo-divenne-natale-seconda-rep@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T173000
 DTEND;TZID=Europe/Rome:20261219T193000
 SUMMARY:La notte in cui Babbo divenne Natale (seconda replica)
@@ -1481,8 +1544,21 @@ URL:https://www.teatromanzoni.it/eventi/la-notte-in-cui-babbo-divenne-natal
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-naoperformingfestival-quantum-lares-studio-di-sa@acculturiam
+ oci.it
+DTSTAMP:20261218T070203Z
+DTSTART;TZID=Europe/Rome:20261219T180000
+DTEND;TZID=Europe/Rome:20261219T200000
+SUMMARY:NAOperformingfestival QUANTUM: Lares (studio) di Sathya Nardelli
+LOCATION:Fabbrica del Vapore (via Procaccini 4)
+DESCRIPTION:Studio coreografico di Sathya Nardelli al DiDstudio. Ingresso l
+ ibero. https://oazis.app/en/event/naoperformingfestival2026-quantum
+URL:https://oazis.app/en/event/naoperformingfestival2026-quantum
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-ritrovarsi-in-un-sogno-bolle-e-magia@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Ritrovarsi in un sogno\, bolle e magia
@@ -1496,7 +1572,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T183000
 DTEND;TZID=Europe/Rome:20261219T203000
 SUMMARY:Salām/Shalom. Due padri
@@ -1511,7 +1587,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:Bullet Catch
@@ -1525,7 +1601,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:Fjord al Cinemino
@@ -1537,8 +1613,22 @@ URL:https://www.ilcinemino.it/programmazione/
 CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-naoperformingfestival-quantum-apocalissi-persona@acculturiam
+ oci.it
+DTSTAMP:20261218T070203Z
+DTSTART;TZID=Europe/Rome:20261219T190000
+DTEND;TZID=Europe/Rome:20261219T210000
+SUMMARY:NAOperformingfestival QUANTUM: Apocalissi personali (studio)
+LOCATION:Fabbrica del Vapore (via Procaccini 4)
+DESCRIPTION:Performance di Ucci Ucci (Gloria Zeppilli e Salvatore Crucitti)
+  all'Atelier Cisterne\, seguita da aperitivo. Ingresso libero. https://oaz
+ is.app/en/event/naoperformingfestival2026-quantum
+URL:https://oazis.app/en/event/naoperformingfestival2026-quantum
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-the-jazz-room-omaggio-a-marvin-gaye@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:The Jazz Room: omaggio a Marvin Gaye
@@ -1554,7 +1644,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T191500
 DTEND;TZID=Europe/Rome:20261219T211500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -1570,7 +1660,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T193000
 DTEND;TZID=Europe/Rome:20261219T213000
 SUMMARY:A che serve il petrolio?\, lettura scenica
@@ -1586,7 +1676,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cenerentola-balletto-degli-allievi-dell-accademi-2@acculturi
  amoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T193000
 DTEND;TZID=Europe/Rome:20261219T213000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -1600,7 +1690,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-chi-come-me-replica-serale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T193000
 DTEND;TZID=Europe/Rome:20261219T213000
 SUMMARY:Chi come me (replica serale)
@@ -1613,7 +1703,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T193000
 DTEND;TZID=Europe/Rome:20261219T213000
 SUMMARY:Di madre in figlia\, con Concita De Gregorio
@@ -1627,7 +1717,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T193000
 DTEND;TZID=Europe/Rome:20261219T213000
 SUMMARY:La Medium\, di e con Marta Cuscunà
@@ -1641,7 +1731,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-re-play-esercizi-di-drammaturgia-dello-sport@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T193000
 DTEND;TZID=Europe/Rome:20261219T213000
 SUMMARY:RE_PLAY\, esercizi di drammaturgia dello sport
@@ -1657,7 +1747,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T194500
 DTEND;TZID=Europe/Rome:20261219T214500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -1673,7 +1763,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -1686,7 +1776,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Don Chisciotte senza Mancia
@@ -1699,7 +1789,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-otello-di-giuseppe-verdi@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Otello di Giuseppe Verdi
@@ -1712,7 +1802,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-rose-anteprima-con-markus-schleinzer-al-cinema-g@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Rose\, anteprima con Markus Schleinzer al Cinema Godard
@@ -1727,7 +1817,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
@@ -1743,7 +1833,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -1757,7 +1847,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -1773,7 +1863,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-lo-schiaccianoci-con-pigiama-party-da-3-anni@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Lo schiaccianoci\, con pigiama party (da 3 anni)
@@ -1786,8 +1876,22 @@ URL:https://www.pacta.org/eventi/loschiaccianoci/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-naoperformingfestival-quantum-tamdom-di-bianca-b@acculturiam
+ oci.it
+DTSTAMP:20261218T070203Z
+DTSTART;TZID=Europe/Rome:20261219T203000
+DTEND;TZID=Europe/Rome:20261219T223000
+SUMMARY:NAOperformingfestival QUANTUM: Tamdom di Bianca Berger
+LOCATION:Fabbrica del Vapore (via Procaccini 4)
+DESCRIPTION:Performance di Bianca Berger nello Spazio AiEP\, poi incontro c
+ on l'artista. Ingresso libero. https://oazis.app/en/event/naoperformingfes
+ tival2026-quantum
+URL:https://oazis.app/en/event/naoperformingfestival2026-quantum
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -1801,7 +1905,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Uno\, nessuno e centomila
@@ -1814,7 +1918,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T204500
 DTEND;TZID=Europe/Rome:20261219T224500
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -1828,7 +1932,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-andrea-perroni-meglio-dal-vivo@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T204500
 DTEND;TZID=Europe/Rome:20261219T224500
 SUMMARY:Andrea Perroni: Meglio dal vivo
@@ -1842,7 +1946,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-baltimora-gospel-singers-a-san-gregorio@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Baltimora Gospel Singers a San Gregorio
@@ -1855,7 +1959,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T210000
 DTEND;TZID=Europe/Rome:20261219T230000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -1868,7 +1972,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T213000
 DTEND;TZID=Europe/Rome:20261219T233000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -1881,7 +1985,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-milano-oldies-club-con-tiny-t@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T220000
 DTEND;TZID=Europe/Rome:20261220T000000
 SUMMARY:Milano Oldies Club con Tiny T
@@ -1893,7 +1997,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-holy-swing-night-con-la-spirit-swing-band@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T223000
 DTEND;TZID=Europe/Rome:20261220T003000
 SUMMARY:Holy Swing Night con la Spirit Swing Band
@@ -1908,7 +2012,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cenerentola-on-ice-the-imperial-ice-stars@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cenerentola on Ice\, The Imperial Ice Stars
@@ -1924,7 +2028,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cine-book-club-a-talent-for-murder-con-marta-per@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cine Book Club: A Talent for Murder con Marta Perego
@@ -1937,7 +2041,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-lo-schiaccianoci-balletto-di-milano@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Lo schiaccianoci\, Balletto di Milano
@@ -1952,7 +2056,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-nick-the-nightfly-orchestra-a-funky-christmas-pa@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Nick The Nightfly Orchestra: A Funky Christmas Party
@@ -1964,7 +2068,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-sister-act-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Sister Act\, il musical
@@ -1978,7 +2082,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-visita-narrata-artemisia-gentileschi-annunciazio@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Visita narrata: Artemisia Gentileschi\, Annunciazione
@@ -1992,7 +2096,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-visita-narrata-federico-garolla-gente-d-italia@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Visita narrata: Federico Garolla\, Gente d'Italia
@@ -2004,7 +2108,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-caccia-al-tesoro-natalizia-al-castello@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T103000
 DTEND;TZID=Europe/Rome:20261220T123000
 SUMMARY:Caccia al tesoro natalizia al Castello
@@ -2019,7 +2123,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-colazione-al-cinema-fjord@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T103000
 DTEND;TZID=Europe/Rome:20261220T123000
 SUMMARY:Colazione al cinema: Fjord
@@ -2034,7 +2138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-per-jafar-panahi-il-cerchio-presentato-da-albert@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T103000
 DTEND;TZID=Europe/Rome:20261220T123000
 SUMMARY:Per Jafar Panahi: Il cerchio presentato da Alberto Barbera
@@ -2049,7 +2153,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-piccolo-principe@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Il Piccolo Principe
@@ -2063,7 +2167,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-settimo-sigillo-soggettiva-brueghel-alla-cine@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Il settimo sigillo (Soggettiva Brueghel) alla Cineteca
@@ -2077,7 +2181,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-soldatino-di-piombo-i-piccoli-pomeriggi-music@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Il soldatino di piombo\, I Piccoli Pomeriggi Musicali
@@ -2092,7 +2196,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-soldatino-di-piombo-concerto-spettacolo-dei-p@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Il soldatino di piombo\, concerto-spettacolo dei Piccoli Pomeriggi 
@@ -2106,7 +2210,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-favolosa-storia-del-grinch-che-rubo-il-natale@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:La favolosa storia del Grinch che rubò il Natale
@@ -2121,7 +2225,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-music-time-piano-time@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Music Time: Piano Time
@@ -2135,7 +2239,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-signor-nielsen-e-lo-spirito-del-natale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T113000
 DTEND;TZID=Europe/Rome:20261220T133000
 SUMMARY:Il signor Nielsen e lo spirito del Natale
@@ -2149,8 +2253,22 @@ URL:https://www.mentelocale.it/milano/125809-bm-08-il-signor-nielsen-e-lo-s
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-naoperformingfestival-quantum-c-erano-tutti-tran@acculturiam
+ oci.it
+DTSTAMP:20261218T070203Z
+DTSTART;TZID=Europe/Rome:20261220T123000
+DTEND;TZID=Europe/Rome:20261220T143000
+SUMMARY:NAOperformingfestival QUANTUM: C'erano tutti tranne io (studio)
+LOCATION:Fabbrica del Vapore (via Procaccini 4)
+DESCRIPTION:Studio performativo della compagnia Lantibella nello Spazio AiE
+ P\, a chiusura del festival. Ingresso libero. https://oazis.app/en/event/n
+ aoperformingfestival2026-quantum
+URL:https://oazis.app/en/event/naoperformingfestival2026-quantum
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-wild-horse-nine-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T143000
 DTEND;TZID=Europe/Rome:20261220T163000
 SUMMARY:Wild Horse Nine al Cinemino
@@ -2163,7 +2281,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-mimi-teo-e-la-camera-dei-regali@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T150000
 DTEND;TZID=Europe/Rome:20261220T170000
 SUMMARY:Mimì & Teo e... La camera dei regali
@@ -2175,7 +2293,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T153000
 DTEND;TZID=Europe/Rome:20261220T173000
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -2189,7 +2307,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-a-che-serve-il-petrolio-lettura-scenica@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T153000
 DTEND;TZID=Europe/Rome:20261220T173000
 SUMMARY:A che serve il petrolio?\, lettura scenica
@@ -2205,7 +2323,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-maria-cassi-e-leonardo-brizzi-recital-40-anni-di@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T154500
 DTEND;TZID=Europe/Rome:20261220T174500
 SUMMARY:Maria Cassi e Leonardo Brizzi: Recital\, 40 anni di teatro comico m
@@ -2222,7 +2340,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -2237,7 +2355,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-con-gli-archi-della-sinfonica@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Concerto di Natale con gli archi della Sinfonica di Milano
@@ -2250,7 +2368,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-di-madre-in-figlia-con-concita-de-gregorio@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Di madre in figlia\, con Concita De Gregorio
@@ -2264,7 +2382,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-medium-di-e-con-marta-cuscuna@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:La Medium\, di e con Marta Cuscunà
@@ -2277,7 +2395,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-lettera-di-e-con-paolo-nani@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:La lettera\, di e con Paolo Nani
@@ -2292,7 +2410,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-lo-schiaccianoci-balletto-per-famiglie@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Lo schiaccianoci\, balletto per famiglie
@@ -2308,7 +2426,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-messiah-di-handel-con-l-orchestra-sinfonica-di-m@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Messiah di Händel con l'Orchestra Sinfonica di Milano
@@ -2325,7 +2443,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-microcosmos-il-popolo-dell-erba-al-cinema-godard@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Microcosmos – Il popolo dell'erba al Cinema Godard
@@ -2340,7 +2458,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-re-play-esercizi-di-drammaturgia-dello-sport@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:RE_PLAY\, esercizi di drammaturgia dello sport
@@ -2355,7 +2473,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-ritrovarsi-in-un-sogno-bolle-e-magia@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Ritrovarsi in un sogno\, bolle e magia
@@ -2369,7 +2487,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-salam-shalom-due-padri@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Salām/Shalom. Due padri
@@ -2384,7 +2502,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-un-natale-da-favola@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Un Natale da favola
@@ -2398,7 +2516,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-uno-nessuno-e-centomila@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Uno\, nessuno e centomila
@@ -2412,7 +2530,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-reginetta-di-leenane-con-ambra-angiolini-e-iv@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T161500
 DTEND;TZID=Europe/Rome:20261220T181500
 SUMMARY:La Reginetta di Leenane\, con Ambra Angiolini e Ivana Monti
@@ -2427,7 +2545,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-bullet-catch@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Bullet Catch
@@ -2441,7 +2559,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-c-e-chi-dice-no-renzo-lucia-i-giovani@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:C'è chi dice no: Renzo\, Lucia\, i giovani
@@ -2456,7 +2574,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Cappuccetto Rosso. Nella pancia del Lupo (da 5 anni)
@@ -2471,7 +2589,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-baule-di-natale-3-7-anni@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Il baule di Natale (3-7 anni)
@@ -2485,7 +2603,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -2500,7 +2618,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
@@ -2516,7 +2634,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Chi come me
@@ -2530,7 +2648,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-dio-ride-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Dio Ride al Cinemino
@@ -2542,7 +2660,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-don-chisciotte-senza-mancia@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Don Chisciotte senza Mancia
@@ -2556,7 +2674,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-segreto-di-vera-drake-il-segreto-di-mike-leig@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Il segreto di Vera Drake (Il segreto di Mike Leigh) alla Cineteca
@@ -2570,7 +2688,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-reading-party-di-natale-lettura-silenziosa-e-boo@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Reading Party di Natale: lettura silenziosa e BookCrossing
@@ -2587,7 +2705,7 @@ CATEGORIES:Silent reading
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-candlelight-le-colonne-sonore-del-natale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T173000
 DTEND;TZID=Europe/Rome:20261220T193000
 SUMMARY:Candlelight: le colonne sonore del Natale
@@ -2600,7 +2718,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-odissea-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T174500
 DTEND;TZID=Europe/Rome:20261220T194500
 SUMMARY:Odissea al Cinema Godard
@@ -2615,7 +2733,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-forbici-e-follia-con-max-pisu-e-nino-formicola@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
 SUMMARY:Forbici e follia\, con Max Pisu e Nino Formicola
@@ -2629,7 +2747,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-favolosa-storia-del-grinch-che-rubo-il-natale-2@acculturi
  amoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T184500
 DTEND;TZID=Europe/Rome:20261220T204500
 SUMMARY:La favolosa storia del Grinch che rubò il Natale (replica serale)
@@ -2644,7 +2762,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T190000
 DTEND;TZID=Europe/Rome:20261220T210000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -2657,7 +2775,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-i-tenenbaum-gene-hackman-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T191500
 DTEND;TZID=Europe/Rome:20261220T211500
 SUMMARY:I Tenenbaum (Gene Hackman) alla Cineteca
@@ -2671,7 +2789,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-del-conservatorio@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale del Conservatorio
@@ -2684,7 +2802,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-diretto-da-myung-whun-chung@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale diretto da Myung-Whun Chung
@@ -2698,7 +2816,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cenerentola-balletto-degli-allievi-dell-accademi-2@acculturi
  amoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T203000
 DTEND;TZID=Europe/Rome:20261220T223000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -2713,7 +2831,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T210000
 DTEND;TZID=Europe/Rome:20261220T230000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -2726,7 +2844,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-lost-in-translation-l-amore-tradotto-al-cinema-g@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T210000
 DTEND;TZID=Europe/Rome:20261220T230000
 SUMMARY:Lost in Translation – L'amore tradotto al Cinema Godard
@@ -2740,7 +2858,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-piercing-tokyo-esterno-notte-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T211500
 DTEND;TZID=Europe/Rome:20261220T231500
 SUMMARY:Piercing (Tokyo: esterno notte) alla Cineteca
@@ -2755,7 +2873,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-the-mama-bluegrass-band-allo-spirit-de-milan@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T213000
 DTEND;TZID=Europe/Rome:20261220T233000
 SUMMARY:The Mama Bluegrass Band allo Spirit de Milan
@@ -2770,7 +2888,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cenerentola-on-ice-the-imperial-ice-stars@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Cenerentola on Ice\, The Imperial Ice Stars
@@ -2785,7 +2903,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-lo-schiaccianoci-balletto-di-milano@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Lo schiaccianoci\, Balletto di Milano
@@ -2800,7 +2918,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-roberto-gatto-4tet-feat-pietro-tonolo-around-mil@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Roberto Gatto 4tet feat. Pietro Tonolo: Around Miles & Trane
@@ -2812,7 +2930,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-sister-act-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Sister Act\, il musical
@@ -2826,7 +2944,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-tra-le-cose-un-mondo-animato-corti-per-famiglie@acculturiamo
  ci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Tra le cose. Un mondo animato: corti per famiglie
@@ -2840,7 +2958,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-visita-narrata-artemisia-gentileschi-annunciazio@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Visita narrata: Artemisia Gentileschi\, Annunciazione
@@ -2853,7 +2971,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-dio-ride-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T143000
 DTEND;TZID=Europe/Rome:20261221T163000
 SUMMARY:Dio Ride al Cinemino
@@ -2865,7 +2983,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T163000
 DTEND;TZID=Europe/Rome:20261221T183000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -2878,7 +2996,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-aventino-storia-di-un-opposizione-al-regime@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T180000
 DTEND;TZID=Europe/Rome:20261221T200000
 SUMMARY:Aventino: storia di un'opposizione al regime
@@ -2891,7 +3009,7 @@ CATEGORIES:Arte e storia
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T183000
 DTEND;TZID=Europe/Rome:20261221T203000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -2904,7 +3022,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-canto-di-natale-con-arianna-scommegna@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T200000
 DTEND;TZID=Europe/Rome:20261221T220000
 SUMMARY:Canto di Natale\, con Arianna Scommegna
@@ -2917,7 +3035,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-la-notte-del-gospel-vincent-bohanan-the-victorio@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:La notte del Gospel: Vincent Bohanan & The Victorious Army
@@ -2931,7 +3049,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-radio-classica-concerto-di-natale-con-il-trio-du@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:Radio Classica: concerto di Natale con il Trio Duettango
@@ -2945,7 +3063,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-the-medium-opera-da-camera-di-gian-carlo-menotti@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:The Medium\, opera da camera di Gian Carlo Menotti
@@ -2959,7 +3077,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-concerto-di-natale-gospel-con-gli-old-spirit-gos@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T204500
 DTEND;TZID=Europe/Rome:20261221T224500
 SUMMARY:Concerto di Natale gospel con gli Old Spirit Gospel Singers
@@ -2973,7 +3091,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-serate-musicali-concerto-di-natale-dell-ensemble@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T204500
 DTEND;TZID=Europe/Rome:20261221T224500
 SUMMARY:Serate Musicali: concerto di Natale dell'Ensemble Felice De Giardin
@@ -2988,7 +3106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-the-dreamers-bertolucci-i-capolavori-alla-cinete@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T210000
 DTEND;TZID=Europe/Rome:20261221T230000
 SUMMARY:The Dreamers (Bertolucci: i capolavori) alla Cineteca
@@ -3002,7 +3120,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-chicago-blues-night@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Chicago Blues Night
@@ -3014,7 +3132,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-diego-abatantuono-una-serata-con-diego@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Diego Abatantuono: una serata con Diego
@@ -3029,7 +3147,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-lei-che-brilla-nella-battaglia-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T143000
 DTEND;TZID=Europe/Rome:20261222T163000
 SUMMARY:Lei che Brilla nella Battaglia al Cinemino
@@ -3041,7 +3159,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-al-cinema-con-te-una-storia@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T150000
 DTEND;TZID=Europe/Rome:20261222T170000
 SUMMARY:Al cinema con te: Una storia
@@ -3056,7 +3174,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T163000
 DTEND;TZID=Europe/Rome:20261222T183000
 SUMMARY:Fjord al Cinemino
@@ -3069,7 +3187,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T170000
 DTEND;TZID=Europe/Rome:20261222T190000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -3082,7 +3200,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-hard-to-be-a-god-soggettiva-brueghel-alla-cinete@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T183000
 DTEND;TZID=Europe/Rome:20261222T203000
 SUMMARY:Hard to Be a God (Soggettiva Brueghel) alla Cineteca
@@ -3095,7 +3213,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T193000
 DTEND;TZID=Europe/Rome:20261222T213000
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -3109,7 +3227,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T193000
 DTEND;TZID=Europe/Rome:20261222T213000
 SUMMARY:Chi come me
@@ -3123,7 +3241,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-le-voci-della-pietra-servillo-nelle-chiese-di-lo@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T193000
 DTEND;TZID=Europe/Rome:20261222T213000
 SUMMARY:Le voci della pietra. Servillo nelle chiese di Lombardia
@@ -3137,7 +3255,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-otello-di-giuseppe-verdi@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T200000
 DTEND;TZID=Europe/Rome:20261222T220000
 SUMMARY:Otello di Giuseppe Verdi
@@ -3150,7 +3268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T200000
 DTEND;TZID=Europe/Rome:20261222T220000
 SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
@@ -3166,7 +3284,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-la-storia-di-natale-con-maria-paiato@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:La storia di Natale\, con Maria Paiato
@@ -3180,7 +3298,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-milano-arte-musica-sacrae-cantiones-a-roma-con-c@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Milano Arte Musica: Sacrae Cantiones a Roma con Concerto Romano
@@ -3195,7 +3313,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T210000
 DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -3209,7 +3327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-una-razza-in-estinzione-tributo-a-giorgio-gaber@acculturiamo
  ci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T210000
 DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:Una razza in estinzione: tributo a Giorgio Gaber
@@ -3222,7 +3340,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-martedi-in-jazz-christmas-jam-session-e-open-sta@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T213000
 DTEND;TZID=Europe/Rome:20261222T233000
 SUMMARY:Martedì in Jazz: Christmas Jam Session e open stage
@@ -3236,7 +3354,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-piccolo-buddha-bertolucci-i-capolavori-alla-cine@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T213000
 DTEND;TZID=Europe/Rome:20261222T233000
 SUMMARY:Piccolo Buddha (Bertolucci: i capolavori) alla Cineteca
@@ -3250,7 +3368,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-black-ball-boogie@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Black Ball Boogie
@@ -3263,7 +3381,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-risate-senza-tempo-stanlio-e-olio-cineconcerto@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T100000
 DTEND;TZID=Europe/Rome:20261223T120000
 SUMMARY:Risate senza tempo: Stanlio e Olio\, cineconcerto
@@ -3278,7 +3396,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T143000
 DTEND;TZID=Europe/Rome:20261223T163000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -3290,7 +3408,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-lo-schiaccianoci-di-nureyev-pomeridiana@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T143000
 DTEND;TZID=Europe/Rome:20261223T163000
 SUMMARY:Lo schiaccianoci di Nureyev (pomeridiana)
@@ -3305,7 +3423,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-lei-che-brilla-nella-battaglia-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T170000
 DTEND;TZID=Europe/Rome:20261223T190000
 SUMMARY:Lei che Brilla nella Battaglia al Cinemino
@@ -3318,7 +3436,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-i-concerti-del-conservatorio-al-planetario@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T173000
 DTEND;TZID=Europe/Rome:20261223T193000
 SUMMARY:I concerti del Conservatorio al Planetario
@@ -3331,7 +3449,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-all-or-nothing-il-segreto-di-mike-leigh-alla-cin@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T190000
 DTEND;TZID=Europe/Rome:20261223T210000
 SUMMARY:All or Nothing (Il segreto di Mike Leigh) alla Cineteca
@@ -3344,7 +3462,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T190000
 DTEND;TZID=Europe/Rome:20261223T210000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -3357,7 +3475,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T193000
 DTEND;TZID=Europe/Rome:20261223T213000
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -3371,7 +3489,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-lo-schiaccianoci-di-nureyev@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T200000
 DTEND;TZID=Europe/Rome:20261223T220000
 SUMMARY:Lo schiaccianoci di Nureyev
@@ -3384,7 +3502,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T200000
 DTEND;TZID=Europe/Rome:20261223T220000
 SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
@@ -3400,7 +3518,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-chi-come-me@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T203000
 DTEND;TZID=Europe/Rome:20261223T223000
 SUMMARY:Chi come me
@@ -3413,7 +3531,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T204500
 DTEND;TZID=Europe/Rome:20261223T224500
 SUMMARY:Peter Pan\, il musical
@@ -3426,7 +3544,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T210000
 DTEND;TZID=Europe/Rome:20261223T230000
 SUMMARY:A Christmas Carol\, il musical
@@ -3438,7 +3556,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T210000
 DTEND;TZID=Europe/Rome:20261223T230000
 SUMMARY:Fjord al Cinemino
@@ -3451,7 +3569,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-love-pop-tokyo-esterno-notte-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T211500
 DTEND;TZID=Europe/Rome:20261223T231500
 SUMMARY:Love & Pop (Tokyo: esterno notte) alla Cineteca
@@ -3465,7 +3583,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261224T170000
 DTEND;TZID=Europe/Rome:20261224T190000
 SUMMARY:A Christmas Carol\, il musical
@@ -3478,7 +3596,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-happy-go-lucky-il-segreto-di-mike-leigh-alla-cin@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261225T180000
 DTEND;TZID=Europe/Rome:20261225T200000
 SUMMARY:Happy-Go-Lucky (Il segreto di Mike Leigh) alla Cineteca
@@ -3491,7 +3609,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261225T193000
 DTEND;TZID=Europe/Rome:20261225T213000
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -3505,7 +3623,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-shrek-al-cinema-ducale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T113000
 DTEND;TZID=Europe/Rome:20261226T133000
 SUMMARY:Shrek al Cinema Ducale
@@ -3519,7 +3637,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-il-gruffalo-gruffalo-e-la-sua-piccolina-accendi-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T150000
 DTEND;TZID=Europe/Rome:20261226T170000
 SUMMARY:Il Gruffalò & Gruffalò e la sua piccolina (Accendi il cinema! Kid
@@ -3534,7 +3652,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-piume-di-struzzo-gene-hackman-alla-cineteca@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T150000
 DTEND;TZID=Europe/Rome:20261226T170000
 SUMMARY:Piume di struzzo (Gene Hackman) alla Cineteca
@@ -3549,7 +3667,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-il-paravento-delle-meraviglie-visita-e-laborator@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T153000
 DTEND;TZID=Europe/Rome:20261226T173000
 SUMMARY:Il paravento delle meraviglie: visita e laboratorio
@@ -3563,7 +3681,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-cavalieri-carte-d-oro-e-il-dolce-di-toni@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T160000
 DTEND;TZID=Europe/Rome:20261226T180000
 SUMMARY:Cavalieri\, carte d'oro e il dolce di Toni
@@ -3576,7 +3694,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T160000
 DTEND;TZID=Europe/Rome:20261226T180000
 SUMMARY:Peter Pan\, il musical
@@ -3590,7 +3708,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-speciale-natale-laboratorio-al-poldi-pezzoli@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T160000
 DTEND;TZID=Europe/Rome:20261226T180000
 SUMMARY:Speciale Natale: laboratorio al Poldi Pezzoli
@@ -3604,7 +3722,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-tempi-moderni-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T160000
 DTEND;TZID=Europe/Rome:20261226T180000
 SUMMARY:Tempi moderni al Cinema Godard
@@ -3618,7 +3736,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T163000
 DTEND;TZID=Europe/Rome:20261226T183000
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -3632,7 +3750,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T170000
 DTEND;TZID=Europe/Rome:20261226T190000
 SUMMARY:A Christmas Carol\, il musical
@@ -3645,7 +3763,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-la-gradiva-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T174500
 DTEND;TZID=Europe/Rome:20261226T194500
 SUMMARY:La Gradiva al Cinema Godard
@@ -3659,7 +3777,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-incontri-ravvicinati-al-planetario@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T183000
 DTEND;TZID=Europe/Rome:20261226T203000
 SUMMARY:Incontri ravvicinati… al Planetario
@@ -3673,7 +3791,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-il-servo-omaggio-a-joseph-losey-alla-cineteca@acculturiamoci
  .it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T190000
 DTEND;TZID=Europe/Rome:20261226T210000
 SUMMARY:Il servo (Omaggio a Joseph Losey) alla Cineteca
@@ -3687,7 +3805,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T193000
 DTEND;TZID=Europe/Rome:20261226T213000
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -3702,7 +3820,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T200000
 DTEND;TZID=Europe/Rome:20261226T220000
 SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
@@ -3718,7 +3836,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-drive-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T203000
 DTEND;TZID=Europe/Rome:20261226T223000
 SUMMARY:Drive al Cinema Godard
@@ -3732,7 +3850,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-peter-pan-il-musical-replica-serale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T204500
 DTEND;TZID=Europe/Rome:20261226T224500
 SUMMARY:Peter Pan\, il musical (replica serale)
@@ -3746,7 +3864,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-a-christmas-carol-il-musical-replica-serale@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T210000
 DTEND;TZID=Europe/Rome:20261226T230000
 SUMMARY:A Christmas Carol\, il musical (replica serale)
@@ -3759,7 +3877,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T210000
 DTEND;TZID=Europe/Rome:20261226T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -3772,7 +3890,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T230000
 DTEND;TZID=Europe/Rome:20261227T010000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -3786,7 +3904,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-sister-act-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Sister Act\, il musical
@@ -3799,7 +3917,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-il-piccolo-principe@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T110000
 DTEND;TZID=Europe/Rome:20261227T130000
 SUMMARY:Il Piccolo Principe
@@ -3812,7 +3930,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-a-christmas-carol-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T150000
 DTEND;TZID=Europe/Rome:20261227T170000
 SUMMARY:A Christmas Carol\, il musical
@@ -3826,7 +3944,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-chi-si-nasconde-sotto-al-fiocco-visita-animata@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T150000
 DTEND;TZID=Europe/Rome:20261227T170000
 SUMMARY:Chi si nasconde sotto al fiocco? Visita animata
@@ -3841,7 +3959,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-turner-il-segreto-di-mike-leigh-alla-cineteca@acculturiamoci
  .it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T150000
 DTEND;TZID=Europe/Rome:20261227T170000
 SUMMARY:Turner (Il segreto di Mike Leigh) alla Cineteca
@@ -3855,7 +3973,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-un-topolino-sotto-l-albero-accendi-il-cinema-kid@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T150000
 DTEND;TZID=Europe/Rome:20261227T170000
 SUMMARY:Un topolino sotto l'albero (Accendi il cinema! Kids)
@@ -3868,7 +3986,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T153000
 DTEND;TZID=Europe/Rome:20261227T173000
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -3883,7 +4001,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-il-corsetto-versione-italiana-al-cinema-godard@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Il Corsetto (versione italiana) al Cinema Godard
@@ -3898,7 +4016,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
@@ -3912,7 +4030,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Peter Pan\, il musical
@@ -3925,7 +4043,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-qualcuno-ha-visto-babbo-natale@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Qualcuno ha visto Babbo Natale?
@@ -3939,7 +4057,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-un-presepe-tutto-d-oro-visita-per-famiglie@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Un presepe tutto d'oro: visita per famiglie
@@ -3954,7 +4072,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-c-era-2-volte-1-cuore-da-3-anni@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T163000
 DTEND;TZID=Europe/Rome:20261227T183000
 SUMMARY:C'era 2 volte 1 cuore (da 3 anni)
@@ -3968,7 +4086,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T163000
 DTEND;TZID=Europe/Rome:20261227T183000
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -3983,7 +4101,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T163000
 DTEND;TZID=Europe/Rome:20261227T183000
 SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
@@ -4000,7 +4118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-a-christmas-carol-il-musical-replica-serale@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:A Christmas Carol\, il musical (replica serale)
@@ -4014,7 +4132,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -4027,7 +4145,7 @@ CATEGORIES:Stand-up comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-i-diavoli-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:I Diavoli al Cinema Godard
@@ -4040,7 +4158,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-candlelight-queen-vs-abba@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T200000
 DTEND;TZID=Europe/Rome:20261227T220000
 SUMMARY:Candlelight: Queen vs ABBA
@@ -4054,7 +4172,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-se-mi-lasci-ti-cancello-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T203000
 DTEND;TZID=Europe/Rome:20261227T223000
 SUMMARY:Se mi lasci ti cancello al Cinema Godard
@@ -4068,7 +4186,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T223000
 DTEND;TZID=Europe/Rome:20261228T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -4081,7 +4199,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-sister-act-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Sister Act\, il musical
@@ -4095,7 +4213,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-visita-narrata-artemisia-gentileschi-annunciazio@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Visita narrata: Artemisia Gentileschi\, Annunciazione
@@ -4109,7 +4227,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-questa-e-la-vita-doppio-sogno-alla-cineteca@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T150000
 DTEND;TZID=Europe/Rome:20261228T170000
 SUMMARY:Questa è la vita (Doppio sogno) alla Cineteca
@@ -4122,7 +4240,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-minotaur-nel-labirinto-del-potere-al-cinema-goda@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T160000
 DTEND;TZID=Europe/Rome:20261228T180000
 SUMMARY:Minotaur – Nel labirinto del potere al Cinema Godard
@@ -4136,7 +4254,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-a-new-dawn-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T184500
 DTEND;TZID=Europe/Rome:20261228T204500
 SUMMARY:A New Dawn al Cinema Godard
@@ -4150,7 +4268,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T193000
 DTEND;TZID=Europe/Rome:20261228T213000
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -4164,7 +4282,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-digger-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T203000
 DTEND;TZID=Europe/Rome:20261228T223000
 SUMMARY:Digger al Cinema Godard
@@ -4179,7 +4297,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-ultimo-tango-a-parigi-bertolucci-i-capolavori-al@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T211500
 DTEND;TZID=Europe/Rome:20261228T231500
 SUMMARY:Ultimo tango a Parigi (Bertolucci: i capolavori) alla Cineteca
@@ -4193,7 +4311,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T223000
 DTEND;TZID=Europe/Rome:20261229T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -4208,7 +4326,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-47-morto-che-parla-doppio-sogno-alla-cineteca@acculturiamoci
  .it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T150000
 DTEND;TZID=Europe/Rome:20261229T170000
 SUMMARY:47 morto che parla (Doppio sogno) alla Cineteca
@@ -4221,7 +4339,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-ryuichi-sakamoto-opus-bertolucci-i-capolavori-al@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T150000
 DTEND;TZID=Europe/Rome:20261229T170000
 SUMMARY:Ryuichi Sakamoto | Opus (Bertolucci: i capolavori) alla Cineteca
@@ -4236,7 +4354,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T160000
 DTEND;TZID=Europe/Rome:20261229T180000
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
@@ -4251,7 +4369,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-peterloo-il-segreto-di-mike-leigh-alla-cineteca@acculturiamo
  ci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T183000
 DTEND;TZID=Europe/Rome:20261229T203000
 SUMMARY:Peterloo (Il segreto di Mike Leigh) alla Cineteca
@@ -4264,7 +4382,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T193000
 DTEND;TZID=Europe/Rome:20261229T213000
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -4278,7 +4396,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T193000
 DTEND;TZID=Europe/Rome:20261229T213000
 SUMMARY:La noce d'Alfonse\, Cirque Alfonse
@@ -4292,7 +4410,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T220000
 SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil
@@ -4309,7 +4427,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-otello-di-giuseppe-verdi@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T220000
 SUMMARY:Otello di Giuseppe Verdi
@@ -4322,7 +4440,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T220000
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -4337,7 +4455,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T220000
 SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
@@ -4353,7 +4471,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-tape-di-stephen-belber@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T203000
 DTEND;TZID=Europe/Rome:20261229T223000
 SUMMARY:Tape\, di Stephen Belber
@@ -4369,7 +4487,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T204500
 DTEND;TZID=Europe/Rome:20261229T224500
 SUMMARY:Peter Pan\, il musical
@@ -4382,7 +4500,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T210000
 DTEND;TZID=Europe/Rome:20261229T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -4397,7 +4515,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T223000
 DTEND;TZID=Europe/Rome:20261230T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -4412,7 +4530,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-visita-narrata-artemisia-gentileschi-annunciazio@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Visita narrata: Artemisia Gentileschi\, Annunciazione
@@ -4426,7 +4544,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-messaggero-d-amore-omaggio-a-joseph-losey-alla-c@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T144500
 DTEND;TZID=Europe/Rome:20261230T164500
 SUMMARY:Messaggero d'amore (Omaggio a Joseph Losey) alla Cineteca
@@ -4440,7 +4558,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-le-streghe-doppio-sogno-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T150000
 DTEND;TZID=Europe/Rome:20261230T170000
 SUMMARY:Le streghe (Doppio sogno) alla Cineteca
@@ -4453,7 +4571,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-il-piccolo-principe@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T153000
 DTEND;TZID=Europe/Rome:20261230T173000
 SUMMARY:Il Piccolo Principe
@@ -4466,7 +4584,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-l-estranea-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T160000
 DTEND;TZID=Europe/Rome:20261230T180000
 SUMMARY:L'estranea al Cinema Godard
@@ -4481,7 +4599,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T160000
 DTEND;TZID=Europe/Rome:20261230T180000
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
@@ -4496,7 +4614,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-il-nostro-universo-stelle-galassie-nebulose@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T173000
 DTEND;TZID=Europe/Rome:20261230T193000
 SUMMARY:Il nostro universo: stelle\, galassie\, nebulose
@@ -4509,7 +4627,7 @@ CATEGORIES:Scienza
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-josephine-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T181500
 DTEND;TZID=Europe/Rome:20261230T201500
 SUMMARY:Josephine al Cinema Godard
@@ -4522,7 +4640,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-e-fuori-nevica-di-vincenzo-salemme@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T193000
 DTEND;TZID=Europe/Rome:20261230T213000
 SUMMARY:...e fuori nevica!\, di Vincenzo Salemme
@@ -4536,7 +4654,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-tape-di-stephen-belber@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T193000
 DTEND;TZID=Europe/Rome:20261230T213000
 SUMMARY:Tape\, di Stephen Belber
@@ -4553,7 +4671,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T200000
 DTEND;TZID=Europe/Rome:20261230T220000
 SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil
@@ -4570,7 +4688,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-lo-schiaccianoci-di-nureyev@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T200000
 DTEND;TZID=Europe/Rome:20261230T220000
 SUMMARY:Lo schiaccianoci di Nureyev
@@ -4585,7 +4703,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-un-marito-ideale-di-oscar-wilde@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T200000
 DTEND;TZID=Europe/Rome:20261230T220000
 SUMMARY:Un marito ideale\, di Oscar Wilde
@@ -4600,7 +4718,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-volete-sapere-perche-vale-la-pena-vivere-parole-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T200000
 DTEND;TZID=Europe/Rome:20261230T220000
 SUMMARY:Volete sapere perché vale la pena vivere? Parole e musica per Wood
@@ -4616,7 +4734,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T203000
 DTEND;TZID=Europe/Rome:20261230T223000
 SUMMARY:La noce d'Alfonse\, Cirque Alfonse
@@ -4630,7 +4748,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-the-debut-la-grande-occasione-al-cinema-godard@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T203000
 DTEND;TZID=Europe/Rome:20261230T223000
 SUMMARY:The Debut – La grande occasione al Cinema Godard
@@ -4644,7 +4762,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T204500
 DTEND;TZID=Europe/Rome:20261230T224500
 SUMMARY:Peter Pan\, il musical
@@ -4657,7 +4775,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-due-cuori-in-chat-di-ray-cooney@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T210000
 DTEND;TZID=Europe/Rome:20261230T230000
 SUMMARY:Due cuori in chat\, di Ray Cooney
@@ -4672,7 +4790,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-harlem-gospel-choir-christmas-show@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T223000
 DTEND;TZID=Europe/Rome:20261231T003000
 SUMMARY:Harlem Gospel Choir: Christmas show
@@ -4687,7 +4805,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-visita-narrata-artemisia-gentileschi-annunciazio@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Visita narrata: Artemisia Gentileschi\, Annunciazione

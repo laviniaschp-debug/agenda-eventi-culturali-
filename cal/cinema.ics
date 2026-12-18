@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T143000
 DTEND;TZID=Europe/Rome:20261217T163000
 SUMMARY:Fjord al Cinemino
@@ -38,7 +38,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T170000
 DTEND;TZID=Europe/Rome:20261217T190000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -50,7 +50,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-swear-e-piu-forte-di-me-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T183000
 DTEND;TZID=Europe/Rome:20261217T203000
 SUMMARY:I Swear – È più forte di me al Cinema Godard
@@ -65,7 +65,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-l-albero-degli-zoccoli-soggettiva-brueghel-alla-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T184500
 DTEND;TZID=Europe/Rome:20261217T204500
 SUMMARY:L'albero degli zoccoli (Soggettiva Brueghel) alla Cineteca
@@ -78,7 +78,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T190000
 DTEND;TZID=Europe/Rome:20261217T210000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -91,7 +91,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-lezione-di-cinema-con-ferzan-ozpetek@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T190000
 DTEND;TZID=Europe/Rome:20261217T210000
 SUMMARY:Lezione di cinema con Ferzan Ozpetek
@@ -106,7 +106,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-per-sempre-incontro-con-romano-reggiani@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:Per sempre: incontro con Romano Reggiani
@@ -121,7 +121,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-camp-miasma-adolescenza-sesso-e-morte-al-cinema-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T204500
 DTEND;TZID=Europe/Rome:20261217T224500
 SUMMARY:Camp Miasma: Adolescenza\, sesso e morte al Cinema Godard
@@ -135,7 +135,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-cineforum-san-fedele-nino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T204500
 DTEND;TZID=Europe/Rome:20261217T224500
 SUMMARY:Cineforum San Fedele: Nino
@@ -149,7 +149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T210000
 DTEND;TZID=Europe/Rome:20261217T230000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -161,7 +161,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T143000
 DTEND;TZID=Europe/Rome:20261218T163000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -173,7 +173,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-primetime-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T160000
 DTEND;TZID=Europe/Rome:20261218T180000
 SUMMARY:Primetime al Cinema Godard
@@ -187,7 +187,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T163000
 DTEND;TZID=Europe/Rome:20261218T183000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -200,7 +200,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-lady-bird-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T183000
 DTEND;TZID=Europe/Rome:20261218T203000
 SUMMARY:Lady Bird al Cinema Godard
@@ -214,7 +214,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-audition-tokyo-esterno-notte-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T184500
 DTEND;TZID=Europe/Rome:20261218T204500
 SUMMARY:Audition (Tokyo: esterno notte) alla Cineteca
@@ -229,7 +229,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -242,7 +242,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-nostos-il-ritorno-doppio-sogno-alla-cineteca@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Nostos – Il ritorno (Doppio sogno) alla Cineteca
@@ -255,7 +255,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-the-lighthouse-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:The Lighthouse al Cinema Godard
@@ -270,7 +270,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-naked-il-segreto-di-mike-leigh-alla-cineteca@acculturiamoci.
  it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Naked (Il segreto di Mike Leigh) alla Cineteca
@@ -283,7 +283,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T213000
 DTEND;TZID=Europe/Rome:20261218T233000
 SUMMARY:Fjord al Cinemino
@@ -297,7 +297,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-rose-proiezione-speciale-con-markus-schleinzer@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T110000
 DTEND;TZID=Europe/Rome:20261219T130000
 SUMMARY:Rose\, proiezione speciale con Markus Schleinzer
@@ -312,7 +312,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T143000
 DTEND;TZID=Europe/Rome:20261219T163000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -324,7 +324,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-gangster-story-gene-hackman-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:Gangster Story (Gene Hackman) alla Cineteca
@@ -339,7 +339,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-corsetto-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T153000
 DTEND;TZID=Europe/Rome:20261219T173000
 SUMMARY:Il Corsetto al Cinema Godard
@@ -353,7 +353,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T170000
 DTEND;TZID=Europe/Rome:20261219T190000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -366,7 +366,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-marketa-lazarova-soggettiva-brueghel-alla-cinete@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T170000
 DTEND;TZID=Europe/Rome:20261219T190000
 SUMMARY:Marketa Lazarová (Soggettiva Brueghel) alla Cineteca
@@ -379,7 +379,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-club-kid-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T173000
 DTEND;TZID=Europe/Rome:20261219T193000
 SUMMARY:Club Kid al Cinema Godard
@@ -393,7 +393,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:Fjord al Cinemino
@@ -407,7 +407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-rose-anteprima-con-markus-schleinzer-al-cinema-g@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Rose\, anteprima con Markus Schleinzer al Cinema Godard
@@ -421,7 +421,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261219T213000
 DTEND;TZID=Europe/Rome:20261219T233000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -435,7 +435,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cine-book-club-a-talent-for-murder-con-marta-per@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cine Book Club: A Talent for Murder con Marta Perego
@@ -448,7 +448,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-colazione-al-cinema-fjord@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T103000
 DTEND;TZID=Europe/Rome:20261220T123000
 SUMMARY:Colazione al cinema: Fjord
@@ -463,7 +463,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-per-jafar-panahi-il-cerchio-presentato-da-albert@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T103000
 DTEND;TZID=Europe/Rome:20261220T123000
 SUMMARY:Per Jafar Panahi: Il cerchio presentato da Alberto Barbera
@@ -479,7 +479,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-settimo-sigillo-soggettiva-brueghel-alla-cine@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Il settimo sigillo (Soggettiva Brueghel) alla Cineteca
@@ -492,7 +492,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-wild-horse-nine-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T143000
 DTEND;TZID=Europe/Rome:20261220T163000
 SUMMARY:Wild Horse Nine al Cinemino
@@ -506,7 +506,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-microcosmos-il-popolo-dell-erba-al-cinema-godard@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Microcosmos – Il popolo dell'erba al Cinema Godard
@@ -520,7 +520,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-dio-ride-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Dio Ride al Cinemino
@@ -533,7 +533,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-segreto-di-vera-drake-il-segreto-di-mike-leig@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:Il segreto di Vera Drake (Il segreto di Mike Leigh) alla Cineteca
@@ -546,7 +546,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-odissea-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T174500
 DTEND;TZID=Europe/Rome:20261220T194500
 SUMMARY:Odissea al Cinema Godard
@@ -560,7 +560,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T190000
 DTEND;TZID=Europe/Rome:20261220T210000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -573,7 +573,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-i-tenenbaum-gene-hackman-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T191500
 DTEND;TZID=Europe/Rome:20261220T211500
 SUMMARY:I Tenenbaum (Gene Hackman) alla Cineteca
@@ -588,7 +588,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T210000
 DTEND;TZID=Europe/Rome:20261220T230000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -601,7 +601,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-lost-in-translation-l-amore-tradotto-al-cinema-g@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T210000
 DTEND;TZID=Europe/Rome:20261220T230000
 SUMMARY:Lost in Translation – L'amore tradotto al Cinema Godard
@@ -615,7 +615,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-piercing-tokyo-esterno-notte-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261220T211500
 DTEND;TZID=Europe/Rome:20261220T231500
 SUMMARY:Piercing (Tokyo: esterno notte) alla Cineteca
@@ -629,7 +629,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-dio-ride-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T143000
 DTEND;TZID=Europe/Rome:20261221T163000
 SUMMARY:Dio Ride al Cinemino
@@ -641,7 +641,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T163000
 DTEND;TZID=Europe/Rome:20261221T183000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -653,7 +653,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T183000
 DTEND;TZID=Europe/Rome:20261221T203000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -667,7 +667,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-the-dreamers-bertolucci-i-capolavori-alla-cinete@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261221T210000
 DTEND;TZID=Europe/Rome:20261221T230000
 SUMMARY:The Dreamers (Bertolucci: i capolavori) alla Cineteca
@@ -681,7 +681,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-lei-che-brilla-nella-battaglia-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T143000
 DTEND;TZID=Europe/Rome:20261222T163000
 SUMMARY:Lei che Brilla nella Battaglia al Cinemino
@@ -693,7 +693,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-al-cinema-con-te-una-storia@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T150000
 DTEND;TZID=Europe/Rome:20261222T170000
 SUMMARY:Al cinema con te: Una storia
@@ -708,7 +708,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T163000
 DTEND;TZID=Europe/Rome:20261222T183000
 SUMMARY:Fjord al Cinemino
@@ -721,7 +721,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-il-rumore-delle-cose-nuove-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T170000
 DTEND;TZID=Europe/Rome:20261222T190000
 SUMMARY:Il Rumore delle Cose Nuove al Cinemino
@@ -734,7 +734,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-hard-to-be-a-god-soggettiva-brueghel-alla-cinete@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T183000
 DTEND;TZID=Europe/Rome:20261222T203000
 SUMMARY:Hard to Be a God (Soggettiva Brueghel) alla Cineteca
@@ -747,7 +747,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T210000
 DTEND;TZID=Europe/Rome:20261222T230000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -761,7 +761,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-piccolo-buddha-bertolucci-i-capolavori-alla-cine@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261222T213000
 DTEND;TZID=Europe/Rome:20261222T233000
 SUMMARY:Piccolo Buddha (Bertolucci: i capolavori) alla Cineteca
@@ -776,7 +776,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-behemoth-una-vita-da-ricomporre-al-cinemino@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T143000
 DTEND;TZID=Europe/Rome:20261223T163000
 SUMMARY:Behemoth! Una Vita. Da Ricomporre. al Cinemino
@@ -788,7 +788,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-lei-che-brilla-nella-battaglia-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T170000
 DTEND;TZID=Europe/Rome:20261223T190000
 SUMMARY:Lei che Brilla nella Battaglia al Cinemino
@@ -802,7 +802,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-all-or-nothing-il-segreto-di-mike-leigh-alla-cin@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T190000
 DTEND;TZID=Europe/Rome:20261223T210000
 SUMMARY:All or Nothing (Il segreto di Mike Leigh) alla Cineteca
@@ -815,7 +815,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-i-swear-e-piu-forte-di-me-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T190000
 DTEND;TZID=Europe/Rome:20261223T210000
 SUMMARY:I Swear - È più forte di me al Cinemino
@@ -828,7 +828,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-fjord-al-cinemino@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T210000
 DTEND;TZID=Europe/Rome:20261223T230000
 SUMMARY:Fjord al Cinemino
@@ -841,7 +841,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-love-pop-tokyo-esterno-notte-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261223T211500
 DTEND;TZID=Europe/Rome:20261223T231500
 SUMMARY:Love & Pop (Tokyo: esterno notte) alla Cineteca
@@ -856,7 +856,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-happy-go-lucky-il-segreto-di-mike-leigh-alla-cin@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261225T180000
 DTEND;TZID=Europe/Rome:20261225T200000
 SUMMARY:Happy-Go-Lucky (Il segreto di Mike Leigh) alla Cineteca
@@ -870,7 +870,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-piume-di-struzzo-gene-hackman-alla-cineteca@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T150000
 DTEND;TZID=Europe/Rome:20261226T170000
 SUMMARY:Piume di struzzo (Gene Hackman) alla Cineteca
@@ -884,7 +884,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-tempi-moderni-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T160000
 DTEND;TZID=Europe/Rome:20261226T180000
 SUMMARY:Tempi moderni al Cinema Godard
@@ -898,7 +898,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-la-gradiva-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T174500
 DTEND;TZID=Europe/Rome:20261226T194500
 SUMMARY:La Gradiva al Cinema Godard
@@ -913,7 +913,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-il-servo-omaggio-a-joseph-losey-alla-cineteca@acculturiamoci
  .it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T190000
 DTEND;TZID=Europe/Rome:20261226T210000
 SUMMARY:Il servo (Omaggio a Joseph Losey) alla Cineteca
@@ -927,7 +927,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-drive-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261226T203000
 DTEND;TZID=Europe/Rome:20261226T223000
 SUMMARY:Drive al Cinema Godard
@@ -942,7 +942,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-turner-il-segreto-di-mike-leigh-alla-cineteca@acculturiamoci
  .it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T150000
 DTEND;TZID=Europe/Rome:20261227T170000
 SUMMARY:Turner (Il segreto di Mike Leigh) alla Cineteca
@@ -956,7 +956,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-il-corsetto-versione-italiana-al-cinema-godard@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Il Corsetto (versione italiana) al Cinema Godard
@@ -970,7 +970,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-i-diavoli-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:I Diavoli al Cinema Godard
@@ -983,7 +983,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-se-mi-lasci-ti-cancello-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261227T203000
 DTEND;TZID=Europe/Rome:20261227T223000
 SUMMARY:Se mi lasci ti cancello al Cinema Godard
@@ -998,7 +998,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-questa-e-la-vita-doppio-sogno-alla-cineteca@acculturiamoci.i
  t
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T150000
 DTEND;TZID=Europe/Rome:20261228T170000
 SUMMARY:Questa è la vita (Doppio sogno) alla Cineteca
@@ -1011,7 +1011,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-minotaur-nel-labirinto-del-potere-al-cinema-goda@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T160000
 DTEND;TZID=Europe/Rome:20261228T180000
 SUMMARY:Minotaur – Nel labirinto del potere al Cinema Godard
@@ -1025,7 +1025,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-a-new-dawn-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T184500
 DTEND;TZID=Europe/Rome:20261228T204500
 SUMMARY:A New Dawn al Cinema Godard
@@ -1039,7 +1039,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-digger-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T203000
 DTEND;TZID=Europe/Rome:20261228T223000
 SUMMARY:Digger al Cinema Godard
@@ -1054,7 +1054,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-ultimo-tango-a-parigi-bertolucci-i-capolavori-al@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261228T211500
 DTEND;TZID=Europe/Rome:20261228T231500
 SUMMARY:Ultimo tango a Parigi (Bertolucci: i capolavori) alla Cineteca
@@ -1069,7 +1069,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-47-morto-che-parla-doppio-sogno-alla-cineteca@acculturiamoci
  .it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T150000
 DTEND;TZID=Europe/Rome:20261229T170000
 SUMMARY:47 morto che parla (Doppio sogno) alla Cineteca
@@ -1082,7 +1082,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-ryuichi-sakamoto-opus-bertolucci-i-capolavori-al@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T150000
 DTEND;TZID=Europe/Rome:20261229T170000
 SUMMARY:Ryuichi Sakamoto | Opus (Bertolucci: i capolavori) alla Cineteca
@@ -1097,7 +1097,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-peterloo-il-segreto-di-mike-leigh-alla-cineteca@acculturiamo
  ci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261229T183000
 DTEND;TZID=Europe/Rome:20261229T203000
 SUMMARY:Peterloo (Il segreto di Mike Leigh) alla Cineteca
@@ -1111,7 +1111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-messaggero-d-amore-omaggio-a-joseph-losey-alla-c@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T144500
 DTEND;TZID=Europe/Rome:20261230T164500
 SUMMARY:Messaggero d'amore (Omaggio a Joseph Losey) alla Cineteca
@@ -1125,7 +1125,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-le-streghe-doppio-sogno-alla-cineteca@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T150000
 DTEND;TZID=Europe/Rome:20261230T170000
 SUMMARY:Le streghe (Doppio sogno) alla Cineteca
@@ -1138,7 +1138,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-l-estranea-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T160000
 DTEND;TZID=Europe/Rome:20261230T180000
 SUMMARY:L'estranea al Cinema Godard
@@ -1152,7 +1152,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-josephine-al-cinema-godard@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T181500
 DTEND;TZID=Europe/Rome:20261230T201500
 SUMMARY:Josephine al Cinema Godard
@@ -1166,7 +1166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-the-debut-la-grande-occasione-al-cinema-godard@acculturiamoc
  i.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261230T203000
 DTEND;TZID=Europe/Rome:20261230T223000
 SUMMARY:The Debut – La grande occasione al Cinema Godard

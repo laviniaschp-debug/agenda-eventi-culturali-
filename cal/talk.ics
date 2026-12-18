@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-le-opere-e-i-giorni-voci-e-dialoghi-fra-culture-@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261217T153000
 DTEND;TZID=Europe/Rome:20261217T173000
 SUMMARY:Le opere e i giorni: voci e dialoghi fra culture\, per la Giornata 
@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-capitalismo-e-democrazia-ridurre-le-disuguaglian@acculturiam
  oci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T173000
 DTEND;TZID=Europe/Rome:20261218T193000
 SUMMARY:Capitalismo e democrazia: ridurre le disuguaglianze
@@ -55,7 +55,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-moni-ovadia-legge-la-laudato-si@acculturiamoci.it
-DTSTAMP:20261217T222340Z
+DTSTAMP:20261218T070203Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Moni Ovadia legge la Laudato si'
@@ -66,6 +66,22 @@ DESCRIPTION:Lettura e commento dell'enciclica di Papa Francesco\, con le mu
  francesco-musica-cieli-2026.htm
 URL:https://www.mentelocale.it/milano/146787-laudato-si-moni-ovadia-legge-e
  nciclica-papa-francesco-musica-cieli-2026.htm
+CATEGORIES:Incontri e talk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-naoperformingfestival-quantum-coreomorfosi-incon@acculturiam
+ oci.it
+DTSTAMP:20261218T070203Z
+DTSTART;TZID=Europe/Rome:20261219T150000
+DTEND;TZID=Europe/Rome:20261219T170000
+SUMMARY:NAOperformingfestival QUANTUM: Coreomorfosi\, incontro con Gilles J
+ obin
+LOCATION:Fabbrica del Vapore (via Procaccini 4)
+DESCRIPTION:Lezione del coreografo svizzero Gilles Jobin con Susana Panadè
+ s Díaz su danza e tecnologie digitali\, poi un dialogo sul performare. In
+ gresso libero. https://oazis.app/en/event/naoperformingfestival2026-quantu
+ m
+URL:https://oazis.app/en/event/naoperformingfestival2026-quantum
 CATEGORIES:Incontri e talk
 END:VEVENT
 END:VCALENDAR
