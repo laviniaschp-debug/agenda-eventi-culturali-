@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-osn-rai-ravel-e-la-symphonie-fantastique@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:OSN Rai: Ravel e la Symphonie fantastique
@@ -41,7 +41,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-osn-rai-ravel-e-la-symphonie-fantastique@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:OSN Rai: Ravel e la Symphonie fantastique
@@ -55,7 +55,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-concerto-di-natale-del-conservatorio@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Concerto di Natale del Conservatorio
@@ -68,7 +68,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-stefano-bollani-piano-solo@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T210000
 DTEND;TZID=Europe/Rome:20261218T230000
 SUMMARY:Stefano Bollani: Piano solo
@@ -83,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-let-s-christmas-con-il-tenore-andrea-del-princip@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Let's Christmas\, con il tenore Andrea Del Principe
@@ -96,7 +96,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-michele-bravi-commedia-musicale-tour@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261221T203000
 DTEND;TZID=Europe/Rome:20261221T223000
 SUMMARY:Michele Bravi: Commedia Musicale Tour
@@ -108,7 +108,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-collective-christmas-2026@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261221T210000
 DTEND;TZID=Europe/Rome:20261221T230000
 SUMMARY:Collective Christmas 2026
@@ -123,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-concerto-di-natale-fabio-luisi-dirige-la-nona-di@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Concerto di Natale: Fabio Luisi dirige la Nona di Beethoven
@@ -139,7 +139,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-pacifico-diario-sentimentale-di-una-donna-libera@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261222T203000
 DTEND;TZID=Europe/Rome:20261222T223000
 SUMMARY:Pacifico: Diario sentimentale di una donna libera. Omaggio a Ornell
@@ -155,7 +155,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-alla-scoperta-di-morricone-ensemble-symphony-orc@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:Alla scoperta di Morricone\, Ensemble Symphony Orchestra

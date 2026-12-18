@@ -1820,6 +1820,30 @@
   {
    "date": "2026-12-18",
    "time": "21:00",
+   "title": "Hans Zimmer by Ensemble Symphony Orchestra",
+   "venue": "Teatro Dal Verme (via San Giovanni sul Muro 2)",
+   "cat": "classica",
+   "desc": "Le colonne sonore di Hans Zimmer suonate dall'Ensemble Symphony Orchestra diretta da Giacomo Loprieno. Biglietti su TicketOne.",
+   "url": "https://www.ipomeriggi.it/cartellone/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Hans Zimmer by Ensemble Symphony Orchestra",
+   "desc_en": "Hans Zimmer's film scores played by the Ensemble Symphony Orchestra, conducted by Giacomo Loprieno. Tickets on TicketOne.",
+   "id": "e074",
+   "key": "2026-12-18-hans-zimmer-by-ensemble-symphony-orchestra",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4677,
+    9.182
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "21:00",
    "title": "Naked (Il segreto di Mike Leigh) alla Cineteca",
    "venue": "Cineteca Arlecchino (via San Pietro all'Orto 9)",
    "cat": "cinema",
@@ -1830,7 +1854,7 @@
    "verify": false,
    "title_en": "Naked (Il segreto di Mike Leigh) at Cineteca Milano",
    "desc_en": "The complete Mike Leigh retrospective opens with his fierce night-time London, a Cannes winner in 1993. Original language with Italian subtitles.",
-   "id": "e074",
+   "id": "e075",
    "key": "2026-12-18-naked-il-segreto-di-mike-leigh-alla-cineteca",
    "moods": [
     "emozionarmi"
@@ -1854,7 +1878,7 @@
    "verify": false,
    "title_en": "Fjord at Il Cinemino",
    "desc_en": "Film by Cristian Mungiu, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e075",
+   "id": "e076",
    "key": "2026-12-18-fjord-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -1876,7 +1900,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e076",
+   "id": "e077",
    "key": "2026-12-18-soul-circus-christmas-party",
    "moods": [
     "emozionarmi",
@@ -1903,7 +1927,7 @@
    "verify": true,
    "title_en": "Cinderella on Ice, The Imperial Ice Stars",
    "desc_en": "The Cinderella fairy tale danced on ice by the Imperial Ice Stars skaters, mixing ballet and acrobatics.",
-   "id": "e077",
+   "id": "e078",
    "key": "2026-12-18-cenerentola-on-ice-the-imperial-ice-stars",
    "moods": [
     "bambini"
@@ -1927,7 +1951,7 @@
    "verify": true,
    "title_en": "The Nutcracker, Balletto di Milano",
    "desc_en": "Balletto di Milano performs Tchaikovsky's Nutcracker in an Art Deco-styled production.",
-   "id": "e078",
+   "id": "e079",
    "key": "2026-12-18-lo-schiaccianoci-balletto-di-milano",
    "moods": [
     "bambini"
@@ -1951,7 +1975,7 @@
    "verify": true,
    "title_en": "Metamorfosi Creativa: theatre at Vapore d'inverno",
    "desc_en": "Theatre piece by the Metamorfosi Creativa association, selected for the Vapore d'inverno programme. Time and price to be confirmed. In Italian.",
-   "id": "e079",
+   "id": "e080",
    "key": "2026-12-18-metamorfosi-creativa-teatro-a-vapore-d-inverno",
    "moods": [
     "emozionarmi"
@@ -1973,7 +1997,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e080",
+   "id": "e081",
    "key": "2026-12-18-nick-the-nightfly-orchestra-a-funky-christmas-pa",
    "moods": [
     "emozionarmi"
@@ -1999,7 +2023,7 @@
    "verify": false,
    "title_en": "Winter cuddles – Born to Read",
    "desc_en": "Readings for ages 1-3, two sessions (10:15 and 11:15). Free, booking required. In Italian.",
-   "id": "e081",
+   "id": "e082",
    "key": "2026-12-19-coccole-d-inverno-nati-per-leggere",
    "moods": [
     "bambini"
@@ -2023,7 +2047,7 @@
    "verify": false,
    "title_en": "Let's light up Christmas: Junior Lab workshop",
    "desc_en": "Kids 3-12 design a light-up decoration; repeated on the 20th. Notebook included. In Italian.",
-   "id": "e082",
+   "id": "e083",
    "key": "2026-12-19-accendiamo-il-natale-laboratorio-al-junior-lab",
    "moods": [
     "bambini",
@@ -2048,7 +2072,7 @@
    "verify": false,
    "title_en": "The planet of Christmas trees",
    "desc_en": "Reading and workshop for ages 4-7. Free, booking required. In Italian.",
-   "id": "e083",
+   "id": "e084",
    "key": "2026-12-19-il-pianeta-degli-alberi-di-natale",
    "moods": [
     "bambini",
@@ -2073,7 +2097,7 @@
    "verify": false,
    "title_en": "The Little Prince",
    "desc_en": "The Little Prince with theatre, music, video projections and magic, directed by Chiara Noschese with Cristian Ruiz: for children, adults and dreamers. In Italian.",
-   "id": "e084",
+   "id": "e085",
    "key": "2026-12-19-il-piccolo-principe",
    "moods": [
     "bambini"
@@ -2097,7 +2121,7 @@
    "verify": false,
    "title_en": "The fabulous story of the Grinch who stole Christmas",
    "desc_en": "The Grinch, the only one who hates Christmas, has a change of heart thanks to a little girl: a colourful 60-minute show for kids and adults. Tickets €15-19. In Italian.",
-   "id": "e085",
+   "id": "e086",
    "key": "2026-12-19-la-favolosa-storia-del-grinch-che-rubo-il-natale",
    "moods": [
     "bambini"
@@ -2121,7 +2145,7 @@
    "verify": false,
    "title_en": "Rose: special screening with Markus Schleinzer",
    "desc_en": "Morning screening with the Austrian director, in conversation with Mattia Carzaniga afterwards.",
-   "id": "e086",
+   "id": "e087",
    "key": "2026-12-19-rose-proiezione-speciale-con-markus-schleinzer",
    "moods": [
     "emozionarmi"
@@ -2145,7 +2169,7 @@
    "verify": false,
    "title_en": "It's Christmas… festive table!",
    "desc_en": "Christmas craft workshop for ages 6-11. Free, booking required. In Italian.",
-   "id": "e087",
+   "id": "e088",
    "key": "2026-12-19-e-natale-tavola-in-festa",
    "moods": [
     "bambini",
@@ -2170,7 +2194,7 @@
    "verify": false,
    "title_en": "Behemoth! Una Vita. Da Ricomporre. at Il Cinemino",
    "desc_en": "Screening, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e088",
+   "id": "e089",
    "key": "2026-12-19-behemoth-una-vita-da-ricomporre-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -2194,7 +2218,7 @@
     "chiese"
    ],
    "verify": false,
-   "id": "e089",
+   "id": "e090",
    "key": "2026-12-19-giovanni-lindo-ferretti-percuotendo-in-cadenza",
    "moods": [
     "emozionarmi"
@@ -2220,7 +2244,7 @@
    "verify": false,
    "title_en": "Cinderella, ballet by La Scala Academy students",
    "desc_en": "Prokofiev's ballet performed by students of La Scala Academy ballet school, choreography by Frédéric Olivieri. Tickets from €18.",
-   "id": "e090",
+   "id": "e091",
    "key": "2026-12-19-cenerentola-balletto-degli-allievi-dell-accademi",
    "moods": [
     "bambini"
@@ -2244,7 +2268,7 @@
    "verify": false,
    "title_en": "Christmas tales: visit and readings",
    "desc_en": "Family visit with Christmas readings in the house museum. Kids €10, adults €18. In Italian.",
-   "id": "e091",
+   "id": "e092",
    "key": "2026-12-19-favole-di-natale-visita-e-letture",
    "moods": [
     "bambini"
@@ -2268,7 +2292,7 @@
    "verify": false,
    "title_en": "Bonnie and Clyde (Gene Hackman) at Cineteca Milano",
    "desc_en": "Arthur Penn's Bonnie and Clyde, Gene Hackman's breakthrough, in the retrospective devoted to him. Original language with Italian subtitles.",
-   "id": "e092",
+   "id": "e093",
    "key": "2026-12-19-gangster-story-gene-hackman-alla-cineteca",
    "moods": [
     "emozionarmi"
@@ -2292,7 +2316,7 @@
    "verify": false,
    "title_en": "The night Santa became Christmas",
    "desc_en": "Two elves search for someone to embody the Christmas spirit and discover the origin of Santa Claus in London: a 60-minute comic fairy tale. Tickets €15-19. In Italian.",
-   "id": "e093",
+   "id": "e094",
    "key": "2026-12-19-la-notte-in-cui-babbo-divenne-natale",
    "moods": [
     "bambini",
@@ -2317,7 +2341,7 @@
    "verify": false,
    "title_en": "NAOperformingfestival QUANTUM: Coreomorfosi, a talk with Gilles Jobin",
    "desc_en": "Lecture by Swiss choreographer Gilles Jobin and Susana Panadès Díaz on dance and digital technology, followed by a discussion. Free. In Italian.",
-   "id": "e094",
+   "id": "e095",
    "key": "2026-12-19-naoperformingfestival-quantum-coreomorfosi-incon",
    "moods": [
     "pensare"
@@ -2341,7 +2365,7 @@
    "verify": false,
    "title_en": "Il Corsetto at Cinema Godard",
    "desc_en": "Film by Louis Clichy, recent films picked by the Fondazione. Tickets 4 to 8.50 euros.",
-   "id": "e095",
+   "id": "e096",
    "key": "2026-12-19-il-corsetto-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -2363,7 +2387,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e096",
+   "id": "e097",
    "key": "2026-12-19-chi-come-me",
    "moods": [
     "dentro",
@@ -2390,7 +2414,7 @@
    "verify": false,
    "title_en": "Santa's sack: game tour",
    "desc_en": "Playful tour of the aquarium for ages 5-10. €7 per child plus adult entry. In Italian.",
-   "id": "e097",
+   "id": "e098",
    "key": "2026-12-19-il-sacco-di-babbo-natale-visita-gioco",
    "moods": [
     "bambini"
@@ -2412,7 +2436,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e098",
+   "id": "e099",
    "key": "2026-12-19-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann",
    "moods": [
     "bambini"
@@ -2438,7 +2462,7 @@
     "chiese"
    ],
    "verify": true,
-   "id": "e099",
+   "id": "e100",
    "key": "2026-12-19-concerto-spirituale-d-avvento-in-san-satiro-ulti",
    "moods": [
     "dentro",
@@ -2466,7 +2490,7 @@
    "verify": false,
    "title_en": "Christmas Lyric-Pop Gala (La Lirica in Periferia)",
    "desc_en": "Opera arias and Christmas pop songs with soprano Ekaterina Adamova, tenor Euanchan Lee, baritone Valerio Sgargi, violin and piano. Free while seats last.",
-   "id": "e100",
+   "id": "e101",
    "key": "2026-12-19-gran-gala-lyric-pop-natalizio-la-lirica-in-perif",
    "moods": [
     "emozionarmi"
@@ -2490,7 +2514,7 @@
    "verify": false,
    "title_en": "Il baule di Natale (The Christmas Trunk), ages 3-7",
    "desc_en": "Two kids find an old trunk in the attic that opens onto snowstorms, mystery parcels and the Pole Star. Teatro del Buratto, for ages 3-7. In Italian.",
-   "id": "e101",
+   "id": "e102",
    "key": "2026-12-19-il-baule-di-natale-3-7-anni",
    "moods": [
     "bambini"
@@ -2516,7 +2540,7 @@
    "verify": false,
    "title_en": "O magnum mysterium: Christmas concert at San Fedele",
    "desc_en": "The Varese Chamber Choir sings Victoria, Pärt, Palestrina, Britten and Poulenc. Free entry.",
-   "id": "e102",
+   "id": "e103",
    "key": "2026-12-19-o-magnum-mysterium-concerto-di-natale-in-san-fed",
    "moods": [
     "emozionarmi"
@@ -2524,6 +2548,31 @@
    "geo": [
     45.4673,
     9.1912
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "17:00",
+   "title": "I Pomeriggi Musicali: Concerto di Natale, i valzer degli Strauss",
+   "venue": "Teatro Dal Verme (via San Giovanni sul Muro 2)",
+   "cat": "classica",
+   "desc": "Replica del Concerto di Natale dell'Orchestra I Pomeriggi Musicali diretta da Nicolò Jacopo Suppa, tra valzer e polke degli Strauss.",
+   "url": "https://www.ipomeriggi.it/cartellone/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "status": "esaurito",
+   "title_en": "I Pomeriggi Musicali: Christmas Concert, Strauss waltzes",
+   "desc_en": "Repeat of the Orchestra I Pomeriggi Musicali Christmas concert, conducted by Nicolò Jacopo Suppa: Strauss waltzes and polkas.",
+   "id": "e104",
+   "key": "2026-12-19-i-pomeriggi-musicali-concerto-di-natale-i-valzer",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4677,
+    9.182
    ],
    "zona": "Centro"
   },
@@ -2540,7 +2589,7 @@
    "verify": false,
    "title_en": "Il Rumore delle Cose Nuove at Il Cinemino",
    "desc_en": "Film by Paolo Genovese, dubbed in Italian, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e103",
+   "id": "e105",
    "key": "2026-12-19-il-rumore-delle-cose-nuove-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -2564,7 +2613,7 @@
    "verify": false,
    "title_en": "Marketa Lazarová (Soggettiva Brueghel) at Cineteca Milano",
    "desc_en": "František Vláčil's 1967 Czech medieval epic, a 162-minute Brueghel-like fresco. Original language with Italian subtitles.",
-   "id": "e104",
+   "id": "e106",
    "key": "2026-12-19-marketa-lazarova-soggettiva-brueghel-alla-cinete",
    "moods": [
     "emozionarmi"
@@ -2588,7 +2637,7 @@
    "verify": false,
    "title_en": "Club Kid at Cinema Godard",
    "desc_en": "Film by Jordan Firstman, recent films picked by the Fondazione. Tickets 4 to 8.50 euros.",
-   "id": "e105",
+   "id": "e107",
    "key": "2026-12-19-club-kid-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -2612,7 +2661,7 @@
    "verify": false,
    "title_en": "The night Santa became Christmas (second show)",
    "desc_en": "Two elves search for someone to embody the Christmas spirit and discover the origin of Santa Claus in London: a 60-minute comic fairy tale. Tickets €15-19. In Italian.",
-   "id": "e106",
+   "id": "e108",
    "key": "2026-12-19-la-notte-in-cui-babbo-divenne-natale-seconda-rep",
    "moods": [
     "bambini",
@@ -2637,7 +2686,7 @@
    "verify": false,
    "title_en": "NAOperformingfestival QUANTUM: Lares (work in progress) by Sathya Nardelli",
    "desc_en": "Choreographic study by Sathya Nardelli at DiDstudio. Free.",
-   "id": "e107",
+   "id": "e109",
    "key": "2026-12-19-naoperformingfestival-quantum-lares-studio-di-sa",
    "moods": [
     "emozionarmi"
@@ -2661,7 +2710,7 @@
    "verify": false,
    "title_en": "Meeting again in a dream: bubbles and magic",
    "desc_en": "Marco Bellomo's show of soap bubbles, magic, music and lights, with audience participation. Adults €10, kids €5; free PimOff membership required.",
-   "id": "e108",
+   "id": "e110",
    "key": "2026-12-19-ritrovarsi-in-un-sogno-bolle-e-magia",
    "moods": [
     "bambini"
@@ -2685,7 +2734,7 @@
    "verify": false,
    "why": "Per chi si chiede se dal dolore più grande possa nascere qualcosa che non sia vendetta.",
    "status": "esaurito",
-   "id": "e109",
+   "id": "e111",
    "key": "2026-12-19-salam-shalom-due-padri",
    "moods": [
     "dentro",
@@ -2711,7 +2760,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e110",
+   "id": "e112",
    "key": "2026-12-19-bullet-catch",
    "moods": [
     "emozionarmi"
@@ -2737,7 +2786,7 @@
    "verify": false,
    "title_en": "Fjord at Il Cinemino",
    "desc_en": "Film by Cristian Mungiu, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e111",
+   "id": "e113",
    "key": "2026-12-19-fjord-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -2761,7 +2810,7 @@
    "verify": false,
    "title_en": "NAOperformingfestival QUANTUM: Apocalissi personali (work in progress)",
    "desc_en": "Performance by Ucci Ucci (Gloria Zeppilli and Salvatore Crucitti) at Atelier Cisterne, followed by an aperitivo. Free.",
-   "id": "e112",
+   "id": "e114",
    "key": "2026-12-19-naoperformingfestival-quantum-apocalissi-persona",
    "moods": [
     "emozionarmi",
@@ -2786,7 +2835,7 @@
    "verify": false,
    "title_en": "The Jazz Room: a tribute to Marvin Gaye",
    "desc_en": "Stefano della Grotta (vocals, guitar) and a quintet revisit Marvin Gaye's soul classics. Second show at 21:00; tickets on Fever.",
-   "id": "e113",
+   "id": "e115",
    "key": "2026-12-19-the-jazz-room-omaggio-a-marvin-gaye",
    "moods": [
     "emozionarmi"
@@ -2808,7 +2857,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e114",
+   "id": "e116",
    "key": "2026-12-19-maria-cassi-e-leonardo-brizzi-recital-40-anni-di",
    "moods": [
     "emozionarmi",
@@ -2835,7 +2884,7 @@
    "verify": false,
    "title_en": "What Is Oil For?, staged reading",
    "desc_en": "Luca Cardetta's text read by Giovanni Franzoni and Toni Bia: a teenager and a teacher, with pollution as a metaphor for wounds and failures. Directed by Francesco Frongia. In Italian.",
-   "id": "e115",
+   "id": "e117",
    "key": "2026-12-19-a-che-serve-il-petrolio-lettura-scenica",
    "moods": [
     "dentro",
@@ -2860,7 +2909,7 @@
    "verify": false,
    "title_en": "Cinderella, ballet by La Scala Academy students (evening performance)",
    "desc_en": "Prokofiev's ballet performed by students of La Scala Academy ballet school, choreography by Frédéric Olivieri. Tickets from €18.",
-   "id": "e116",
+   "id": "e118",
    "moods": [
     "bambini"
    ],
@@ -2884,7 +2933,7 @@
    "verify": false,
    "title_en": "Chi come me (evening show)",
    "desc_en": "Roy Chen's play directed by Andrée Ruth Shammah: a group of teenagers in a psychiatric ward, between fragility and the will to live. In Italian.",
-   "id": "e117",
+   "id": "e119",
    "key": "2026-12-19-chi-come-me-replica-serale",
    "moods": [
     "dentro",
@@ -2909,7 +2958,7 @@
    "verify": false,
    "title_en": "Di madre in figlia (From Mother to Daughter), with Concita De Gregorio",
    "desc_en": "Concita De Gregorio writes and performs a piece about three generations of women, directed by Gaia Saitta. From €21. English surtitles.",
-   "id": "e118",
+   "id": "e120",
    "key": "2026-12-19-di-madre-in-figlia-con-concita-de-gregorio",
    "moods": [
     "emozionarmi"
@@ -2933,7 +2982,7 @@
    "verify": false,
    "title_en": "La Medium, by and with Marta Cuscunà",
    "desc_en": "A feminist mentalism show drawn from the true story of Hersilie Rouy, confined to asylums in the 19th century. From €18. English surtitles.",
-   "id": "e119",
+   "id": "e121",
    "key": "2026-12-19-la-medium-di-e-con-marta-cuscuna",
    "moods": [
     "emozionarmi"
@@ -2957,7 +3006,7 @@
    "verify": false,
    "title_en": "RE_PLAY, exercises in sports dramaturgy",
    "desc_en": "Biancofango explores the Iliad and violence with young actors and students, blending theatre and sport. Sunday show followed by a round table. Free, booking advised. In Italian.",
-   "id": "e120",
+   "id": "e122",
    "key": "2026-12-19-re-play-esercizi-di-drammaturgia-dello-sport",
    "moods": [
     "emozionarmi"
@@ -2979,7 +3028,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e121",
+   "id": "e123",
    "key": "2026-12-19-la-reginetta-di-leenane-con-ambra-angiolini-e-iv",
    "moods": [
     "emozionarmi"
@@ -3003,7 +3052,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e122",
+   "id": "e124",
    "key": "2026-12-19-concerto-di-natale-con-gli-archi-della-sinfonica",
    "moods": [
     "emozionarmi"
@@ -3027,7 +3076,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e123",
+   "id": "e125",
    "key": "2026-12-19-don-chisciotte-senza-mancia",
    "moods": [
     "emozionarmi"
@@ -3051,7 +3100,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e124",
+   "id": "e126",
    "key": "2026-12-19-otello-di-giuseppe-verdi",
    "moods": [
     "emozionarmi"
@@ -3080,7 +3129,7 @@
    "verify": false,
    "title_en": "Rose, preview with Markus Schleinzer at Cinema Godard",
    "desc_en": "Preview of the film Rose followed by a talk with Austrian director Markus Schleinzer.",
-   "id": "e125",
+   "id": "e127",
    "key": "2026-12-19-rose-anteprima-con-markus-schleinzer-al-cinema-g",
    "moods": [
     "emozionarmi"
@@ -3104,7 +3153,7 @@
    "verify": false,
    "title_en": "Want to know why life is worth living? Words and music for Woody Allen",
    "desc_en": "Emilio Russo's theatrical cabaret on Woody Allen's world, mixing scenes from his films with live 1950s-60s Italian songs. 90 minutes. In Italian.",
-   "id": "e126",
+   "id": "e128",
    "key": "2026-12-19-volete-sapere-perche-vale-la-pena-vivere-parole-",
    "moods": [
     "emozionarmi",
@@ -3127,7 +3176,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e127",
+   "id": "e129",
    "key": "2026-12-19-c-e-chi-dice-no-renzo-lucia-i-giovani",
    "moods": [
     "emozionarmi"
@@ -3151,7 +3200,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e128",
+   "id": "e130",
    "key": "2026-12-19-la-lettera-di-e-con-paolo-nani",
    "moods": [
     "emozionarmi"
@@ -3177,7 +3226,7 @@
    "verify": false,
    "title_en": "The Nutcracker, with pyjama party (ages 3+)",
    "desc_en": "Interactive show on Tchaikovsky's music with tin soldiers and warrior mice, followed by Christmas games in pyjamas until midnight (booking required). €9.",
-   "id": "e129",
+   "id": "e131",
    "key": "2026-12-19-lo-schiaccianoci-con-pigiama-party-da-3-anni",
    "moods": [
     "bambini"
@@ -3201,7 +3250,7 @@
    "verify": false,
    "title_en": "NAOperformingfestival QUANTUM: Tamdom by Bianca Berger",
    "desc_en": "Performance by Bianca Berger in Spazio AiEP, followed by a talk with the artist. Free.",
-   "id": "e130",
+   "id": "e132",
    "key": "2026-12-19-naoperformingfestival-quantum-tamdom-di-bianca-b",
    "moods": [
     "emozionarmi"
@@ -3225,7 +3274,7 @@
    "verify": false,
    "title_en": "An Ideal Husband, by Oscar Wilde",
    "desc_en": "Wilde's comedy about a model politician blackmailed over an old secret, directed by Bruni and Frongia (Elfo with LAC Lugano). Runs to 6 January. In Italian.",
-   "id": "e131",
+   "id": "e133",
    "key": "2026-12-19-un-marito-ideale-di-oscar-wilde",
    "moods": [
     "emozionarmi",
@@ -3248,7 +3297,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e132",
+   "id": "e134",
    "key": "2026-12-19-uno-nessuno-e-centomila",
    "moods": [
     "dentro",
@@ -3275,7 +3324,7 @@
    "verify": false,
    "title_en": "...and outside it snows!, by Vincenzo Salemme",
    "desc_en": "Vincenzo Salemme's comedy marking his 50 years on stage: three brothers forced to live together for an inheritance and to care for the autistic eldest. From €32. In Italian.",
-   "id": "e133",
+   "id": "e135",
    "key": "2026-12-19-e-fuori-nevica-di-vincenzo-salemme",
    "moods": [
     "emozionarmi",
@@ -3302,7 +3351,7 @@
    "verify": false,
    "title_en": "Andrea Perroni: Better live",
    "desc_en": "Comic variety mixing stand-up, storytelling and improv: Andrea Perroni pokes fun at social media and digital life. In Italian.",
-   "id": "e134",
+   "id": "e136",
    "key": "2026-12-19-andrea-perroni-meglio-dal-vivo",
    "moods": [
     "ridere"
@@ -3326,7 +3375,7 @@
     "chiese"
    ],
    "verify": false,
-   "id": "e135",
+   "id": "e137",
    "key": "2026-12-19-baltimora-gospel-singers-a-san-gregorio",
    "moods": [
     "emozionarmi"
@@ -3350,7 +3399,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e136",
+   "id": "e138",
    "key": "2026-12-19-forbici-e-follia-con-max-pisu-e-nino-formicola",
    "moods": [
     "ridere"
@@ -3376,7 +3425,7 @@
    "verify": false,
    "title_en": "I Swear - È più forte di me at Il Cinemino",
    "desc_en": "Film by Kirk Jones, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e137",
+   "id": "e139",
    "key": "2026-12-19-i-swear-e-piu-forte-di-me-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -3398,7 +3447,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e138",
+   "id": "e140",
    "key": "2026-12-19-milano-oldies-club-con-tiny-t",
    "moods": [
     "emozionarmi"
@@ -3424,7 +3473,7 @@
    "verify": false,
    "title_en": "Holy Swing Night with the Spirit Swing Band",
    "desc_en": "Live 1930s ballroom swing and jazz, followed by a DJ set. €7 with dinner or aperitivo, €15 with a drink after dinner (€12 members).",
-   "id": "e139",
+   "id": "e141",
    "key": "2026-12-19-holy-swing-night-con-la-spirit-swing-band",
    "moods": [
     "emozionarmi",
@@ -3449,7 +3498,7 @@
    "verify": true,
    "title_en": "Cinderella on Ice, The Imperial Ice Stars",
    "desc_en": "The Cinderella fairy tale danced on ice by the Imperial Ice Stars skaters, mixing ballet and acrobatics.",
-   "id": "e140",
+   "id": "e142",
    "key": "2026-12-19-cenerentola-on-ice-the-imperial-ice-stars",
    "moods": [
     "bambini"
@@ -3473,7 +3522,7 @@
    "verify": true,
    "title_en": "Cine Book Club: A Talent for Murder with Marta Perego",
    "desc_en": "Anton Corbijn's film with Helen Mirren in original language, followed by a discussion led by Marta Perego (in Italian).",
-   "id": "e141",
+   "id": "e143",
    "key": "2026-12-19-cine-book-club-a-talent-for-murder-con-marta-per",
    "moods": [
     "emozionarmi",
@@ -3498,7 +3547,7 @@
    "verify": true,
    "title_en": "The Nutcracker, Balletto di Milano",
    "desc_en": "Balletto di Milano performs Tchaikovsky's Nutcracker in an Art Deco-styled production.",
-   "id": "e142",
+   "id": "e144",
    "key": "2026-12-19-lo-schiaccianoci-balletto-di-milano",
    "moods": [
     "bambini"
@@ -3520,7 +3569,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e143",
+   "id": "e145",
    "key": "2026-12-19-nick-the-nightfly-orchestra-a-funky-christmas-pa",
    "moods": [
     "emozionarmi"
@@ -3546,7 +3595,7 @@
    "verify": true,
    "title_en": "Sister Act, the musical",
    "desc_en": "The musical based on the Whoopi Goldberg film, directed by Chiara Noschese, with Speranza Tesoro as Deloris. Running until 17 January. In Italian.",
-   "id": "e144",
+   "id": "e146",
    "key": "2026-12-19-sister-act-il-musical",
    "moods": [
     "emozionarmi"
@@ -3570,7 +3619,7 @@
    "verify": true,
    "title_en": "Guided tour: Artemisia Gentileschi's Annunciation",
    "desc_en": "Guided talk on Artemisia's Annunciation, this year's Capolavoro per Milano. Museum entry €10. In Italian.",
-   "id": "e145",
+   "id": "e147",
    "key": "2026-12-19-visita-narrata-artemisia-gentileschi-annunciazio",
    "moods": [
     "pensare"
@@ -3594,7 +3643,7 @@
    "verify": true,
    "title_en": "Guided tour: Federico Garolla, People of Italy",
    "desc_en": "Guided tour of Federico Garolla's photographs of Italy 1949-1968. In Italian.",
-   "id": "e146",
+   "id": "e148",
    "key": "2026-12-19-visita-narrata-federico-garolla-gente-d-italia",
    "moods": [
     "pensare"
@@ -3618,7 +3667,7 @@
    "verify": false,
    "title_en": "Christmas treasure hunt at the Castle",
    "desc_en": "Treasure hunt for ages 6-10, meeting at the Filarete Tower infopoint. Kids €10, adults €21.20. In Italian.",
-   "id": "e147",
+   "id": "e149",
    "key": "2026-12-20-caccia-al-tesoro-natalizia-al-castello",
    "moods": [
     "bambini"
@@ -3642,7 +3691,7 @@
    "verify": false,
    "title_en": "Breakfast at the cinema: Fjord",
    "desc_en": "Sunday-morning screening with breakfast in Anteo's Colazione al cinema series, showing Fjord.",
-   "id": "e148",
+   "id": "e150",
    "key": "2026-12-20-colazione-al-cinema-fjord",
    "moods": [
     "emozionarmi"
@@ -3668,7 +3717,7 @@
    "verify": false,
    "title_en": "For Jafar Panahi: The Circle, introduced by Alberto Barbera",
    "desc_en": "Solidarity screening of the 2000 Golden Lion winner, introduced by the Venice festival director. Free, booking required. Intro in Italian.",
-   "id": "e149",
+   "id": "e151",
    "key": "2026-12-20-per-jafar-panahi-il-cerchio-presentato-da-albert",
    "moods": [
     "emozionarmi"
@@ -3692,7 +3741,7 @@
    "verify": false,
    "title_en": "The Little Prince",
    "desc_en": "The Little Prince with theatre, music, video projections and magic, directed by Chiara Noschese with Cristian Ruiz: for children, adults and dreamers. In Italian.",
-   "id": "e150",
+   "id": "e152",
    "key": "2026-12-20-il-piccolo-principe",
    "moods": [
     "bambini"
@@ -3716,7 +3765,7 @@
    "verify": false,
    "title_en": "The Seventh Seal (Soggettiva Brueghel) at Cineteca Milano",
    "desc_en": "Ingmar Bergman's chess game with Death, a Sunday matinée in the Brueghel series. Original language with Italian subtitles.",
-   "id": "e151",
+   "id": "e153",
    "key": "2026-12-20-il-settimo-sigillo-soggettiva-brueghel-alla-cine",
    "moods": [
     "emozionarmi"
@@ -3724,30 +3773,6 @@
    "geo": [
     45.4665,
     9.197
-   ],
-   "zona": "Centro"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "11:00",
-   "title": "Il soldatino di piombo, I Piccoli Pomeriggi Musicali",
-   "venue": "Teatro Dal Verme (via San Giovanni sul Muro 2)",
-   "cat": "famiglie",
-   "desc": "Concerto-spettacolo per bambini e famiglie sulla fiaba di Andersen, con l'orchestra dei Pomeriggi Musicali. Sala Grande.",
-   "url": "https://www.ipomeriggi.it/eventi/il-soldatino-di-piombo-piccoli-pomeriggi-2026-2027/",
-   "free": false,
-   "tags": [],
-   "verify": false,
-   "title_en": "The Steadfast Tin Soldier, Piccoli Pomeriggi Musicali",
-   "desc_en": "Concert-show for children and families on Andersen's fairy tale, with the Pomeriggi Musicali orchestra.",
-   "id": "e152",
-   "key": "2026-12-20-il-soldatino-di-piombo-i-piccoli-pomeriggi-music",
-   "moods": [
-    "bambini"
-   ],
-   "geo": [
-    45.4677,
-    9.182
    ],
    "zona": "Centro"
   },
@@ -3764,7 +3789,7 @@
    "verify": false,
    "title_en": "The Steadfast Tin Soldier, a family concert",
    "desc_en": "Andersen's fairy tale told with live orchestral music, a Sunday-morning show for children and families. In Italian.",
-   "id": "e153",
+   "id": "e154",
    "key": "2026-12-20-il-soldatino-di-piombo-concerto-spettacolo-dei-p",
    "moods": [
     "bambini"
@@ -3788,7 +3813,7 @@
    "verify": false,
    "title_en": "The fabulous story of the Grinch who stole Christmas",
    "desc_en": "The Grinch, the only one who hates Christmas, has a change of heart thanks to a little girl: a colourful 60-minute show for kids and adults. Tickets €15-19. In Italian.",
-   "id": "e154",
+   "id": "e155",
    "key": "2026-12-20-la-favolosa-storia-del-grinch-che-rubo-il-natale",
    "moods": [
     "bambini"
@@ -3810,7 +3835,7 @@
    "free": true,
    "tags": [],
    "verify": false,
-   "id": "e155",
+   "id": "e156",
    "key": "2026-12-20-music-time-piano-time",
    "moods": [
     "emozionarmi"
@@ -3836,7 +3861,7 @@
    "verify": false,
    "title_en": "Mr Nielsen and the Christmas Spirit",
    "desc_en": "Grumpy Mr Nielsen, who hates Christmas, must help an exhausted elf restore the holiday spirit. FantaTeatro family show. In Italian.",
-   "id": "e156",
+   "id": "e157",
    "key": "2026-12-20-il-signor-nielsen-e-lo-spirito-del-natale",
    "moods": [
     "bambini"
@@ -3860,7 +3885,7 @@
    "verify": false,
    "title_en": "NAOperformingfestival QUANTUM: C'erano tutti tranne io (work in progress)",
    "desc_en": "Performance study by the Lantibella company in Spazio AiEP, closing the festival. Free.",
-   "id": "e157",
+   "id": "e158",
    "key": "2026-12-20-naoperformingfestival-quantum-c-erano-tutti-tran",
    "moods": [
     "emozionarmi"
@@ -3884,7 +3909,7 @@
    "verify": false,
    "title_en": "Wild Horse Nine at Il Cinemino",
    "desc_en": "Film by Martin McDonagh, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e158",
+   "id": "e159",
    "key": "2026-12-20-wild-horse-nine-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -3906,7 +3931,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e159",
+   "id": "e160",
    "key": "2026-12-20-mimi-teo-e-la-camera-dei-regali",
    "moods": [
     "bambini"
@@ -3933,7 +3958,7 @@
    "verify": false,
    "title_en": "...and outside it snows!, by Vincenzo Salemme",
    "desc_en": "Vincenzo Salemme's comedy marking his 50 years on stage: three brothers forced to live together for an inheritance and to care for the autistic eldest. From €32. In Italian.",
-   "id": "e160",
+   "id": "e161",
    "key": "2026-12-20-e-fuori-nevica-di-vincenzo-salemme",
    "moods": [
     "emozionarmi",
@@ -3958,7 +3983,7 @@
    "verify": false,
    "title_en": "What Is Oil For?, staged reading",
    "desc_en": "Luca Cardetta's text read by Giovanni Franzoni and Toni Bia: a teenager and a teacher, with pollution as a metaphor for wounds and failures. Directed by Francesco Frongia. In Italian.",
-   "id": "e161",
+   "id": "e162",
    "key": "2026-12-20-a-che-serve-il-petrolio-lettura-scenica",
    "moods": [
     "dentro",
@@ -3981,7 +4006,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e162",
+   "id": "e163",
    "key": "2026-12-20-maria-cassi-e-leonardo-brizzi-recital-40-anni-di",
    "moods": [
     "emozionarmi",
@@ -4008,7 +4033,7 @@
    "verify": false,
    "title_en": "Cinderella, ballet by La Scala Academy students",
    "desc_en": "Prokofiev's ballet performed by students of La Scala Academy ballet school, choreography by Frédéric Olivieri. Tickets from €18.",
-   "id": "e163",
+   "id": "e164",
    "key": "2026-12-20-cenerentola-balletto-degli-allievi-dell-accademi",
    "moods": [
     "bambini"
@@ -4030,7 +4055,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e164",
+   "id": "e165",
    "key": "2026-12-20-concerto-di-natale-con-gli-archi-della-sinfonica",
    "moods": [
     "emozionarmi"
@@ -4056,7 +4081,7 @@
    "verify": false,
    "title_en": "Di madre in figlia (From Mother to Daughter), with Concita De Gregorio",
    "desc_en": "Concita De Gregorio writes and performs a piece about three generations of women, directed by Gaia Saitta. From €21. English surtitles.",
-   "id": "e165",
+   "id": "e166",
    "key": "2026-12-20-di-madre-in-figlia-con-concita-de-gregorio",
    "moods": [
     "emozionarmi"
@@ -4080,7 +4105,7 @@
    "verify": false,
    "title_en": "La Medium, by and with Marta Cuscunà",
    "desc_en": "A feminist mentalism show drawn from the true story of Hersilie Rouy, confined to asylums in the 19th century. From €18. English surtitles.",
-   "id": "e166",
+   "id": "e167",
    "key": "2026-12-20-la-medium-di-e-con-marta-cuscuna",
    "moods": [
     "emozionarmi"
@@ -4102,7 +4127,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e167",
+   "id": "e168",
    "key": "2026-12-20-la-lettera-di-e-con-paolo-nani",
    "moods": [
     "emozionarmi"
@@ -4128,7 +4153,7 @@
    "verify": false,
    "title_en": "The Nutcracker, dance show for families",
    "desc_en": "Clara and the Nutcracker prince danced to Tchaikovsky's score, choreography by Monica Cagnani, directed by Vera Di Marco.",
-   "id": "e168",
+   "id": "e169",
    "key": "2026-12-20-lo-schiaccianoci-balletto-per-famiglie",
    "moods": [
     "bambini"
@@ -4150,7 +4175,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e169",
+   "id": "e170",
    "key": "2026-12-20-messiah-di-handel-con-l-orchestra-sinfonica-di-m",
    "moods": [
     "emozionarmi"
@@ -4176,7 +4201,7 @@
    "verify": false,
    "title_en": "Microcosmos – Il popolo dell'erba at Cinema Godard",
    "desc_en": "Film by Claude Nuridsany and Marie Pérennou, Moderni series. Tickets 4 to 8.50 euros.",
-   "id": "e170",
+   "id": "e171",
    "key": "2026-12-20-microcosmos-il-popolo-dell-erba-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -4200,7 +4225,7 @@
    "verify": false,
    "title_en": "RE_PLAY, exercises in sports dramaturgy",
    "desc_en": "Biancofango explores the Iliad and violence with young actors and students, blending theatre and sport. Sunday show followed by a round table. Free, booking advised. In Italian.",
-   "id": "e171",
+   "id": "e172",
    "key": "2026-12-20-re-play-esercizi-di-drammaturgia-dello-sport",
    "moods": [
     "emozionarmi"
@@ -4224,7 +4249,7 @@
    "verify": false,
    "title_en": "Meeting again in a dream: bubbles and magic",
    "desc_en": "Marco Bellomo's show of soap bubbles, magic, music and lights, with audience participation. Adults €10, kids €5; free PimOff membership required.",
-   "id": "e172",
+   "id": "e173",
    "key": "2026-12-20-ritrovarsi-in-un-sogno-bolle-e-magia",
    "moods": [
     "bambini"
@@ -4248,7 +4273,7 @@
    "verify": false,
    "why": "Per chi si chiede se dal dolore più grande possa nascere qualcosa che non sia vendetta.",
    "status": "esaurito",
-   "id": "e173",
+   "id": "e174",
    "key": "2026-12-20-salam-shalom-due-padri",
    "moods": [
     "dentro",
@@ -4276,7 +4301,7 @@
    "verify": false,
    "title_en": "A Fairy-tale Christmas",
    "desc_en": "Glenda and her favourite storybook characters set out to rescue her dad, pulled into the TV by witches who want to erase Christmas. Family show, in Italian. In Italian.",
-   "id": "e174",
+   "id": "e175",
    "key": "2026-12-20-un-natale-da-favola",
    "moods": [
     "bambini"
@@ -4298,7 +4323,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e175",
+   "id": "e176",
    "key": "2026-12-20-uno-nessuno-e-centomila",
    "moods": [
     "dentro",
@@ -4323,7 +4348,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e176",
+   "id": "e177",
    "key": "2026-12-20-la-reginetta-di-leenane-con-ambra-angiolini-e-iv",
    "moods": [
     "emozionarmi"
@@ -4347,7 +4372,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e177",
+   "id": "e178",
    "key": "2026-12-20-bullet-catch",
    "moods": [
     "emozionarmi"
@@ -4371,7 +4396,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e178",
+   "id": "e179",
    "key": "2026-12-20-c-e-chi-dice-no-renzo-lucia-i-giovani",
    "moods": [
     "emozionarmi"
@@ -4395,7 +4420,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e179",
+   "id": "e180",
    "key": "2026-12-20-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann",
    "moods": [
     "bambini"
@@ -4421,7 +4446,7 @@
    "verify": false,
    "title_en": "Il baule di Natale (The Christmas Trunk), ages 3-7",
    "desc_en": "Two kids find an old trunk in the attic that opens onto snowstorms, mystery parcels and the Pole Star. Teatro del Buratto, for ages 3-7. In Italian.",
-   "id": "e180",
+   "id": "e181",
    "key": "2026-12-20-il-baule-di-natale-3-7-anni",
    "moods": [
     "bambini"
@@ -4445,7 +4470,7 @@
    "verify": false,
    "title_en": "An Ideal Husband, by Oscar Wilde",
    "desc_en": "Wilde's comedy about a model politician blackmailed over an old secret, directed by Bruni and Frongia (Elfo with LAC Lugano). Runs to 6 January. In Italian.",
-   "id": "e181",
+   "id": "e182",
    "key": "2026-12-20-un-marito-ideale-di-oscar-wilde",
    "moods": [
     "emozionarmi",
@@ -4470,7 +4495,7 @@
    "verify": false,
    "title_en": "Want to know why life is worth living? Words and music for Woody Allen",
    "desc_en": "Emilio Russo's theatrical cabaret on Woody Allen's world, mixing scenes from his films with live 1950s-60s Italian songs. 90 minutes. In Italian.",
-   "id": "e182",
+   "id": "e183",
    "key": "2026-12-20-volete-sapere-perche-vale-la-pena-vivere-parole-",
    "moods": [
     "emozionarmi",
@@ -4493,7 +4518,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e183",
+   "id": "e184",
    "key": "2026-12-20-chi-come-me",
    "moods": [
     "dentro",
@@ -4520,7 +4545,7 @@
    "verify": false,
    "title_en": "Dio Ride at Il Cinemino",
    "desc_en": "Screening, dubbed in Italian, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e184",
+   "id": "e185",
    "key": "2026-12-20-dio-ride-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -4542,7 +4567,7 @@
    "free": false,
    "tags": [],
    "verify": false,
-   "id": "e185",
+   "id": "e186",
    "key": "2026-12-20-don-chisciotte-senza-mancia",
    "moods": [
     "emozionarmi"
@@ -4568,7 +4593,7 @@
    "verify": false,
    "title_en": "Vera Drake (Il segreto di Mike Leigh) at Cineteca Milano",
    "desc_en": "Mike Leigh's 2004 Golden Lion: a woman in 1950s London and a forbidden choice. Original language with Italian subtitles.",
-   "id": "e186",
+   "id": "e187",
    "key": "2026-12-20-il-segreto-di-vera-drake-il-segreto-di-mike-leig",
    "moods": [
     "emozionarmi"
@@ -4595,7 +4620,7 @@
    "title_en": "Christmas Reading Party: silent reading and book swap",
    "desc_en": "Libri Sottolineati alternates half-hours of silent reading to music with conversation in pairs and groups; bring your book and one to swap. Until 19:30, paid, sign up on Luma. In Italian.",
    "why": "Per chi vuole leggere in pace, ma in compagnia",
-   "id": "e187",
+   "id": "e188",
    "key": "2026-12-20-reading-party-di-natale-lettura-silenziosa-e-boo",
    "moods": [
     "gente"
@@ -4619,7 +4644,7 @@
    "verify": false,
    "title_en": "Candlelight: Christmas film soundtracks",
    "desc_en": "A string quartet plays Christmas movie music by candlelight. Repeat at 19:30; Fever tickets from about €25.",
-   "id": "e188",
+   "id": "e189",
    "key": "2026-12-20-candlelight-le-colonne-sonore-del-natale",
    "moods": [
     "emozionarmi"
@@ -4643,7 +4668,7 @@
    "verify": false,
    "title_en": "Odissea at Cinema Godard",
    "desc_en": "Screening, Replay series: films worth seeing again on the big screen. Tickets 4 to 8.50 euros.",
-   "id": "e189",
+   "id": "e190",
    "key": "2026-12-20-odissea-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -4665,7 +4690,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e190",
+   "id": "e191",
    "key": "2026-12-20-forbici-e-follia-con-max-pisu-e-nino-formicola",
    "moods": [
     "ridere"
@@ -4691,7 +4716,7 @@
    "verify": false,
    "title_en": "The fabulous story of the Grinch who stole Christmas (evening show)",
    "desc_en": "The Grinch, the only one who hates Christmas, has a change of heart thanks to a little girl: a colourful 60-minute show for kids and adults. Tickets €15-19. In Italian.",
-   "id": "e191",
+   "id": "e192",
    "key": "2026-12-20-la-favolosa-storia-del-grinch-che-rubo-il-natale-2",
    "moods": [
     "bambini"
@@ -4715,7 +4740,7 @@
    "verify": false,
    "title_en": "I Swear - È più forte di me at Il Cinemino",
    "desc_en": "Film by Kirk Jones, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e192",
+   "id": "e193",
    "key": "2026-12-20-i-swear-e-piu-forte-di-me-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -4739,7 +4764,7 @@
    "verify": false,
    "title_en": "The Royal Tenenbaums (Gene Hackman) at Cineteca Milano",
    "desc_en": "Wes Anderson's dysfunctional family, with Gene Hackman as an irresistible patriarch. Original language with Italian subtitles.",
-   "id": "e193",
+   "id": "e194",
    "key": "2026-12-20-i-tenenbaum-gene-hackman-alla-cineteca",
    "moods": [
     "emozionarmi"
@@ -4761,7 +4786,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e194",
+   "id": "e195",
    "key": "2026-12-20-concerto-di-natale-del-conservatorio",
    "moods": [
     "emozionarmi"
@@ -4788,7 +4813,7 @@
    ],
    "verify": false,
    "why": "Se vuoi un rito per entrare nelle feste, questo è quello della città.",
-   "id": "e195",
+   "id": "e196",
    "key": "2026-12-20-concerto-di-natale-diretto-da-myung-whun-chung",
    "moods": [
     "emozionarmi"
@@ -4815,7 +4840,7 @@
    "verify": false,
    "title_en": "Cinderella, ballet by La Scala Academy students (evening performance)",
    "desc_en": "Prokofiev's ballet performed by students of La Scala Academy ballet school, choreography by Frédéric Olivieri. Tickets from €18.",
-   "id": "e196",
+   "id": "e197",
    "moods": [
     "bambini"
    ],
@@ -4839,7 +4864,7 @@
    "verify": false,
    "title_en": "Behemoth! Una Vita. Da Ricomporre. at Il Cinemino",
    "desc_en": "Screening, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e197",
+   "id": "e198",
    "key": "2026-12-20-behemoth-una-vita-da-ricomporre-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -4863,7 +4888,7 @@
    "verify": false,
    "title_en": "Lost in Translation – L'amore tradotto at Cinema Godard",
    "desc_en": "Film by Sofia Coppola, Replay series: films worth seeing again on the big screen. Tickets 4 to 8.50 euros.",
-   "id": "e198",
+   "id": "e199",
    "key": "2026-12-20-lost-in-translation-l-amore-tradotto-al-cinema-g",
    "moods": [
     "dentro",
@@ -4888,7 +4913,7 @@
    "verify": false,
    "title_en": "Piercing (Tokyo: esterno notte) at Cineteca Milano",
    "desc_en": "Nicolas Pesce's dark thriller from a Ryū Murakami novel. Original language with Italian subtitles.",
-   "id": "e199",
+   "id": "e200",
    "key": "2026-12-20-piercing-tokyo-esterno-notte-alla-cineteca",
    "moods": [
     "emozionarmi"
@@ -4912,7 +4937,7 @@
    "verify": false,
    "title_en": "The Mama Bluegrass Band at Spirit de Milan",
    "desc_en": "Live traditional American bluegrass and folk under the Spirit de Milan big top. Free entry, doors at 6:30 pm.",
-   "id": "e200",
+   "id": "e201",
    "key": "2026-12-20-the-mama-bluegrass-band-allo-spirit-de-milan",
    "moods": [
     "emozionarmi"
@@ -4936,7 +4961,7 @@
    "verify": true,
    "title_en": "Cinderella on Ice, The Imperial Ice Stars",
    "desc_en": "The Cinderella fairy tale danced on ice by the Imperial Ice Stars skaters, mixing ballet and acrobatics.",
-   "id": "e201",
+   "id": "e202",
    "key": "2026-12-20-cenerentola-on-ice-the-imperial-ice-stars",
    "moods": [
     "bambini"
@@ -4960,7 +4985,7 @@
    "verify": true,
    "title_en": "The Nutcracker, Balletto di Milano",
    "desc_en": "Balletto di Milano performs Tchaikovsky's Nutcracker in an Art Deco-styled production.",
-   "id": "e202",
+   "id": "e203",
    "key": "2026-12-20-lo-schiaccianoci-balletto-di-milano",
    "moods": [
     "bambini"
@@ -4982,7 +5007,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e203",
+   "id": "e204",
    "key": "2026-12-20-roberto-gatto-4tet-feat-pietro-tonolo-around-mil",
    "moods": [
     "emozionarmi"
@@ -5008,7 +5033,7 @@
    "verify": true,
    "title_en": "Sister Act, the musical",
    "desc_en": "The musical based on the Whoopi Goldberg film, directed by Chiara Noschese, with Speranza Tesoro as Deloris. Running until 17 January. In Italian.",
-   "id": "e204",
+   "id": "e205",
    "key": "2026-12-20-sister-act-il-musical",
    "moods": [
     "emozionarmi"
@@ -5032,7 +5057,7 @@
    "verify": true,
    "title_en": "Among things: animated shorts for families",
    "desc_en": "Animated shorts for kids 3-12, running through 30 December. Free with registration.",
-   "id": "e205",
+   "id": "e206",
    "key": "2026-12-20-tra-le-cose-un-mondo-animato-corti-per-famiglie",
    "moods": [
     "bambini"
@@ -5056,7 +5081,7 @@
    "verify": true,
    "title_en": "Guided tour: Artemisia Gentileschi's Annunciation",
    "desc_en": "Guided talk on Artemisia's Annunciation, this year's Capolavoro per Milano. Museum entry €10. In Italian.",
-   "id": "e206",
+   "id": "e207",
    "key": "2026-12-20-visita-narrata-artemisia-gentileschi-annunciazio",
    "moods": [
     "pensare"
@@ -5080,7 +5105,7 @@
    "verify": false,
    "title_en": "Dio Ride at Il Cinemino",
    "desc_en": "Screening, dubbed in Italian, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e207",
+   "id": "e208",
    "key": "2026-12-21-dio-ride-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -5104,7 +5129,7 @@
    "verify": false,
    "title_en": "Il Rumore delle Cose Nuove at Il Cinemino",
    "desc_en": "Film by Paolo Genovese, dubbed in Italian, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e208",
+   "id": "e209",
    "key": "2026-12-21-il-rumore-delle-cose-nuove-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -5126,7 +5151,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e209",
+   "id": "e210",
    "key": "2026-12-21-aventino-storia-di-un-opposizione-al-regime",
    "moods": [
     "pensare"
@@ -5152,7 +5177,7 @@
    "verify": false,
    "title_en": "I Swear - È più forte di me at Il Cinemino",
    "desc_en": "Film by Kirk Jones, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e210",
+   "id": "e211",
    "key": "2026-12-21-i-swear-e-piu-forte-di-me-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -5174,7 +5199,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e211",
+   "id": "e212",
    "key": "2026-12-21-canto-di-natale-con-arianna-scommegna",
    "moods": [
     "emozionarmi"
@@ -5200,7 +5225,7 @@
    "verify": false,
    "title_en": "Gospel Night: Vincent Bohanan & The Victorious Army",
    "desc_en": "The American gospel choir leader and his ensemble bring a high-energy Christmas night. Tickets from about €38.",
-   "id": "e212",
+   "id": "e213",
    "key": "2026-12-21-la-notte-del-gospel-vincent-bohanan-the-victorio",
    "moods": [
     "emozionarmi"
@@ -5224,7 +5249,7 @@
    "verify": false,
    "title_en": "Radio Classica Christmas concert with Trio Duettango",
    "desc_en": "For Radio Classica's 25th birthday, tango and jazz for piano, bandoneón and violin; drinks from 19:00. Register on classagora.it.",
-   "id": "e213",
+   "id": "e214",
    "key": "2026-12-21-radio-classica-concerto-di-natale-con-il-trio-du",
    "moods": [
     "emozionarmi"
@@ -5248,7 +5273,7 @@
    "verify": false,
    "title_en": "The Medium, chamber opera by Gian Carlo Menotti",
    "desc_en": "Menotti's short opera about the fake medium Madame Flora, undone by her own séances, at Teatro Studio Melato.",
-   "id": "e214",
+   "id": "e215",
    "key": "2026-12-21-the-medium-opera-da-camera-di-gian-carlo-menotti",
    "moods": [
     "emozionarmi"
@@ -5274,7 +5299,7 @@
    "verify": false,
    "title_en": "Christmas gospel concert with the Old Spirit Gospel Singers",
    "desc_en": "The 37th Christmas concert by Il Diciotto and Municipio 7, with the choir led by Alice Garavaglia. Free entry.",
-   "id": "e215",
+   "id": "e216",
    "key": "2026-12-21-concerto-di-natale-gospel-con-gli-old-spirit-gos",
    "moods": [
     "emozionarmi"
@@ -5296,7 +5321,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e216",
+   "id": "e217",
    "key": "2026-12-21-serate-musicali-concerto-di-natale-dell-ensemble",
    "moods": [
     "emozionarmi"
@@ -5312,6 +5337,30 @@
   {
    "date": "2026-12-21",
    "time": "21:00",
+   "title": "Nomadi – Live Tour",
+   "venue": "Teatro Dal Verme (via San Giovanni sul Muro 2)",
+   "cat": "jazz",
+   "desc": "La storica band emiliana in concerto con il suo repertorio. Biglietti su TicketOne.",
+   "url": "https://www.ipomeriggi.it/cartellone/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Nomadi – Live Tour",
+   "desc_en": "The long-running Italian band Nomadi in concert. Tickets on TicketOne.",
+   "id": "e218",
+   "key": "2026-12-21-nomadi-live-tour",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4677,
+    9.182
+   ],
+   "zona": "Centro"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "21:00",
    "title": "The Dreamers (Bertolucci: i capolavori) alla Cineteca",
    "venue": "Cineteca Arlecchino (via San Pietro all'Orto 9)",
    "cat": "cinema",
@@ -5322,7 +5371,7 @@
    "verify": false,
    "title_en": "The Dreamers (Bertolucci: i capolavori) at Cineteca Milano",
    "desc_en": "Paris 1968, three young people shut in a flat: Bertolucci in the masterpieces retrospective. Original language with Italian subtitles.",
-   "id": "e217",
+   "id": "e219",
    "key": "2026-12-21-the-dreamers-bertolucci-i-capolavori-alla-cinete",
    "moods": [
     "emozionarmi"
@@ -5344,7 +5393,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e218",
+   "id": "e220",
    "key": "2026-12-21-chicago-blues-night",
    "moods": [
     "emozionarmi"
@@ -5370,7 +5419,7 @@
    "verify": true,
    "title_en": "Diego Abatantuono: an evening with Diego",
    "desc_en": "Diego Abatantuono tells unusual, funny anecdotes from his career, in conversation with Giovanni Veronesi. Aperitivo bookable. In Italian.",
-   "id": "e219",
+   "id": "e221",
    "key": "2026-12-21-diego-abatantuono-una-serata-con-diego",
    "moods": [
     "gente",
@@ -5395,7 +5444,7 @@
    "verify": false,
    "title_en": "Lei che Brilla nella Battaglia at Il Cinemino",
    "desc_en": "Film by Joséphine Japy, dubbed in Italian, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e220",
+   "id": "e222",
    "key": "2026-12-22-lei-che-brilla-nella-battaglia-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -5419,7 +5468,7 @@
    "verify": false,
    "title_en": "Al cinema con te: Una storia",
    "desc_en": "Tuesday-afternoon screening in Anteo's Al cinema con te series: Una storia by A. Foglietta, followed by tea and biscuits. €4.50. In Italian.",
-   "id": "e221",
+   "id": "e223",
    "key": "2026-12-22-al-cinema-con-te-una-storia",
    "moods": [
     "emozionarmi"
@@ -5443,7 +5492,7 @@
    "verify": false,
    "title_en": "Fjord at Il Cinemino",
    "desc_en": "Film by Cristian Mungiu, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e222",
+   "id": "e224",
    "key": "2026-12-22-fjord-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -5467,7 +5516,7 @@
    "verify": false,
    "title_en": "Il Rumore delle Cose Nuove at Il Cinemino",
    "desc_en": "Film by Paolo Genovese, dubbed in Italian, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e223",
+   "id": "e225",
    "key": "2026-12-22-il-rumore-delle-cose-nuove-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -5491,7 +5540,7 @@
    "verify": false,
    "title_en": "Hard to Be a God (Soggettiva Brueghel) at Cineteca Milano",
    "desc_en": "Aleksej German's last visionary film (170 min), an alien middle ages like a Brueghel painting. Original language with Italian subtitles.",
-   "id": "e224",
+   "id": "e226",
    "key": "2026-12-22-hard-to-be-a-god-soggettiva-brueghel-alla-cinete",
    "moods": [
     "emozionarmi"
@@ -5515,7 +5564,7 @@
    "verify": false,
    "title_en": "...and outside it snows!, by Vincenzo Salemme",
    "desc_en": "Vincenzo Salemme's comedy marking his 50 years on stage: three brothers forced to live together for an inheritance and to care for the autistic eldest. From €32. In Italian.",
-   "id": "e225",
+   "id": "e227",
    "key": "2026-12-22-e-fuori-nevica-di-vincenzo-salemme",
    "moods": [
     "emozionarmi",
@@ -5540,7 +5589,7 @@
    "verify": false,
    "title_en": "Chi come me",
    "desc_en": "Roy Chen's play directed by Andrée Ruth Shammah: a group of teenagers in a psychiatric ward, between fragility and the will to live. In Italian.",
-   "id": "e226",
+   "id": "e228",
    "key": "2026-12-22-chi-come-me",
    "moods": [
     "dentro",
@@ -5565,7 +5614,7 @@
    "verify": false,
    "title_en": "Voices of Stone: Servillo in the churches of Lombardy",
    "desc_en": "Screening of the first episode of the docuseries on Toni Servillo's Dante readings in six Lombard churches, followed by a talk. Free, booking required. In Italian.",
-   "id": "e227",
+   "id": "e229",
    "key": "2026-12-22-le-voci-della-pietra-servillo-nelle-chiese-di-lo",
    "moods": [
     "emozionarmi"
@@ -5587,7 +5636,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e228",
+   "id": "e230",
    "key": "2026-12-22-otello-di-giuseppe-verdi",
    "moods": [
     "emozionarmi"
@@ -5614,7 +5663,7 @@
    "verify": false,
    "title_en": "Want to know why life is worth living? Words and music for Woody Allen",
    "desc_en": "Emilio Russo's theatrical cabaret on Woody Allen's world, mixing scenes from his films with live 1950s-60s Italian songs. 90 minutes. In Italian.",
-   "id": "e229",
+   "id": "e231",
    "key": "2026-12-22-volete-sapere-perche-vale-la-pena-vivere-parole-",
    "moods": [
     "emozionarmi",
@@ -5637,7 +5686,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e230",
+   "id": "e232",
    "key": "2026-12-22-la-storia-di-natale-con-maria-paiato",
    "moods": [
     "emozionarmi"
@@ -5665,7 +5714,7 @@
    "verify": false,
    "title_en": "Milano Arte Musica: Sacred songs in Baroque Rome by Concerto Romano",
    "desc_en": "Alessandro Quarta's ensemble sings Carissimi, Foggia, Kapsberger and Frescobaldi in a Roman Baroque Christmas concert closing the series. Tickets on Happyticket.",
-   "id": "e231",
+   "id": "e233",
    "key": "2026-12-22-milano-arte-musica-sacrae-cantiones-a-roma-con-c",
    "moods": [
     "emozionarmi"
@@ -5675,6 +5724,30 @@
     9.2025
    ],
    "zona": "Porta Venezia · Città Studi"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "21:00",
+   "title": "Hans Zimmer by Ensemble Symphony Orchestra",
+   "venue": "Teatro Dal Verme (via San Giovanni sul Muro 2)",
+   "cat": "classica",
+   "desc": "Le colonne sonore di Hans Zimmer suonate dall'Ensemble Symphony Orchestra diretta da Giacomo Loprieno. Biglietti su TicketOne.",
+   "url": "https://www.ipomeriggi.it/cartellone/",
+   "free": false,
+   "tags": [],
+   "verify": false,
+   "title_en": "Hans Zimmer by Ensemble Symphony Orchestra",
+   "desc_en": "Hans Zimmer's film scores played by the Ensemble Symphony Orchestra, conducted by Giacomo Loprieno. Tickets on TicketOne.",
+   "id": "e234",
+   "key": "2026-12-22-hans-zimmer-by-ensemble-symphony-orchestra",
+   "moods": [
+    "emozionarmi"
+   ],
+   "geo": [
+    45.4677,
+    9.182
+   ],
+   "zona": "Centro"
   },
   {
    "date": "2026-12-22",
@@ -5689,7 +5762,7 @@
    "verify": false,
    "title_en": "I Swear - È più forte di me at Il Cinemino",
    "desc_en": "Film by Kirk Jones, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e232",
+   "id": "e235",
    "key": "2026-12-22-i-swear-e-piu-forte-di-me-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -5711,7 +5784,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e233",
+   "id": "e236",
    "key": "2026-12-22-una-razza-in-estinzione-tributo-a-giorgio-gaber",
    "moods": [
     "emozionarmi"
@@ -5737,7 +5810,7 @@
    "verify": true,
    "title_en": "Jazz Tuesday: Christmas jam session and open stage",
    "desc_en": "A Christmas open-stage jam session with the Jazz@Milano musicians: come to listen or bring your instrument. Arci membership required.",
-   "id": "e234",
+   "id": "e237",
    "key": "2026-12-22-martedi-in-jazz-christmas-jam-session-e-open-sta",
    "moods": [
     "emozionarmi",
@@ -5762,7 +5835,7 @@
    "verify": false,
    "title_en": "Little Buddha (Bertolucci: i capolavori) at Cineteca Milano",
    "desc_en": "Bertolucci between Seattle and Nepal, searching for a lama's reincarnation. Original language with Italian subtitles.",
-   "id": "e235",
+   "id": "e238",
    "key": "2026-12-22-piccolo-buddha-bertolucci-i-capolavori-alla-cine",
    "moods": [
     "emozionarmi"
@@ -5784,7 +5857,7 @@
    "free": null,
    "tags": [],
    "verify": true,
-   "id": "e236",
+   "id": "e239",
    "key": "2026-12-22-black-ball-boogie",
    "moods": [
     "emozionarmi"
@@ -5808,7 +5881,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e237",
+   "id": "e240",
    "key": "2026-12-23-risate-senza-tempo-stanlio-e-olio-cineconcerto",
    "moods": [
     "bambini",
@@ -5835,7 +5908,7 @@
    "verify": false,
    "title_en": "Behemoth! Una Vita. Da Ricomporre. at Il Cinemino",
    "desc_en": "Screening, dubbed in Italian, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e238",
+   "id": "e241",
    "key": "2026-12-23-behemoth-una-vita-da-ricomporre-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -5860,7 +5933,7 @@
    "status": "esaurito",
    "title_en": "Nureyev's The Nutcracker (matinee)",
    "desc_en": "Tchaikovsky's Christmas ballet in Rudolf Nureyev's choreography, an afternoon performance outside the subscription series. Sold out: try for returns at the box office.",
-   "id": "e239",
+   "id": "e242",
    "key": "2026-12-23-lo-schiaccianoci-di-nureyev-pomeridiana",
    "moods": [
     "emozionarmi"
@@ -5884,7 +5957,7 @@
    "verify": false,
    "title_en": "Lei che Brilla nella Battaglia at Il Cinemino",
    "desc_en": "Film by Joséphine Japy, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e240",
+   "id": "e243",
    "key": "2026-12-23-lei-che-brilla-nella-battaglia-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -5906,7 +5979,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e241",
+   "id": "e244",
    "key": "2026-12-23-i-concerti-del-conservatorio-al-planetario",
    "moods": [
     "emozionarmi"
@@ -5932,7 +6005,7 @@
    "verify": false,
    "title_en": "All or Nothing (Il segreto di Mike Leigh) at Cineteca Milano",
    "desc_en": "Families on a London estate and love to be found again, in the Mike Leigh retrospective. Original language with Italian subtitles.",
-   "id": "e242",
+   "id": "e245",
    "key": "2026-12-23-all-or-nothing-il-segreto-di-mike-leigh-alla-cin",
    "moods": [
     "dentro",
@@ -5957,7 +6030,7 @@
    "verify": false,
    "title_en": "I Swear - È più forte di me at Il Cinemino",
    "desc_en": "Film by Kirk Jones, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e243",
+   "id": "e246",
    "key": "2026-12-23-i-swear-e-piu-forte-di-me-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -5981,7 +6054,7 @@
    "verify": false,
    "title_en": "...and outside it snows!, by Vincenzo Salemme",
    "desc_en": "Vincenzo Salemme's comedy marking his 50 years on stage: three brothers forced to live together for an inheritance and to care for the autistic eldest. From €32. In Italian.",
-   "id": "e244",
+   "id": "e247",
    "key": "2026-12-23-e-fuori-nevica-di-vincenzo-salemme",
    "moods": [
     "emozionarmi",
@@ -6004,7 +6077,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e245",
+   "id": "e248",
    "key": "2026-12-23-lo-schiaccianoci-di-nureyev",
    "moods": [
     "emozionarmi"
@@ -6031,7 +6104,7 @@
    "verify": false,
    "title_en": "Want to know why life is worth living? Words and music for Woody Allen",
    "desc_en": "Emilio Russo's theatrical cabaret on Woody Allen's world, mixing scenes from his films with live 1950s-60s Italian songs. 90 minutes. In Italian.",
-   "id": "e246",
+   "id": "e249",
    "key": "2026-12-23-volete-sapere-perche-vale-la-pena-vivere-parole-",
    "moods": [
     "emozionarmi",
@@ -6056,7 +6129,7 @@
    "verify": false,
    "title_en": "Chi come me",
    "desc_en": "Roy Chen's play directed by Andrée Ruth Shammah: a group of teenagers in a psychiatric ward, between fragility and the will to live. In Italian.",
-   "id": "e247",
+   "id": "e250",
    "key": "2026-12-23-chi-come-me",
    "moods": [
     "dentro",
@@ -6081,7 +6154,7 @@
    "verify": false,
    "title_en": "Peter Pan, the musical",
    "desc_en": "The Peter Pan musical opens at the Arcimboldi for the holidays, running 23 December to 10 January. In Italian.",
-   "id": "e248",
+   "id": "e251",
    "key": "2026-12-23-peter-pan-il-musical",
    "moods": [
     "bambini"
@@ -6103,7 +6176,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e249",
+   "id": "e252",
    "key": "2026-12-23-a-christmas-carol-il-musical",
    "moods": [
     "emozionarmi"
@@ -6129,7 +6202,7 @@
    "verify": false,
    "title_en": "Fjord at Il Cinemino",
    "desc_en": "Film by Cristian Mungiu, original version with Italian subtitles, at the neighbourhood cinema-bar in via Seneca.",
-   "id": "e250",
+   "id": "e253",
    "key": "2026-12-23-fjord-al-cinemino",
    "moods": [
     "emozionarmi"
@@ -6153,7 +6226,7 @@
    "verify": false,
    "title_en": "Love & Pop (Tokyo: esterno notte) at Cineteca Milano",
    "desc_en": "Hideaki Anno's (Evangelion) first live-action film, from Ryū Murakami. Original language with Italian subtitles.",
-   "id": "e251",
+   "id": "e254",
    "key": "2026-12-23-love-pop-tokyo-esterno-notte-alla-cineteca",
    "moods": [
     "emozionarmi"
@@ -6175,7 +6248,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e252",
+   "id": "e255",
    "key": "2026-12-24-a-christmas-carol-il-musical",
    "moods": [
     "emozionarmi"
@@ -6201,7 +6274,7 @@
    "verify": false,
    "title_en": "Happy-Go-Lucky (Il segreto di Mike Leigh) at Cineteca Milano",
    "desc_en": "A bright film for Christmas evening: Poppy's contagious optimism by Mike Leigh. Original language with Italian subtitles.",
-   "id": "e253",
+   "id": "e256",
    "key": "2026-12-25-happy-go-lucky-il-segreto-di-mike-leigh-alla-cin",
    "moods": [
     "emozionarmi"
@@ -6225,7 +6298,7 @@
    "verify": false,
    "title_en": "...and outside it snows!, by Vincenzo Salemme",
    "desc_en": "Vincenzo Salemme's comedy marking his 50 years on stage: three brothers forced to live together for an inheritance and to care for the autistic eldest. From €32. In Italian.",
-   "id": "e254",
+   "id": "e257",
    "key": "2026-12-25-e-fuori-nevica-di-vincenzo-salemme",
    "moods": [
     "emozionarmi",
@@ -6250,7 +6323,7 @@
    "verify": false,
    "title_en": "Shrek at Cinema Ducale",
    "desc_en": "Free screening of the DreamWorks classic for families on St Stephen's morning. In Italian.",
-   "id": "e255",
+   "id": "e258",
    "key": "2026-12-26-shrek-al-cinema-ducale",
    "moods": [
     "bambini"
@@ -6274,7 +6347,7 @@
    "verify": false,
    "title_en": "The Gruffalo & The Gruffalo's Child (Kids series)",
    "desc_en": "The two animated shorts from Julia Donaldson's books, for little ones on St Stephen's Day. In Italian.",
-   "id": "e256",
+   "id": "e259",
    "key": "2026-12-26-il-gruffalo-gruffalo-e-la-sua-piccolina-accendi-",
    "moods": [
     "bambini"
@@ -6298,7 +6371,7 @@
    "verify": false,
    "title_en": "The Birdcage (Gene Hackman) at Cineteca Milano",
    "desc_en": "Mike Nichols' comedy with Robin Williams, Nathan Lane and Gene Hackman, for St Stephen's Day. Original language with Italian subtitles.",
-   "id": "e257",
+   "id": "e260",
    "key": "2026-12-26-piume-di-struzzo-gene-hackman-alla-cineteca",
    "moods": [
     "emozionarmi",
@@ -6323,7 +6396,7 @@
    "verify": false,
    "title_en": "The folding screen of wonders: tour and workshop",
    "desc_en": "90-minute guided tour and family workshop. Free, book on Eventbrite. In Italian.",
-   "id": "e258",
+   "id": "e261",
    "key": "2026-12-26-il-paravento-delle-meraviglie-visita-e-laborator",
    "moods": [
     "bambini",
@@ -6348,7 +6421,7 @@
    "verify": false,
    "title_en": "Knights, golden cards and Toni's cake",
    "desc_en": "Castle tour for ages 6-10, with knights and the panettone legend. Kids €10, adults €20. In Italian.",
-   "id": "e259",
+   "id": "e262",
    "key": "2026-12-26-cavalieri-carte-d-oro-e-il-dolce-di-toni",
    "moods": [
     "bambini"
@@ -6372,7 +6445,7 @@
    "verify": false,
    "title_en": "Peter Pan, the musical",
    "desc_en": "The musical set to Edoardo Bennato's songs, with Leonardo Cecchi as Peter Pan, Martha Rossi as Wendy and Filippo Strocchi as Captain Hook. In Italian.",
-   "id": "e260",
+   "id": "e263",
    "key": "2026-12-26-peter-pan-il-musical",
    "moods": [
     "bambini"
@@ -6396,7 +6469,7 @@
    "verify": false,
    "title_en": "Christmas special: workshop at Poldi Pezzoli",
    "desc_en": "Family creative workshop on St Stephen's Day, included in the museum ticket. In Italian.",
-   "id": "e261",
+   "id": "e264",
    "key": "2026-12-26-speciale-natale-laboratorio-al-poldi-pezzoli",
    "moods": [
     "bambini",
@@ -6421,7 +6494,7 @@
    "verify": false,
    "title_en": "Tempi moderni at Cinema Godard",
    "desc_en": "Film by Charlie Chaplin, Classici series. Tickets 4 to 8.50 euros.",
-   "id": "e262",
+   "id": "e265",
    "key": "2026-12-26-tempi-moderni-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -6445,7 +6518,7 @@
    "verify": false,
    "title_en": "An Ideal Husband, by Oscar Wilde",
    "desc_en": "Oscar Wilde's comedy of political blackmail, marriage and hypocrisy in Victorian London, a new Elfo production. Tickets €16-38. In Italian.",
-   "id": "e263",
+   "id": "e266",
    "key": "2026-12-26-un-marito-ideale-di-oscar-wilde",
    "moods": [
     "emozionarmi",
@@ -6468,7 +6541,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e264",
+   "id": "e267",
    "key": "2026-12-26-a-christmas-carol-il-musical",
    "moods": [
     "emozionarmi"
@@ -6494,7 +6567,7 @@
    "verify": false,
    "title_en": "La Gradiva at Cinema Godard",
    "desc_en": "Screening, Replay series: films worth seeing again on the big screen. Tickets 4 to 8.50 euros.",
-   "id": "e265",
+   "id": "e268",
    "key": "2026-12-26-la-gradiva-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -6518,7 +6591,7 @@
    "verify": false,
    "title_en": "Close encounters… at the Planetarium",
    "desc_en": "St Stephen's Day special between sky and cinema, on extraterrestrial encounters on screen. In Italian.",
-   "id": "e266",
+   "id": "e269",
    "key": "2026-12-26-incontri-ravvicinati-al-planetario",
    "moods": [
     "pensare"
@@ -6542,7 +6615,7 @@
    "verify": false,
    "title_en": "The Servant (Omaggio a Joseph Losey) at Cineteca Milano",
    "desc_en": "The first Losey-Pinter collaboration: servant and master swap roles, with Dirk Bogarde. Original language with Italian subtitles.",
-   "id": "e267",
+   "id": "e270",
    "key": "2026-12-26-il-servo-omaggio-a-joseph-losey-alla-cineteca",
    "moods": [
     "emozionarmi"
@@ -6566,7 +6639,7 @@
    "verify": false,
    "title_en": "...and outside it snows!, by Vincenzo Salemme",
    "desc_en": "Vincenzo Salemme's comedy marking his 50 years on stage: three brothers forced to live together for an inheritance and to care for the autistic eldest. From €32. In Italian.",
-   "id": "e268",
+   "id": "e271",
    "key": "2026-12-26-e-fuori-nevica-di-vincenzo-salemme",
    "moods": [
     "emozionarmi",
@@ -6591,7 +6664,7 @@
    "verify": true,
    "title_en": "Want to know why life is worth living? Words and music for Woody Allen",
    "desc_en": "Emilio Russo's theatrical cabaret on Woody Allen's world, mixing scenes from his films with live 1950s-60s Italian songs. 90 minutes. In Italian.",
-   "id": "e269",
+   "id": "e272",
    "key": "2026-12-26-volete-sapere-perche-vale-la-pena-vivere-parole-",
    "moods": [
     "emozionarmi",
@@ -6616,7 +6689,7 @@
    "verify": false,
    "title_en": "Drive at Cinema Godard",
    "desc_en": "Film by Nicolas Winding Refn, Replay series: films worth seeing again on the big screen. Tickets 4 to 8.50 euros.",
-   "id": "e270",
+   "id": "e273",
    "key": "2026-12-26-drive-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -6640,7 +6713,7 @@
    "verify": false,
    "title_en": "Peter Pan, the musical (evening show)",
    "desc_en": "The musical set to Edoardo Bennato's songs, with Leonardo Cecchi as Peter Pan, Martha Rossi as Wendy and Filippo Strocchi as Captain Hook. In Italian.",
-   "id": "e271",
+   "id": "e274",
    "key": "2026-12-26-peter-pan-il-musical-replica-serale",
    "moods": [
     "bambini"
@@ -6664,7 +6737,7 @@
    "verify": false,
    "title_en": "A Christmas Carol, the musical (evening show)",
    "desc_en": "Second Boxing Day performance of the Dickens musical written and directed by Melina Pellicano, with a cast of 20+ including young performers. In Italian.",
-   "id": "e272",
+   "id": "e275",
    "key": "2026-12-26-a-christmas-carol-il-musical-replica-serale",
    "moods": [
     "bambini"
@@ -6686,7 +6759,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e273",
+   "id": "e276",
    "key": "2026-12-26-due-cuori-in-chat-di-ray-cooney",
    "moods": [
     "ridere"
@@ -6712,7 +6785,7 @@
    "verify": false,
    "title_en": "Harlem Gospel Choir: Christmas show",
    "desc_en": "Harlem's famous choir in its Christmas show at Blue Note. The 20:30 set is sold out; the late set is €36 online, €41 at the door.",
-   "id": "e274",
+   "id": "e277",
    "key": "2026-12-26-harlem-gospel-choir-christmas-show",
    "moods": [
     "emozionarmi"
@@ -6736,7 +6809,7 @@
    "verify": true,
    "title_en": "Sister Act, the musical",
    "desc_en": "The musical based on the Whoopi Goldberg film, directed by Chiara Noschese, with Speranza Tesoro as Deloris. Running until 17 January. In Italian.",
-   "id": "e275",
+   "id": "e278",
    "key": "2026-12-26-sister-act-il-musical",
    "moods": [
     "emozionarmi"
@@ -6760,7 +6833,7 @@
    "verify": false,
    "title_en": "The Little Prince",
    "desc_en": "The Little Prince with theatre, music, video projections and magic, directed by Chiara Noschese with Cristian Ruiz: for children, adults and dreamers. In Italian.",
-   "id": "e276",
+   "id": "e279",
    "key": "2026-12-27-il-piccolo-principe",
    "moods": [
     "bambini"
@@ -6782,7 +6855,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e277",
+   "id": "e280",
    "key": "2026-12-27-a-christmas-carol-il-musical",
    "moods": [
     "emozionarmi"
@@ -6808,7 +6881,7 @@
    "verify": false,
    "title_en": "Who's hiding under the bow? Animated tour",
    "desc_en": "Animated tour for ages 5-10. €10 per person plus adult entry. In Italian.",
-   "id": "e278",
+   "id": "e281",
    "key": "2026-12-27-chi-si-nasconde-sotto-al-fiocco-visita-animata",
    "moods": [
     "bambini"
@@ -6832,7 +6905,7 @@
    "verify": false,
    "title_en": "Mr. Turner (Il segreto di Mike Leigh) at Cineteca Milano",
    "desc_en": "Timothy Spall as painter J.M.W. Turner in Mike Leigh's portrait. Original language with Italian subtitles.",
-   "id": "e279",
+   "id": "e282",
    "key": "2026-12-27-turner-il-segreto-di-mike-leigh-alla-cineteca",
    "moods": [
     "emozionarmi"
@@ -6856,7 +6929,7 @@
    "verify": false,
    "title_en": "A Mouse Under the Tree (Kids series)",
    "desc_en": "Norwegian animated film (80 min): a mouse family preps for the holidays until humans arrive. In Italian.",
-   "id": "e280",
+   "id": "e283",
    "key": "2026-12-27-un-topolino-sotto-l-albero-accendi-il-cinema-kid",
    "moods": [
     "bambini"
@@ -6880,7 +6953,7 @@
    "verify": false,
    "title_en": "...and outside it snows!, by Vincenzo Salemme",
    "desc_en": "Vincenzo Salemme's comedy marking his 50 years on stage: three brothers forced to live together for an inheritance and to care for the autistic eldest. From €32. In Italian.",
-   "id": "e281",
+   "id": "e284",
    "key": "2026-12-27-e-fuori-nevica-di-vincenzo-salemme",
    "moods": [
     "emozionarmi",
@@ -6905,7 +6978,7 @@
    "verify": false,
    "title_en": "Il Corsetto (versione italiana) at Cinema Godard",
    "desc_en": "Film by Louis Clichy, recent films picked by the Fondazione. Tickets 4 to 8.50 euros.",
-   "id": "e282",
+   "id": "e285",
    "key": "2026-12-27-il-corsetto-versione-italiana-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -6929,7 +7002,7 @@
    "verify": false,
    "title_en": "Aladdin's Lamp, Carlo Colla & Figli string puppets",
    "desc_en": "The Arabian Nights tale told with the historic Colla string marionettes, running through 6 January. From €22. In Italian.",
-   "id": "e283",
+   "id": "e286",
    "key": "2026-12-27-la-lampada-di-aladino-marionette-della-compagnia",
    "moods": [
     "bambini"
@@ -6953,7 +7026,7 @@
    "verify": false,
    "title_en": "Peter Pan, the musical",
    "desc_en": "The musical set to Edoardo Bennato's songs, with Leonardo Cecchi as Peter Pan, Martha Rossi as Wendy and Filippo Strocchi as Captain Hook. In Italian.",
-   "id": "e284",
+   "id": "e287",
    "key": "2026-12-27-peter-pan-il-musical",
    "moods": [
     "bambini"
@@ -6975,7 +7048,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e285",
+   "id": "e288",
    "key": "2026-12-27-qualcuno-ha-visto-babbo-natale",
    "moods": [
     "bambini",
@@ -7002,7 +7075,7 @@
    "verify": false,
    "title_en": "An all-gold nativity: family tour",
    "desc_en": "Christmas tour for ages 6-10, meeting at the Filarete Tower infopoint. Kids €10, adults €20. In Italian.",
-   "id": "e286",
+   "id": "e289",
    "key": "2026-12-27-un-presepe-tutto-d-oro-visita-per-famiglie",
    "moods": [
     "bambini"
@@ -7026,7 +7099,7 @@
    "verify": false,
    "title_en": "Once upon a time, twice a heart (ages 3+)",
    "desc_en": "Two unborn children build the world from water, leaves and feathers, to songs by Brel and Trenet. 50 min. Tickets €12-15, family pack €36.",
-   "id": "e287",
+   "id": "e290",
    "key": "2026-12-27-c-era-2-volte-1-cuore-da-3-anni",
    "moods": [
     "bambini"
@@ -7050,7 +7123,7 @@
    "verify": false,
    "title_en": "An Ideal Husband, by Oscar Wilde",
    "desc_en": "Oscar Wilde's comedy of political blackmail, marriage and hypocrisy in Victorian London, a new Elfo production. Tickets €16-38. In Italian.",
-   "id": "e288",
+   "id": "e291",
    "key": "2026-12-27-un-marito-ideale-di-oscar-wilde",
    "moods": [
     "emozionarmi",
@@ -7075,7 +7148,7 @@
    "verify": true,
    "title_en": "Want to know why life is worth living? Words and music for Woody Allen",
    "desc_en": "Emilio Russo's theatrical cabaret on Woody Allen's world, mixing scenes from his films with live 1950s-60s Italian songs. 90 minutes. In Italian.",
-   "id": "e289",
+   "id": "e292",
    "key": "2026-12-27-volete-sapere-perche-vale-la-pena-vivere-parole-",
    "moods": [
     "emozionarmi",
@@ -7100,7 +7173,7 @@
    "verify": false,
    "title_en": "A Christmas Carol, the musical (evening show)",
    "desc_en": "Last performance of the Dickens Christmas musical: Scrooge and the three spirits, by Melina Pellicano, music by Stefano Lori and Marco Caselle. In Italian.",
-   "id": "e290",
+   "id": "e293",
    "key": "2026-12-27-a-christmas-carol-il-musical-replica-serale",
    "moods": [
     "bambini"
@@ -7122,7 +7195,7 @@
    "free": null,
    "tags": [],
    "verify": false,
-   "id": "e291",
+   "id": "e294",
    "key": "2026-12-27-due-cuori-in-chat-di-ray-cooney",
    "moods": [
     "ridere"
@@ -7148,7 +7221,7 @@
    "verify": false,
    "title_en": "I Diavoli at Cinema Godard",
    "desc_en": "Screening, Classici series. Tickets 4 to 8.50 euros.",
-   "id": "e292",
+   "id": "e295",
    "key": "2026-12-27-i-diavoli-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -7172,7 +7245,7 @@
    "verify": false,
    "title_en": "Candlelight: Queen vs ABBA",
    "desc_en": "A string quartet plays Queen and ABBA hits by candlelight. Coldplay tribute at 21:45; Fever tickets from about €25.",
-   "id": "e293",
+   "id": "e296",
    "key": "2026-12-27-candlelight-queen-vs-abba",
    "moods": [
     "emozionarmi"
@@ -7196,7 +7269,7 @@
    "verify": false,
    "title_en": "Se mi lasci ti cancello at Cinema Godard",
    "desc_en": "Film by Michel Gondry, Replay series: films worth seeing again on the big screen. Tickets 4 to 8.50 euros.",
-   "id": "e294",
+   "id": "e297",
    "key": "2026-12-27-se-mi-lasci-ti-cancello-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -7221,7 +7294,7 @@
    "title_en": "Harlem Gospel Choir: Christmas show",
    "desc_en": "Harlem's famous choir in its Christmas show at Blue Note: both sets (20:30 and 22:30) are reported sold out.",
    "status": "esaurito",
-   "id": "e295",
+   "id": "e298",
    "key": "2026-12-27-harlem-gospel-choir-christmas-show",
    "moods": [
     "emozionarmi"
@@ -7245,7 +7318,7 @@
    "verify": true,
    "title_en": "Sister Act, the musical",
    "desc_en": "The musical based on the Whoopi Goldberg film, directed by Chiara Noschese, with Speranza Tesoro as Deloris. Running until 17 January. In Italian.",
-   "id": "e296",
+   "id": "e299",
    "key": "2026-12-27-sister-act-il-musical",
    "moods": [
     "emozionarmi"
@@ -7269,7 +7342,7 @@
    "verify": true,
    "title_en": "Guided tour: Artemisia Gentileschi's Annunciation",
    "desc_en": "Guided talk on Artemisia's Annunciation, this year's Capolavoro per Milano. Museum entry €10. In Italian.",
-   "id": "e297",
+   "id": "e300",
    "key": "2026-12-27-visita-narrata-artemisia-gentileschi-annunciazio",
    "moods": [
     "pensare"
@@ -7293,7 +7366,7 @@
    "verify": false,
    "title_en": "Of Life and Love (Doppio sogno) at Cineteca Milano",
    "desc_en": "1954 anthology film from Pirandello stories, in the Toccafondo series. In Italian.",
-   "id": "e298",
+   "id": "e301",
    "key": "2026-12-28-questa-e-la-vita-doppio-sogno-alla-cineteca",
    "moods": [
     "emozionarmi"
@@ -7317,7 +7390,7 @@
    "verify": false,
    "title_en": "Minotaur – Nel labirinto del potere at Cinema Godard",
    "desc_en": "Screening, Replay series: films worth seeing again on the big screen. Tickets 4 to 8.50 euros.",
-   "id": "e299",
+   "id": "e302",
    "key": "2026-12-28-minotaur-nel-labirinto-del-potere-al-cinema-goda",
    "moods": [
     "emozionarmi"
@@ -7341,7 +7414,7 @@
    "verify": false,
    "title_en": "A New Dawn at Cinema Godard",
    "desc_en": "Screening, Replay series: films worth seeing again on the big screen. Tickets 4 to 8.50 euros.",
-   "id": "e300",
+   "id": "e303",
    "key": "2026-12-28-a-new-dawn-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -7365,7 +7438,7 @@
    "verify": false,
    "title_en": "An Ideal Husband, by Oscar Wilde",
    "desc_en": "Oscar Wilde's comedy of political blackmail, marriage and hypocrisy in Victorian London, a new Elfo production. Tickets €16-38. In Italian.",
-   "id": "e301",
+   "id": "e304",
    "key": "2026-12-28-un-marito-ideale-di-oscar-wilde",
    "moods": [
     "emozionarmi",
@@ -7390,7 +7463,7 @@
    "verify": false,
    "title_en": "Digger at Cinema Godard",
    "desc_en": "Screening, Replay series: films worth seeing again on the big screen. Tickets 4 to 8.50 euros.",
-   "id": "e302",
+   "id": "e305",
    "key": "2026-12-28-digger-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -7414,7 +7487,7 @@
    "verify": false,
    "title_en": "Last Tango in Paris (Bertolucci: i capolavori) at Cineteca Milano",
    "desc_en": "Marlon Brando and Maria Schneider in Bertolucci's most debated film. Original language with Italian subtitles.",
-   "id": "e303",
+   "id": "e306",
    "key": "2026-12-28-ultimo-tango-a-parigi-bertolucci-i-capolavori-al",
    "moods": [
     "emozionarmi"
@@ -7438,7 +7511,7 @@
    "verify": false,
    "title_en": "Harlem Gospel Choir: Christmas show",
    "desc_en": "Harlem's famous choir in its Christmas show at Blue Note. The 20:30 set is sold out; the late set is €36 online, €41 at the door.",
-   "id": "e304",
+   "id": "e307",
    "key": "2026-12-28-harlem-gospel-choir-christmas-show",
    "moods": [
     "emozionarmi"
@@ -7462,7 +7535,7 @@
    "verify": false,
    "title_en": "47 morto che parla (Doppio sogno) at Cineteca Milano",
    "desc_en": "Totò as a miser and swindler in Carlo Ludovico Bragaglia's 1950 comedy. In Italian.",
-   "id": "e305",
+   "id": "e308",
    "key": "2026-12-29-47-morto-che-parla-doppio-sogno-alla-cineteca",
    "moods": [
     "emozionarmi",
@@ -7487,7 +7560,7 @@
    "verify": false,
    "title_en": "Ryuichi Sakamoto | Opus (Bertolucci: i capolavori) at Cineteca Milano",
    "desc_en": "Sakamoto's final piano performance filmed by Neo Sora, in the Bertolucci series. Original language with Italian subtitles.",
-   "id": "e306",
+   "id": "e309",
    "key": "2026-12-29-ryuichi-sakamoto-opus-bertolucci-i-capolavori-al",
    "moods": [
     "emozionarmi"
@@ -7511,7 +7584,7 @@
    "verify": false,
    "title_en": "Aladdin's Lamp, Carlo Colla & Figli string puppets",
    "desc_en": "The Arabian Nights tale told with the historic Colla string marionettes, running through 6 January. From €22. In Italian.",
-   "id": "e307",
+   "id": "e310",
    "key": "2026-12-29-la-lampada-di-aladino-marionette-della-compagnia",
    "moods": [
     "bambini"
@@ -7535,7 +7608,7 @@
    "verify": false,
    "title_en": "Peterloo (Il segreto di Mike Leigh) at Cineteca Milano",
    "desc_en": "Mike Leigh reconstructs the 1819 Manchester massacre. Original language with Italian subtitles.",
-   "id": "e308",
+   "id": "e311",
    "key": "2026-12-29-peterloo-il-segreto-di-mike-leigh-alla-cineteca",
    "moods": [
     "emozionarmi"
@@ -7559,7 +7632,7 @@
    "verify": false,
    "title_en": "...and outside it snows!, by Vincenzo Salemme",
    "desc_en": "Vincenzo Salemme's comedy marking his 50 years on stage: three brothers forced to live together for an inheritance and to care for the autistic eldest. From €32. In Italian.",
-   "id": "e309",
+   "id": "e312",
    "key": "2026-12-29-e-fuori-nevica-di-vincenzo-salemme",
    "moods": [
     "emozionarmi",
@@ -7586,7 +7659,7 @@
    "verify": false,
    "title_en": "La Noce d'Alfonse, Cirque Alfonse",
    "desc_en": "The Quebec circus collective stages a wedding party of acrobatics and live music, running to 10 January. From €21.",
-   "id": "e310",
+   "id": "e313",
    "key": "2026-12-29-la-noce-d-alfonse-cirque-alfonse",
    "moods": [
     "bambini",
@@ -7613,7 +7686,7 @@
    "verify": false,
    "title_en": "New Year Concert: Beethoven's Ninth with the Sinfonica di Milano",
    "desc_en": "Case Scaglione conducts the Milan Symphony Orchestra and Chorus in Beethoven's Ninth with Fiorani, Verrecchia, Mancini and Ravizza. Stalls €52, gallery €42, under-35 discounts.",
-   "id": "e311",
+   "id": "e314",
    "key": "2026-12-29-concerto-di-capodanno-la-nona-di-beethoven-con-l",
    "moods": [
     "emozionarmi"
@@ -7638,7 +7711,7 @@
    "status": "ultimi posti",
    "title_en": "Verdi's Otello",
    "desc_en": "The Otello that opened La Scala's season, conducted by Myung-Whun Chung: a performance outside the subscription series, last seats available. Sung in Italian with surtitles.",
-   "id": "e312",
+   "id": "e315",
    "key": "2026-12-29-otello-di-giuseppe-verdi",
    "moods": [
     "emozionarmi"
@@ -7662,7 +7735,7 @@
    "verify": false,
    "title_en": "An Ideal Husband, by Oscar Wilde",
    "desc_en": "Wilde's comedy about a model politician blackmailed over an old secret, directed by Bruni and Frongia (Elfo with LAC Lugano). Runs to 6 January. In Italian.",
-   "id": "e313",
+   "id": "e316",
    "key": "2026-12-29-un-marito-ideale-di-oscar-wilde",
    "moods": [
     "emozionarmi",
@@ -7687,7 +7760,7 @@
    "verify": false,
    "title_en": "Want to know why life is worth living? Words and music for Woody Allen",
    "desc_en": "Emilio Russo's theatrical cabaret on Woody Allen's world, mixing scenes from his films with live 1950s-60s Italian songs. 90 minutes. In Italian.",
-   "id": "e314",
+   "id": "e317",
    "key": "2026-12-29-volete-sapere-perche-vale-la-pena-vivere-parole-",
    "moods": [
     "emozionarmi",
@@ -7712,7 +7785,7 @@
    "verify": false,
    "title_en": "Tape, by Stephen Belber",
    "desc_en": "In a motel room three former high-school friends fight over the truth of an ambiguous night years ago. Directed by Bruno Fornasari, 60 min. From €9 to €25. In Italian.",
-   "id": "e315",
+   "id": "e318",
    "key": "2026-12-29-tape-di-stephen-belber",
    "moods": [
     "emozionarmi"
@@ -7736,7 +7809,7 @@
    "verify": false,
    "title_en": "Peter Pan, the musical",
    "desc_en": "The musical set to Edoardo Bennato's songs, with Leonardo Cecchi as Peter Pan, Martha Rossi as Wendy and Filippo Strocchi as Captain Hook. In Italian.",
-   "id": "e316",
+   "id": "e319",
    "key": "2026-12-29-peter-pan-il-musical",
    "moods": [
     "bambini"
@@ -7760,7 +7833,7 @@
    "verify": false,
    "title_en": "Two Hearts in a Chat, by Ray Cooney",
    "desc_en": "A Ray Cooney farce directed by Matteo Vacca, full of double lives and online encounters. Stalls €26, gallery €22. In Italian.",
-   "id": "e317",
+   "id": "e320",
    "key": "2026-12-29-due-cuori-in-chat-di-ray-cooney",
    "moods": [
     "emozionarmi",
@@ -7785,7 +7858,7 @@
    "verify": false,
    "title_en": "Harlem Gospel Choir: Christmas show",
    "desc_en": "Harlem's famous choir in its Christmas show at Blue Note. The 20:30 set is sold out; the late set is €36 online, €41 at the door.",
-   "id": "e318",
+   "id": "e321",
    "key": "2026-12-29-harlem-gospel-choir-christmas-show",
    "moods": [
     "emozionarmi"
@@ -7809,7 +7882,7 @@
    "verify": true,
    "title_en": "Guided tour: Artemisia Gentileschi's Annunciation",
    "desc_en": "Guided talk on Artemisia's Annunciation, this year's Capolavoro per Milano. Museum entry €10. In Italian.",
-   "id": "e319",
+   "id": "e322",
    "key": "2026-12-29-visita-narrata-artemisia-gentileschi-annunciazio",
    "moods": [
     "pensare"
@@ -7833,7 +7906,7 @@
    "verify": false,
    "title_en": "The Go-Between (Omaggio a Joseph Losey) at Cineteca Milano",
    "desc_en": "1971 Palme d'Or written by Harold Pinter: an English summer and a secret. Original language with Italian subtitles.",
-   "id": "e320",
+   "id": "e323",
    "key": "2026-12-30-messaggero-d-amore-omaggio-a-joseph-losey-alla-c",
    "moods": [
     "dentro",
@@ -7858,7 +7931,7 @@
    "verify": false,
    "title_en": "The Witches (Doppio sogno) at Cineteca Milano",
    "desc_en": "Silvana Mangano in five episodes by Visconti, Pasolini, De Sica and others (1967). In Italian.",
-   "id": "e321",
+   "id": "e324",
    "key": "2026-12-30-le-streghe-doppio-sogno-alla-cineteca",
    "moods": [
     "emozionarmi"
@@ -7882,7 +7955,7 @@
    "verify": false,
    "title_en": "The Little Prince",
    "desc_en": "The Little Prince with theatre, music, video projections and magic, directed by Chiara Noschese with Cristian Ruiz: for children, adults and dreamers. In Italian.",
-   "id": "e322",
+   "id": "e325",
    "key": "2026-12-30-il-piccolo-principe",
    "moods": [
     "bambini"
@@ -7906,7 +7979,7 @@
    "verify": false,
    "title_en": "L'estranea at Cinema Godard",
    "desc_en": "Screening, Replay series: films worth seeing again on the big screen. Tickets 4 to 8.50 euros.",
-   "id": "e323",
+   "id": "e326",
    "key": "2026-12-30-l-estranea-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -7930,7 +8003,7 @@
    "verify": false,
    "title_en": "Aladdin's Lamp, Carlo Colla & Figli string puppets",
    "desc_en": "The Arabian Nights tale told with the historic Colla string marionettes, running through 6 January. From €22. In Italian.",
-   "id": "e324",
+   "id": "e327",
    "key": "2026-12-30-la-lampada-di-aladino-marionette-della-compagnia",
    "moods": [
     "bambini"
@@ -7954,7 +8027,7 @@
    "verify": false,
    "title_en": "Our universe: stars, galaxies, nebulae",
    "desc_en": "Lecture-show under the dome exploring stars, galaxies and nebulae. In Italian.",
-   "id": "e325",
+   "id": "e328",
    "key": "2026-12-30-il-nostro-universo-stelle-galassie-nebulose",
    "moods": [
     "pensare"
@@ -7978,7 +8051,7 @@
    "verify": false,
    "title_en": "Josephine at Cinema Godard",
    "desc_en": "Screening, Classici series. Tickets 4 to 8.50 euros.",
-   "id": "e326",
+   "id": "e329",
    "key": "2026-12-30-josephine-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -8002,7 +8075,7 @@
    "verify": false,
    "title_en": "...and outside it snows!, by Vincenzo Salemme",
    "desc_en": "Vincenzo Salemme's comedy marking his 50 years on stage: three brothers forced to live together for an inheritance and to care for the autistic eldest. From €32. In Italian.",
-   "id": "e327",
+   "id": "e330",
    "key": "2026-12-30-e-fuori-nevica-di-vincenzo-salemme",
    "moods": [
     "emozionarmi",
@@ -8027,7 +8100,7 @@
    "verify": false,
    "title_en": "Tape, by Stephen Belber",
    "desc_en": "In a motel room three former high-school friends fight over the truth of an ambiguous night years ago. Directed by Bruno Fornasari, 60 min. From €9 to €25. In Italian.",
-   "id": "e328",
+   "id": "e331",
    "key": "2026-12-30-tape-di-stephen-belber",
    "moods": [
     "emozionarmi"
@@ -8051,7 +8124,7 @@
    "verify": false,
    "title_en": "New Year Concert: Beethoven's Ninth with the Sinfonica di Milano",
    "desc_en": "Case Scaglione conducts the Milan Symphony Orchestra and Chorus in Beethoven's Ninth with Fiorani, Verrecchia, Mancini and Ravizza. Stalls €52, gallery €42, under-35 discounts.",
-   "id": "e329",
+   "id": "e332",
    "key": "2026-12-30-concerto-di-capodanno-la-nona-di-beethoven-con-l",
    "moods": [
     "emozionarmi"
@@ -8076,7 +8149,7 @@
    "status": "ultimi posti",
    "title_en": "Nureyev's The Nutcracker",
    "desc_en": "The year's last performance of Tchaikovsky's ballet by La Scala Ballet in Nureyev's choreography. Outside the subscription series, last seats.",
-   "id": "e330",
+   "id": "e333",
    "key": "2026-12-30-lo-schiaccianoci-di-nureyev",
    "moods": [
     "emozionarmi"
@@ -8100,7 +8173,7 @@
    "verify": false,
    "title_en": "An Ideal Husband, by Oscar Wilde",
    "desc_en": "Wilde's comedy about a model politician blackmailed over an old secret, directed by Bruni and Frongia (Elfo with LAC Lugano). Runs to 6 January. In Italian.",
-   "id": "e331",
+   "id": "e334",
    "key": "2026-12-30-un-marito-ideale-di-oscar-wilde",
    "moods": [
     "emozionarmi",
@@ -8125,7 +8198,7 @@
    "verify": false,
    "title_en": "Want to know why life is worth living? Words and music for Woody Allen",
    "desc_en": "Emilio Russo's theatrical cabaret on Woody Allen's world, mixing scenes from his films with live 1950s-60s Italian songs. 90 minutes. In Italian.",
-   "id": "e332",
+   "id": "e335",
    "key": "2026-12-30-volete-sapere-perche-vale-la-pena-vivere-parole-",
    "moods": [
     "emozionarmi",
@@ -8150,7 +8223,7 @@
    "verify": false,
    "title_en": "La Noce d'Alfonse, Cirque Alfonse",
    "desc_en": "The Quebec circus collective stages a wedding party of acrobatics and live music, running to 10 January. From €21.",
-   "id": "e333",
+   "id": "e336",
    "key": "2026-12-30-la-noce-d-alfonse-cirque-alfonse",
    "moods": [
     "bambini",
@@ -8175,7 +8248,7 @@
    "verify": false,
    "title_en": "The Debut – La grande occasione at Cinema Godard",
    "desc_en": "Film by Jesse Eisenberg, recent films picked by the Fondazione. Tickets 4 to 8.50 euros.",
-   "id": "e334",
+   "id": "e337",
    "key": "2026-12-30-the-debut-la-grande-occasione-al-cinema-godard",
    "moods": [
     "emozionarmi"
@@ -8199,7 +8272,7 @@
    "verify": false,
    "title_en": "Peter Pan, the musical",
    "desc_en": "The musical set to Edoardo Bennato's songs, with Leonardo Cecchi as Peter Pan, Martha Rossi as Wendy and Filippo Strocchi as Captain Hook. In Italian.",
-   "id": "e335",
+   "id": "e338",
    "key": "2026-12-30-peter-pan-il-musical",
    "moods": [
     "bambini"
@@ -8223,7 +8296,7 @@
    "verify": false,
    "title_en": "Two Hearts in a Chat, by Ray Cooney",
    "desc_en": "A Ray Cooney farce directed by Matteo Vacca, full of double lives and online encounters. Stalls €26, gallery €22. In Italian.",
-   "id": "e336",
+   "id": "e339",
    "key": "2026-12-30-due-cuori-in-chat-di-ray-cooney",
    "moods": [
     "emozionarmi",
@@ -8248,7 +8321,7 @@
    "verify": false,
    "title_en": "Harlem Gospel Choir: Christmas show",
    "desc_en": "Harlem's famous choir in its Christmas show at Blue Note. The 20:30 set is sold out; the late set is €36 online, €41 at the door.",
-   "id": "e337",
+   "id": "e340",
    "key": "2026-12-30-harlem-gospel-choir-christmas-show",
    "moods": [
     "emozionarmi"
@@ -8272,7 +8345,7 @@
    "verify": true,
    "title_en": "Guided tour: Artemisia Gentileschi's Annunciation",
    "desc_en": "Guided talk on Artemisia's Annunciation, this year's Capolavoro per Milano. Museum entry €10. In Italian.",
-   "id": "e338",
+   "id": "e341",
    "key": "2026-12-30-visita-narrata-artemisia-gentileschi-annunciazio",
    "moods": [
     "pensare"

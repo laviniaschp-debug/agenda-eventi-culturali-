@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-lezione-di-cinema-con-ferzan-ozpetek@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261217T190000
 DTEND;TZID=Europe/Rome:20261217T210000
 SUMMARY:Lezione di cinema con Ferzan Ozpetek
@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-in-duomo-con-labarocca-e-la-s@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T220000
 SUMMARY:Concerto di Natale in Duomo con laBarocca e la Schola Cantorum
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-rose-anteprima-con-markus-schleinzer-al-cinema-g@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T200000
 DTEND;TZID=Europe/Rome:20261219T220000
 SUMMARY:Rose\, anteprima con Markus Schleinzer al Cinema Godard
@@ -73,7 +73,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-per-jafar-panahi-il-cerchio-presentato-da-albert@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T103000
 DTEND;TZID=Europe/Rome:20261220T123000
 SUMMARY:Per Jafar Panahi: Il cerchio presentato da Alberto Barbera
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-di-natale-diretto-da-myung-whun-chung@acculturiamoc
  i.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T200000
 DTEND;TZID=Europe/Rome:20261220T220000
 SUMMARY:Concerto di Natale diretto da Myung-Whun Chung
@@ -102,7 +102,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261229T193000
 DTEND;TZID=Europe/Rome:20261229T213000
 SUMMARY:La noce d'Alfonse\, Cirque Alfonse
@@ -116,7 +116,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-concerto-di-capodanno-la-nona-di-beethoven-con-l@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T220000
 SUMMARY:Concerto di Capodanno: la Nona di Beethoven con la Sinfonica di Mil

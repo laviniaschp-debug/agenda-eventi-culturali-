@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-18-aspettando-il-natale-storie-piccolissime@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T103000
 DTEND;TZID=Europe/Rome:20261218T123000
 SUMMARY:Aspettando il Natale: storie piccolissime
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T203000
 DTEND;TZID=Europe/Rome:20261218T223000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -55,7 +55,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-cenerentola-on-ice-the-imperial-ice-stars@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cenerentola on Ice\, The Imperial Ice Stars
@@ -70,7 +70,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-lo-schiaccianoci-balletto-di-milano@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Lo schiaccianoci\, Balletto di Milano
@@ -84,7 +84,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-coccole-d-inverno-nati-per-leggere@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T101500
 DTEND;TZID=Europe/Rome:20261219T121500
 SUMMARY:Coccole d'inverno – Nati per Leggere
@@ -99,7 +99,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-accendiamo-il-natale-laboratorio-al-junior-lab@acculturiamoc
  i.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T103000
 DTEND;TZID=Europe/Rome:20261219T123000
 SUMMARY:Accendiamo il Natale: laboratorio al Junior Lab
@@ -112,7 +112,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-pianeta-degli-alberi-di-natale@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T103000
 DTEND;TZID=Europe/Rome:20261219T123000
 SUMMARY:Il pianeta degli alberi di Natale
@@ -126,7 +126,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-piccolo-principe@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T110000
 DTEND;TZID=Europe/Rome:20261219T130000
 SUMMARY:Il Piccolo Principe
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-favolosa-storia-del-grinch-che-rubo-il-natale@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T110000
 DTEND;TZID=Europe/Rome:20261219T130000
 SUMMARY:La favolosa storia del Grinch che rubò il Natale
@@ -155,7 +155,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-e-natale-tavola-in-festa@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T110000
 DTEND;TZID=Europe/Rome:20261219T130000
 SUMMARY:È Natale… tavola in festa!
@@ -170,7 +170,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -184,7 +184,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-favole-di-natale-visita-e-letture@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:Favole di Natale: visita e letture
@@ -198,7 +198,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-notte-in-cui-babbo-divenne-natale@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:La notte in cui Babbo divenne Natale
@@ -213,7 +213,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-sacco-di-babbo-natale-visita-gioco@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T160000
 DTEND;TZID=Europe/Rome:20261219T180000
 SUMMARY:Il sacco di Babbo Natale: visita gioco
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Cappuccetto Rosso. Nella pancia del Lupo (da 5 anni)
@@ -243,7 +243,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-il-baule-di-natale-3-7-anni@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T163000
 DTEND;TZID=Europe/Rome:20261219T183000
 SUMMARY:Il baule di Natale (3-7 anni)
@@ -258,7 +258,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-la-notte-in-cui-babbo-divenne-natale-seconda-rep@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T173000
 DTEND;TZID=Europe/Rome:20261219T193000
 SUMMARY:La notte in cui Babbo divenne Natale (seconda replica)
@@ -273,7 +273,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-ritrovarsi-in-un-sogno-bolle-e-magia@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Ritrovarsi in un sogno\, bolle e magia
@@ -288,7 +288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cenerentola-balletto-degli-allievi-dell-accademi-2@acculturi
  amoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T193000
 DTEND;TZID=Europe/Rome:20261219T213000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -303,7 +303,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-lo-schiaccianoci-con-pigiama-party-da-3-anni@acculturiamoci.
  it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T203000
 DTEND;TZID=Europe/Rome:20261219T223000
 SUMMARY:Lo schiaccianoci\, con pigiama party (da 3 anni)
@@ -317,7 +317,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-cenerentola-on-ice-the-imperial-ice-stars@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cenerentola on Ice\, The Imperial Ice Stars
@@ -332,7 +332,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-lo-schiaccianoci-balletto-di-milano@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Lo schiaccianoci\, Balletto di Milano
@@ -346,7 +346,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-caccia-al-tesoro-natalizia-al-castello@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T103000
 DTEND;TZID=Europe/Rome:20261220T123000
 SUMMARY:Caccia al tesoro natalizia al Castello
@@ -361,7 +361,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-piccolo-principe@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Il Piccolo Principe
@@ -373,24 +373,9 @@ URL:https://teatronazionale.it/produzione/il-piccolo-principe/
 CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-20-il-soldatino-di-piombo-i-piccoli-pomeriggi-music@acculturiam
- oci.it
-DTSTAMP:20261218T070203Z
-DTSTART;TZID=Europe/Rome:20261220T110000
-DTEND;TZID=Europe/Rome:20261220T130000
-SUMMARY:Il soldatino di piombo\, I Piccoli Pomeriggi Musicali
-LOCATION:Teatro Dal Verme (via San Giovanni sul Muro 2)
-DESCRIPTION:Concerto-spettacolo per bambini e famiglie sulla fiaba di Ander
- sen\, con l'orchestra dei Pomeriggi Musicali. Sala Grande. https://www.ipo
- meriggi.it/eventi/il-soldatino-di-piombo-piccoli-pomeriggi-2026-2027/
-URL:https://www.ipomeriggi.it/eventi/il-soldatino-di-piombo-piccoli-pomerig
- gi-2026-2027/
-CATEGORIES:Famiglie
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-il-soldatino-di-piombo-concerto-spettacolo-dei-p@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Il soldatino di piombo\, concerto-spettacolo dei Piccoli Pomeriggi 
@@ -404,7 +389,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-favolosa-storia-del-grinch-che-rubo-il-natale@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:La favolosa storia del Grinch che rubò il Natale
@@ -419,7 +404,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-signor-nielsen-e-lo-spirito-del-natale@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T113000
 DTEND;TZID=Europe/Rome:20261220T133000
 SUMMARY:Il signor Nielsen e lo spirito del Natale
@@ -434,7 +419,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-mimi-teo-e-la-camera-dei-regali@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T150000
 DTEND;TZID=Europe/Rome:20261220T170000
 SUMMARY:Mimì & Teo e... La camera dei regali
@@ -447,7 +432,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cenerentola-balletto-degli-allievi-dell-accademi@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -461,7 +446,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-lo-schiaccianoci-balletto-per-famiglie@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Lo schiaccianoci\, balletto per famiglie
@@ -476,7 +461,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-ritrovarsi-in-un-sogno-bolle-e-magia@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Ritrovarsi in un sogno\, bolle e magia
@@ -490,7 +475,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-un-natale-da-favola@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T160000
 DTEND;TZID=Europe/Rome:20261220T180000
 SUMMARY:Un Natale da favola
@@ -505,7 +490,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cappuccetto-rosso-nella-pancia-del-lupo-da-5-ann@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Cappuccetto Rosso. Nella pancia del Lupo (da 5 anni)
@@ -520,7 +505,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-baule-di-natale-3-7-anni@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T163000
 DTEND;TZID=Europe/Rome:20261220T183000
 SUMMARY:Il baule di Natale (3-7 anni)
@@ -535,7 +520,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-la-favolosa-storia-del-grinch-che-rubo-il-natale-2@acculturi
  amoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T184500
 DTEND;TZID=Europe/Rome:20261220T204500
 SUMMARY:La favolosa storia del Grinch che rubò il Natale (replica serale)
@@ -551,7 +536,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cenerentola-balletto-degli-allievi-dell-accademi-2@acculturi
  amoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T203000
 DTEND;TZID=Europe/Rome:20261220T223000
 SUMMARY:Cenerentola\, balletto degli allievi dell'Accademia Teatro alla Sca
@@ -565,7 +550,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-cenerentola-on-ice-the-imperial-ice-stars@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Cenerentola on Ice\, The Imperial Ice Stars
@@ -580,7 +565,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-lo-schiaccianoci-balletto-di-milano@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Lo schiaccianoci\, Balletto di Milano
@@ -595,7 +580,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-tra-le-cose-un-mondo-animato-corti-per-famiglie@acculturiamo
  ci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Tra le cose. Un mondo animato: corti per famiglie
@@ -609,7 +594,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-risate-senza-tempo-stanlio-e-olio-cineconcerto@acculturiamoc
  i.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261223T100000
 DTEND;TZID=Europe/Rome:20261223T120000
 SUMMARY:Risate senza tempo: Stanlio e Olio\, cineconcerto
@@ -623,7 +608,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261223T204500
 DTEND;TZID=Europe/Rome:20261223T224500
 SUMMARY:Peter Pan\, il musical
@@ -636,7 +621,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-shrek-al-cinema-ducale@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T113000
 DTEND;TZID=Europe/Rome:20261226T133000
 SUMMARY:Shrek al Cinema Ducale
@@ -650,7 +635,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-il-gruffalo-gruffalo-e-la-sua-piccolina-accendi-@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T150000
 DTEND;TZID=Europe/Rome:20261226T170000
 SUMMARY:Il Gruffalò & Gruffalò e la sua piccolina (Accendi il cinema! Kid
@@ -665,7 +650,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-il-paravento-delle-meraviglie-visita-e-laborator@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T153000
 DTEND;TZID=Europe/Rome:20261226T173000
 SUMMARY:Il paravento delle meraviglie: visita e laboratorio
@@ -679,7 +664,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-cavalieri-carte-d-oro-e-il-dolce-di-toni@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T160000
 DTEND;TZID=Europe/Rome:20261226T180000
 SUMMARY:Cavalieri\, carte d'oro e il dolce di Toni
@@ -692,7 +677,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T160000
 DTEND;TZID=Europe/Rome:20261226T180000
 SUMMARY:Peter Pan\, il musical
@@ -706,7 +691,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-speciale-natale-laboratorio-al-poldi-pezzoli@acculturiamoci.
  it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T160000
 DTEND;TZID=Europe/Rome:20261226T180000
 SUMMARY:Speciale Natale: laboratorio al Poldi Pezzoli
@@ -720,7 +705,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-peter-pan-il-musical-replica-serale@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T204500
 DTEND;TZID=Europe/Rome:20261226T224500
 SUMMARY:Peter Pan\, il musical (replica serale)
@@ -734,7 +719,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-a-christmas-carol-il-musical-replica-serale@acculturiamoci.i
  t
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T210000
 DTEND;TZID=Europe/Rome:20261226T230000
 SUMMARY:A Christmas Carol\, il musical (replica serale)
@@ -747,7 +732,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-il-piccolo-principe@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T110000
 DTEND;TZID=Europe/Rome:20261227T130000
 SUMMARY:Il Piccolo Principe
@@ -761,7 +746,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-chi-si-nasconde-sotto-al-fiocco-visita-animata@acculturiamoc
  i.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T150000
 DTEND;TZID=Europe/Rome:20261227T170000
 SUMMARY:Chi si nasconde sotto al fiocco? Visita animata
@@ -776,7 +761,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-un-topolino-sotto-l-albero-accendi-il-cinema-kid@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T150000
 DTEND;TZID=Europe/Rome:20261227T170000
 SUMMARY:Un topolino sotto l'albero (Accendi il cinema! Kids)
@@ -790,7 +775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
@@ -804,7 +789,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Peter Pan\, il musical
@@ -817,7 +802,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-qualcuno-ha-visto-babbo-natale@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Qualcuno ha visto Babbo Natale?
@@ -831,7 +816,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-un-presepe-tutto-d-oro-visita-per-famiglie@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T180000
 SUMMARY:Un presepe tutto d'oro: visita per famiglie
@@ -846,7 +831,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-c-era-2-volte-1-cuore-da-3-anni@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T163000
 DTEND;TZID=Europe/Rome:20261227T183000
 SUMMARY:C'era 2 volte 1 cuore (da 3 anni)
@@ -861,7 +846,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-a-christmas-carol-il-musical-replica-serale@acculturiamoci.i
  t
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:A Christmas Carol\, il musical (replica serale)
@@ -876,7 +861,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261229T160000
 DTEND;TZID=Europe/Rome:20261229T180000
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
@@ -890,7 +875,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261229T193000
 DTEND;TZID=Europe/Rome:20261229T213000
 SUMMARY:La noce d'Alfonse\, Cirque Alfonse
@@ -903,7 +888,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261229T204500
 DTEND;TZID=Europe/Rome:20261229T224500
 SUMMARY:Peter Pan\, il musical
@@ -916,7 +901,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-il-piccolo-principe@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261230T153000
 DTEND;TZID=Europe/Rome:20261230T173000
 SUMMARY:Il Piccolo Principe
@@ -930,7 +915,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-la-lampada-di-aladino-marionette-della-compagnia@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261230T160000
 DTEND;TZID=Europe/Rome:20261230T180000
 SUMMARY:La lampada di Aladino\, marionette della Compagnia Carlo Colla & Fi
@@ -944,7 +929,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-la-noce-d-alfonse-cirque-alfonse@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261230T203000
 DTEND;TZID=Europe/Rome:20261230T223000
 SUMMARY:La noce d'Alfonse\, Cirque Alfonse
@@ -957,7 +942,7 @@ CATEGORIES:Famiglie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-peter-pan-il-musical@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261230T204500
 DTEND;TZID=Europe/Rome:20261230T224500
 SUMMARY:Peter Pan\, il musical

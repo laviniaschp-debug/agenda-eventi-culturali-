@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-le-opere-e-i-giorni-voci-e-dialoghi-fra-culture-@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261217T153000
 DTEND;TZID=Europe/Rome:20261217T173000
 SUMMARY:Le opere e i giorni: voci e dialoghi fra culture\, per la Giornata 
@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-capitalismo-e-democrazia-ridurre-le-disuguaglian@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T173000
 DTEND;TZID=Europe/Rome:20261218T193000
 SUMMARY:Capitalismo e democrazia: ridurre le disuguaglianze
@@ -55,7 +55,7 @@ CATEGORIES:Incontri e talk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-moni-ovadia-legge-la-laudato-si@acculturiamoci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Moni Ovadia legge la Laudato si'
@@ -71,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-naoperformingfestival-quantum-coreomorfosi-incon@acculturiam
  oci.it
-DTSTAMP:20261218T070203Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T150000
 DTEND;TZID=Europe/Rome:20261219T170000
 SUMMARY:NAOperformingfestival QUANTUM: Coreomorfosi\, incontro con Gilles J

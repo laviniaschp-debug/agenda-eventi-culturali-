@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-parlando-di-opera-les-contes-d-hoffmann-con-marc@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261217T163000
 DTEND;TZID=Europe/Rome:20261217T183000
 SUMMARY:Parlando di opera: Les contes d'Hoffmann con Marco Mangani
@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-raccontare-il-racconto-sandro-lombardi-legge-dar@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261217T173000
 DTEND;TZID=Europe/Rome:20261217T193000
 SUMMARY:Raccontare il racconto: Sandro Lombardi legge Dario Fo
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-canti-di-natale-fantastici-presentazione-con-giu@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261222T170000
 DTEND;TZID=Europe/Rome:20261222T190000
 SUMMARY:Canti di Natale fantastici: presentazione con Giulia Pratelli

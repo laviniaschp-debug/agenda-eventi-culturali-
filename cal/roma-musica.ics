@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-17-verdi-wagner-e-musorgskij-nella-sacrestia-del-bo@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261217T174500
 DTEND;TZID=Europe/Rome:20261217T194500
 SUMMARY:Verdi\, Wagner e Musorgskij nella Sacrestia del Borromini
@@ -43,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261217T193000
 DTEND;TZID=Europe/Rome:20261217T213000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -56,7 +56,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-concerto-di-natale-mozart-mendelssohn-e-handel-a@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Concerto di Natale: Mozart\, Mendelssohn e Händel a San Paolo entr
@@ -71,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-una-messa-per-il-natale-coro-femminile-eos-al-go@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261217T203000
 DTEND;TZID=Europe/Rome:20261217T223000
 SUMMARY:Una Messa per il Natale: Coro Femminile EOS al Gonfalone
@@ -83,7 +83,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-enciclopedia-della-musica-contemporanea@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T180000
 DTEND;TZID=Europe/Rome:20261218T200000
 SUMMARY:Enciclopedia della Musica Contemporanea
@@ -98,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-natale-austriaco-rafael-fingerlos-sascha-el-moui@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T190000
 DTEND;TZID=Europe/Rome:20261218T210000
 SUMMARY:Natale austriaco: Rafael Fingerlos\, Sascha El Mouissi e Fabian Ste
@@ -112,7 +112,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-christmas-in-jazz-lino-patruno-jazz-show@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T193000
 DTEND;TZID=Europe/Rome:20261218T213000
 SUMMARY:Christmas in Jazz: Lino Patruno Jazz Show
@@ -125,7 +125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T220000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -138,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-christmas-gala-petite-messe-solennelle-di-rossin@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Christmas Gala: Petite Messe Solennelle di Rossini a Colle Salario
@@ -152,7 +152,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-dialoghi-sinfonici-di-europa-incanto-la-quinta-d@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dialoghi Sinfonici di Europa InCanto: la Quinta di Beethoven
@@ -165,7 +165,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-frances-alina-e-rinky-tinky-jazz-orchestra@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Frances Alina e Rinky Tinky Jazz Orchestra
@@ -179,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-juraj-valcuha-ed-ettore-pagano-con-l-orchestra-d@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T180000
 DTEND;TZID=Europe/Rome:20261219T200000
 SUMMARY:Juraj Valčuha ed Ettore Pagano con l'Orchestra di Santa Cecilia
@@ -191,7 +191,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-natale-sotto-l-albero-musa-blues@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T190000
 DTEND;TZID=Europe/Rome:20261219T210000
 SUMMARY:Natale sotto l'albero: MuSa Blues
@@ -208,7 +208,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-christmas-in-jazz-michael-supnick-dixieland@acculturiamoci.i
  t
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261219T193000
 DTEND;TZID=Europe/Rome:20261219T213000
 SUMMARY:Christmas in Jazz: Michael Supnick Dixieland
@@ -221,7 +221,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-christmas-gala-petite-messe-solennelle-di-rossin@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Christmas Gala: Petite Messe Solennelle di Rossini ad Appio Latino
@@ -235,7 +235,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-di-natale-dell-orchestra-giovanile-cesm@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Concerto di Natale dell'Orchestra Giovanile Cesmi
@@ -248,7 +248,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-concerto-n-1-di-chopin-in-salotto@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Concerto n. 1 di Chopin in salotto
@@ -262,7 +262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-natale-con-il-laboratorio-corale-di-santa-cecili@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Natale con il Laboratorio Corale di Santa Cecilia
@@ -278,7 +278,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-il-gonfalone-si-racconta-concerto-e-visita-guida@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T110000
 DTEND;TZID=Europe/Rome:20261220T130000
 SUMMARY:Il Gonfalone si racconta: concerto e visita guidata
@@ -291,7 +291,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-i-pastori-di-betlemme-di-kapsberger@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T170000
 DTEND;TZID=Europe/Rome:20261220T190000
 SUMMARY:I Pastori di Betlemme di Kapsberger
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-christmas-in-jazz-buddy-s-place-big-band-feat-pa@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
 SUMMARY:Christmas in Jazz: Buddy's Place Big Band feat. Patrizia Conte
@@ -318,7 +318,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-roma-gospel-festival-eric-waddell-the-abundant-l@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
 SUMMARY:Roma Gospel Festival: Eric Waddell & The Abundant Life Singers
@@ -333,7 +333,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-christmas-gala-a-ceremony-of-carols-a-portuense@acculturiamo
  ci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Christmas Gala: A Ceremony of Carols a Portuense
@@ -346,7 +346,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-concerto-n-1-di-chopin-in-salotto@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Concerto n. 1 di Chopin in salotto
@@ -360,7 +360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-santa-cecilia-jazz-orchestra-omaggio-a-chico-bua@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Santa Cecilia Jazz Orchestra: omaggio a Chico Buarque
@@ -374,7 +374,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-roma-gospel-festival-florida-inspirational-singe@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261221T200000
 DTEND;TZID=Europe/Rome:20261221T220000
 SUMMARY:Roma Gospel Festival: Florida Inspirational Singers
@@ -388,7 +388,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-roma-gospel-festival-john-lakin-friends@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261222T200000
 DTEND;TZID=Europe/Rome:20261222T220000
 SUMMARY:Roma Gospel Festival: John Lakin & Friends
@@ -403,7 +403,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-roma-gospel-festival-the-new-york-city-gospel-ch@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261223T200000
 DTEND;TZID=Europe/Rome:20261223T220000
 SUMMARY:Roma Gospel Festival: The New York City Gospel Choir
@@ -417,7 +417,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-stefano-bollani-ed-enrico-rava@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261223T200000
 DTEND;TZID=Europe/Rome:20261223T220000
 SUMMARY:Stefano Bollani ed Enrico Rava
@@ -431,7 +431,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-christmas-gala-recital-lirico-a-trionfale@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Christmas Gala: recital lirico a Trionfale
@@ -444,7 +444,7 @@ CATEGORIES:Classica e chiese
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-gli-ottoni-romani@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Gli Ottoni Romani
@@ -458,7 +458,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-harlem-gospel-choir-remembering-whitney-tina@acculturiamoci.
  it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261225T173000
 DTEND;TZID=Europe/Rome:20261225T193000
 SUMMARY:Harlem Gospel Choir: Remembering Whitney & Tina
@@ -474,7 +474,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-christmas-in-jazz-silvia-manco-xmas-special-quar@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261225T180000
 DTEND;TZID=Europe/Rome:20261225T200000
 SUMMARY:Christmas in Jazz: Silvia Manco Xmas Special Quartet
@@ -487,7 +487,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-natale-sotto-l-albero-casa-del-jazz-orchestra-di@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T170000
 DTEND;TZID=Europe/Rome:20261226T190000
 SUMMARY:Natale sotto l'albero: Casa del Jazz Orchestra diretta da Mario Cor
@@ -505,7 +505,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-christmas-in-jazz-vera-dragone-e-i-five-freshmen@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T180000
 DTEND;TZID=Europe/Rome:20261226T200000
 SUMMARY:Christmas in Jazz: Vera Dragone e i Five Freshmen
@@ -517,7 +517,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-giovanni-allevi-christmas-concert@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T180000
 DTEND;TZID=Europe/Rome:20261226T200000
 SUMMARY:Giovanni Allevi: Christmas Concert
@@ -531,7 +531,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-max-gazze-l-ornamento-delle-cose-secondarie@acculturiamoci.i
  t
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T200000
 DTEND;TZID=Europe/Rome:20261226T220000
 SUMMARY:Max Gazzè: L'ornamento delle cose secondarie
@@ -546,7 +546,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-roma-gospel-festival-arthur-gremillion-friends-c@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261226T200000
 DTEND;TZID=Europe/Rome:20261226T220000
 SUMMARY:Roma Gospel Festival: Arthur Gremillion & Friends Community Choir
@@ -560,7 +560,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-natale-sotto-l-albero-musa-jazz-orchestra@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T170000
 DTEND;TZID=Europe/Rome:20261227T190000
 SUMMARY:Natale sotto l'albero: MuSa Jazz Orchestra
@@ -576,7 +576,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-christmas-in-jazz-emanuele-urso-his-sextet@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:Christmas in Jazz: Emanuele Urso & His Sextet
@@ -588,7 +588,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-fabio-concato-altro-di-me@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:Fabio Concato: Altro di me
@@ -602,7 +602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-roma-gospel-festival-arthur-gremillion-friends-c@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T180000
 DTEND;TZID=Europe/Rome:20261227T200000
 SUMMARY:Roma Gospel Festival: Arthur Gremillion & Friends Community Choir
@@ -617,7 +617,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-max-gazze-l-ornamento-delle-cose-secondarie@acculturiamoci.i
  t
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261227T200000
 DTEND;TZID=Europe/Rome:20261227T220000
 SUMMARY:Max Gazzè: L'ornamento delle cose secondarie
@@ -632,7 +632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-christmas-in-jazz-the-dixieland-roman-legion@acculturiamoci.
  it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261228T193000
 DTEND;TZID=Europe/Rome:20261228T213000
 SUMMARY:Christmas in Jazz: The Dixieland Roman Legion
@@ -645,7 +645,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-max-gazze-l-ornamento-delle-cose-secondarie@acculturiamoci.i
  t
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261228T200000
 DTEND;TZID=Europe/Rome:20261228T220000
 SUMMARY:Max Gazzè: L'ornamento delle cose secondarie
@@ -660,7 +660,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-roma-gospel-festival-arthur-gremillion-friends-c@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261228T200000
 DTEND;TZID=Europe/Rome:20261228T220000
 SUMMARY:Roma Gospel Festival: Arthur Gremillion & Friends Community Choir
@@ -674,7 +674,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-natale-sotto-l-albero-p-funking-band@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261229T190000
 DTEND;TZID=Europe/Rome:20261229T210000
 SUMMARY:Natale sotto l'albero: P-Funking Band
@@ -690,7 +690,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-christmas-in-jazz-gianluca-galvani-art-ensemble-@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261229T193000
 DTEND;TZID=Europe/Rome:20261229T213000
 SUMMARY:Christmas in Jazz: Gianluca Galvani Art Ensemble\, omaggio a Fats W
@@ -704,7 +704,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-max-gazze-l-ornamento-delle-cose-secondarie@acculturiamoci.i
  t
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T220000
 SUMMARY:Max Gazzè: L'ornamento delle cose secondarie
@@ -719,7 +719,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-roma-gospel-festival-vincent-bohanan-the-victori@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T220000
 SUMMARY:Roma Gospel Festival: Vincent Bohanan & The Victorious Army
@@ -733,7 +733,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-operette-le-grandi-melodie-di-franz-lehar@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Operette: le grandi melodie di Franz Lehár
@@ -747,7 +747,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-max-gazze-l-ornamento-delle-cose-secondarie@acculturiamoci.i
  t
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261230T200000
 DTEND;TZID=Europe/Rome:20261230T220000
 SUMMARY:Max Gazzè: L'ornamento delle cose secondarie
@@ -762,7 +762,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-roma-gospel-festival-emmanuel-pi-djob-feelin-9-t@acculturiam
  oci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;TZID=Europe/Rome:20261230T200000
 DTEND;TZID=Europe/Rome:20261230T220000
 SUMMARY:Roma Gospel Festival: Emmanuel Pi Djob\, Feelin' 9 & The Soul Siste
@@ -777,7 +777,7 @@ CATEGORIES:Jazz e live
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-operette-le-grandi-melodie-di-franz-lehar@acculturiamoci.it
-DTSTAMP:20261218T070204Z
+DTSTAMP:20261218T135148Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Operette: le grandi melodie di Franz Lehár
